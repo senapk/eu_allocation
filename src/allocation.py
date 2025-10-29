@@ -2,6 +2,7 @@ import argparse
 import csv
 import json
 from math import ceil
+import random
 
 EXPANDIDO_LOAD = 3
 HEADER_EXPANDIDO = "resumo expandido"
@@ -10,6 +11,9 @@ HEADER_TITULO = "titulo"
 HEADER_ORIENTADOR = "orientador"
 HEADER_TIPO = "tipo"
 HEADER_LABEL = "label"
+HEADER_HOMOLOGADO = "homologado"
+
+APENAS_HOMOLOGADOS = True # marque como false para fazer simulação com todos e não apenas os homologados
 
 class Revisor:
     def __init__(self, name: str):
@@ -26,11 +30,12 @@ class Revisor:
         return load
 
 class Submission:
-    def __init__(self, label: str, title: str, type_: str, advisor: str):
+    def __init__(self, label: str, homologado: bool, title: str, stype: str, advisor: str):
         self.label = label
         self.title = title
-        self.stype = type_
+        self.stype = stype
         self.advisor = advisor
+        self.homologado: bool = homologado
         self.revisors_scores: dict[str, int] = {}
         self.sorted_revisors: list[str] = []
         self.mean_score: float | None = None
@@ -42,12 +47,16 @@ def load_submissions(submission_csv: str) -> dict[str, Submission]:
         reader = csv.DictReader(csvfile)
         for row in reader:
             label = row[HEADER_LABEL]
+            if APENAS_HOMOLOGADOS and row[HEADER_HOMOLOGADO] != "sim":
+                continue
             submissions[label] = Submission(
                 label=label,
+                homologado=row[HEADER_HOMOLOGADO] == "sim",
                 title=row[HEADER_TITULO],
-                type_=row[HEADER_TIPO],
+                stype=row[HEADER_TIPO],
                 advisor=row[HEADER_ORIENTADOR],
             )
+        
     return submissions
 
 def insert_revisors_scores(submissions: dict[str, Submission], revisors_scores_csv: str) -> None:
@@ -55,6 +64,8 @@ def insert_revisors_scores(submissions: dict[str, Submission], revisors_scores_c
         reader = csv.DictReader(csvfile)
         for row in reader:
             label = row[HEADER_LABEL]
+            if not label in submissions:
+                continue
             for revisor, score_str in row.items():
                 if revisor == HEADER_LABEL:
                     continue
@@ -100,27 +111,28 @@ def load_revisors(revisors_scores_csv: str) -> dict[str, Revisor]:
                 revisors[revisor] = Revisor(name=revisor)
     return revisors
 
-def allocate_revisors(submissions: dict[str, Submission], revisors: dict[str, Revisor], max_load: int) -> None:
+def allocate_revisors(sorted_submissions: list[Submission], revisors: dict[str, Revisor], max_load: int) -> None:
+    step = 1
     for _ in range(2):
-        for submission in submissions.values():
+        for submission in sorted_submissions:
             if len(submission.revisors_scores) == 0:
                 print(f"Nenhum revisor disponível para '{submission.title}'. Pulando...")
                 continue
             assigned_count = 0
-            score = 12
+            score = 10 + step
             allowed: list[Revisor] = []
             while True:
                 if assigned_count >= 2:
                     break  # Assigned enough revisors
                 if len(allowed) == 0:
-                    score -= 2
+                    score -= step
                     allowed = [revisors[r] for r in submission.sorted_revisors
-                            if (submission.revisors_scores[r] == score or submission.revisors_scores[r] == score  - 1) and
+                            if (score >= submission.revisors_scores[r] >= score - step) and
                             r != submission.advisor and
                             r not in submission.revisors]
                     # sort allowed by calc_load
                     allowed = sorted(allowed, key=lambda r: r.calc_load())
-                if score < 0:
+                if score < 0 and len(allowed) == 0:
                     print(f"Não foi possível alocar revisores suficientes para '{submission.title}'.")
                     break  # No more revisors available
                 if len(allowed) == 0:
@@ -168,15 +180,15 @@ def allocate_revisors2(submissions: dict[str, Submission], revisors: dict[str, R
             assigned_count += 1
 
 
-def rebalance(submissions: dict[str, Submission], revisors: dict[str, Revisor], mean_load: float) -> None:
+def rebalance(revisors: dict[str, Revisor], mean_load: float) -> None:
     distance = 1
-    lower_score_threshold = 7
+    lower_score_threshold = 4
 
     below_mean = [r for r in revisors.values() if r.calc_load() < mean_load - distance]
     for revisor in below_mean:
         # print(f"Revisor abaixo da média: {revisor.name}")
-
-        for other_revisor in revisors.values():
+        others: list[Revisor] = [x for x in revisors.values()]
+        for other_revisor in others:
             if other_revisor == revisor:
                 continue
             if other_revisor.calc_load() < mean_load:
@@ -269,7 +281,6 @@ def main():
     parser.add_argument("submission_csv", help="CSV file with submission data.")
     parser.add_argument("revisors_scores_csv", help="CSV file with revisors' scores.")
     parser.add_argument("-o", "--output_csv", help="Output CSV file for allocation results.", default="allocation.csv")
-
     args = parser.parse_args()
 
     submissions = load_submissions(args.submission_csv)
@@ -282,7 +293,7 @@ def main():
 
     sorted_submissions = sorted(
         sorted_submissions,
-        key=lambda s: s.mean_score if s.mean_score is not None else 0,
+        key=lambda s: (s.mean_score if s.mean_score is not None else 0) + (0 if s.stype == HEADER_EXPANDIDO else 10),
         reverse=False,
     )
     # for submission in sorted_submissions:
@@ -294,8 +305,8 @@ def main():
 
     print("Carga média por revisor será " + f"{mean_load_per_revisor} unidades.")
 
-    allocate_revisors(submissions, revisors, ceil(mean_load_per_revisor))
-    rebalance(submissions, revisors, mean_load_per_revisor)
+    allocate_revisors(sorted_submissions, revisors, ceil(mean_load_per_revisor) + 1)
+    rebalance(revisors, mean_load_per_revisor)
     print_loads(revisors)
     print_deviation(revisors, mean_load_per_revisor)
     # print_submissions_scores(submissions)

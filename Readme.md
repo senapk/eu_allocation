@@ -33,10 +33,10 @@ export GEMINI_API_KEY="sua_chave_aqui"
 uv run src/get_info.py revisores.csv files/*.pdf 
 
 # Coletar todos os dados em um único CSV
-uv run src/collect.py keywords.csv cat_scores_.csv rev_scores.csv files/*.json
+uv run src/collect.py keywords.csv cat_scores.csv rev_scores.csv files/*.json
 
 # Alocar revisores às submissões
-uv run src/allocation.py submissions_data.csv rev_scores.csv -o allocation.csv
+uv run src/allocation.py submissoes.csv rev_scores.csv -o allocation.csv
 ```
 
 ## Resultados de Score de Revisão

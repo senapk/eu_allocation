@@ -80,6 +80,7 @@ label,keywords
 2226,Gestão de processos,Transformação digital,Governança de dados,Eficiência pública,Dimensionamento da Força de Trabalho,Plataforma web,Intranet,Padronização de processos,Gestão pública,Indicadores
 2227,Inteligência Artificial,Sistemas Multiagentes,Large Language Models,Desenvolvimento de Software,Automação,Agentes Inteligentes,Processamento de Linguagem Natural,Engenharia de Software,Arquitetura de Software,Otimização
 2228,Inteligência Artificial,Educação 5.0,Competências Socioemocionais,Soft Skills,Aprendizado Personalizado,Colaboração Humano-Máquina,Ferramentas de IA,Ensino Adaptativo,Revisão Bibliográfica,Tecnologia Educacional
+2229,Atividades extracurriculares,Integração acadêmica,Bem-estar estudantil,Esportes universitários,Práticas lúdicas,Permanência estudantil,Tênis de mesa,Eventos esportivos,Vínculos sociais,Educação
 2230,dados abertos,transparência,fiscalização cidadã,visualização de dados,câmara dos deputados,ferramenta de software,aplicativo executável,API local,banco de dados,controle social
 2231,RFID,Eletromagnetismo,Automação,Sistemas Embarcados,Registro de Ponto,ESP32,Lei de Faraday,Microcontrolador,Armazenamento em Nuvem,Desenvolvimento de Software
 2232,Ensino-aprendizado,Chatbot,Métricas,Educação de qualidade,Ensino Médio,Inteligência Artificial,Ferramentas de Aprendizado,IA Generativa,Percepções,Pedagogia
@@ -163,6 +164,7 @@ label,keywords
 2321,Engenharia de Software,Metodologias Ágeis,Scrum,Sistema de Agendamento,Gestão Esportiva,Desenvolvimento Web,Pagamentos Online,UI/UX,Automação,Indicadores de Desempenho
 2322,Jogos Empáticos,Legado Digital,Análise de Sentimentos,Playtest,Jogos eletrônicos,Conexão emocional,Experiência do jogador,Mídias interativas,Metodologia de pesquisa,Estudos de jogos
 2323,Aprendizado de Máquina,Deep Reinforcement Learning,Offloading Computacional,Computação de Borda Veicular,Motocicletas,Redes Veiculares,Otimização,Simulação de Redes,Latência,Consumo de Energia
+2324,Assistência Estudantil,Participação Discente,Saúde Mental,Acolhimento Universitário,Demandas Estudantis,Bem-estar Universitário,UFC Quixadá,Escuta Ativa,Políticas de Permanência,Gestão de Dados
 2325,Comunicabilidade,Engenharia Semiótica,Design de Interface,Usabilidade,Aplicativo,Metacomunicação,Experiência do Usuário,Acessibilidade,Ícones,Avaliação de Interface
 2326,Monitoria Acadêmica,Modelagem 3D,Museu Digital,Recurso Didático,Design Digital,Blender,Realidade Virtual,Realidade Aumentada,Patrimônio Cultural,Ensino-Aprendizagem
 2327,Jogos Empáticos,Experiência do Usuário,MALTU,Don’t Starve Together,Usabilidade,Jogos Digitais,Colaboração,Análise de Comentários,Engajamento Emocional,Dificuldade de Jogos
@@ -184,6 +186,7 @@ label,keywords
 2343,Metaverso,Educação imersiva,Ensino remoto,Plataforma educacional,Realidade virtual,Realidade aumentada,Gamificação,IHC,Usabilidade,Carga cognitiva
 2344,Makey Makey,Fisioterapia,Mobilidade,Interface tangível,Envelhecimento ativo,Aplicações web,Reabilitação,Estímulo motor,Idosos,Tecnologia assistiva
 2345,Educação,Aplicativo Mobile,Aprendizagem Colaborativa,Tecnologia Educacional,Ambiente Universitário,Compartilhamento de Materiais,Grupos de Estudo,Desempenho Acadêmico,Metodologias Ágeis,Desenvolvimento Mobile
+2346,Otimização combinatória,Metaheurísticas,kMIS,Redes sociais,GRASP,ACO,VNS,Algoritmos,Análise de desempenho,Subconjuntos
 2347,Aumento de dados,Séries temporais,Aprendizado auto-supervisionado,CLAN,TON_IoT,Detecção de intrusão,Redes IoT,Segurança de redes,Modelos de aprendizado,Ataques dia zero
 2348,Jamming,Drones,Ataques Cibernéticos,Redes UAV,Comunicação sem Fio,Cibersegurança,Mitigação,Resiliência,Sistemas Embarcados,Interferência
 2349,Desenvolvimento móvel,Aplicativos multiplataforma,React Native,Flutter,Kotlin,Desenvolvimento nativo,Frameworks,Performance,Custos,Manutenção
@@ -197,6 +200,8 @@ label,keywords
 2358,evolução tecnológica,telescópios,telescópios espaciais,James Webb,educação astronômica,divulgação científica,astronomia,instrumentação óptica,óptica adaptativa,observatórios
 2360,saúde indígena,imunização,sistema de informação,sistema web,monitoramento vacinal,SI-PNI,FastAPI,React,saúde pública,cobertura vacinal
 2361,Engenharia de Software,Requisitos de Software,Leitura Digital,Aplicativo Móvel,Gerenciamento de Leitura,Prototipagem,Design de Interação,Experiência do Usuário,Educação de Qualidade (ODS 4),Produto Mínimo Viável (MVP)
+2362,Permanência Estudantil,Competições Acadêmicas,IHC,Evasão,Inovação,Visão Computacional,Programa de Apoio,Engajamento Estudantil,Projetos Tecnológicos,Retenção
+2364,Sistemas Embarcados,Cross-Site Scripting (XSS),Internet das Coisas (IoT),Cibersegurança,Vulnerabilidades,Interfaces Web,Inteligência Artificial,Aprendizado de Máquina,Análise de Segurança,Mitigação
 2365,Evasão universitária,Engenharia de Computação,Estrutura curricular,Análise de dados,Retenção estudantil,Desmotivação discente,Problemas institucionais,Disciplinas anuais,Taxas de reprovação,Educação Superior
 2366,materiais educativos,violência de gênero,conscientização,design,comunicação visual,extensão universitária,educação social,direitos humanos,políticas públicas,rodas de conversa
 2367,Método de Inspeção Semiótica,MIS,Sistemas Embarcados,Signos,IHC,Engenharia Semiótica,Usabilidade,Experiência do Usuário,Design de Interação,Esteiras Ergométricas
@@ -222,3 +227,11 @@ label,keywords
 2391,Rede de Sensores Sem Fio,Eficiência Energética,Internet das Coisas,Monitoramento Ambiental,Campus Universitário,Sistemas Embarcados,STM32,ESP32,MQTT,AWS IoT Core
 2393,Monitoria,Programação,Ensino colaborativo,OBI,Aprendizado ativo,Algoritmos,Estrutura de Dados,Educação,Didática,Desenvolvimento acadêmico
 2394,Monitoria,Programação,Aprendizagem,Fundamentos da Programação,Programação Orientada a Objetos,Suporte Acadêmico,Ensino de Programação,Depuração,Metodologia Ativa,Redução de Reprovação
+2395,Problema de Alocação Quadrática,Meta-heurísticas,Otimização Combinatória,Colônia de Formigas,Estratégias Evolutivas,Recozimento Simulado,Variable Neighborhood Descent,Algoritmos,Comparação Empírica,QAPLIB
+2397,Horta,Automatização,Acessível,Sustentável,Agricultura familiar,Irrigação,Sensores,Monitoramento remoto,Tecnologia de baixo custo,Otimização
+2398,Jogos Empáticos,Legado Digital,Análise de Sentimentos,Playtest,Jogos eletrônicos,Experiência do jogador,Conexão emocional,Mídias interativas,Metodologia de pesquisa,Silent Hill 2
+2400,ecossistemas de software,saúde de software,qualidade de software,SSN,métricas,análise de software,ECOS Modeling,sustentabilidade,modularidade,retenção de atores
+2401,Ecossistema de software,Modelagem,Abordagem,SSN,Engenharia de Software,Ferramenta de modelagem,Padronização,Atores,Relações,Educação em Computação
+2402,Jogos Empáticos,Legado Digital,Análise de Sentimentos,Playtest,Silent Hill 2,Don't Starve Together,Experiências Emocionais,Experiências Humanas,Estudos de Jogos,Desenvolvimento de Jogos
+2403,Aprendizado de Máquina,Qualidade de Dados,Classificação de Endereços,Gestão Tributária,SEFAZ-CE,Inconsistência de Dados,Validação de Endereços,Algoritmos Supervisionados,Naive Bayes,Support Vector Machines
+2404,Notícias falsas,BERTimbau,Pré-treinamento via MLM,Classificação de texto,Processamento de Linguagem Natural,Aprendizado de Máquina,FakeRecogna 2.0,Detecção de desinformação,Modelos de linguagem,Validação cruzada
