@@ -1,0 +1,289 @@
+ 
+ 
+AVALIAÇÃO DE DESEMPENHO DO SERVIDOR RADAR LIVRE 
+ 
+Daniely Mendonça Maia1 
+Henok Pontes Teixeira2 
+Arthur de Castro Callado3 
+Paulyne Matthews Jucá4 
+ 
+RESUMO 
+ 
+Este trabalho visa tratar da avaliação do desempenho do servidor Radar Livre, uma 
+plataforma open-source de monitoramento aéreo baseada na tecnologia Automatic Dependent 
+Surveillance - Broadcast (ADS-B), tendo como objetivo aumentar a capacidade de carga do 
+sistema. Através de uma análise de desempenho inicial baseada na Abordagem Sistemática 
+(Jain, 1991) e conduzida em ambiente controlado, foram identificados os gargalos e pontos 
+críticos do sistema, e posteriormente aplicadas refatorações e otimizações no código. Uma 
+segunda análise realizada, utilizando-se das mesmas métricas e condições da anterior, 
+comprovou as melhorias implementadas, demonstrando ganhos significativos na capacidade 
+de carga, conseguindo lidar com até 60 coletores simultâneos, onde anteriormente só lidava 
+com 15-20 coletores. Durante o projeto, houve uma transição de bolsistas, surgindo assim um 
+novo objetivo de estudo e compreensão dos trabalhos já consolidados, e de validação e 
+atualização da documentação do projeto, conduzidas para assegurar sua clareza e eficácia para 
+futuros colaboradores e usuários do sistema. 
+ 
+Palavras-chave: Radar Livre. ADS-B. Análise de desempenho. Otimização. Documentação. 
+ODS: Indústria, Inovação e Infraestrutura. 
+ 
+ABSTRACT 
+ 
+This work addresses the performance evaluation of the Radar Livre server, an open-source air 
+traffic monitoring platform based on Automatic Dependent Surveillance - Broadcast (ADS-B) 
+technology, aiming to increase the system's load capacity. Through an initial performance 
+analysis based on the Systematic Approach (Jain, 1991) and conducted in a controlled 
+environment, the system's bottlenecks and critical points were identified, followed by the 
+application of code refactoring and optimizations. A second analysis, using the same metrics 
+and conditions as the former, confirmed the implemented improvements, demonstrating 
+significant gains in load capacity, managing up to 60 simultaneous collectors, compared to the 
+previous capacity of 15-20 collectors. During the project, there was a change in scholarship 
+holders, bringing new objectives: to study and understand the previously consolidated work, 
+and to validate and update the project documentation to ensure its clarity and effectiveness for 
+future contributors and system users. 
+ 
+Keywords: Radar Livre. ADS-B. Performance analysis. Optimization. Documentation. 
+SDG: Industry, Innovation and Infrastructure. 
+4 paulyne@ufc.br 
+3 arthur@ufc.br 
+2 henokteixeira@gmail.com 
+1 daniely.maia@alu.ufc.br 
+ 
+2 
+1 INTRODUÇÃO 
+ 
+Conforme a Associação Latino-Americana e do Caribe de Transporte Aéreo 
+(ALTA) relatou, o Brasil, em julho de 2025, registrou seu quinto mês consecutivo de recorde 
+histórico em tráfego doméstico, com 9 milhões de passageiros sobrevoando o território 
+nacional, 4,9% a mais do que no mesmo período no ano anterior. Considerando também o 
+segmento internacional, no total, o tráfego aéreo no Brasil cresceu 7,5% em relação a julho de 
+2024. Números tão expressivos demonstram a constante expansão do setor no país.  
+Com base nessa crescente demanda pelo transporte aéreo, nascem preocupações com a 
+segurança de tantos passageiros, e a questão sobre a importância de monitorar o máximo de 
+voos concomitantes possível. Os controladores de tráfego aéreo desempenham um papel 
+fundamental na aviação, atuando para manter uma distância segura entre aeronaves, orientar 
+pilotos e fornecer informações cruciais para o voo (Marfim, 2025). No entanto, seu trabalho 
+depende diretamente da qualidade e confiabilidade dos sistemas de monitoramento aéreo. 
+O Automatic Dependent Surveillance - Broadcast (ADS-B) é um desses sistemas, que 
+tem se destacado graças a sua natureza simples, objetiva, acessível e operacionalmente 
+eficiente, especialmente quando comparado ao tradicional sistema de radares ainda 
+amplamente utilizado em aeroportos. No Brasil, o ADS-B já está sendo implementado 
+paulatinamente. Sua maior vantagem está na transmissão automática e contínua de dados pela 
+aeronave, como localização precisa, velocidade, altitude, rota etc. Tais dados podem ser 
+captados facilmente por receptores adequados. As informações são transmitidas de forma 
+aberta, via ondas de rádio, em um modelo de comunicação um-para-muitos. 
+Nesse cenário, ressalta-se a necessidade de tecnologias capazes de processar tal 
+demanda de forma simultânea. Dentre as soluções nacionais existentes, o projeto "Radar 
+Livre", lançado em 2011, se sobressai. Ele é uma plataforma de sistema embarcado, 
+open-source e gratuita, que combina hardware e software utilizando-se da tecnologia ADS-B, 
+tornando-o útil para auxiliar aeroportos de pequeno porte ou centros de controle de 
+aproximação brasileiros em seu funcionamento, modernizando seus parques tecnológicos e 
+melhorando o nível de informação e segurança (Callado, 2024). O Radar Livre conta com um 
+servidor operacional, porém apresentava limitações na capacidade de processar grandes 
+quantidades de usuários simultâneos, tendo gargalos mesmo com uma carga reduzida. 
+Com isso, surgiu a necessidade de um estudo aprofundado no código do servidor para 
+identificar oportunidades de otimização e refatoração, através de uma análise de desempenho. 
+Neste projeto de iniciação científica, desenvolvido entre julho de 2024 a agosto de 2025, o 
+objetivo foi aumentar a capacidade do sistema, permitindo processar mais informações 
+simultaneamente, garantindo maior eficiência e escalabilidade. A refatoração do código visou 
+a manutenibilidade e a clareza do mesmo, preparando-o para um uso mais extensivo e 
+contínuo, especialmente considerando que o sistema está em operação há vários anos. 
+Em certo ponto, houve uma quebra na continuidade da bolsa devido a uma troca de 
+bolsista, surgindo assim um novo objetivo de estudar e entender o que já havia sido feito, 
+realizando testes e avaliações da documentação disponível a fim de comprovar sua 
+acessibilidade e eficiência. Quando necessário, ocorreram ajustes e melhorias para aprimorar 
+o material. Essas tarefas complementam o trabalho anterior, mantendo a evolução do projeto. 
+ 
+2 TRABALHOS RELACIONADOS 
+ 
+2.1 Análise de Desempenho e Otimização do Servidor Radar Livre 
+ 
+​
+O artigo de Teixeira et al. (2024) antecede este, servindo de preparação para o que 
+havia de ser realizado nesta bolsa de iniciação científica. O trabalho resume as atividades 
+ 
+3 
+exercidas, onde foram construídas as bases teóricas, estabelecidas as métricas para a análises 
+de desempenho e levantadas hipóteses sobre os resultados esperados. 
+ 
+2.2 Análise de Desempenho, Otimização e Refatoração do Servidor Radar Livre 
+ 
+O Trabalho de Conclusão de Curso (TCC) de Teixeira (2025) foi fundamental para a 
+contextualização e continuidade do projeto para a atual bolsista. Nele, o autor aprofunda-se 
+nos estudos realizados para identificar os porquês dos gargalos no servidor, otimiza os pontos 
+críticos, bem como aplica técnicas de refatoração para deixar o seu código mais limpo, 
+compreensível e eficiente. Apresenta também dados referentes a avaliações de desempenho, 
+antes e depois das alterações, para comprovar as melhorias. A produção do TCC foi 
+simultânea às atividades desenvolvidas pelo autor no projeto, coincidindo com o término de 
+sua graduação e resultando assim na necessidade de escalar uma nova bolsista. 
+ 
+3 METODOLOGIA 
+ 
+A metodologia deste estudo pode ser dividida em duas partes: prévia, que consiste na 
+fundamentação teórica, análises de desempenho, otimizações e refatorações feitas no código 
+pelo bolsista anterior; e atual, onde a bolsista vigente deu continuidade ao projeto para validar 
+a documentação do passo-a-passo de instalação do servidor e aferir sua compreensibilidade. 
+ 
+3.1 Metodologia prévia 
+ 
+​
+A avaliação de desempenho do servidor Radar Livre exigiu uma abordagem 
+metodológica bem fundamentada. Inicialmente, foram estudadas as técnicas e boas práticas de 
+avaliação de desempenho, com base na Abordagem Sistemática de Raj Jain (1991). Esse 
+estudo embasou todas as decisões metodológicas durante os testes. 
+​
+Seguindo essas decisões, foi realizada a primeira avaliação de desempenho, para medir 
+a carga total que o Radar Livre conseguia lidar e identificar seus limites. Ela foi essencial para 
+pontuar o que precisava ser melhorado e servir de base para comparação com a avaliação a ser 
+feita após aplicadas tais melhorias. Foram analisadas métricas como: tempo de resposta; 
+consumo de memória RAM; uso de CPU; taxa de solicitações por segundo e taxa de E/S no 
+dispositivo de armazenamento. Por ter sido feita em um ambiente isolado via Docker, com 
+cargas ADS-B automaticamente geradas, que simulam o comportamento dos coletores e dos 
+usuários web, a análise permitiu identificar os principais gargalos e limitações do sistema. 
+​
+Assim, a melhoria do código foi realizada em duas etapas: a refatoração, que visou 
+reorganizar a estrutura interna do código sem alterar funções e comportamentos, tornando-o 
+mais coeso, legível e manutenível; e a otimização, que focou nos pontos críticos identificados, 
+aplicando alterações específicas para diminuir os gargalos e aumentar a capacidade de 
+processamento do Radar Livre, possibilitando-o lidar com maior carga de dados e requisições. 
+​
+Logo após foi feita a segunda avaliação de desempenho, com as mesmas métricas e 
+ambiente de testes da anterior, tendo como objetivo comprovar a utilidade das modificações 
+aplicadas. Foram comparados os dados de ambas as análises, visando validar e concluir o 
+objetivo de aumentar a capacidade do sistema e reduzir seus gargalos. Os resultados 
+comprovaram que as alterações resultaram em desempenho significativamente melhor. 
+ 
+3.2 Metodologia atual 
+ 
+​
+Com a entrada de uma nova bolsista que ainda não estava inteirada no projeto, foi 
+realizada a leitura de tudo que já havia sido consolidado anteriormente, e também de materiais 
+ 
+4 
+complementares que foram citados pelo antigo bolsista, além do descritivo do projeto. Essas 
+leituras foram: o Trabalho de Conclusão de Curso, por Teixeira (2025); o artigo dos Encontros 
+Universitários, também por Teixeira et al. (2024); a dissertação de mestrado Avaliação de 
+Desempenho da Plataforma Radar Livre: Um Sistema de Monitoramento de Voos Civis, por 
+Lima (2019), apresentada a pró-reitoria de pós-graduação do Instituto Tecnológico de 
+Aeronáutica; o artigo Bringing up Opensky: A Large-scale ADS-B Sensor Network for 
+Research, por Schafer et al. (2014); e o estudo Green software: Refactoring approach, por 
+Sehgal et al. (2022). Esses estudos foram essenciais para a compreensão do ADS-B, do 
+projeto Radar Livre e do histórico de trabalhos anteriores. 
+​
+Após a formação dessa base de conhecimento, foi iniciada a etapa de validação da 
+documentação do projeto disponível no Github (Radar Livre, 2011), onde foi seguido o passo 
+a passo para a instalação e configuração do servidor Radar Livre apresentado no ‘README’. 
+Tal verificação teve como motivo descobrir se os passos estão descritos de maneira clara e 
+direta, de forma em que qualquer pessoa pudesse compreendê-los, e se funcionam 
+devidamente. Eles foram validados, porém foi necessário um pequeno ajuste ao ‘README’ 
+da pasta ‘performance_analysis’, adicionando exemplos de como utilizar o script 
+‘analyze_log.py’, de maneira a deixá-lo mais explicativo, facilitando o uso futuro por outros 
+colaboradores e usuários do projeto. 
+ 
+4 RESULTADOS 
+ 
+Conforme relatado na Metodologia prévia (Seção 3.1), os testes realizados 
+demonstraram que a versão otimizada do servidor Radar Livre apresentou melhor 
+desempenho na estabilidade e na capacidade, conseguindo lidar com até 60 coletores 
+múltiplos, um avanço considerável ao se comparar com a capacidade anterior, que ficava 
+entre 15-20 coletores. A Tabela 1 apresenta um resumo comparativo dos resultados dos 
+experimentos antes e depois das melhorias realizadas. 
+ 
+Tabela 2 – Comparação dos experimentos antes e depois das otimizações. 
+Experimento 
+Capacidade 
+Taxa de erro (%) 
+Erros no BD 
+Tempo de 
+resposta (ms) 
+I (antes) 
+40 C 
+1,51 
+Limite de conexões 
+1225,85 
+I (depois) 
+31 W 
+21 C 
+4,30 
+10,91 
+Limite de conexões 
+Limite de tempo 
+3519,09 
+3495,04 
+II (antes) 
+40 C 
+0,17 
+- 
+1153,78 
+II (depois) 
+40 W 
+37 C 
+0,01 
+0,21 
+- 
+- 
+881,14 
+1499,31 
+Fonte: adaptada de Henok (2025). 
+Legenda: Coletores (C); Clientes web (W); Banco de dados (BD); Milissegundos (ms). 
+ 
+Dados mais específicos sobre cada avaliação, documentações dos testes e da 
+arquitetura atual estão disponíveis em Henok (2025), cuja produção também foi resultado da 
+pesquisa realizada durante o projeto. Dessa forma, os resultados validam que o objetivo 
+principal de aumentar a capacidade de processamento e reduzir os gargalos foi alcançado. 
+​
+Outros resultados incluem a correção de bugs estruturais na manipulação de conexões 
+com os coletores, a disponibilização do novo código do servidor no GitHub5, assim como a 
+revisão e atualização de sua documentação, atingindo assim o objetivo de assegurar sua 
+compreensibilidade e utilidade para futuros colaboradores e usuários. 
+5 https://github.com/RadarLivre/ 
+ 
+5 
+ 
+REFERÊNCIAS 
+ 
+ALTA. Tráfico aéreo en América Latina y el Caribe (LAC) creció 4,4% en julio. Prensa, 
+2025. Disponível em: 
+https://alta.aero/news/trafico-aereo-en-america-latina-y-el-caribe-lac-crecio-44-en-julio. 
+Acesso em: 21 set. 2025. 
+ 
+MARFIM, Jonas. Controle de Tráfego Aéreo: Como funciona e Por Que é Essencial Para 
+A Aviação. PC Computadores, 2025. Disponível em: 
+https://pccomputadores.com.br/controle-de-trafego-aereo-como-funciona-e-por-que-e-essenci
+al-para-a-aviacao/. Acesso em: 25 set. 2025. 
+ 
+CALLADO, Arthur de Castro. Avaliação de Desempenho do Servidor Radar Livre. Projeto 
+PIBIC. Universidade Federal do Ceará (UFC), Quixadá, 2024. 
+ 
+TEIXEIRA, Henok Pontes; CALLADO, Arthur de Castro; JUCÁ, Paulyne Matthews. 
+Análise de Desempenho e Otimização do Servidor Radar Livre. In: ENCONTROS 
+UNIVERSITÁRIOS DA UFC, 2024, Quixadá. Resumos Estendidos EU24. Universidade 
+Federal do Ceará (UFC), 2024. p. 464 - 468. 
+ 
+TEIXEIRA, Henok Pontes. Análise de Desempenho, Otimização e Refatoração do 
+Servidor Radar Livre. Trabalho de Conclusão de Curso (graduação) – Universidade Federal 
+do Ceará (UFC), Quixadá, 2025. 
+ 
+JAIN, Raj. The art of computer systems performance analysis: techniques for 
+experimental design, measurement, simulation, and modeling. Wiley professional 
+computing. [S. l.]: Wiley, 1991. ISBN 978-0-471-50336-1. 
+ 
+LIMA, Gustavo dos Santos Barbosa. Avaliação de Desempenho da Plataforma Radar 
+Livre: Um sistema de monitoramento de voos civis. Dissertação (Mestrado Profissional em 
+Segurança de Aviação e Aeronavegabilidade Continuada) – Instituto Tecnológico de 
+Aeronáutica (ITA), São José dos Campos, SP, 2019. 
+ 
+SCHAFER, Matthias; STROHMEIER, Martin; LENDERS, Vincent; MARTINOVIC, Ivan; 
+WILHELM, Matthias. Bringing up opensky: A large-scale ads-b sensor network for 
+research. In: IPSN-14 Proceedings of the 13th International Symposium on Information 
+Processing in Sensor Networks. Berlin, Germany: IEEE, 2014. p. 83–94. ISBN 
+978-1-4799-3147-7 978-1-4799-3146-0. Disponível em: 
+http://ieeexplore.ieee.org/document/6846743/. Acesso em: 30 set. 2025. 
+ 
+SEHGAL, Rajni; MEHROTRA, Deepti; NAGPAL, Renuka; SHARMA, Ramanuj. Green 
+software: Refactoring approach. Journal of King Saud University – Computer and 
+Information Sciences, v. 34, n. 7, p. 4635–4643, jul. 2022. ISSN 13191578. Disponível em: 
+https://linkinghub.elsevier.com/retrieve/pii/S1319157820305164. Acesso em: 30 set. 2025. 
+ 
+RADAR LIVRE. Radar Livre. GitHub, 2011. Disponível em: 
+https://github.com/RadarLivre/. Acesso em: 30 set. 2025. 
+ 

@@ -1,0 +1,251 @@
+1 
+ 
+A IMPORTÂNCIA DO CÁLCULO NA COMPUTAÇÃO E OS IMPACTOS DA 
+BAIXA ADERÊNCIA À MATEMÁTICA NO DESENVOLVIMENTO 
+LÓGICO-COMPUTACIONAL 
+ 
+ 
+Sabrina Rabelo Damasceno1 
+André Ribeiro Braga2 
+Carlos Igor Ramos Bandeira3 
+ 
+RESUMO 
+ 
+A matemática possui papel fundamental no desenvolvimento de conceitos essenciais para a 
+computação, contribuindo diretamente para o aprimoramento do raciocínio lógico dos 
+estudantes e oferecendo fundamentos que sustentam diversas áreas da ciência da computação. 
+Este artigo tem como objetivo evidenciar a relevância do cálculo e da matemática na 
+formação de alunos de cursos de computação, além de discutir os motivos pelos quais essa 
+importância é frequentemente questionada pelos estudantes. A pesquisa foi feita a partir de 
+uma revisão qualitativa de fontes acadêmicas, analisando estudos que abordam a relação entre 
+o ensino de cálculo, o pensamento lógico e o desenvolvimento de competências 
+computacionais. Os resultados mostraram que as universidades precisam aplicar metodologias 
+de ensino mais ativas, capazes de demonstrar de forma prática a aplicação do cálculo na 
+computação para contribuir na compreensão dos alunos quanto à relevância dessa disciplina. 
+Palavras-chave: Cálculo. Computação. Metodologias de ensino. 
+ 
+ODS: Educação de qualidade 
+ABSTRACT 
+ 
+Mathematics plays a fundamental role in the development of essential concepts in computer 
+science, directly contributing to the improvement of students’ logical reasoning and providing 
+the foundations that support several areas within the field. This article aims to highlight the 
+relevance of calculus and mathematics in the education of computer science students, as well 
+as to discuss the reasons why this importance is often questioned by them. The research was 
+conducted through a qualitative review of academic sources, analyzing studies that explore 
+the relationship between the teaching of calculus, logical thinking, and the development of 
+computational skills. The results showed that universities need to implement more active 
+teaching methodologies capable of practically demonstrating the application of calculus in 
+computing, in order to enhance students’ understanding of the importance of this discipline. 
+Keywords: Calculus. Computing. Teaching methodologies. 
+SDG: Quality Education 
+ 
+ 
+ 
+3 carlosigor@alu.ufc 
+2 andre.braga@ufc.br 
+1 sabrinadamasceno@alu.ufc.br 
+2 
+ 
+1 INTRODUÇÃO 
+ 
+A matemática surgiu com o objetivo central de resolver problemas do cotidiano e esse seu 
+propósito pode ser observado até os dias atuais. De acordo com Eves (2004) a matemática 
+teve sua origem nas necessidades práticas da vida diária, como a contagem, a agrimensura e o 
+comércio. De modo semelhante, a computação emergiu com esse mesmo princípio: encontrar 
+soluções para problemas como emprego eficiente de metodologias de contagem, 
+armazenamento de informação e cálculos complexos com o auxílio de tecnologia. Logo, 
+evidencia a conexão entre essas disciplinas e constata-se que a computação possui suas raízes 
+atreladas à matemática. 
+​
+Diante dessa conexão apresentada, surge o questionamento: qual a relevância da 
+matemática para o aprendizado da computação? Segundo Sharma e Verma (2021, p. 23), "A 
+matemática é importante para a ciência da computação, pois educa os estudantes a como usar 
+uma linguagem única, trabalhar com algoritmos, auto-analisar o seu pensamento 
+computacional e modelar com precisão soluções do mundo real" 
+​
+Nesse contexto, uma das principais habilidades que um aluno e profissional da área da 
+tecnologia precisa desenvolver para ter um bom desempenho nas disciplinas e no mercado de 
+trabalho é o pensamento-computacional, e a estruturação desse pensamento está estritamente 
+relacionada ao pensamento-matemático, que é fundamental para desenvolvimento da lógica e 
+resolução de problemas de maneira eficiente (NERI, 2021).               
+Diante disso, esse estudo tem como objetivo apresentar a importância do cálculo no 
+ensino superior de computação, correlacionando-o com a importância da matemática para o 
+desenvolvimento do pensamento-computacional. Busca-se identificar o que as pesquisas já 
+publicadas apontam sobre essa relação e suas implicações para a formação e o desempenho 
+dos estudantes da área. 
+ 
+ 
+2 REFERENCIAL TEÓRICO 
+ 
+É importante compreender que, a relevância da matemática na computação é constantemente 
+questionada por muitos estudantes do ensino superior. Essa indagação surge por conta da falta 
+de uso de metodologias de ensino que apresentem a real importância do cálculo para os 
+estudantes de TI, educacionalmente e profissionalmente, isso impacta diretamente o 
+desenvolvimento de habilidades lógicas, essenciais para a formação de profissionais 
+capacitados. Portanto, é de extrema importância aprofundar as pesquisas que investigam a 
+relação entre o ensino de cálculo e a formação de competências cruciais na computação.  
+Segundo Junior (2022), o Cálculo Diferencial e Integral possui papel central na ciência 
+e na tecnologia, sendo aplicado em diversas áreas da computação. De acordo com o autor, o 
+desempenho na área da computação está diretamente relacionado ao conhecimento em 
+matemática, pois ele auxilia na construção de soluções fundamentadas e um bom desempenho 
+acadêmico e profissional, uma vez que ajuda na construção de conceitos de cálculo que são 
+aplicados em diversas ferramentas computacionais modernas. 
+Nesse sentido, percebe-se que muitas áreas da computação nascem com muito 
+embasamento teórico matemático. Além disso, a matemática também auxilia no 
+desenvolvimento cognitivo, já que ela colabora diretamente para o desenvolvimento do 
+raciocínio lógico e da capacidade de abstração dos indivíduos. Diante disso, é compreendido a 
+relevância do ensino do cálculo para estudantes da área de computação.  Entretanto, com base 
+no autor  Matos et al. (2024) o ensino atual de cálculo não contribui para o afloramento dessa 
+3 
+percepção nos alunos de cálculo, prevalecendo a ideia de que o cálculo e a matemática não 
+são relevantes para a construção de uma carreira na área da computação.  
+ 
+ 
+2.1 Metodologias de ensino do cálculo no ensino superior 
+ 
+Um dos principais empecilhos para a maior afeição dos estudantes por cálculo está, muitas 
+vezes, relacionado às metodologias utilizadas pelos professores para ministrar tal disciplina, 
+essa afirmação se concretiza ao analisar o que é apresentado pelo escritor Matos et al. (2024), 
+o qual afirma que o método de ensino atual do cálculo, que foca em técnicas e memorização, 
+está aumentando o baixo desempenhos dos estudantes, conforme o autor essa metodologia de 
+ensino precisa “centrar a apreensão de conteúdos em atividades práticas, simulando situações 
+reais do mercado de trabalho, o que garante uma aplicação imediata dos conhecimentos”.  
+​
+Diante disso, percebe-se que nos cursos de computação o cálculo não é tão relevante 
+para os alunos pois eles não conseguem identificar a real importância do cálculo para o seu 
+aprendizado. Além disso, os estudantes não compreendem a relação entre muitos conceitos 
+matemáticos com a programação, diminuindo, significantemente, a sua predisposição para o 
+aprendizado da disciplina. Por conta disso é necessário a utilização de metodologias de ensino 
+que mostrem essa relevância, destacando a aplicação desses conceitos matemáticos na 
+computação.  
+ 
+2.2 Contribuições da matemática para a área da computação 
+ 
+De acordo com o escritor Lincoln Sedlacek (2016), a matemática ajuda com o 
+desenvolvimento de diversas competências relevantes para a carreira na computação, ele 
+destaca quatro principais razões para a importância da matemática na área, entre elas estão as 
+seguintes: 
+ 
+2.2.1 A Matemática ensina compreensão e comunicação por meio de uma linguagem 
+abstrata. 
+ 
+Isso significa que a matemática não descreve coisas concretas diretamente, ela descreve 
+relações e estruturas gerais. Com base nisso, a pergunta central é: o que isso impacta na 
+computação? O autor afirma que esse esse mecanismo da matemática “reprograma nosso 
+cérebro”, pois o estudo constante de padrões, símbolos e estruturas lógicas muda a forma de 
+pensar e resolver problemas. Correlacionando a área da programação, percebe-se a relevância 
+desse pensamento abstrato, devido a diversos tópicos que aplicam esse conceito, como por 
+exemplo: Na construção de algoritmos, funções e classes trabalha-se com a modelagem de 
+relações e comportamentos abstratos, não objetos físicos. 
+ 
+2.2.2 A matemática ensina como trabalhar com algoritmos. 
+ 
+Por conta da matemática, os algoritmos, base do ensino da computação, já são trabalhados 
+desde o ensino fundamental. De acordo com o autor, uma operação básica de álgebra, como 
+somar x + y já se configura como um algoritmo, para a sua resolução necessita de identificar o 
+problema, aplicar regras gerais e obter um resultado válido, ou seja, etapas  são seguidas até a 
+resolução dessa equação, e essa sequência de passos é o que representa um algoritmo. 
+ 
+2.2.3 A matemática ensina os cientistas da computação a analisar seu próprio trabalho. 
+ 
+4 
+A matemática contribui para a construção do pensamento lógico e capacidades analíticas, o 
+que fortalece o pensamento crítico dos estudantes. Essa habilidade contribui para todos os 
+profissionais da área, pois os ajudam a avaliar seus próprios trabalhos e os de outros, 
+facilitando a identificação de erros e pontos de melhoria. 
+ 
+2.2.4 Grande parte da ciência da computação ainda envolve matemática. 
+ 
+O escritor afirma que o sucesso na ciência da computação requer a capacidade de pensar 
+matematicamente, devido a presença da matemática e de seus conceitos que estão aplicados 
+em diversas áreas da computação, como, por exemplo, no aprendizado de máquina, 
+inteligência artificial e realidade virtual (BHADANE et al., 2023). 
+ 
+ 
+3 METODOLOGIA 
+​
+ 
+Esse trabalho utilizou uma metodologia baseada na pesquisa qualitativa, com a revisão 
+sistemática de fontes confiáveis, com o objetivo de extrair e correlacionar a importância do 
+cálculo e a relevância da matemática para o desenvolvimento de competências fundamentais 
+para a computação.  
+As pesquisas realizadas buscaram apresentar pontos de melhoria no ensino do cálculo 
+evidenciando como a aplicação de metodologias ativas pode contribuir para o aumento da 
+compreensão dos estudantes sobre a relação entre a matemática e a computação. Foram 
+analisados artigos científicos, publicações acadêmicas e estudos de caso disponíveis em bases 
+como Google Acadêmico priorizando materiais publicados entre 2016 e 2024 que abordam 
+temas como o ensino do cálculo, o pensamento lógico e o desenvolvimento de habilidades 
+computacionais. A análise dos textos selecionados foi feita por meio da identificação de 
+categorias temáticas, como importância do cálculo na formação profissional, metodologias de 
+ensino aplicadas e impactos do raciocínio matemático na lógica computacional, permitindo 
+construir uma visão consolidada sobre o tema e compreender as lacunas existentes na 
+formação dos estudantes de tecnologia. 
+ 
+ 
+4 CONCLUSÃO  
+ 
+A baixa aderência à matemática nos alunos do ensino superior em cursos de computação é um 
+problema recorrente. As análises realizadas indicam que o principal motivo desse desinteresse 
+está nas metodologias utilizadas para o ensino do cálculo, técnicas que focam na 
+memorização e não na apresentação real da relevância da matemática para a computação. 
+Com isso a percepção dos alunos sobre cálculo prevalecerá, diminuindo a predisposição para 
+o aprendizado da disciplina.  
+Essa desconexão entre teoria e a prática dificulta a construção de conceitos 
+fundamentais para a área da computação e o bom desempenho dos alunos, pois como eles não 
+sabem a importância prática do cálculo acabam perdendo o interesse no aprendizado da 
+matéria.  
+Portanto, para ampliar a aderência e o desempenho dos estudantes, é necessário 
+reformular os métodos de ensino do cálculo, adotando metodologias ativas que priorizem 
+atividades práticas, simulando situações reais do mercado de trabalho da computação. Além 
+disso, é fundamental evidenciar de forma explícita como a matemática impacta diretamente o 
+desenvolvimento de competências essenciais para a área, tornando clara a correlação entre os 
+conceitos matemáticos e sua aplicação na computação. 
+5 
+​
+ 
+ 
+REFERÊNCIAS 
+ 
+EVES, Howard. Introdução à história da matemática. Campinas: UNICAMP, 2004. 
+ 
+NATIONAL RESEARCH COUNCIL (U.S.). A challenge of numbers: people in the 
+mathematical sciences. Washington, D.C.: National Academies Press, 1990. Disponível em: 
+https://nap.nationalacademies.org/read/1506/chapter/2. Acesso em: 18 set. 2025. 
+ 
+SHARMA, Kanak; VERMA, Kirti. The Importance of Mathematics in Computer Science 
+Engineering. Journal of Advanced Research in Computer Technology and Software 
+Applications, [S. l.], v. 5, n. 2, p. 23-26, 2021. 
+ 
+NERI, Ferrante. Teaching Mathematics to Computer Scientists: Reflections and a Case 
+Study. SN Computer Science, v. 2, n. 75, 2021. Disponível em: 
+https://doi.org/10.1007/s42979-021-00461-7 
+ 
+JUNIOR, R.A.P. Cálculo diferencial e integral evoluindo a inteligência computacional 
+mediante a linguagem Python de programação. Brazilian Journal of Development, [S.l.], v. 
+8, n. 7, p. 1-10, 2022. Disponível em: 
+https://ojs.brazilianjournals.com.br/ojs/index.php/BRJD/article/download/52597/39252/13050
+9 
+ 
+SEDLACEK, L. Math education: The roots of computer science. Edutopia, 2016. 
+Disponível em: 
+https://www.edutopia.org/blog/math-education-roots-computer-science-lincoln-sedlacek. 
+Acesso em: 02 out. 2025. 
+ 
+MATOS, J. S. G. et al. A relação entre pensamento computacional e ensino de 
+matemática no contexto da educação básica: oportunidades, desafios e perspectivas. 
+Revista Caderno Pedagógico , Curitiba, v. 21, n. 8, p. 01-21 , 2024. DOI: 
+10.54033/cadpedv21n8-042. 
+ 
+BHADANE, Sandip; KOTHOWADE, Megha Kishor; SHINDE, Mahendra D.; SULAKHE, 
+Vishal. Applications of Mathematical in Computer Science. International Journal for 
+Research in Applied Science & Engineering Technology, v. 11, n. I, 15 jan. 2023. Disponível 
+em: https://www.ijraset.com/best-journal/application-of-mathematical-in-computer-science 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

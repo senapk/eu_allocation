@@ -1,0 +1,197 @@
+ 
+ 
+ 
+RELATO DE EXPERIÊNCIA: OFICINA GRIDVERSO: EXPLORANDO O 
+UNIVERSO DA ORGANIZAÇÃO CRIATIVA 
+ 
+Antônio Selton Colares Maia1 
+Tarcísio Bezerra Martins Filho2 
+João Vilnei de Oliveira Filho3 
+ 
+RESUMO 
+ 
+O artigo apresenta a oficina “Gridverso: Explorando o Universo da Organização Criativa”, 
+realizada na disciplina de Edição Digital de Imagens, do segundo semestre do curso de Design 
+Digital na Universidade Federal do Ceará – Campus Quixadá, como atividade do projeto de 
+monitoria “Mentoria de Projeto e Desenvolvimento de Habilidades em Softwares Gráficos 
+para Projetos de Design Gráfico”. O objetivo da oficina era desenvolver um material de apoio 
+para os alunos do curso, que abordasse os principais conceitos fundamentados por Josef 
+Müller-Brockmann (2016). Além disso, sistematizar os vários tipos de grid, elaborados por 
+Timothy Samara (2015). Juntamente com o desenvolvimento desse material de apoio, houve o 
+planejamento da apresentação, cujo foco era repassar as definições do tema e suas aplicações. 
+Durante o curso prático foi aplicado um questionário de satisfação para coletar dados, com o 
+intuito de investigar a relevância do conteúdo ministrado e a satisfação dos participantes, 
+obtendo bons resultados. 
+ 
+Palavras-chave: Grid. Design Digital. Design e Ensino. 
+ODS: 4. Educação de Qualidade. 
+ 
+ABSTRACT 
+ 
+The article presents the workshop “Gridverso: Exploring the Universe of Creative 
+Organization”, conducted in the Digital Image Editing course during the second semester of 
+the Digital Design program at the Federal University of Ceará – Quixadá Campus, as part of 
+the monitoring project Mentoring in Project and Development of Skills in Graphic Software 
+for Graphic Design Projects. The objective of the class was to develop support material for 
+students, addressing the main concepts based on Josef Müller-Brockmann (2016). In addition, 
+it aimed to systematize the various types of grids developed by Timothy Samara (2015). 
+Alongside the development of this support material, a presentation was planned to convey the 
+definitions of the topic and its applications. During the practical session, a satisfaction 
+questionnaire was applied to collect data in order to investigate the relevance of the content 
+taught and the participants’ satisfaction, yielding positive results. 
+ 
+Keywords: Grid. Digital Design. Design and Education. 
+SDG: 4. Quality Education 
+ 
+ 
+3joaovilnei@gmail.com 
+2 tarcisiobmf@ufc.br 
+1selton.cmaia08@alu.ufc.br 
+ 
+2 
+1 INTRODUÇÃO 
+No universo do design, o grid revela sua ampla utilidade, desde a estruturação de 
+espaços expositivos, diagramação de publicações ou na organização compositiva em artes 
+visuais. Allen Hurlburt expressa em seu livro “Layout: O Design da Página Impressa” (2006, 
+p. 83) que “usado com habilidade e sensibilidade, pode produzir layouts de bom efeito e 
+funcionais. Aplicado a uma série de unidades, pode dar origem a uma sentido de sequência, 
+de continuidade, que dá distinção ao todo, pela padronização. Todavia, nas mãos de um 
+designer não muito habilidoso, pode se converter numa autêntica camisa-de-força, resultando 
+em layouts duros, de rígido formato”. Assim, o que para alguns se torna uma limitação, para 
+outros se apresenta como uma ferramenta libertadora, capaz de gerar composições visuais 
+esteticamente agradáveis e funcionais. 
+Dessa forma, foi desenvolvida a oficina do “Gridverso: Explorando o Universo da 
+Organização Criativa”, que buscou apresentar os principais conceitos sobre o grid, 
+sistematizar diferentes formas de construção e demonstrar suas possibilidades de aplicação. 
+Os autores, Timothy Samara (2015) e Josef Müller-Brockmann (2016) convergem ao destacar 
+as vantagens do uso do grid nos projetos de design, ressaltando aspectos como clareza, 
+eficiência e economia. Com essas vantagens percebe-se a importância de estudar o tema e de 
+realizar uma oficina para explorar os sistemas de malhas e suas possibilidades de construção. 
+Esse conhecimento torna-se relevante tanto no contexto acadêmico quanto no profissional, 
+especialmente quando suas aplicações práticas são utilizadas para otimizar processos, como 
+economia de recursos, a entrega de projetos de forma mais rápida e com menor custo, e no 
+aumento da eficiência. Além disso, os problemas podem ser resolvidos de maneira coerente e 
+sistemática, garantindo resultados consistentes. 
+Durante a oficina, ministrada para as turmas de Edição Digital de Imagens do 
+segundo semestre do curso Design Digital, foi aplicada uma pesquisa com o objetivo de 
+identificar o conhecimento prévio dos participantes sobre a importância do tema. Além disso, 
+buscou-se avaliar os métodos utilizados para a explicação do conteúdo, os exemplos práticos 
+de aplicação do grid e da didática do ministrante. Ao término da oficina, foi possível observar 
+resultados positivos, indicando que os objetivos da atividade foram alcançados. 
+2 METODOLOGIA 
+A primeira fase do projeto foi a pesquisa bibliográfica. Foi realizado um 
+mapeamento das principais ideias referentes ao grid a partir da leitura e análise das obras de 
+Timothy Samara, “Grid: Construção e Desconstrução” (2015), e de Josef Müller-Brockmann, 
+“Sistemas de Grelhas” (2016). O levantamento teve como objetivo identificar definições, 
+classificações e aplicações do grid, bem como observar convergências entre os autores quanto 
+às razões de uso e às possibilidades estruturais e visuais desse sistema. 
+Na obra de Samara (2015), foram catalogados conteúdos relacionados à 
+construção e desconstrução das estruturas, à nomenclatura de suas partes, além de exemplos 
+práticos e representações para cada tipo de grid. Complementarmente, Müller-Brockmann 
+(2016) aprofunda os principais conceitos, regras de uso e aplicações das proporções, 
+destacando as razões para a utilização do grid. O autor também ressalta a presença do grid em 
+ 
+3 
+diferentes contextos, desde composições virtuais até estruturas físicas, evidenciando sua 
+versatilidade e importância no design. 
+Após o levantamento teórico realizado na revisão bibliográfica, procedeu-se ao 
+planejamento e à elaboração de um manual4, que abordou conceitos sobre o grid, sua 
+estrutura, o mapeamento de alguns modelos e exemplos reais de aplicação. Além disso, o 
+material incluía uma lista de questões para exercitar os conhecimentos teóricos e práticos. 
+Esse manual serviu como base para a realização da oficina e também como material 
+complementar, disponibilizado para download, a fim de que os participantes pudessem 
+aprofundar nas definições trabalhadas em sala. Durante a oficina, foram estabelecidos 
+objetivos específicos a serem cumpridos, tais como: compreender o que é um grid e suas 
+aplicações, identificar sua estrutura e analisar os diferentes tipos apresentados em sala. 
+Com a finalidade de testar o aprendizado sobre o tema e validar os objetivos 
+estabelecidos na oficina, foi aplicado um questionário para consolidar os conteúdos 
+trabalhados. A atividade continha dez perguntas objetivas de cinco itens cada, onde apenas 
+uma opção era correta, com um total de 10 pontos por resposta certa. Os  participantes 
+puderam organizar-se em grupos para resolução do teste, favorecendo a troca de ideias e o 
+trabalho colaborativo. 
+Ao final da aula, foi compartilhado com os participantes um link do Google Forms 
+para que avaliassem a relevância do assunto, a didática adotada e a contribuição dos exemplos 
+apresentados em sala para a compreensão dos conceitos e estruturas do grid. Além disso, 
+foram incluídas perguntas sobre a visão de futuro dos participantes em relação ao tema, assim 
+como uma questão na qual os alunos deveriam descrever a apresentação em uma única 
+palavra. 
+3 RESULTADOS 
+Os resultados da avaliação mostraram-se bastante satisfatórios, com um total de 37 
+respostas. A seguir, apresenta-se uma análise mais detalhada de cada parte do questionário, 
+elaborado com base na escala de Likert. 
+No gráfico a seguir, observa-se que o conteúdo principal da oficina, assim como a 
+clareza e objetividade na explicação dos conceitos e exemplos apresentados, foi bastante 
+satisfatório. As médias gerais ficaram acima de 4,5, indicando uma recepção muito positiva, 
+especialmente em relação à clareza do tema. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4 Acesse o manual Gridverso através do link abaixo: 
+https://drive.google.com/file/d/1TXqcpmXNfbf7aFP-eQSlO8es04s9b6QI/view?usp=sharing 
+ 
+4 
+Gráfico 1 – Resultados referentes à abordagem do conteúdo 
+ 
+Fonte: elaborado pelo autor. 
+ 
+Outro dado importante aponta que 78,4% dos participantes afirmaram compreender 
+plenamente os conteúdos abordados, enquanto 21,6% relataram ter compreendido apenas 
+parcialmente. Embora a maioria tenha demonstrado domínio satisfatório do tema, a presença 
+desse grupo minoritário indica a necessidade de ajustes no ritmo de explicação e na 
+abordagem prática, a fim de garantir que todos os participantes alcancem o mesmo nível de 
+entendimento.   
+ 
+Gráfico 2 – Comparativo entre os dados referentes à compreensão do tema 
+ 
+Fonte: elaborado pelo autor. 
+ 
+Quanto ao sentimento de preparo para o futuro, 54,05% dos participantes relataram 
+sentir-se mais preparados, enquanto 45,95% afirmaram sentir-se apenas um pouco mais 
+preparados após a oficina. Apesar do elevado índice de compreensão do conteúdo (cerca de 
+80%), a diferença entre entendimento teórico e segurança prática indica que a apropriação do 
+grid requer tempo de experimentação e aplicação em contextos reais de projeto. Isso 
+evidencia a importância de atividades complementares voltadas à prática continuada. 
+ 
+Gráfico 3 – Sentimentos em relação ao futuro após à aula 
+ 
+5 
+ 
+Fonte: elaborado pelo autor. 
+ 
+A oficina foi vista como valiosa, prática e bem estruturada, sendo reconhecida tanto 
+pelo impacto no aprendizado quanto pela didática envolvente, mas com a ressalva de que um 
+ritmo menos acelerado poderia ampliar ainda mais a compreensão de todos. 
+Em relação à atividade realizada em sala de aula, os participantes tiveram a opção de 
+formar grupos para responder às 10 questões propostas. Foram registradas 26 respostas, 
+resultando em uma média geral de 79,23 pontos. Observou-se que apenas três grupos 
+apresentaram pontuação abaixo da média, enquanto dois alcançaram a nota máxima. A maior 
+parte dos participantes obteve resultados entre 80 e 90 pontos, evidenciando um bom nível de 
+desempenho coletivo e indicando uma assimilação satisfatória do conteúdo trabalhado. 
+4 CONSIDERAÇÕES FINAIS 
+A experiência adquirida na execução do projeto especial da Oficina sobre Grid 
+mostrou-se de grande relevância para o desenvolvimento pessoal e profissional. No contexto 
+desse workshop, os resultados obtidos atenderam plenamente aos objetivos estabelecidos, 
+superando as expectativas iniciais. Todo o processo, que envolveu estudo, planejamento e 
+desenvolvimento de materiais didáticos, constituiu uma vivência singular e enriquecedora. 
+Além disso, o desafio de conduzir uma turma e gerir os aspectos emocionais relacionados à 
+docência proporcionou um aprendizado significativo sobre postura, comunicação e liderança 
+em ambiente acadêmico. A concretização dos resultados esperados reforçou a sensação de 
+realização e a efetividade das estratégias adotadas, evidenciando a importância da prática 
+docente como instrumento de aprimoramento técnico e humano. 
+   
+ 
+REFERÊNCIAS 
+ 
+HURLBURT, Allen. Layout: o design da página impressa. Tradução de Edmilson O. 
+Conceição e Flávio M. Martins. 2. reimpressão. São Paulo: Nobel, 2006. p. 83. 
+MÜLLER-BROCKMANN, Josef. Sistemas de grelhas: Um manual para o design gráfico. 
+Tradução de Paulo Heilingher. 3. ed. Barcelona: Editorial Gustavo Gili, 2016. 
+SAMARA, Timothy. Grid: construção e desconstrução. Tradução de Denise Bottmann. 4. 
+reimpressão. São Paulo: Cosac Naify, 2015. 
+ 

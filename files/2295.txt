@@ -1,0 +1,44 @@
+SBBD E BRACIS 2025: DESENVOLVIMENTO DOS SITES PARA DIVULGAÇÃO CIENTÍFICA 
+ 
+¹Universidade Federal do Ceara (UFC)  
+ 
+Ana Julia Chaves Souto da Costa, Lizandra Mara de Souza Pinheiro, Maria Eduarda Lima Mota, 
+Maurício Miranda Carneiro, Sheiely do Ó Nascimento, Maria Viviane de Menezes 
+{liapsps, lizandra.pinheiro, eduarda05, mauriciomiranda, sheielynascimento...}@alu.ufc.br, 
+vivianemenezes@ufc.br 
+ 
+RESUMO 
+ 
+No contexto de preparação do BRACIS e do SBBD 2025, identificamos a necessidade de 
+uma presença digital clara, centralizadora e continuamente atualizável para reunir informações 
+oficiais, reduzir dúvidas recorrentes e ampliar o alcance da comunicação científica dos congressos. 
+Nossa solução foi desenvolver os sites em WordPress dedicados à divulgação, estruturados para 
+oferecerem acesso rápido e responsivo (podendo serem acessados em diferentes dispositivos) às 
+trilhas, chamadas, prazos, notícias e comunicados, bem como para sustentar um fluxo de atualização 
+ágil ao longo de todo o cronograma do evento. Como fundamentação, tratamos os sites com uma 
+abordagem orientada a demandas: priorizamos decisões simples e eficazes que maximizassem a 
+clareza do conteúdo e minimizassem o tempo entre a solicitação de uma mudança e sua publicação. 
+A metodologia foi adaptativa e colaborativa, mantivemos alinhamentos frequentes com a comissão 
+organizadora para absorver novas necessidades à medida que surgiam; implementamos um tema 
+leve com blocos reutilizáveis e campos básicos para páginas de programação, chamadas e notícias; 
+organizamos o trabalho em um quadro Kanban enxuto (Backlog, Em Progresso, Publicado), com 
+revisões breves conforme a urgência; e instituímos plantões de conteúdo para assegurar que sempre 
+houvesse alguém responsável por efetivar alterações imediatas, por exemplo, inserir um banner 
+anunciando uma palestra recém-confirmada e ajustar prazos de submissão. Paralelamente, 
+conduzimos treinamento prático para bolsistas do PET-TI, focado no essencial: criação e edição de 
+páginas e posts, gerenciamento de menus e mídias, perfis e permissões de usuários e cautelas de 
+publicação. Também nos articulamos com a equipe de design encarregada da identidade visual dos 
+congressos para assegurar coerência estética entre os sites e os materiais promocionais (logotipo, 
+paleta, tipografia e artes), evitando retrabalhos e acelerando a aprovação de peças digitais. Ao final,: 
+entregamos um frontend estável que cumpriu sua função principal de divulgação e atualização rápida 
+de informações, com páginas-chave, como programação, inscrições e comunicados, apresentadas 
+com organização e linguagem orientada às tarefas mais comuns do público. O processo, por sua vez, 
+permaneceu simples e reprodutível: Kanban para dar visibilidade ao fluxo, plantões para reduzir o 
+tempo de resposta e orientações operacionais objetivas para padronizar publicações. Assim, o 
+projeto consolidou uma infraestrutura digital de comunicação para os congressos, capaz de 
+responder com agilidade às mudanças do calendário e de sustentar a visibilidade dos conteúdos em 
+janelas críticas, deixando um legado operacional (processos e capacitação) que pode ser replicado 
+em edições futuras e em outros projetos institucionais 
+ 
+Palavras-chave: WordPress, desenvolvimento web, eventos científicos 
+ODS: 9 – Indústria, Inovação e Infraestrutura 

@@ -1,0 +1,33 @@
+CONTINUIDADE AO DESENVOLVIMENTO DA PLATAFORMA SISCASA
+Paulo Henrique Araújo Bento, Carlos Igor Ramos Bandeira
+paulohab2004@gmail.com, carlosigor@ufc.br
+RESUMO
+O estágio probatório dos docentes recém-ingressos no serviço público tem duração de 36 meses
+e busca avaliar suas competências para o cargo. Na Universidade Federal do Ceará (UFC), esse
+período é fundamental para a efetivação dos professores, que precisam participar de cursos,
+orientar alunos e realizar pesquisas, atividades coordenadas pela Escola Integrada de Desen-
+volvimento e Inovação Acadêmica (EIDEIA). Contudo, observou-se um problema de gestão e
+fragmentação das informações entre professores e administradores, causado pela falta de trans-
+parência e pelo uso de diferentes ferramentas tecnológicas. Diante disso, surgiu a necessidade
+de criar um sistema web integrado que centralizasse as informações e facilitasse o trabalho de
+ambos os públicos. Assim nasceu o SisCASa, um sistema com o objetivo de otimizar a comu-
+nicação e a administração do estágio probatório. O SisCASa tem como propósito oferecer uma
+plataforma intuitiva, na qual os professores possam acompanhar os cursos pendentes e os admi-
+nistradores executem suas tarefas de forma centralizada, eliminando a dependência de múltiplas
+tecnologias. A tecnologia da informação tem se consolidado como um instrumento essencial para
+aprimorar a gestão e a comunicação em instituições públicas. No contexto educacional, a ado-
+ção de sistemas web contribui para a centralização de dados, a automatização de processos e o
+aumento da transparência das atividades administrativas. A metodologia do projeto consistiu
+na realização de reuniões com os administradores idealizadores da plataforma, a fim de atua-
+lizar e definir os novos requisitos a serem implementados. Além dessas reuniões, utilizou-se o
+ClickUp para o gerenciamento das tarefas e foram realizados testes contínuos para acompanhar
+o desempenho do sistema. As tecnologias React e Node.js foram empregadas, respectivamente,
+no desenvolvimento do frontend e do backend. Como resultado, obteve-se uma plataforma pra-
+ticamente concluída, restando apenas pequenas atualizações no frontend e a implementação de
+algumas funcionalidades adicionais previstas para o final de 2025. Até o momento, todos os re-
+quisitos implementados estão funcionando corretamente. Logo, o desenvolvimento do SisCASa
+representa um avanço significativo na modernização da gestão do estágio probatório dos docen-
+tes da Universidade Federal do Ceará, oferecendo uma solução centralizada, eficiente e intuitiva
+que aprimora o trabalho dos administradores e facilita o acompanhamento das atividades pelo
+corpo docente.
+Palavras-chave: SisCASa. EIDEIA. Desenvolvimento. Sistema Web. Estágio Probatório.

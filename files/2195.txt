@@ -1,0 +1,161 @@
+ 
+ 
+ 
+DESIGN DE INTERFACE E PROTOTIPAGEM PARA O COMÉRCIO 
+ELETRÔNICO DE LITERATURA DE CORDEL: UM ESTUDO DE CASO COM A 
+EDITORA ALUÁ 
+ 
+ 
+João Vitor Girão Silva1 
+Diana Patricia Medina Pereira2 
+ 
+RESUMO 
+ 
+Este resumo apresenta um projeto de extensão pelo programa de Bolsa de Iniciação 
+Acadêmica (BIA). Neste projeto, foram utilizadas ferramentas como Figma e Photoshop para 
+a prototipação de uma landing page, oferecendo serviços editoriais e servindo como um site 
+de e-commerce para a Aluá, uma editora de cordéis e livros que tem sua maior área de atuação 
+aqui no Nordeste, sendo sua sede na cidade de Quixadá. 
+ 
+Palavras-chave: Projeto de extensão. Prototipação. Cordel. 
+ODS: 9 - Indústria, inovação e infraestrutura 
+ 
+ABSTRACT 
+ 
+This expanded abstract presents an outreach project carried out through the Academic 
+Initiation Scholarship (BIA) program. In this project, tools like Figma and Photoshop were 
+utilized to create a prototyping of a website that would function as a landing page, offer 
+editorial services, and also serve as an e-commerce platform for Aluá. 
+ 
+Aluá is a publisher of cordel booklets and books whose main area of operation is in the 
+Northeast of Brazil, with its headquarters located in the city of Quixadá 
+ 
+Keywords: Outreach project. Prototyping. Cordel. 
+SDG: 9 - Industry, innovation and infrastructure  
+ 
+1 INTRODUÇÃO 
+ 
+O cordel digital é uma forma de apresentar e renovar uma cultura tradicional 
+tipicamente nordestina, preservando uma expressão popular e adaptando-a às novas formas de 
+leitura e divulgação. Nesse contexto, iniciativas como a Editora Aluá desempenham um papel 
+essencial na valorização e difusão dessa arte. Esse projeto foi desenvolvido para a Aluá, uma 
+editora de cordéis e livros literários sediada em Quixadá, cuja atuação se concentra em três 
+áreas principais da literatura popular: editoração e publicação; formação, por meio de oficinas 
+de gravura, escrita e impressão de cordéis; e pesquisa, em parceria com o LABSUL, projeto 
+de extensão da FECLESC/UECE. A Aluá se destaca pela publicação de textos de cordelistas 
+da região de Quixadá e Quixeramobim, além de oferecer serviços de editoração, ilustração e 
+2 medina.diana@gmail.com 
+1 joaovitorgirao@alu.ufc.br 
+ 
+2 
+impressão de folhetos, contribuindo significativamente para a preservação e o fortalecimento 
+da tradição cordelista, agora também inserida no ambiente digital. 
+Diante da massificação de uma cultura onde o gosto é direcionado pelo consumismo, a 
+criação de uma ferramenta de divulgação para o trabalho de cordelista do sertão central é um 
+ato de resistência. A internet e suas tecnologias têm se mostrado ferramentas fundamentais 
+para o intercâmbio e a visibilidade de diversas culturas e formas de arte. É nesse cenário de 
+oportunidade digital que este projeto se insere, buscando promover a inclusão e ampliar a 
+visibilidade da literatura de cordel por meio da criação de um protótipo de landing page 
+voltado ao e-commerce e à editoração de cordéis, demonstrando que o meio digital pode 
+fortalecer a difusão e a qualidade dessa produção artística. 
+O foco do projeto é demonstrar que a plataforma online pode ser um canal estratégico 
+para garantir tanto a distribuição em larga escala quanto a qualidade artística do material, 
+fortalecendo assim a cultura do cordel no interior do Ceará  
+ 
+2 DESENVOLVIMENTO 
+ 
+Este trabalho de extensão tecnológica foi realizado com o apoio da Bolsa de 
+Iniciação Acadêmica (BIA), focando na criação de tecnologia aplicada à cultura. Adotou-se 
+uma metodologia de Pesquisa-Ação (CORRÊA, 2018), que permitiu a intervenção direta e a 
+colaboração contínua com a Editora Aluá. O objetivo principal foi usar a tecnologia para 
+ampliar a visibilidade e facilitar o acesso à Literatura de Cordel, abrangendo tanto a compra e 
+distribuição das obras quanto a criação e profissionalização dos poetas através dos serviços de 
+editoração. O desenvolvimento do protótipo seguiu etapas sequenciais, detalhadas a seguir. 
+A primeira etapa do projeto, denominada Mapeamento de Requisitos, iniciou-se 
+com uma pesquisa de referências aprofundada, visando estabelecer uma base sólida nos 
+aspectos tecnológico e cultural. No âmbito tecnológico, foram analisadas plataformas de 
+e-commerce e websites de editoras consolidadas, buscando modelos de navegação e fluxos de 
+compra eficientes. Paralelamente, o foco cultural visou garantir um conceito visual e 
+funcional único para o protótipo, adequado à caracterização e à estética da venda tradicional 
+de Cordéis. Essa pesquisa mista foi crucial para unir a eficiência digital com a identidade 
+cultural do produto, orientando a criação do esboço e do design de interface. 
+A segunda etapa, denominada Esboço, marcou o início da implementação das ideias 
+na prototipação do site. O processo teve início pela construção da Hero Section, que contou 
+com um menu de navegação para facilitar o acesso às diferentes áreas da plataforma. Em 
+seguida, foi planejado um espaço inspirado na forma tradicional de exposição dos cordéis em 
+varais, prática comum em feiras populares. Esse varal virtual foi pensado para destacar os 
+títulos mais bem avaliados, os mais vendidos e os lançamentos recentes da Aluá. Na 
+sequência, foi estruturada a área destinada aos produtos, organizada por categorias e 
+acompanhada de uma opção para visualizar todo o catálogo disponível na loja. Dentro dessa 
+mesma seção, também foi planejado um espaço específico para que autores interessados 
+pudessem entrar em contato com a editora e solicitar serviços de editoração de seus cordéis. 
+Além disso, foi incluída uma seção “Sobre”, apresentando a história da editora e suas 
+principais áreas de atuação. Por fim, o esboço contemplou um rodapé com informações de 
+contato e localização da Aluá. 
+Durante todo o desenvolvimento do projeto, realizamos reuniões quinzenais, sempre 
+às quartas-feiras, às 19h, o que garantiu acompanhamento contínuo e espaço para ajustes 
+coletivos. Essas reuniões foram fundamentais para alinhar ideias, validar decisões e adaptar o 
+andamento do trabalho conforme as necessidades da editora. Após a etapa de esboço, o 
+projeto seguiu em desenvolvimento e o protótipo foi sendo refinado ao longo do processo, 
+passando por mudanças em algumas partes em relação ao planejamento inicial. Essas 
+ 
+3 
+alterações, ainda que pontuais, foram importantes para melhorar a usabilidade e a identidade 
+visual da plataforma. 
+ 
+3 PROTÓTIPO 
+ 
+Após as etapas de mapeamento de requisitos e elaboração dos esboços, o projeto 
+avançou para a construção do protótipo final. Essa fase consolidou as ideias e melhorias 
+discutidas ao longo do processo, resultando em uma proposta visual e funcional que busca 
+valorizar a literatura de cordel no ambiente digital. Com o acompanhamento da Aluá por meio 
+das reuniões, foi possível realizar ajustes contínuos no esboço, garantindo que a versão final 
+atendesse às expectativas e ao planejamento inicial, a seguir pode ser visualizada a imagem da 
+Hero Section sendo a primeira impressão que o usuário terá ao entrar no site, logo é preciso 
+ser algo atraente e agradável de ver para manter o foco do cliente e instigar o resto da 
+visualização da landing page.  
+ 
+ 
+ 
+Figura 1  – Hero Section 
+ 
+Além da seção mostrada anteriormente, o site também possui diversas outras, 
+como o varal digital, que destaca os cordéis em evidência e os mais bem avaliados; a aba de 
+todos os produtos, onde é possível acessar todo o conteúdo disponível pela editora; e a seção 
+“Sobre”, que apresenta a história da Aluá, seus objetivos e missão. Além disso, o site conta 
+com recursos voltados ao e-commerce, como o carrinho de compras e o histórico de pedidos 
+do cliente e a aba de configurações de perfil.  
+ 
+4 CONCLUSÃO 
+ 
+Este projeto resultou no desenvolvimento de um protótipo de site para a Aluá, 
+cumprindo o objetivo de criar uma vitrine digital interativa e acessível para a literatura de 
+ 
+4 
+cordel. A plataforma visa expor, ampliar a visibilidade e fortalecer a divulgação e 
+comercialização desta importante manifestação cultural nordestina. 
+O protótipo atendeu integralmente às demandas propostas, integrando 
+funcionalidades essenciais de e-commerce e apresentação detalhada dos produtos. Além disso, 
+foi criado um espaço digital estratégico que possibilita aos autores entrarem em contato para a 
+solicitação de publicação de seus cordéis em parceria com a editora, promovendo ativamente 
+a circulação e valorização da literatura por meio do processo editorial. A identidade visual foi 
+cuidadosamente alinhada à cultura do cordel, resultando em uma ferramenta prática e atrativa 
+que harmoniza usabilidade, estética e o objetivo de valorizar o conteúdo literário. 
+A relevância deste trabalho reside, portanto, na sua significativa contribuição para 
+a difusão da cultura nordestina. Ao permitir que a literatura de cordel alcance um público 
+mais amplo, o site cumpre um papel fundamental na integração de autores e leitores em um 
+mesmo ambiente virtual, estimulando a interação e o fortalecimento do setor editorial local. 
+Como perspectivas futuras, a expansão do protótipo poderá incluir a adição de 
+novas funcionalidades que aprimorem a experiência do usuário e a gestão editorial. Tais 
+melhorias ampliarão os serviços oferecidos pela Aluá, consolidando e fortalecendo ainda mais 
+sua presença digital no mercado da literatura de cordel. 
+ 
+REFERÊNCIAS 
+ 
+CORRÊA, Giovana Camila Garcia; CAMPOS, Isabel Cristina Pires de; ALMAGRO, Ricardo 
+Campanha. PESQUISA-AÇÃO: UMA ABORDAGEM PRÁTICA DE PESQUISA 
+QUALITATIVA. Ensaios Pedagógicos, [S. l.], v. 2, n. 1, p. p.62–72, 2018. DOI: 
+10.14244/enp.v2i1.60. 
+ 
+ 
+ 

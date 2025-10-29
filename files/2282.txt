@@ -1,0 +1,58 @@
+ 
+Desenvolvimento da Plataforma de Gestão de Estágios no NPI/Quixadá: Um 
+Relato de Experiência 
+ 
+Iarley Natã Lopes Souza, Ruben Blenicio Tavares Silva, Thalita Maria Firmino de Moura, José 
+Fernandes Almeida Junior 
+Universidade Federal do Ceará (UFC) - Campus Quixadá 
+Av. Jose de Freitas Queiroz, 5003 – Cedro, 63902-580 - Quixadá-CE 
+ 
+souzaiarley@alu.ufc.br, {thalita.moura, junior.fernandes, rubensilva}@ufc.br 
+ 
+RESUMO 
+O Núcleo de Práticas em Informática (NPI) é um projeto da Universidade Federal do Ceará – 
+Campus Quixadá, que oferece soluções em Tecnologia da Informação à comunidade acadêmica e à 
+sociedade do Sertão Central, atuando como uma ação de extensão que beneficia a comunidade com 
+soluções de TI, os alunos com oportunidades de estágio e os docentes com espaço para atualização 
+profissional. Como estagiário do Núcleo de Práticas em Informática (NPI), tive a oportunidade de 
+atuar no desenvolvimento do projeto Gestão de Estágio, uma iniciativa voltada à criação de uma 
+plataforma web para auxiliar no gerenciamento das atividades de estágio realizadas no campus, 
+incluindo o acompanhamento de datas, entregas, gerenciamento dos estagiários, avaliações, 
+supervisão e outros aspectos. O sistema contempla os diferentes papéis envolvidos no processo de 
+estágio da UFC Quixadá — estagiários, supervisores, orientadores, secretários e coordenadores — e 
+foi idealizado com o propósito de reduzir a dependência de ferramentas externas, como Google 
+Classroom e Google Forms, centralizando os processos e atividades burocráticas em um ambiente 
+unificado. Durante minha atuação no projeto, desempenhei atividades relacionadas ao 
+desenvolvimento web, abrangendo tanto o front-end quanto o back-end. Nesse período, atuei na 
+implementação de regras de negócio do sistema, criação de telas e componentes, integração de 
+funcionalidades, correção de bugs, realização de testes e no planejamento de alguns aspectos do 
+projeto. Entre essas atividades, as relacionadas ao back-end foram as de maior impacto para meu 
+desenvolvimento técnico, já que até então minha experiência era limitada nessa área. Todas essas 
+atividades foram realizadas de forma presencial, na sala destinada ao projeto, fornecida pelo NPI. 
+Para isso, utilizei diversas ferramentas e tecnologias, como o Vue.js, framework JavaScript que 
+facilita a criação de interfaces interativas; o Vuetify, um framework de componentes baseado no Vue 
+que permite desenvolver telas modernas, fluidas e responsivas; o Zod, essencial para garantir a 
+integridade dos dados de formulários complexos, como o de avaliação de desempenho dos 
+estagiários; o Keycloak, para gerenciamento de identidade e autenticação; o Spring, framework Java 
+que serve de base para o Spring Boot e é responsável pelo gerenciamento do back-end; e o 
+SonarQube, ferramenta que auxilia na identificação de problemas de qualidade, segurança e 
+duplicação de código. Além disso, foram utilizados Git para versionamento do código e o GitLab, que 
+possibilita a organização e divisão das tarefas entre os membros da equipe do projeto. Por fim, pude 
+participar do projeto seguindo a metodologia adotada pelo NPI, baseada no Scrum, que inclui 
+ 
+reuniões diárias (dailies), divisão do trabalho em sprints, reuniões após o fim de cada sprint (sprint 
+review). Ademais, um quadro Kanban também é adotado, visando um melhor gerenciamento das 
+atividades entre a equipe de desenvolvimento. Durante as primeiras semanas atuando no NPI, tive 
+bastante dificuldade com algumas tecnologias e ferramentas que ainda não havia utilizado, mas, por 
+meio das dailies, que foram fundamentais para a criação de um espaço seguro para expor essas 
+dificuldades, pude receber orientação imediata dos colegas e da supervisora, o que me ajudou a 
+superar esses obstáculos e realizar minhas atividades de maneira eficiente. O período no NPI foi 
+essencial para minha formação profissional. Ele me forneceu um ambiente estruturado, com outros 
+profissionais experientes e recursos que permitiram a aplicação de alguns de meus conhecimentos 
+na prática. Por meio dele e das atividades desenvolvidas, pude enfrentar alguns desafios cotidianos, 
+aprender com erros, receber orientações, feedbacks e desenvolver habilidades técnicas e sociais 
+para o desenvolvimento de minha carreira. Pude também reforçar e aprender princípios valiosos no 
+âmbito profissional e social, como responsabilidade, proatividade, trabalho em equipe e pontualidade. 
+ 
+Palavras-chave: Desenvolvimento. Extensão. Experiência. Software. 
+ODS: Educação de Qualidade 

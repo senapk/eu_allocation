@@ -1,0 +1,192 @@
+CONSTRUÇÃO DO BANCO DE QUESTÕES NO MOODLE PARA A DISCIPLINA
+DE FUNDAMENTOS DE BANCO DE DADOS
+Rubens Rabêlo Soares1
+Stefany Torres Batista2
+Lívia Almada Cruz3
+RESUMO
+Este trabalho apresenta a experiência de elaboração de um banco de questões no Moodle para
+auxiliar a disciplina de Fundamentos de Banco de Dados, no âmbito do Programa de Iniciação
+à Docência (PID). O objetivo consistiu em criar um repositório estruturado de atividades que
+ajudasse professor no processo de ensino-aprendizagem. A metodologia baseou-se no
+fichamento da obra Fundamentos de Sistemas de Banco de Dados (Elmasri; Navathe, 2011),
+sendo construídas questões de múltipla escolha e de verdadeiro/falso, com a orientação do
+professor e com feedback automático, e também questões práticas em relação aos diagramas.
+Como resultado, foram introduzidas 174 questões organizadas em categorias no banco de
+questões do Moodle. Por fim, notaram-se como benefícios a diversificação avaliativa, a
+revisão contínua, o feedback imediato e o apoio à aprendizagem ativa, além de otimizar o
+tempo docente. Conclui-se que a iniciativa fortalece práticas pedagógicas e contribui para o
+ODS 4 – Educação de Qualidade.
+Palavras-chave: Moodle. Banco de Questão. Ensino.
+ODS: ODS 4 – Educação de Qualidade.
+ABSTRACT
+This work presents the experience of developing a question bank in Moodle to support the
+Database Fundamentals course within the Teaching Initiation Program (PID). The objective
+was to create a structured repository of activities to assist teachers in the teaching-learning
+process. The methodology was based on the book Fundamentals of Database Systems
+(Elmasri; Navathe, 2011). Multiple-choice and true/false questions were constructed, with
+teacher guidance and automatic feedback, as well as practical questions related to the
+diagrams. As a result, 174 questions organized into categories were introduced into the
+Moodle question bank. Finally, the benefits noted included assessment diversification,
+continuous review, immediate feedback, and support for active learning, in addition to
+optimizing teacher time. The conclusion is that the initiative strengthens pedagogical practices
+and contributes to SDG 4 – Quality Education.
+Keywords: Moodle. Question bank. Teaching.
+SDG: SDG 4 – Quality Education.
+1 INTRODUÇÃO
+3 livia.almada@ufc.br
+2 stefanytorres@alu.ufc.br
+1 rubensrabelo@alu.ufc.br
+2
+Com o decorrer do tempo, a educação vem sendo impactada pelo avanço
+tecnológico, o que contribui para a melhoria da qualidade do ensino-aprendizagem (Barbosa,
+2020). Ainda, é notório que o modelo tradicional, direcionado para a transmissão de conteúdo,
+apresenta recursos limitados frente a demanda atual de conhecimento, demonstrando a
+importância na aplicação de metodologias ativas e de meios tecnológicos para engajar os
+alunos (Terra, 2017; Silva et al., 2021). Portanto, os ambientes virtuais de aprendizagem
+(AVA), como o Moodle, são recursos diferenciais que favorecem a autonomia, a interação e a
+flexibilidade para professores e alunos. Esses apresentam uma variedade de ferramentas que
+colaboraram com a flexibilidade da aula, proporcionando diversificação das metodologias de
+ensino e dos meios de avaliações (Magnagnagno, 2015; Magalhães et al., 2024).
+Este trabalho visa relatar a experiência desenvolvida no âmbito do Programa de
+Iniciação à Docência (PID), através do mapeamento, elaboração e cadastro de um banco de
+questões no Moodle para a disciplina de Fundamentos de Banco de Dados, utilizando-se como
+referência o livro “Fundamentos de Sistemas de Banco de Dados”(Elmasri; Navathe, 2011).
+Dessa forma, os resultados obtidos foram a elaboração de um repositório de
+atividades estruturadas para a avaliação e revisão do conteúdo em aula, apoiando o ensino.
+Finalmente, a construção do banco de questões colabora para o fortalecimento das práticas
+pedagógicas, reforçando o compromisso com o ODS 4 – Educação de Qualidade (Oliveira et
+al., 2025).
+2 METODOLOGIA
+2.1. Construção das questões
+Na elaboração do repositório, o livro “Fundamentos de Sistemas de Banco de
+Dados” (Elmasri; Navathe, 2011) foi a principal referência. A seleção dos conteúdos seguiu
+as orientações do professor da disciplina.
+Inicialmente, ocorreram os fichamentos de cada capítulo do livro, abstraindo as
+partes indesejadas. Logo após, foram elaboradas questões objetivas (de múltiplas escolhas e
+de verdadeiro ou falso), acompanhadas da resposta correta e do feedback. Por último, os
+monitores cadastraram os exercícios no banco de questões no Moodle, seguindo os seguintes
+capítulos: “2 - Conceitos e arquitetura do sistema de banco de dados”; “3 - O modelo de
+dados relacional e as restrições em bancos de dados relacionais”; “7 - Modelagem de dados
+usando
+o
+modelo
+Entidade-Relacionamento
+(ER)”;
+e
+“8
+-
+O
+modelo
+Entidade-Relacionamento Estendido (EER)”.
+Esse processo permitiu a centralização e a organização de questões por tópicos,
+visando diferentes conceitos da disciplina. Ainda, com a utilização do Moodle, os alunos
+acessam as tarefas de maneira dinâmica, favorecendo a revisão dos conteúdos e o reforço das
+habilidades sempre que necessário, o que, conforme Magnagnagno (2025), ajuda a diversificar
+o desenvolvimento do ensino-aprendizagem, permitindo a elaboração de diferentes cenários
+didáticos.
+2.1. Cadastro de questão e visualização da questão para os alunos
+Abaixo, demonstram-se os passos do cadastro das questões após o login no
+Moodle.
+Passos 1 - Selecione a turma da disciplina desejada e clique no ícone das
+configurações, selecionando a opção “Mais…”.
+3
+Figura 1: Parte da tela inicial da plataforma Moodle.
+Fonte:   Moodle (2025).
+Passos 2 - Procure por “Banco de Questões” e clique em “Questões”. Ainda, é
+necessário verificar a existência da categoria, caso ainda não exista, crie uma.
+Figura 2: Tela aba de banco de questões.
+Fonte: Moodle (2025).
+Passos 3 - Após, clique em “Criar uma nova questão”. Com isso, uma nova
+janela será aberta, permitindo escolher o tipo de questão.
+Figura 3: Janela para escolher o tipo de atividade para cadastro.
+Fonte: Moodle (2025).
+Passos 4 - Com a escolha do tipo de questão, é necessário preencher as
+informações obrigatórias do exercício ao aluno, com o feedback correspondente. Por fim,
+clique em “Salvar” e em “Ver prévia” para visualizar a questão na visão do aluno.
+4
+Figura 5: Exemplo da prévia de questão cadastrada
+Fonte: Elaborada pelos autores.
+3 RESULTADOS
+A aplicação do banco de questões na plataforma do Moodle possibilitou um
+repositório
+centralizado
+e
+organizado,
+possibilitando
+variar
+a
+abordagem
+do
+ensino-aprendizagem do professor em sala de aula. Até o fim do resumo expandido, foram
+cadastrados 174 exercícios, de 4 capítulos do livro. Finalmente, será dada a continuidade na
+elaboração de novas questões para os tópicos não abordados, como também de outros livros
+presentes na bibliografia da disciplina.
+Tabela 1: Quantidade de questões cadastradas por capítulo
+Título
+Quantidade de Questões
+Conceitos e arquitetura do sistema de banco de dados
+40
+O modelo de dados relacional e as restrições em bancos de dados
+relacionais
+35
+Modelagem de dados usando o modelo Entidade-Relacionamento
+(ER)
+67
+O modelo Entidade-Relacionamento Estendido (EER)
+32
+Fonte: Elaborada pelos autores.
+Observa-se na Figura 6 que o assunto “Modelagem de dados usando o modelo
+Entidade-Relacionamento (ER)” finalizou com o maior número de questões. Além da
+separação por capítulos, os exercícios foram separados em subtópicos de cada capítulo,
+seguindo a orientação do professor. Essa estrutura hierárquica ajuda na concordância de
+ensino em aula com o repositório, possibilitando ao professor reforçar conteúdo de sala.
+Considera-se como aspectos positivos, a organização pedagógica; a diversificação de
+avaliação; o feedback imediato; a colaboração com as metodologias de aprendizagem ativa; e
+o ganho de tempo referente a automatização na elaboração de atividades. Portanto, os
+resultados apontaram que a elaboração do banco de questões no Moodle colaboraram para a
+construção de um ambiente de ensino flexível e alinhado às demandas do ensino superior,
+demonstrando a relevância da inclusão de tecnologias digitais no processo educativo.
+4 CONCLUSÃO
+O desenvolvimento do projeto de implementação do banco de questões no Moodle
+pode ser uma estratégia de educação eficiente, quando relacionado a rapidez na construção de
+atividades avaliativas. A sua elaboração referente ao livro Fundamentos de Sistemas de Banco
+5
+de Dados (Elmasri; Navathe, 2011) permitiu criar um repositório centralizado de questões
+para a revisão dos conteúdos abordados em sala de aula, com feedback imediato. Já na
+perspectiva do professor, o projeto tem potencial de contribuir com a otimização de tempo, a
+flexibilidade na construção de avaliações e o potencial de reutilização, expandindo os
+exercícios conforme o andamento do semestre.
+Por fim, conclui-se que o trabalho contribuiu para a aplicação e a modernização
+das práticas educacionais no meio universitário, conforme as novas demandas tecnológicas e
+educacionais e ao compromisso do ODS 4. Continuando, sugere-se a expansão do banco de
+questões para outros assuntos da disciplina, sendo proposto a inserção de questões discursivas
+e práticas e visando a análise do impacto do recurso nos resultados acadêmicos.
+REFERÊNCIAS
+BARBOSA, José Elber Marques. O uso da plataforma Moodle como ferramenta de apoio
+ao ensino no IFPB – Campus João Pessoa. Revista Gestão e Organizações, João Pessoa, v.
+6, n. 4, p. 1–15, 2021. Disponível em:
+https://periodicos.ifpb.edu.br/index.php/rgo/article/view/4470. Acesso em: 15 set. 2025.
+ELMASRI, Ramez; NAVATHE, Shamkant B.. SISTEMAS DE BANCO DE DADOS.
+6. ed. São Paulo: Addison Wesley, 2011.
+MAGALHÃES, G. R. R., NUNES, R. S., SALUSTIANO, A. F., LIMA, K. M.;
+NASCIMENTO, J. C. (2024). Aplicação do Moodle em metodologias ativas para
+alavancar o desempenho em disciplinas de cálculo. Revista Brasileira de Informática na
+Educação, 32, 617-641. https://doi.org/10.5753/rbie.2024.3873.
+MAGNAGNAGNO, Cleber Cicero; RAMOS, Monica Parente  e OLIVEIRA, Lucila Maria
+Pesce de. Estudo sobre o Uso do Moodle em Cursos de Especialização a Distância da
+Unifesp. Rev. Bras. Educ. Med. [online]. 2015, vol.39, n.4, pp.507-516.
+ISSN 1981-5271. https://doi.org/10.1590/1981-52712015v39n4e00842014.
+OLIVEIRA, S. L. D. de; ROCHA, T. da C.; SILVA, J. C. da; AIRES, J. P.; MATOS, E. A. S.
+Á. de, & PINHEIRO, N. A. M. (2025). Instrumentos avaliativos em metodologias ativas:
+Revisão sistemática. Estudos em Avaliação Educacional, 36, Artigo e11269.
+https://doi.org/10.18222/eae.v36.11269.
+SILVA, L. do N. da; ALMEIDA, C. P. M. de; VELOSO, M. S. S. O. (2021). Plataforma
+Moodle no Ensino: uma proposta de aprendizagem na formação de conceitos de ciências.
+Revista Valore, 6, 1185–1199. https://doi.org/10.22408/reva6020218751185-1199.
+TERRA, Cristiana Baruel. Ambiente virtual moodle como ferramenta de apoio ao ensino
+presencial em curso técnico. 2017. Artigo (Especialização) – Curso de Docência na
+Educação Profissional, Universidade do Vale do Taquari - Univates, Lajeado, 13 set. 2017.
+Disponível em: http://hdl.handle.net/10737/2027.
+AGRADECIMENTOS
+Esse trabalho foi desenvolvido com o apoio do Programa de Iniciação à Docência (PID) da
+Universidade Federal do Ceará (UFC).

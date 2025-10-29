@@ -1,0 +1,201 @@
+GERAÇÃO DE DADOS SINTÉTICOS DE TRAJETÓRIAS PARA AVALIAÇÃO DE
+ALGORITMOS DE MAP MATCHING
+José Vinícius Evangelista Dias de Souza*
+Prof. Dr. Regis Pires Magalhães**
+Prof. Dr. José Antônio Fernandes de Macêdo***
+RESUMO
+O processo de associar uma sequência de coordenadas de GPS – que frequentemente são
+imprecisas, ruidosas ou esparsas – às suas respectivas vias em um mapa digital é chamado de
+corrêspondência de mapas (map matching). Apesar de existir uma vasta gama de algoritmos que
+resolvem essa tarefa, a validação e a comparação de seu desempenho são tarefas dificultadas
+pela escassez de conjuntos de dados públicos que contenham uma trajetória real (ground truth)
+confiável. Visando suprimir essa lacuna, este trabalho apresenta o desenvolvimento de um
+conjunto de dados sintéticos para map matching, gerados a partir de um simulador de mobilidade
+urbana (SUMO). O conjunto utiliza a malha viária da área comunitária 76 de Chicago, nos
+Estados Unidos, e contém uma variedade de 1671 trajetórias individuais, cada uma com seu
+respectivo ground truth exato e medições de GPS com ruido gaussiano aplicado.
+Palavras-chave: map matching. trajetórias sintéticas. simulação de mobilidade urbana
+ODS: Industria, Inovação e Infraestrutura.
+ABSTRACT
+The process of associating a sequence of GPS coordinates – which are often imprecise, noisy,
+or sparse – to their respective roads on a digital map is called map matching. Although a wide
+range of algorithms exists to solve this task, the validation and comparison of their performance
+are hindered by the scarcity of public datasets that contain a reliable real trajectory (ground
+truth). Aiming to address this gap, this work presents the development of a synthetic dataset for
+map matching, generated from an urban mobility simulator (SUMO). The dataset uses the road
+network of district 76 of Chicago (O’Hare) and contains a variety of 1671 individual trajectories,
+each with its respective exact ground truth and GPS measurements with applied Gaussian noise.
+Keywords: Map Matching. synthetic trajectories. urban mobility simulation.
+SDG: Industry, Innovation and Infrastructure
+1 INTRODUÇÃO
+Segundo o comparativo de (Wöltche, 2023) e a revisão de (Quddus; Ochieng; Noland,
+2007), devido à escassez de conjuntos de dados com a trajetória real exata (ground truth), verificar
+a acurácia dos resultados de um algoritmo de correspondência de mapas (map matching) é um
+grande desafio. Essa carência, não apenas dificulta a validação de novas propostas, mas também
+impede, muitas vezes, uma comparação justa e sistemática entre as abordagens existentes.
+*joseedsouza@alu.ufc.br
+**regismagalhaes@ufc.br
+***jose.macedo@dc.ufc.br
+2
+Uma alternativa eficaz para contornar essa limitação é pela geração de dados sintéti-
+cos de trajetórias por simuladores de mobilidade urbana, como o Simulation of Urban MObility
+/ Simulação de mobilidade urbana (SUMO). Em um ambiente de simulação, é possível gerar
+trajetórias fidedignas e consistentes com a topologia da rede de ruas em questão, mantendo
+o conhecimento completo da trajetória real e das posições geográficas de latitude e longitude
+(Erdmann; Ebendt, 2014).
+Dessa forma, é possível emular as imprecisões da aferição do GPS aplicando ruido
+em uma etapa de pós-processamento. Nesse contexto, este trabalho descreve o processo de
+criação de um conjunto de dados sintéticos de trajetórias focado em map matching, utilizando a
+malha viária da área comunitária 76 de Chicago, O’Hare.
+As seções adiante são da seguinte forma: a Seção 2 apresenta os procedimentos
+metodológicos realizados, já a Seção 3, expõe os resultados da validação qualitativa do conjunto
+de dados. Por fim, a Seção 4 apresenta as considerações finais e aborda os trabalhos futuros.
+2 METODOLOGIA
+A metodologia deste trabalho, inspirada em (Erdmann; Ebendt, 2014) e (Guastella
+et al., 2025), é descrita nesta seção. Primeiramente, aborda-se a obtenção da rede viária do Open
+Street Map (OSM)4 (Subseção 2.1) e sua preparação para uso no SUMO (Subseção 2.2). Em
+seguida, são apresentados os procedimentos de geração de viagens e rotas (Subseção 2.3), a
+execução da simulação e coleta dos dados brutos para composição do ground truth (Subseção
+2.4), e, por fim, o pós-processamento, que inclui correções topológicas, adição de ruído gaussiano
+e validação com map matching (Subseções 2.5 e 2.6).
+2.1 Obtenção da malha viária
+A seleção de uma malha viária adequada foi o passo inicial para a criação do
+conjunto de dados. A escolha do local foi guiada pela necessidade de criar cenários desafiadores
+para algoritmos de map matching. Conforme aponta (Chao et al., 2020), uma rede ideal para
+testes deve conter tanto seções de alta densidade, propensas a causar falhas de correspondência
+(Matching break), quanto trechos mais isolados que permitam simular medições de GPS esparsas.
+Com base nesses critérios, foi selecionada a área comunitária 76 de Chicago (O’Hare),
+EUA. Ao extrair apenas a sua rede de autoestradas, obtém-se um ambiente que equilibra essas
+características: por um lado, possui viadutos e estruturas complexas e, por outro, trechos de alta
+velocidade que naturalmente geram pontos de medição mais espaçados.
+Então, definida a localidade, a obtenção de sua malha viária foi realizada com
+a biblioteca OSMnx5 que processa dados do OSM. A consulta utilizou o geocode “O’Hare,
+Chicago, Illinois, USA” e foi parametrizada com o filtro do tipo “drive”, que seleciona apenas
+rodovias e estradas, excluindo vias privadas e áreas de estacionamentos. Ao final do processo, a
+malha viária foi salva em arquivos XML e GraphML para as etapas subsequentes da metodologia.
+2.2 Preparação da malha viária para a simulação
+Após ser importada, a rede de ruas foi processada e filtrada pela ferramenta osmfil-
+ter6, utilizando parâmetros para selecionar e filtrar apenas os elementos relevantes para o tráfego
+viário. O filtro aplicado seleciona as entidades do tipo highway, removendo as demais categorias.
+4[https://www.openstreetmap.org
+5https://github.com/gboeing/osmnx
+6https://wiki.openstreetmap.org/wiki/Osmfilter
+3
+Para tornar a malha viária compatível com oSUMO, ela foi processada e convertida
+pela ferramenta Netconvert7 disponibilizada pelo próprio simulador. A ferramenta foi executada
+com as configurações recomendadas por (Guastella et al., 2025) com a adição de parâmetros
+personalizados para essa rede, que definem uma distância mínima de 5 metros para a criação de
+junções e excluem nós específicos de se tornarem junções automáticas. A Figura 1 exibe a rede
+de ruas após a conversão.
+Esses ajustes foram cruciais para preservar a fidelidade topológica da rede original,
+garantindo que a ferramenta não crie junções automáticas muito próximas umas das outras.
+Também garante que as arestas resultantes sejam rastreáveis, permitindo mapear o identificador
+original do OSM a partir do identificador interno gerado pelo SUMO.
+Figura 1 — Rede de ruas de Chicago O’Hare carregada no SUMO
+Fonte: Elaborada pelo autor
+2.3 Geração de viagens e rotas
+Com a malha viária preparada, a rede foi populada com tráfego sintético utilizando
+a ferramenta randomTrips.py8 do SUMO. O tráfego foi gerado com semente aleatória 42,
+duração total de uma hora e inserção de veículos a cada 2 segundos, seguindo uma distribuição
+binomial de 10 tentativas e probabilidade de 0,2, o que garante variação não uniforme no fluxo.
+Foi definida uma distância mínima de 500 metros por viagem. As rotas foram calculadas pelo
+algoritmo de Dijkstra considerando o menor caminho entre origem e destino, resultando em
+1759 trajetórias únicas.
+2.4 Execução e processamento dos dados
+Com a rede de ruas e as rotas definidas, a simulação foi executada no SUMO. A
+coleta de dados foi realizada dinamicamente através da interface TraCI9, que permite a um script
+externo interagir com a simulação em tempo real. A simulação foi configurada para avançar em
+passos de 0,5 segundos, garantindo uma alta resolução temporal para as aferições. A cada passo,
+7https://sumo.dlr.de/docs/netconvert.html
+8[https://sumo.dlr.de/docs/Tools/Trip.html
+9https://sumo.dlr.de/docs/TraCI.html
+4
+o script registrou para cada veículo seu identificador, o tempo, sua posição exata (coordenadas x,
+y) e a via (lane_id) em que trafegava, formando assim a base do ground truth.
+2.5 Pós-processamento dos dados
+Os dados brutos coletados via TraCI exigiram uma etapa de pós-processamento para
+converter as trajetórias baseadas nas vias internas do SUMO para as arestas correspondentes do
+grafo original do OSM. O processo começa tentando mapear recursivamente as lanes de junções
+complexas, derivadas das junções automáticas do Netconvert, para arestas. Isso é feito através
+da identificação de seus nós de origem e destino. Quando essa abordagem falha, é atribuído
+temporariamente o id do nó de origem. As demais lanes são resolvidas por meio de expressões
+regulares.
+Em seguida, uma fase de reconstrução de caminhos corrige as lacunas geradas
+anteriormente, calculando a rota de menor custo entre os segmentos desconectados para garantir
+a continuidade e a correção topológica das trajetórias. Com o ground truth finalizado, a segunda
+parte do pós-processamento consistiu em gerar as medições de GPS com ruído. Para cada ponto
+da trajetória, foi aplicado um deslocamento geodésico amostrado de uma distribuição gaussiana
+com média zero e desvio padrão de 5 metros. Os dois conjuntos de dados resultantes (ground
+truth e medições GPS) foram salvos em formato Parquet.
+Após a execução do pós-processamento e da reconstrução de caminhos, uma pequena
+fração de 88 trajetórias não atendeu aos critérios de integridade topológica, pois seus percursos
+terminavam em nós ou junções internas sem uma correspondência clara no grafo original.
+Portanto, a fim de garantir que o conjunto final contivesse apenas rotas completas e consistentes,
+essas entradas foram removidas. Dessa forma, o conjunto de dados consolidado para os testes é
+composto por 1671 trajetórias.
+2.6 Validação dos dados resultantes
+Para realizar uma verificação preliminar da integridade e usabilidade do conjunto de
+dados, foi conduzida uma análise qualitativa manual de uma amostra aleatória de dez veículos.
+As trajetórias ruidosas foram processadas por um algoritmo de map matching de referência, o
+GraphHopper10. Os resultados dele foram visualmente comparados com ground truth.
+3 RESULTADOS
+A inspeção confirmou que a correspondência de mapas é viável com os dados
+gerados. Observou-se que as trajetórias recuperadas são visualmente completas, sem lacunas
+(gaps) ou descontinuidades, e mantém consistência com a topologia da malha viária e com os
+percursos originais da simulação. Embora não seja uma avaliação quantitativa, este teste confere
+confiança na qualidade e na aplicabilidade do conjunto de dados.
+Os resultados exibidos na Tabela 1 mostram a funcionalidade dos dados para a
+validação de algoritmos de map matching. A existência de correspondências perfeitas confirma
+sua usabilidade em cenários ideais, enquanto os desvios observados (mínimos e significativos)
+comprovam a presença de casos de teste desafiadores, alinhados com as necessidades de avaliação
+apontadas por (Chao et al., 2020). Ambos os cenários são fundamentais para uma ferramenta de
+benchmarking completa.
+10https://github.com/graphhopper/graphhopper
+5
+Tabela 1 — Análise qualitativa dos resultados do map matching em uma amostra de 10 trajetórias.
+Classificação
+Quantidade de
+trajetórias
+Descrição
+Correspondência Perfeita
+3
+A trajetória recuperada pelo algoritmo foi idên-
+tica ao ground truth, indicando cenários de alta
+precisão.
+Desvios Mínimos
+3
+A rota principal foi corretamente identificada,
+mas com pequenos desvios pontuais, geral-
+mente em junções ou viadutos complexos.
+Desvios Significativos
+4
+O algoritmo produziu rotas subótimas com des-
+vios desnecessários do caminho real, evidenci-
+ando a presença de cenários desafiadores.
+Fonte: Elaborada pelo autor
+4 CONCLUSÃO E TRABALHOS FUTUROS
+O conjunto de dados resultante, embora preliminar, é promissor. Ele não apenas
+confirma a aplicabilidade de conjuntos de dados sintéticos oriundos de simuladores urbanos, mas
+também demonstra sua capacidade de expor tanto os pontos fortes quanto as fraquezas de um
+algoritmo de referência, cumprindo seu objetivo de validação e comparação de algoritmos.
+Os próximos passos incluem uma avaliação quantitativa em larga escala com diversos
+algoritmos de map matching e a publicação dos dados e do código como uma ferramenta de
+benchmark aberta e reprodutível para a comunidade.
+REFERÊNCIAS
+CHAO, Pingfu et al. A Survey on Map-Matching Algorithms. en. In:
+BOROVICA-GAJIC, Renata; QI, Jianzhong; WANG, Weiqing (ed.). Databases Theory and
+Applications. Cham: Springer International Publishing, 2020. p. 121–133. ISBN
+978-3-030-39469-1. DOI: 10.1007/978-3-030-39469-1_10.
+ERDMANN, Jakob; EBENDT, Rüdiger. Benchmarking Trajectory Matchers with SUMO.
+Journal Abbreviation: Modelling and Simulation 2014 - European Simulation and
+Modelling Conference, ESM 2014 Publication Title: Modelling and Simulation 2014 -
+European Simulation and Modelling Conference, ESM 2014, out. 2014.
+GUASTELLA, Davide Andrea et al. Traffic Modeling with SUMO: a Tutorial. [S. l.]: arXiv,
+jan. 2025. DOI: 10.48550/arXiv.2304.05982.
+QUDDUS, Mohammed A.; OCHIENG, Washington Y.; NOLAND, Robert B. Current
+map-matching algorithms for transport applications: State-of-the art and future research
+directions. Transportation Research Part C: Emerging Technologies, v. 15, n. 5, p. 312–328,
+2007. ISSN 0968-090X. DOI: https://doi.org/10.1016/j.trc.2007.05.002.
+WÖLTCHE, Adrian. Open source map matching with Markov decision processes: A new
+method and a detailed benchmark with existing approaches. Transactions in GIS, v. 27, n. 7,
+p. 1959–1991, 2023. DOI: https://doi.org/10.1111/tgis.13107.

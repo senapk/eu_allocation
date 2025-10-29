@@ -1,0 +1,36 @@
+ANÁLISE DE JOGOS EMPÁTICOS E LEGADO DIGITAL: UM ESTUDO DE CASO COM SILENT 
+HILL 2 E DON’T STARVE TOGETHER 
+Carlos Eduardo Alves de Almeida, Marcelo Martins da Silva 
+{eduardoalmeida55, eduardo.almeida.dev}@alu.ufc.br, gmail.com, [martins2016eng]@gmail.com​
+ 
+RESUMO​
+ 
+Este trabalho foi desenvolvido a partir de estudos sobre jogos empáticos, ou seja, jogos que 
+estimulam e despertam emoções e sentimentos no jogador, levando-o a refletir sobre diversos temas 
+relevantes. Essa experiência emocional pode relacionar-se ao conceito de legado digital, que diz 
+respeito à forma como as vivências humanas se perpetuam e adquirem significado no ambiente 
+digital. O principal objetivo desta pesquisa é analisar a presença da empatia em jogos eletrônicos, 
+investigando de que forma essas experiências emocionais se conectam ao legado digital construído 
+por meio deles. Dessa forma é possível compreender como os jogos empáticos não apenas 
+envolvem os jogadores emocionalmente, mas também contribuem para a formação e preservação de 
+experiências humanas significativas no ambiente digital. O conceito de jogos empáticos está 
+relacionado às experiências interativas projetadas para despertar emoções, promover a identificação 
+com personagens e estimular a reflexão sobre questões sociais, culturais ou pessoais. Utilizando 
+como exemplos principais os jogos Silent Hill 2 e Papers, Please, que conectam-se à discussão 
+sobre legado digital no contexto de softwares, conforme abordado pelo projeto Dados Além da Vida 
+(DAVI). A metodologia foi composta por as seguintes etapas: inicialmente foi realizado o estudo e 
+aprofundamento nos temas centrais da pesquisa por meio da leitura de um trabalho  de conclusão de 
+curso; após isso, foi feita uma pesquisa teórica em boas práticas de playtests e métodos de análise 
+qualitativa e quantitativa por meio de artigos e livros relacionados, que resultou na elaboração de um 
+cenário de teste para o jogo Silent Hill 2; por fim, foi coletado 300 comentários de usuários sobre o 
+jogo Don't Starve Together na plataforma da Steam. Como resultados, espera-se que a análise dos 
+comentários coletados, a ser realizada com o método MALTU, permita a síntese e a identificação de 
+padrões sobre a experiência dos jogadores. Além disso, o cenário de teste desenvolvido constitui um 
+resultado metodológico aplicável a futuras pesquisas relacionadas ao tema. Conclui-se que esta 
+pesquisa contribui para a área de estudos de jogos, ao compreender como a empatia é construída e 
+percebida pelos jogadores por meio de suas emoções e sentimentos. Além disso, avança na 
+discussão sobre o legado digital em jogos empáticos, fornecendo um material relevante para o 
+desenvolvimento de jogos emocionalmente significativos.​
+ 
+Palavras-chave: Jogos Empáticos. Legado Digital. Análise de Sentimentos. Playtest. 
+ODS: 4 - Educação de Qualidade 

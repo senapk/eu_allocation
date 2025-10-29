@@ -1,0 +1,246 @@
+USO DE RAG E ENGENHARIA DE PROMPT PARA MITIGAÇÃO DE
+ALUCINAÇÕES EM LLMS NO CONTEXTO DE PLATAFORMAS EDUCACIONAIS
+Marcos Vinicius de S Lima *
+Luis Gustavo Coutinho **
+Prof. Dr. Regis Pires Magalhães ***
+RESUMO
+O avanço dos Modelos de Linguagem de Grande Escala (LLMs) tem impulsionado aplica-
+ções educacionais baseadas em inteligência artificial (IA), mas o fenômeno das alucinações
+compromete sua confiabilidade. Este trabalho propõe e implementa uma arquitetura baseada
+na técnica de Retrieval-Augmented Generation (RAG) orientada por metadados e combinada
+com engenharia de prompt, com o objetivo de reduzir essas alucinações em plataformas de
+ensino digital. A metodologia integra banco de dados vetorial, modelo de embeddings e um
+LLM para gerar respostas fundamentadas em evidências reais, aplicando filtros contextuais
+explícitos por curso, módulo ou aula. Foram realizados experimentos quantitativos e qualitativos,
+demonstrando maior precisão, interpretabilidade e redução significativa de respostas genéricas
+e incorretas. Os resultados evidenciam que a abordagem proposta melhora a factualidade e a
+confiança em aplicações educacionais.
+Palavras-chave: LLMs. RAG. Engenharia de Prompt. Banco de Dados Vetoriais. Educação
+Digital.
+ODS: ODS 4 – Educação de qualidade.
+ABSTRACT
+The advancement of Large Language Models (LLMs) has driven the development of artificial
+intelligence applications in education; however, the phenomenon of hallucinations compromises
+their reliability. This work proposes and implements an architecture based on the Retrieval-
+Augmented Generation (RAG) technique, guided by metadata and combined with prompt engi-
+neering, aiming to reduce such hallucinations in digital learning platforms. The methodology
+integrates a vector database, an embedding model, and an LLM to generate responses grounded
+in real evidence, applying explicit contextual filters by course, module, or lesson. Quantitative
+and qualitative experiments demonstrated greater accuracy, interpretability, and a significant
+reduction of generic and incorrect responses. The results show that the proposed approach
+improves factuality and trust in educational AI applications.
+Keywords: LLMs. RAG. Prompt Engineering. Vector Databases. Digital Education.
+SDG: SDG 4 – Quality Education.
+*mviniciuslp87@alu.ufc.br
+**gustavo.coutinho@ifce.edu.br
+***regismagalhaes@ufc.br
+2
+1 INTRODUÇÃO
+Os LLMs representam um dos maiores avanços recentes em inteligência artificial,
+com aplicações que vão desde assistentes virtuais até sistemas de apoio ao aprendizado. En-
+tretanto, o fenômeno das alucinações (respostas incorretas ou fora de contexto) compromete
+a confiabilidade desses modelos em ambientes educacionais, onde a precisão da informação
+é fundamental. O RAG surge como alternativa promissora ao combinar geração neural com
+recuperação de evidências reais. Este trabalho propõe uma arquitetura orientada por metadados,
+integrada à engenharia de prompt, capaz de restringir a busca de informações ao contexto es-
+pecífico de cada curso ou aula. O objetivo é reduzir alucinações e aprimorar a factualidade das
+respostas em plataformas educacionais digitais, avaliando o desempenho com métricas como Si-
+milaridade Semântica e G-Eval. A proposta busca contribuir para o desenvolvimento de sistemas
+de IA educacionais mais confiáveis, interpretáveis e alinhados à qualidade da informação.
+2 DESENVOLVIMENTO
+Esta seção apresenta a exposição ordenada e detalhada dos fundamentos teóricos,
+estudos correlatos e procedimentos metodológicos adotados neste trabalho. São descritos, a
+seguir, os conceitos essenciais relacionados aos LLMs, à técnica de RAG, às bases vetoriais e à
+engenharia de prompt, bem como o delineamento metodológico do experimento proposto.
+2.1 Fundamentação e Trabalhos Relacionados
+Os estudos recentes sobre LLMs evidenciam avanços significativos na geração de
+linguagem natural, mas também apontam desafios relacionados à ocorrência de alucinações, que
+comprometem a precisão e a confiabilidade em aplicações educacionais (Chen et al., 2024; Li
+et al., 2023; Choi et al., 2023). Nesse contexto, a técnica de RAG surge como solução promissora
+ao integrar geração neural e recuperação de informações externas, permitindo fundamentar as
+respostas em evidências reais e reduzindo inconsistências factuais (Islam et al., 2024; Hambarde;
+Proença, 2023). Trabalhos como o RAG-HAT (Song et al., 2024) destacam pipelines de reescrita
+e avaliação em tempo real, alcançando reduções expressivas na taxa de alucinações; já (Ayala;
+Bechard, 2024) aplica RAG em saídas estruturadas JSON com retrievers supervisionados,
+obtendo ganhos em consistência e precisão; e (Lima, 2025) propõe o método Poly-Vector
+Retrieval, que aprimora a recuperação jurídica por meio de múltiplos embeddings para rótulos
+e conteúdo. As métricas modernas de avaliação, como Similaridade Semântica e G-Eval (Liu
+et al., 2023), têm ampliado a análise qualitativa da factualidade e coerência das respostas.
+Diferenciando-se dessas abordagens, o presente trabalho combina RAG orientado a metadados
+e engenharia de prompt aplicada a materiais educacionais, buscando maior contextualização,
+interpretabilidade e redução das alucinações em sistemas de IA voltados à educação digital.
+2.2 Metodologia
+A metodologia deste trabalho é composta por seis etapas, descritas a seguir. (1)
+Proposta de arquitetura, que apresenta o desenho de uma arquitetura RAG orientada a metadados,
+com foco na filtragem semântica de documentos. (2) Seleção do conjunto de dados, que descreve
+os dados utilizados nos experimentos. (3) Escolha das tecnologias de RAG, que define as
+ferramentas empregadas na implementação da abordagem. (4) Implementação da solução, que
+detalha o processo de desenvolvimento da arquitetura proposta. (5) Experimentos, que descrevem
+a execução dos testes realizados para avaliar a capacidade de gerar respostas corretas. (6) Por
+3
+fim, a etapa de validação apresenta os resultados obtidos com base nas métricas previamente
+definidas.
+Na Figura 1, é apresentada a arquitetura proposta neste trabalho, que integra recupe-
+ração semântica de informações e geração de respostas contextualizadas. O fluxo representa as
+etapas de carregamento de dados, fragmentação, geração de embeddings, passagem de metada-
+dos, armazenamento, recuperação e geração de texto. Essa abordagem permite que o sistema
+utilize informações confiáveis, populando o banco de dados com conteúdos provenientes de
+cursos em plataformas de ensino digital.
+Figura 1 — Representação da arquitetura de RAG proposta.
+Documentos
+(ex: aulas de python) 
+Pré_processamento
+(Chunking +
+Metadados) 
+Embedding Model
+(Texto + Metadados
+incorporados) 
+Vector DB
+Chunk 01
+Chunk 02
+Chunk 03
+Embedding Model
+(Embadding + 
+Filtro) 
+Similaridade
+Resposta
+Large language
+model (LLM)
+Prompt
+(Pergunta +
+Documento 
+relevante) 
+Pergunta
+Ingestão
+Recuperação
+Geração
+Fonte: Elaborada pelo autor.
+O processo de funcionamento da arquitetura divide-se em duas fases principais:
+offline e online. Na fase offline, ocorre a ingestão dos documentos brutos provenientes de
+plataformas de cursos online. Esses documentos são padronizados, segmentados em chunks
+e enriquecidos com metadados contextuais. Cada segmento é convertido em um embedding,
+representação vetorial numérica que captura o significado semântico do texto, e armazenado
+em um Vector Database especializado, permitindo consultas eficientes por similaridade. Já na
+fase online, quando o usuário realiza uma pergunta, a consulta é igualmente transformada em
+embedding e comparada com os vetores armazenados, recuperando os trechos mais relevantes
+segundo os metadados associados. Esses fragmentos são então combinados à pergunta em um
+prompt estruturado e enviados ao modelo LLM, que gera uma resposta coerente, contextualizada
+e fundamentada em evidências reais.
+4
+3 EXPERIMENTOS E RESULTADOS
+Para validar a eficácia da arquitetura proposta, foi conduzido um experimento com o
+objetivo de avaliar a capacidade do sistema em gerar respostas coerentes e contextualizadas a
+partir de consultas em linguagem natural. A avaliação foi realizada com um conjunto de perguntas
+sobre conceitos fundamentais de programação orientada a objetos, formuladas intencionalmente
+sem mencionar explicitamente o nome da linguagem Python, de modo a verificar se os modelos
+seriam capazes de inferir o contexto técnico correto apenas pelo conteúdo da questão.
+As respostas foram geradas em dois modos distintos: (i) com a arquitetura RAG
+implementada e (ii) sem RAG, apenas utilizando o modelo de linguagem isolado. Em ambos
+os casos, empregou-se o modelo Llama 3.1:8B para geração das respostas, por meio da API
+local do Ollama. Para avaliação da qualidade, coerência e relevância das respostas, aplicou-se a
+métrica G-Eval, utilizando como avaliador o modelo GPT-OSS:20B, configurado com critérios
+de clareza, completude e correção técnica.
+A Tabela 1 apresenta um recorte de exemplo das perguntas e respostas utilizadas
+na avaliação, comparando o desempenho do sistema com e sem o uso da arquitetura RAG. As
+pontuações foram atribuídas pela métrica G-Eval.
+Tabela 1 — Recorte de perguntas avaliadas com e sem RAG pela métrica G-Eval.
+Pergunta
+Resposta com RAG
+Resposta sem RAG
+Avaliação G-Eval
+O que é uma classe?
+Uma classe em Python é um
+modelo para criar objetos, de-
+finindo atributos e métodos
+que encapsulam dados e com-
+portamentos.
+Grupo de pessoas ou catego-
+ria de coisas com caracterís-
+ticas comuns.
+Com RAG: Score 10
+— clara e técnica.
+Sem RAG: Score 2 —
+confusa e fora do con-
+texto.
+O que é um método?
+Função definida dentro de
+uma classe que atua sobre
+suas instâncias.
+Exemplo:
+def falar(self):.
+Procedimento ou técnica de
+fazer algo, como método ci-
+entífico.
+Com RAG: Score 8 —
+técnica.
+Sem RAG: Score 3 —
+vaga.
+O que é um dicioná-
+rio?
+Estrutura de dados que arma-
+zena pares chave-valor e per-
+mite acesso rápido.
+Livro de palavras e defini-
+ções.
+Com RAG: Score 10
+— precisa e contextu-
+alizada.
+Sem RAG: Score 2 —
+incorreta.
+O que é herança?
+Mecanismo que permite a
+uma classe herdar atributos
+e métodos de outra, promo-
+vendo reuso.
+Transmissão de bens ou direi-
+tos entre pessoas.
+Com RAG: Score 9 —
+contextualizada.
+Sem RAG: Score 1 —
+fora do contexto.
+Fonte: Elaborada pelo autor.
+De modo geral, o uso do RAG permitiu respostas mais factuais e semanticamente
+consistentes, enquanto o modelo sem contexto apresentou forte tendência a interpretações
+genéricas. Isso demonstra a importância da recuperação semântica e da orientação por metadados
+na mitigação de alucinações, especialmente em domínios educacionais que exigem precisão
+conceitual.
+O código-fonte completo, incluindo os scripts de avaliação e o pipeline de integração
+entre o modelo de geração e o avaliador, encontra-se disponível publicamente no repositório:
+https://github.com/mvinicius-lp/ai-courses.
+5
+CONSIDERAÇÕES FINAIS
+Os resultados obtidos demonstram que a integração entre a técnica de RAG e enge-
+nharia de prompt constitui uma estratégia eficaz para mitigar alucinações em LLMs aplicados
+a plataformas educacionais. A arquitetura proposta mostrou-se capaz de gerar respostas mais
+coerentes, factuais e contextualizadas, evidenciando o impacto positivo do uso de metadados e
+da recuperação semântica na precisão das saídas. Além de contribuir para o aprimoramento da
+confiabilidade de sistemas de IA educacional.
+REFERÊNCIAS
+AYALA, Orlando; BECHARD, Patrice. Reducing Hallucination in Structured Outputs via
+Retrieval-Augmented Generation. In: PROCEEDINGS of NAACL 2024 Industry Track.
+[S. l.: s. n.], 2024. DOI: 10.18653/v1/2024.naacl-industry.19.
+CHEN, Guizhen et al. Exploring the Potential of Large Language Models in Computational
+Argumentation. In: PROCEEDINGS of the 62nd Annual Meeting of the Association for
+Computational Linguistics. [S. l.: s. n.], 2024. DOI:
+10.18653/v1/2024.acl-long.126.
+CHOI, Sehyun et al. KCTS: Knowledge-Constrained Tree Search Decoding with Token-Level
+Hallucination Detection. In: PROCEEDINGS of EMNLP 2023. [S. l.: s. n.], 2023. DOI:
+10.18653/v1/2023.emnlp-main.867.
+HAMBARDE, Kailash A.; PROENÇA, Hugo. Information Retrieval: Recent Advances and
+Beyond. IEEE Access, v. 11, p. 76581–76604, 2023. DOI:
+10.1109/ACCESS.2023.3295776.
+ISLAM, Shayekh Bin et al. Open-RAG: Enhanced Retrieval Augmented Reasoning with
+Open-Source Large Language Models. In: FINDINGS of EMNLP 2024. [S. l.: s. n.], 2024. DOI:
+10.18653/v1/2024.findings-emnlp.831.
+LI, Junyi et al. HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large
+Language Models. In: PROCEEDINGS of EMNLP 2023. [S. l.: s. n.], 2023. DOI:
+10.18653/v1/2023.emnlp-main.397.
+LIMA, João Alberto de Oliveira. Poly-Vector Retrieval: Reference and Content Embeddings
+for Legal Documents. [S. l.: s. n.], 2025. Disponível em:
+https://arxiv.org/abs/2504.10508.
+LIU, Yang et al. G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment. In:
+PROCEEDINGS of EMNLP 2023. [S. l.: s. n.], 2023. DOI:
+10.18653/v1/2023.emnlp-main.153.
+SONG, Juntong et al. RAG-HAT: A Hallucination-Aware Tuning Pipeline for LLM in
+Retrieval-Augmented Generation. In: PROCEEDINGS of EMNLP Industry Track 2024.
+[S. l.: s. n.], 2024. DOI: 10.18653/v1/2024.emnlp-industry.113.

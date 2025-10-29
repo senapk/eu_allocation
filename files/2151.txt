@@ -1,0 +1,53 @@
+Dados e o que eles falam
+ Francisco Lucas Gomes Almeida
+Carlos Igor Ramos Bandeira 
+ Av. Jose de Freitas Queiroz, 5003 – Cedro, 63902-580 - 
+Quixadá- CE
+lucasgomesrc
+ 
+ @alu.ufc.br
+ 
+ 
+carlosigor@ufc.br
+RESUMO
+O curso que desenvolvemos teve como objetivo apresentar o software Tableau de 
+forma acessível e abrangente, capacitando os participantes a criarem visualizações 
+interativas a t r a v é s  d e  painéis completos para apoiar a tomada de decisão orientada por 
+dados em  diferentes contextos. Partimos do  contexto  em que a quantidade de  dados 
+disponíveis  cresce  de  forma  acelerada,  mas  nem  sempre  eles  são  transformados  em 
+informações claras e acionáveis. Nesse cenário, a visualização de dados torna-se um 
+recurso  estratégico,  pois,  quando  bem  projetada,  permite  comunicar  ideias  de  forma 
+objetiva,  evitando  sobrecarga  cognitiva  e  facilitando a interpretação por vários tipos de 
+público-alvo. Além disso, fundamentamos o trabalho em conceitos do livro Storytelling com 
+Dados, de Cole Nussbaumer Knaflic, que defende a construção de narrativas  visuais 
+capazes de unir clareza analítica e impacto comunicativo. Foram abordados princípios como 
+a importância do contexto para orientar a escolha do visual, a seleção de representações 
+gráficas adequadas (como gráficos de barras, mapas e linhas), a eliminação de saturação 
+visual  para reduzir distrações e a  focalização  da atenção em pontos-chave para  criar 
+hierarquias visuais e tornar a mensagem mais acessível. Ademais, também foi utilizado um 
+curso básico de Tableau disponivel online para o aprofundamento teórico e aplicar na 
+prática os conhecimentos adquiridos. O trabalho foi desenvolvido na Universidade Federal 
+do Ceará (UFC) – Campus Quixadá, realizado de forma remota, com a participação de meus 
+colegas da bolsa de iniciação acadêmica, que colaboraram em todas as etapas. A execução 
+seguiu um roteiro progressivo e prático: instalação e configuração do Tableau, conexão a 
+diferentes fontes de dados, reconhecimento e ajuste de tipos de dados, diferenciando 
+dimensões e medidas, criação de gráficos de barras com base em vendas por cidade, 
+aplicação de filtros para refinar a análise, uso estratégico de cores e rótulos para destacar 
+padrões,  desenvolvimento  de  mapas  interativos,  criação  de  campos  calculados, 
+personalização  de  tooltips  para  contextualização  rápida  e publicação de painéis. Como 
+instrumentos, utilizamos o software Tableau Public, planilhas de dados, vídeos de apoio, 
+slides e material textual de referência. Os resultados esperados incluíram a capacidade de 
+conectar e explorar dados de forma autónoma, corrigir classificações incorretas de campos, 
+aplicar boas práticas visuais, criar painéis dinâmicos e responsivo e interpretar visualizações 
+para propor ações estratégicas. Essas análises mostraram o potencial das visualizações 
+para apoiar decisões fundamentadas, seja na priorização de mercados, na redefinição de 
+estratégias comerciais ou na identificação de oportunidades de melhoria operacional. Nas 
+considerações finais, concluímos que o domínio do Tableau aliado a princípios de narração 
+visual  aumenta  significativamente  a  clareza  e  a  eficácia  na  comunicação  de  dados, 
+transformando  análises  complexas  em  mensagens  simples  e  persuasivas.  O  projeto 
+demonstra como a união de técnica e narrativa potencializa a capacidade de influenciar 
+decisões e gerar impacto, contribuindo para formar profissionais aptos a traduzir dados em 
+histórias visuais relevantes, aplicáveis tanto no ambiente acadêmico quanto no mercado de 
+trabalho.
+  Palavras-chave: Tableau. Visualização de Dados. Tomada de Decisão.
+ODS: Indústria, inovação e infraestrutura

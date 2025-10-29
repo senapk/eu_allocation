@@ -1,0 +1,200 @@
+AVALIAÇÃO DAS PERCEPÇÕES DOS GERENTES DE PROJETOS SOBRE
+TRANSPARÊNCIA EM PROJETOS DE DESENVOLVIMENTO DE SOFTWARE
+Lucas Tito Sampaio*
+Jeferson Kenedy Morais Vieira**
+Graziella Rodrigues de Lima***
+RESUMO
+A transparência é um conceito fundamental para os projetos e sua gestão, pois esse atributo
+pode fortalecer a confiança, a comunicação, o engajamento dos stakeholders, a gestão de riscos,
+a responsabilização, a adaptabilidade e o monitoramento de desempenho. Este estudo avalia
+como os gerentes de projeto conceituam e avaliam a relevância da transparência em projetos
+de software, bem como os mecanismos utilizados para promovê-la. O presente trabalho busca,
+por meio de um survey, verificar o grau de concordância de outros gerentes de projetos de
+software em relação aos resultados obtidos no estudo anterior. Até o momento, foram coletadas
+12 respostas.
+Palavras-chave:
+transparência. gerenciamento de projetos de software. transparência no
+gerenciamento de projetos de software.
+ODS: Trabalho Decente e Crescimento Econômico.
+ABSTRACT
+Transparency is a fundamental concept for projects and their management, as this attribute can
+enhance trust, communication, stakeholder engagement, risk management, accountability, adap-
+tability, and performance monitoring. This study examines how project managers conceptualize
+and assess the relevance of transparency in software projects, as well as the mechanisms used
+to promote it. Through a survey, this work seeks to verify the degree of agreement among
+other software project managers regarding the results obtained in the previous study. So far, 12
+responses have been collected.
+Keywords:
+transparency. software project management. transparency in software project
+management.
+SDG: Decent Work and Economic Growth.
+1 INTRODUÇÃO
+Transparência, no contexto da engenharia de software, é um atributo da comunicação
+que permite os stakeholders responderem suas perguntas sobre um sistema de software ao longo
+de seu ciclo de vida. Envolve abertura, clareza e visibilidade em relação ao funcionamento
+interno, processos e ações (Obie et al., 2023).
+Essa característica é relevante em projetos de software, que, segundo (Pressman;
+Maxim, 2021), apresentam diversas particularidades. É necessária a colaboração contínua entre
+*lucastito@alu.ufc.br
+**jefersonkenedy@ufc.br
+***graziellalima@alu.ufc.br
+2
+todos os envolvidos, garantindo que as informações sejam compartilhadas desde a concepção
+até a implementação, a fim de manter a coesão do projeto. Outro fator crucial é a adaptação às
+mudanças, uma vez que os requisitos tendem a mudar de forma imprevisível, exigindo que os
+processos de desenvolvimento sejam ágeis para se ajustar a novas demandas.
+Em paralelo, (Betta; Boronina, 2018) defendem que a transparência é incorporada
+no gerenciamento de projetos através de práticas, processos e metodologias que garantem
+comunicação clara, engajamento dos stakeholders e responsabilidade ao longo do ciclo de vida
+do projeto.
+A transparência é fundamental para o gerenciamento eficaz de projetos, pois melhora
+a confiança, a comunicação, o engajamento das partes interessadas, a gestão de riscos, a respon-
+sabilidade, a adaptabilidade e o monitoramento de desempenho (Betta; Boronina, 2018). Ao
+promover um ambiente transparente, os gerentes de projetos podem aumentar significativamente
+a probabilidade de sucesso dos projetos (Betta; Boronina, 2018).
+Mesmo que a transparência seja amplamente reconhecida por seu papel no fortaleci-
+mento da confiança e na capacitação dos stakeholders, sua implementação prática e mensuração
+no contexto de projetos de software ainda são pouco compreendidas, conforme apontado por
+(Ofem; Isong; Lugayizi, 2022).
+Para preencher essa lacuna, (Sampaio; Vieira; Junior, 2025) conduziu um estudo
+qualitativo baseado em entrevistas semiestruturadas com 11 gerentes de projetos de software.
+Contudo, os resultados se basearam em um número reduzido de entrevistas e chegaram em uma
+saturação de resultados influenciada pelo uso de indicações como modelo de recrutamento dos
+participantes. Este trabalho se propõe a avançar nessa investigação, aplicando um survey com o
+objetivo de avaliar os achados anteriores a partir de dados quantitativos e promovendo maior
+alcance de participantes.
+2 TRABALHOS RELACIONADOS
+(Sampaio; Vieira; Junior, 2025) conduzem um estudo qualitativo sobre percepções
+de gerentes de projeto acerca da transparência, organizando os achados em 47 categorias. Este
+trabalho amplia essa investigação por meio de um survey quantitativo, validando os resultados
+anteriores em uma amostra maior.
+(Ofem; Isong; Lugayizi, 2022) apresentam uma revisão sistemática sobre transparên-
+cia em sistemas de informação e engenharia de software, oferecendo base teórica sobre definições
+e desafios. O presente estudo avança ao validar essas práticas junto a profissionais da área.
+(Tu; Thomborson; Tempero, 2011) analisam a transparência na comunicação entre
+stakeholders em projetos de software, também via survey, porém com público mais amplo. Neste
+estudo, o foco é restrito a gerentes de projetos.
+(Betta; Boronina, 2018) discutem a transparência nas metodologias ágeis, em con-
+traste com a ênfase menor nas abordagens tradicionais. Este estudo se diferencia ao abordar as
+especificidades da transparência em projetos de desenvolvimento de software.
+3 METODOLOGIA
+3.1 Preparação Do Survey
+As perguntas do survey foram elaboradas com base no trabalho (Sampaio; Vieira;
+Junior, 2025), com o objetivo de avaliar seus resultados. No total, o instrumento contém 16
+perguntas, sendo 9 voltadas ao perfil dos respondentes e 1 destinada a avaliar o próprio material.
+3
+As demais perguntas, que incluem subitens, foram elaboradas para avaliar os resulta-
+dos do estudo anterior utilizando escalas de concordância de 1 a 5. As demais perguntas, com
+subitens, foram elaboradas para avaliar os resultados do estudo anterior usando escalas de con-
+cordância, cobrindo temas como processos de comunicação, cultura organizacional, engajamento
+e o papel do gerente.
+3.2 Questionário Piloto
+Com o objetivo de avaliar o material produzido, foi conduzido um questionário piloto.
+Esta etapa piloto será incluída na análise de dados por nenhuma alteração ter sido realizada nas
+perguntas do survey, apenas a forma de apresentar as seções foi alterada.
+3.3 Survey Com Gerentes De Projeto
+Os convites para os participantes foram enviados pelo LinkedIn, e também através
+de recomendações de participantes do estudo anterior. Até o momento o survey conta com
+12 participantes. O questionário foi realizado com usando a ferramenta Google Forms e está
+disponível no Apêndice 5.
+Metade dos participantes é Gerente de Projetos de Software, seguida por Scrum
+Masters (16, 7%) e Product Owners (8, 3%). Todos residem no Nordeste, distribuídos entre
+Pernambuco (50%) e Ceará (50%). Os regimes híbrido (41, 7%) e remoto (33, 3%) predominam.
+A maioria possui pós-graduação (91, 7%) em Computação ou Administração.
+No setor privado, 91, 7% têm experiência, sendo 45% com mais de 10 anos. No
+público, 58, 3% já atuaram, com trajetórias variadas. Além disso, 25% trabalham em empresas
+com matriz internacional.
+4 RESULTADOS PRELIMINARES
+4.1 Transparência Como Processo De Comunicação E Gestão
+A maioria (83, 4%) concorda que a transparência é essencial para manter todos
+informados, apoiar decisões e alinhar expectativas, enquanto (91, 7%) ressaltam que ela requer
+um processo de comunicação estruturado. Os participantes destacam que a prática "gera
+engajamento e confiança" (P11) e "reduz mal-entendidos" (P10), desde que "as informações
+estejam postas à mesa" (P6) por meio de diálogo contínuo. Ainda assim, observou-se que "nem
+sempre há tempo ou abertura para garantir transparência em todos os níveis de stakeholders"
+(P12), e que sua aplicação "depende da análise das partes interessadas" (P7).
+4.2 Transparência Das Atividades E Sua Implementação
+Houve concordância unânime (100%) sobre a importância de manter atividades e
+decisões visíveis para garantir o alinhamento, e ampla aprovação sobre a clareza de tarefas e
+prazos como fator de autonomia (91, 7%) e sobre a responsabilidade coletiva pela transparência
+(91, 6%). As divergências foram pontuais: (16, 7%) discordaram sobre a exigência de planeja-
+mento prévio e (16, 7%) mantiveram neutralidade sobre a necessidade de abranger diferentes
+setores. Os comentários reforçam que a transparência "demanda maturidade, responsabilidade e
+coragem" (P6) e pode "aumentar a complexidade da gestão" (P7) ao expor conflitos de interesse
+e disputas orçamentárias.
+4
+4.3 Cultura Organizacional Da Transparência
+Os resultados indicam concordância unânime (100%) de que a cultura de transparên-
+cia depende de comunicação aberta e repetição de práticas. O papel dos gestores e a necessidade
+de superar resistências foram amplamente reconhecidos (91, 7%). Um participante, contudo, des-
+creveu a transparência como "um mito" (P6), argumentando que, em relações cliente-fornecedor,
+interesses financeiros e de imagem se sobrepõem aos do projeto, ainda que internamente seja
+mais fácil priorizar a entrega em vez do ego.
+4.4 Engajamento Através Da Transparência
+A concordância foi de (83, 3%) nas afirmações de que compartilhar informações
+aumenta o engajamento e que conhecer os objetivos do projeto melhora as decisões. Igual
+percentual foi observado quanto à percepção de que a falta de transparência leva ao foco isolado
+em tarefas e à perda de qualidade. Nenhum participante discordou. O comentário principal
+destaca que a transparência é essencial, mas nem sempre viável devido a "questões estratégicas
+e conflitos de interesse" (P6), exigindo discernimento sobre o que pode ser divulgado.
+4.5 Delimitação Da Transparência
+Houve consenso (100%) de que a transparência deve se ajustar ao público-alvo e que
+o acesso deve ser restrito aos stakeholders autorizados. A influência do contexto organizacional
+e a classificação por sensibilidade das informações obtiveram (91, 7%) de concordância. A
+LGPD dividiu opiniões: (66, 7%) concordam com seu impacto, (16, 7%) discordam e (16, 7%)
+mantêm neutralidade. Enquanto alguns defendem que a lei "regula e protege" (P3) e não impede
+a transparência se houver anonimização adequada (P12), outros afirmam que ela "não influencia"
+(P8) ou "não garante melhoria" (P11). A compreensão dessas restrições é vista como parte da
+maturidade das equipes (P6).
+4.6 O Gerente De Projetos Como Facilitador Da Transparência
+A maioria (91, 6%) reconhece que o gerente, ao atuar como elo entre as partes,
+promove um ambiente colaborativo e transparente, e (83, 4%) afirmam que ele exerce esse
+papel por meio da comunicação eficaz. O conhecimento técnico gerou divergências: (66, 7%)
+concordam com sua importância, (25%) são neutros e (8, 3%) discordam. Para alguns, a confiança
+e a capacidade de mediação superam limitações técnicas (P6), e "conhecimento técnico não
+garante aplicação de boas práticas" (P3).
+4.7 Dimensões Conceituais Da Transparência
+Houve concordância unânime (100%) de que a transparência ascendente deve evitar
+microgerenciamento, que a descendente melhora a eficiência, que a efetiva exige compreensão
+e que a em tempo real permite ajustes rápidos nas decisões. Mais de (91%) concordaram
+que a transparência interna favorece o alinhamento e que a retrospectiva atua como forma de
+prestação de contas. As maiores divergências ocorreram na transparência de processos (75% de
+concordância e 25% de discordância). Um participante observou que relatórios e dashboards são
+apenas "pontos de partida" e que a verdadeira transparência provém das "conversas frequentes e
+do alinhamento de expectativas" (P6).
+5
+5 CONSIDERAÇÕES FINAIS
+Os resultados preliminares do survey demonstram forte validação dos achados do
+estudo qualitativo anterior. Há um alinhamento nas percepções dos profissionais sobre a con-
+ceituação, a avaliação, os desafios e os mecanismos relacionados à transparência. O survey não
+confirma as categorias identificadas em (Sampaio; Vieira; Junior, 2025).
+Apesar disso, é importante destacar que o survey está em etapa inicial, por contar
+apenas com 12 participantes, não atinge o objetivo de aumentar de maneira significativa o
+alcance em relação ao estudo (Sampaio; Vieira; Junior, 2025). Também é possível notar que
+o demográfico dos participantes não é diversificado, por contar apenas com os estados de
+Pernambuco e Ceará. Por fim, apesar do survey contar com uma versão na língua inglesa que foi
+divulgada na plataforma LinkedIn, nenhum participante fora do Brasil foi alcançado.
+REFERÊNCIAS
+BETTA, Jan; BORONINA, Liudmila. Transparency in project management–from traditional to
+agile. In: ATLANTIS PRESS. THIRD International Conference on Economic and Business
+Management (FEBM 2018). [S. l.: s. n.], 2018. p. 446–449.
+OBIE, Humphrey O et al. Towards an Understanding of Developers’ Perceptions of
+Transparency in Software Development: A Preliminary Study. In: IEEE. 2023 38th IEEE/ACM
+International Conference on Automated Software Engineering Workshops (ASEW). [S. l.: s. n.],
+2023. p. 40–45.
+OFEM, Paulinus; ISONG, Bassey; LUGAYIZI, Francis. On the concept of transparency: A
+systematic literature review. IEEE Access, IEEE, v. 10, p. 89887–89914, 2022.
+PRESSMAN, R.S.; MAXIM, B.R. Engenharia de software - 9.ed. [S. l.]: McGraw Hill Brasil,
+2021. ISBN 9786558040118. Disponível em
+https://books.google.com.br/books?id=FSE3EAAAQBAJ.
+SAMPAIO, Lucas; VIEIRA, Jeferson; JUNIOR, Ivaldir Farias. A Study on Transparency in
+Software Development Projects From the Perspective of Project Managers. In: ANAIS do XXI
+Simpósio Brasileiro de Sistemas de Informação. Recife/PE: SBC, 2025. p. 162–171. DOI:
+10.5753/sbsi.2025.246403. Disponível em
+https://sol.sbc.org.br/index.php/sbsi/article/view/34332.
+TU, Yu-Cheng; THOMBORSON, Clark; TEMPERO, Ewan. Illusions and perceptions of
+transparency in software engineering. In: IEEE. 2011 18th Asia-Pacific Software Engineering
+Conference. [S. l.: s. n.], 2011. p. 365–372.
+PERGUNTAS E RESPOSTAS DO SURVEY
+O conteúdo desse apêndice pode ser acessado através do seguinte link: https://zenodo.o
+rg/records/17367429

@@ -1,0 +1,38 @@
+ATIVIDADES DE MONITORIA EM PROGRAMAÇÃO E SUA CONTRIBUIÇÃO PARA O 
+DESENVOLVIMENTO ACADÊMICO E PROFISSIONAL 
+Weryck Lemos Silva , David Sena Oliveira  
+Universidade Federal do Ceará(UFC) - Campus Quixadá 
+Av. José de Freitas Queiroz, 5003 – Cedro, 63902-580 - Quixadá-CE 
+weryck.lemos@alu.ufc.br, sena@ufc.br 
+RESUMO 
+Durante o período em que atuei como monitor de Fundamentos da Programação e Programação 
+Orientada a Objetos para calouros do curso de Redes de Computadores da UFC, vivi uma das 
+experiências mais marcantes da minha graduação. Desde o início, encarei a monitoria como uma 
+oportunidade de reforçar meus conhecimentos e, ao mesmo tempo, ajudar quem estava começando. 
+Percebi logo que ensinar exige mais do que dominar o conteúdo: é preciso empatia, paciência e a 
+capacidade de adaptar a explicação a diferentes perfis de aluno. No início, senti certa insegurança, 
+explicar conceitos básicos parecia simples, mas logo vi que retomar o olhar de quem está 
+aprendendo é um desafio. Estruturei encontros semanais com revisões de conteúdo, exercícios 
+práticos e espaço para tirar dúvidas. Também elaborei resumos e roteiros com exemplos claros, 
+revisando temas como lógica, estruturas de controle, funções, listas. Esses momentos me fizeram 
+entender o valor de uma explicação bem construída e o quanto pequenos detalhes podem mudar a 
+compreensão de alguém. Participei também do preparatório da Olimpíada Brasileira de Informática 
+(OBI), onde, junto com outro monitor, ministrei aulas focadas em algoritmos, raciocínio lógico e 
+estruturas de dados. Essa parte foi especialmente desafiadora e gratificante, ver os alunos 
+enfrentando problemas complexos e se superando lembrava meu próprio começo na programação. 
+Além disso, participei do projeto “Almoço com Código”, um espaço mais leve e informal para 
+conversar, depurar códigos e ajudar colegas que estavam travados em algum ponto. Esse ambiente 
+descontraído aproximou muito os alunos, tornando o aprendizado mais natural e menos intimidante. 
+Os resultados foram visíveis: mais engajamento nas aulas, códigos melhor estruturados e alunos 
+com mais confiança para resolver problemas. Muitos começaram a estudar juntos e trocar dicas entre 
+si, criando uma cultura de colaboração que ultrapassou o espaço da monitoria. Para mim, a 
+experiência foi transformadora. Aprimorei minha didática, aprendi a ouvir com mais atenção e 
+desenvolvi paciência para lidar com diferentes ritmos de aprendizado. Ensinar me fez entender 
+profundamente conceitos que antes eu apenas aplicava no automático. Nas considerações finais, 
+percebo que a monitoria foi uma oportunidade única de crescer como programador e como pessoa. 
+Foi um espaço de troca verdadeira, onde ensinar e aprender se misturavam o tempo todo. Descobri 
+que o ato de ensinar também é uma forma poderosa de aprender e que pequenas ações, como 
+explicar um conceito ou revisar um código com calma, podem ter um impacto enorme na trajetória de 
+alguém. Essa experiência despertou ainda mais meu interesse por tecnologia e educação e me 
+mostrou o valor de construir conhecimento de forma coletiva.  
+Palavras-chave: Monitoria. Programação. Ensino colaborativo. OBI. Aprendizado ativo 

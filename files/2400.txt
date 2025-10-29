@@ -1,0 +1,210 @@
+UMA ABORDAGEM BASEADA EM MODELOS SSN PARA ANÁLISE DA SAÚDE E
+QUALIDADE DE ECOSSISTEMAS DE SOFTWARE
+André Luis Carvalho da Silva*
+Francisco Victor da Silva Pinheiro**
+RESUMO
+Este trabalho propõe uma abordagem baseada em modelos Software Supply Network (SSN) para a
+análise da saúde e qualidade de ecossistemas de software (ECOS). A metodologia integra métricas
+técnicas e sociotécnicas, inspiradas na norma ISO/IEC 25000, implementadas na ferramenta
+ECOS Modeling. Resultados de validação com os ecossistemas SOLAR e SIPPA demonstram
+a viabilidade da abordagem na identificação de padrões de sustentabilidade, modularidade e
+retenção de atores, contribuindo para uma gestão mais informada desses ambientes.
+Palavras-chave: ecossistemas de software. saúde de software. qualidade de software. SSN.
+métricas.
+ODS: ODS 9 - Indústria, Inovação e Infraestrutura.
+ABSTRACT
+This work proposes an approach based on Software Supply Network (SSN) models for analyzing
+the health and quality of software ecosystems (ECOS). The methodology integrates technical
+and sociotechnical metrics, inspired by the ISO/IEC 25000 standard, implemented in the ECOS
+Modeling tool. Validation results with the SOLAR and SIPPA ecosystems demonstrate the
+feasibility of the approach in identifying patterns of sustainability, modularity, and actor retention,
+contributing to more informed management of these environments.
+Keywords: software ecosystems. software health. software quality. SSN. metrics.
+SDG: SDG 9 - Industry, Innovation and Infrastructure.
+1 INTRODUÇÃO
+Os Ecossistemas de Software (ECOS) representam redes de organizações, platafor-
+mas e atores que colaboram no desenvolvimento de soluções compartilhadas (Jansen; Brinkkem-
+per; Finkelstein, 2007). Essa estrutura promove inovação e interdependência, mas também traz
+desafios de sustentabilidade e qualidade. Embora a literatura sobre ECOS tenha avançado, ainda
+há escassez de métodos formais para avaliar sua saúde e qualidade (Manikas; Hansen, 2013). As
+abordagens tradicionais, centradas em produtos individuais, não contemplam adequadamente os
+fatores sociotécnicos e organizacionais que afetam esses sistemas (Hanssen, 2012).
+Diante dessa lacuna, este trabalho propõe uma abordagem baseada em modelos
+Software Supply Network (SSN), que representa graficamente as relações de dependência entre
+atores de um ECOS, associando-as a métricas inspiradas na norma ISO/IEC 25000 (SQuaRE). A
+proposta foi implementada na ferramenta ECOS Modeling, que automatiza a coleta e análise de
+métricas e, gera gráficos e relatórios, apoiando a avaliação contínua da saúde e da qualidade dos
+ecossistemas de software.
+*andreluis90@alu.ufc.br
+**victorpinheiro@ufc.br
+2
+2 TRABALHOS RELACIONADOS
+Na literatura sobre ecossistemas de software, é possível observar um crescente
+interesse em métodos para avaliação de saúde e qualidade. No entanto, ainda são limitadas
+as propostas que integram modelagem visual, métricas padronizadas e aplicabilidade prática
+em diferentes contextos de ECOS. A seguir, são apresentados estudos que dialogam com este
+trabalho, evidenciando avanços metodológicos e lacunas existentes.
+(Pinheiro et al., 2024) propõem uma abordagem baseada em modelagem Software
+Supply Network (SSN) para análise da evolução de ECOS. Os autores desenvolvem a ferramenta
+ECOS Modeling, permitindo representação gráfica e análise estatística de componentes e relaci-
+onamentos ao longo do tempo, com aplicação nos ecossistemas SOLAR e SIPPA do domínio
+educacional.
+(Anjos Silva; Silva Pinheiro; Coutinho, 2021)) investigam a saúde do ecossistema
+SOLAR através de indicadores de robustez, produtividade e criação de nicho. O estudo utiliza
+métricas quantitativas e qualitativas para avaliar a capacidade do sistema em manter a estabilidade
+e oferecer oportunidades de inovação, focando especificamente no contexto educacional.
+(Schueller; Wachs, 2024) apresentam uma abordagem para modelagem de riscos
+interconectados em ecossistemas de código aberto, integrando fatores sociais e técnicos. Utili-
+zando o ecossistema Rust como estudo de caso, demonstram como falhas técnicas e saída de
+desenvolvedores-chave podem desencadear cascatas de falhas em redes de dependências.
+(Evertse et al., 2021) investigam fatores que levaram ao colapso de ecossistemas
+como BlackBerry OS e Windows Phone, identificando a subestimação de concorrentes, falta de
+inovação e gestão inadequada como causas principais. O estudo propõe contramedidas baseadas
+em melhoria de APIs e estratégias para desenvolvedores.
+Tabela 1 — Comparação entre os trabalhos relacionados e o trabalho proposto.
+Trabalho
+Análise Prática
+Estudo de Caso
+Saúde/Qualidade
+Metodologia/Ferramenta
+Abordagem
+Pinheiro e Coutinho (2024)
+Sim
+Sim
+Não
+Sim
+Sim
+Silva et al. (2021)
+Sim
+Sim
+Sim
+Não
+Não
+Schueller e Wachs (2024)
+Sim
+Não
+Sim
+Não
+Não
+Evertse et al. (2021)
+Sim
+Sim
+Não
+Não
+Sim
+Trabalho Proposto
+Sim
+Sim
+Sim
+Sim
+Sim
+Tabela 2 — Elaborado pelo Autor.
+A Tabela 1 resume a comparação entre os trabalhos discutidos. Os critérios de
+análise consideraram: (i) se há desenvolvimento ou aplicação prática da abordagem; (ii) se inclui
+estudo de caso com ecossistemas reais; (iii) se aborda aspectos de saúde e qualidade de ECOS;
+(iv) se propõe metodologia ou ferramenta específica; e (v) se adota uma abordagem de análise
+evolutiva. Observa-se que, embora os estudos discutidos avancem em diferentes frentes, ainda
+carecem de propostas que integrem todas essas dimensões de forma sistemática.
+3 ABORDAGEM PROPOSTA
+A abordagem busca proporcionar uma análise contínua e comparativa entre ver-
+sões distintas de um mesmo ECOS combinando a modelagem SSN, métricas de avaliação e
+implementação na ferramenta ECOS Modeling. O fluxo geral da proposta é ilustrado na Figura 1.
+3
+Figura 1 — Fluxo da abordagem para a análise da saúde e qualidade de ECOS.
+Fonte: Elaborado pelo autor.
+3.1 Modelagem SSN
+A Software Supply Network (SSN) permite representar as relações de fornecimento,
+dependência e colaboração entre os elementos que compõem um ecossistema de software (Bou-
+charas; Jansen; Brinkkemper, 2009). Essa modelagem fornece uma visão estruturada da rede
+sociotécnica, descrevendo como organizações, componentes e serviços interagem na produção e
+manutenção de soluções. Ao representar visualmente fluxos de produtos, informações e respon-
+sabilidades, a notação SSN torna-se uma ferramenta útil para compreender o comportamento
+dinâmico de um ECOS e identificar pontos críticos de interdependência.
+A principal vantagem dessa abordagem está na capacidade de capturar a complexi-
+dade das relações entre múltiplos atores, permitindo observar como mudanças em um componente
+ou ator específico podem afetar toda a rede. Além disso, a modelagem SSN facilita a comparação
+entre versões evolutivas de um mesmo ecossistema, evidenciando o surgimento ou desapare-
+cimento de conexões e atores, bem como a redistribuição de papéis. Essa análise é essencial
+para entender a sustentabilidade e a resiliência estrutural dos ecossistemas ao longo do tempo,
+servindo como base para a aplicação das métricas de saúde e qualidade definidas neste trabalho.
+3.2 Métricas De Saúde E Qualidade
+Com base na modelagem SSN, foram estabelecidas métricas destinadas a avaliar
+tanto os aspectos estruturais quanto os sociotécnicos dos ecossistemas de software. As métricas
+foram classificadas em quatro grupos principais (Tabela 3), definidos com base na norma ISO/IEC
+25000 e em trabalhos relacionados (Coutinho; Viana; Dos Santos, 2017; Pinheiro et al., 2024).
+Essas métricas visam fornecer uma análise quantitativa e comparável da saúde e
+qualidade dos ecossistemas, abrangendo desde a estabilidade das relações até a modularidade
+técnica das dependências. O cálculo automatizado dessas métricas na ferramenta ECOS Modeling
+permite a geração de relatórios evolutivos e comparativos, favorecendo a identificação de padrões
+de crescimento, perda de coesão ou centralização excessiva de atores.
+Entre os principais indicadores, destacam-se: (i) retenção de atores, que mede a
+permanência de participantes entre versões sucessivas; (ii) modularidade técnica, que avalia o
+grau de acoplamento entre componentes; (iii) densidade da rede, que relaciona o número de
+conexões existentes com o total possível; e (iv) variação estrutural, que reflete o ritmo de mudança
+do ecossistema. Tais indicadores contribuem para compreender a robustez e adaptabilidade do
+4
+sistema.
+Tabela 3 — Classificação das Métricas Propostas
+Categoria
+Descrição
+Métricas de Saúde
+Avaliam vitalidade e sustentabilidade do ecossistema.
+Métricas de Qualidade Téc-
+nica
+Medem modularidade e complexidade estrutural.
+Métricas Baseadas em SSN
+Analisam densidade e conectividade da rede.
+Métricas de Evolução
+Observam crescimento e estabilidade ao longo do tempo.
+Fonte: Elaborado pelo autor.
+3.3 Abordagem Implementada Na Ferramenta
+A abordagem foi implementada na ferramenta ECOS Modeling, automatizando
+a análise de saúde e qualidade de ECOS através de modelos SSN. O processo integra: (i)
+modelagem SSN; (ii) cálculo automatizado de métricas; e (iii) geração de relatórios comparativos.
+A ferramenta calcula indicadores como retenção de atores, modularidade técnica e
+densidade da rede, apresentando os resultados em gráficos e tabelas comparativas que permitem
+visualizar a evolução do ecossistema e identificar tendências. A Figura 2 ilustra a tabela da
+análise comparativa gerada para um ECOS analisado.
+Figura 2 — Tabela de Comparação Geral de Métricas
+Fonte: Elaborado pelo Autor.
+4 CONCLUSÃO E TRABALHOS FUTUROS
+Este trabalho apresentou uma abordagem baseada em modelos SSN para avaliar
+a saúde e qualidade de ecossistemas de software. A proposta integra métricas quantitativas e
+5
+qualitativas implementadas na ferramenta ECOS Modeling, possibilitando análises estruturadas
+e automatizadas. Os resultados indicam que o uso de modelos SSN é eficaz para representar
+dependências e apoiar o monitoramento da sustentabilidade dos ECOS.
+Como trabalhos futuros, é recomendado ampliar o conjunto de métricas, aplicar a
+abordagem em outros domínios e integrar técnicas de análise preditiva para identificar tendências
+de evolução nos ecossistemas de software.
+REFERÊNCIAS
+ANJOS SILVA, Francisco Mateus dos; SILVA PINHEIRO, Francisco Victor da;
+COUTINHO, Emanuel Ferreira. Um Estudo Preliminar Sobre a SaÃºde de Ecossistemas de
+Software. Revista Sistemas e Mídias Digitais (RSMD), v. 6, n. 1, jul. 2021. ISSN 2525-9555.
+Disponível em http://revistasmd.virtual.ufc.br/arquivos/volume-
+6/numero-1/rsmd-v6-n1-3.pdf.
+BOUCHARAS, Vasilis; JANSEN, Slinger; BRINKKEMPER, Sjaak. Formalizing software
+ecosystem modeling. In: PROCEEDINGS of the 1st international workshop on Open
+component ecosystems. [S. l.: s. n.], 2009. p. 41–50.
+COUTINHO, Emanuel Ferreira; VIANA, Davi; DOS SANTOS, Rodrigo Pereira. An
+exploratory study on the need for modeling software ecosystems: The case of solar seco. In:
+IEEE. 2017 IEEE/ACM 9th International Workshop on Modelling in Software Engineering
+(MiSE). [S. l.: s. n.], 2017. p. 47–53.
+EVERTSE, Robert et al. Is your software ecosystem in danger? preventing ecosystem death
+through lessons in ecosystem health. In: SPRINGER. AGILE Processes in Software
+Engineering and Extreme Programming–Workshops: XP 2021 Workshops, Virtual Event, June
+14–18, 2021, Revised Selected Papers 22. [S. l.: s. n.], 2021. p. 96–105.
+HANSSEN, Geir K. A longitudinal case study of an emerging software ecosystem: Implications
+for practice and theory. Journal of Systems and Software, Elsevier, v. 85, n. 7, p. 1455–1466,
+2012.
+JANSEN, Slinger; BRINKKEMPER, Sjaak; FINKELSTEIN, Anthony. Providing transparency
+in the business of software: a modeling technique for software supply networks. In: SPRINGER.
+WORKING Conference on Virtual Enterprises. [S. l.: s. n.], 2007. p. 677–686.
+MANIKAS, Konstantinos; HANSEN, Klaus Marius. Software ecosystems–A systematic
+literature review. Journal of Systems and Software, Elsevier, v. 86, n. 5, p. 1294–1306, 2013.
+PINHEIRO, Francisco Victor et al. A Systematic Mapping of Health, Quality, Evolution,
+Simulation and Modeling in Software Ecosystems. In: PROCEEDINGS of the 20th Brazilian
+Symposium on Information Systems. [S. l.: s. n.], 2024. p. 1–10.
+SCHUELLER, William; WACHS, Johannes. Modeling interconnected social and technical risks
+in open source software ecosystems. Collective Intelligence, SAGE Publications Sage UK:
+London, England, v. 3, n. 1, p. 26339137241231912, 2024.

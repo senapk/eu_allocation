@@ -1,0 +1,31 @@
+RELATO DE EXPERIÊNCIA DE MONITORIA NA DISCIPLINA DE GERÊNCIA DE REDES DE 
+COMPUTADORES 
+ 
+Caio Cezar Sousa de Oliveira, Antônio Rafael Braga 
+{caiocezar, rafaelbraga}@alu.ufc.br, @ufc.br 
+ 
+RESUMO 
+ 
+A disciplina de Gerência de Redes do curso de Redes de Computadores da UFC de Quixadá 
+ministrada pelo professor Rafael Braga no semestre 2025.1 teve como objetivo capacitar os alunos 
+na utilização de ferramentas e técnicas para o monitoramento, análise e administração de redes de 
+computadores. Foram utilizados Zabbix e Cacti como principais plataformas de monitoramento, 
+permitindo aos alunos compreender e implementar soluções de coleta e visualização de métricas em 
+ambientes simulados. O Programa de Iniciação à Docência (PID) é importante para os discentes que 
+querem desenvolver habilidades pedagógicas e vivenciar o papel de docente de forma prática e 
+orientada. Ele proporciona uma oportunidade valiosa de aplicar conhecimentos técnicos em sala de 
+aula aprimorando a didática e capacidade de adaptação às diferentes formas de aprendizagem dos 
+alunos. Durante a monitoria tive a experiência de avaliar laboratórios práticos, questionários e listas 
+de exercícios, além de atualizar conteúdos de materiais didáticos  promovendo a consolidação de 
+conceitos teóricos e . Além disso, foi aplicada uma prova em sala de aula, cujas correções serviram 
+para a avaliar a compreensão dos conteúdos. A turma contou com 28 alunos matriculados, dos quais 
+17 foram aprovados, 4 alunos sendo reprovados por nota, 2 por falta e 1 por trancamento, 
+representando uma taxa de aprovação de aproximadamente 60,7%. Os resultados indicam que a 
+combinação entre prática laboratorial e uso de ferramentas de gerência realistas contribuiu 
+significativamente para o aprendizado técnico e teórico dos estudantes. A sensação de estar do outro 
+lado, como monitor (professor), é bastante gratificante, e o desempenho positivo dos alunos valida o 
+método de ensino adotado, confirmando a eficácia da abordagem prática e participativa do processo 
+de aprendizagem. 
+ 
+Palavras-chave: Gerência de Redes, Programa de Iniciação à Docência, Aprendizagem, Educação 
+de Qualidade 

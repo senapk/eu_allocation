@@ -1,0 +1,125 @@
+RELATO DE EXPERIÊNCIA SOBRE O PREPARATÓRIO PARA A OLIMPÍADA
+BRASILEIRA DE INFORMÁTICA (POBI) NO ÂMBITO DO PET-SI
+Kalmax dos Santos Sousa*
+Elysson Alves de Lacerda **
+Mariana Pereira da Silva ***
+Daniel Jacó dos Santos Pereira †
+Rainara Maia Carvalho‡
+RESUMO
+Este trabalho apresenta um relato de experiência sobre o Preparatório para a Olimpíada Brasileira
+de Informática (POBI), desenvolvido no âmbito do Programa de Educação Tutorial - Sistemas de
+Informação (PET-SI). O projeto foi conduzido de forma colaborativa entre o PET-SI, o Grupo de
+Estudos para a Maratona de Programação (GEMP) e o Programa de Iniciação à Docência (PID)
+em Programação. O principal objetivo foi oferecer aulas extras de programação aos calouros do
+curso, público-alvo da Olimpíada Brasileira de Informática (OBI). As aulas ocorreram entre abril
+e junho de 2025, totalizando 119 inscritos distribuídos em cinco turmas. Apesar dos desafios
+enfrentados, como o curto tempo de preparação e a baixa frequência em algumas turmas, o
+projeto proporcionou aprendizado tanto para os alunos participantes quanto para os organizadores.
+O relato discute a metodologia adotada, os resultados obtidos e as reflexões sobre melhorias
+futura,s.
+Palavras-chave: Olimpíada Brasileira de Informática. programação. ensino.
+ODS: Educação de Qualidade
+ABSTRACT
+This paper presents an experience report on the Preparatory Course for the Brazilian Informatics
+Olympiad (POBI), developed within the Tutorial Education Program in Information Systems
+(PET-SI). The project was carried out collaboratively between PET-SI, the Programming Ma-
+rathon Study Group (GEMP), and the Teaching Initiation Program (PID) in Programming. Its
+main goal was to offer additional programming lessons to freshmen, who are the target audience
+of the Brazilian Informatics Olympiad (OBI). The course took place from April to June 2025,
+with 119 students enrolled and distributed into five groups. Despite challenges such as limited
+preparation time and low attendance in some classes, the project provided valuable learning
+experiences for both students and organizers. This paper discusses the adopted methodology,
+achieved results, and reflections for future improvements.
+Keywords: Brazilian Informatics Olympiad. programming. teaching.
+SDG: Quality education
+*kalmaxs@alu.ufc.br
+**elyssonalvs@alu.ufc.br
+***marianapereira@alu.ufc.br
+†djacobs@alu.ufc.br
+‡rainara@ufc.br
+2
+1 INTRODUÇÃO
+A Olimpíada Brasileira de Informática (OBI) é uma competição de programação
+voltada para estudantes do ensino fundamental, médio e superior, que tem como propósito
+estimular o raciocínio lógico e o pensamento computacional (Brasil, 2025). No contexto do curso
+de Sistemas de Informação, a OBI representa uma oportunidade de aproximar os estudantes
+iniciantes das práticas de resolução de problemas e da lógica de programação de forma mais
+desafiadora e motivadora.
+Com o intuito de preparar os ingressantes para participar da competição, foi criado o
+Preparatório para a Olimpíada Brasileira de Informática (POBI), uma iniciativa conduzida em
+parceria entre três grupos institucionais: o PET-SI, o GEMP (Grupo de Estudos para a Maratona
+de Programação) e o PID em Programação. Essa união visou integrar experiências distintas de
+ensino e extensão para oferecer suporte técnico e pedagógico aos novos alunos.
+O presente artigo tem como objetivo relatar a experiência de planejamento e execução
+do POBI em 2025, destacando suas estratégias, resultados e reflexões sobre o processo de ensino-
+aprendizagem envolvido.
+2 DESENVOLVIMENTO
+O projeto foi idealizado e executado de maneira colaborativa entre três grupos
+institucionais: o Programa de Educação Tutorial em Sistemas de Informação (PET-SI), o Grupo
+de Estudos para a Maratona de Programação (GEMP) e o Programa de Iniciação à Docência
+(PID) em Programação. O principal objetivo era oferecer um suporte adicional aos calouros da
+Universidade Federal do Ceará - Campus Quixadá, preparando-os para participar da Olimpíada
+Brasileira de Informática (OBI), cujas provas demandam conhecimentos em lógica e algoritmos
+que vão além do conteúdo introdutório das disciplinas regulares.
+As aulas foram realizadas semanalmente, às quintas-feiras, entre 24 de abril e 12
+de junho de 2025. O cronograma foi limitado devido ao início tardio do semestre letivo, o que
+reduziu o tempo disponível para planejamento e execução. Ao todo, o projeto registrou 119
+inscrições, divididas em cinco turmas: duas pela manhã (das 8h às 10h), duas à tarde (das 13h30
+às 15h30) e uma à noite (das 18h às 20h). Essa divisão foi necessária para atender à alta demanda
+e aproveitar a disponibilidade dos laboratórios. Entretanto, observou-se uma diminuição na
+frequência ao longo das semanas, especialmente nas turmas matutinas. De acordo com relatos
+dos alunos, as principais causas estavam relacionadas à dificuldade de transporte e à sobreposição
+de horários com outras atividades acadêmicas.
+Os participantes do POBI eram exclusivamente alunos do primeiro semestre dos
+cursos de Computação e áreas correlatas, uma vez que apenas estudantes ingressantes podem
+participar da OBI. Do total de 119 inscritos, participaram 22 alunos de Ciência da Computação,
+1 aluno de Design Digital, 24 de Engenharia de Computação, 39 de Engenharia de Software, 14
+de Redes de Computadores e 19 de Sistemas de Informação. Entre eles, 32 eram mulheres e 87
+homens,
+O conteúdo ministrado seguiu o cronograma sugerido pelo Núcleo Olímpico de
+Incentivo ao Conhecimento (NOIC - Núcleo Olímpico de Incentivo ao Conhecimento, s.d.), que
+é composto de temas como lógica de programação, estruturas de repetição, vetores, matrizes,
+funções e noções iniciais de complexidade algorítmica. Devido às limitações de tempo, o
+material foi adaptado para incluir os tópicos considerados essenciais para a prova da OBI. Assim,
+foram abordados os seguintes temas: estruturas condicionais, loops, vetores, matrizes, funções,
+ordenação, uso da STL, complexidade, busca binária e algoritmos gulosos.
+3
+Durante as aulas, foram utilizadas as plataformas Neps Academy6 e Beecrowd7.
+A primeira era usada em aula para resolução de exercícios e fixação do conteúdo, enquanto a
+segunda era utilizada para as tarefas extraclasse, organizadas em uma turma específica criada para
+o projeto. A comunicação entre monitores e alunos foi feita por meio de grupos no WhatsApp,
+um grupo geral e grupos específicos para cada turma, que serviram para avisos, esclarecimento
+de dúvidas e envio de materiais de apoio.
+Durante o período do preparatório, foram propostas listas de exercícios semanais e
+a realização de um simulado no formato da OBI. No entanto, a adesão às atividades comple-
+mentares foi relativamente baixa: cerca de 45 a 47 alunos tentaram responder às listas, e apenas
+25 participaram do simulado. Essas dificuldades refletem, em parte, a sobrecarga de atividades
+comuns ao início do curso e o curto intervalo de tempo entre as aulas e a data da prova. Ainda
+assim, os encontros presenciais mantiveram um bom engajamento, especialmente entre os alunos
+das turmas vespertinas.
+3 CONSIDERAÇÕES FINAIS
+Apesar das limitações impostas pelo tempo e pela logística, o projeto apresentou
+alguns resultados promissores. Dos 119 estudantes inscritos no POBI, 70 realizaram a prova
+da OBI e 12 foram aprovados para a etapa seguinte. Embora nem todos os aprovados tenham
+participado regularmente das aulas, o índice de aprovação demonstra o potencial do preparatório
+como estratégia de incentivo à participação em competições de programação e de fortalecimento
+das bases conceituais aprendidas nas disciplinas iniciais.
+Um formulário de diagnóstico inicial, respondido por 49 estudantes, revelou que a
+maioria possuía um nível intermediário de familiaridade com lógica e resolução de problemas,
+e o segundo maior grupo declarou possuir conhecimento básico. Esses dados indicam que o
+público participante não era totalmente iniciante, o que pode ter influenciado positivamente o
+desempenho geral nas listas e na prova da OBI.
+Entre os principais desafios enfrentados pela equipe estiveram a necessidade de orga-
+nização prévia mais detalhada, o alinhamento metodológico entre os monitores e a dificuldade
+de manter a participação constante dos estudantes. A heterogeneidade das turmas, em termos
+de experiência prévia e disponibilidade de horários, também se mostrou um fator relevante,
+demandando maior flexibilidade na condução das aulas.
+REFERÊNCIAS
+BRASIL. Olimpíada Brasileira de Informática. [S. l.: s. n.], 2025. Sociedade Brasileira de
+Computação. Acesso em: 20 out. 2025. Disponível em
+https://olimpiada.ic.unicamp.br/.
+NOIC - NÚCLEO OLÍMPICO DE INCENTIVO AO CONHECIMENTO. Roteiro de Estudos –
+Informática. [S. l.: s. n.]. Acesso em: 20 out. 2025. Disponível em
+https://noic.com.br/.
+6https://neps.academy
+7https://www.beecrowd.com.br

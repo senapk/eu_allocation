@@ -1,0 +1,173 @@
+PROJETO DE ARQUITETURA PARA EFEITOS DIGITAIS DE ÁUDIO UTILIZANDO
+FPGA
+Pedro Emanuel Ferreira Paiva das Neves *
+David Gabriel de Albuquerque Alves **
+Lorena Emanuele Pinheiro Ferreira ***
+Francisco Moreira †
+Cristiano Bacelar de Oliveira ‡
+RESUMO
+Este artigo apresenta uma análise de arquitetura para um sistema modular de processamento de
+efeitos de áudio em tempo real. O objetivo é propor um método de co-design hardware-software
+eficiente, utilizando a plataforma SoC Zynq-7000. A metodologia empregada separa as tarefas
+de controle, executadas no Sistema de Processamento (PS), das tarefas de processamento de
+sinal, implementadas no FPGA (PL). O projeto detalha um roteador de áudio flexível na lógica
+programável, gerenciado pelo processador Cortex-A9, permitindo que o sistema opere com áudio
+de alta resolução. Conclui-se que a arquitetura proposta oferece uma base robusta para a futura
+implementação e validação de efeitos de áudio complexos em hardware reconfigurável.
+Palavras-chave: Processamento de Áudio Tempo Real. field programmable gate array (FPGA).
+Zynq-7000. Efeitos de áudio.
+ODS: ODS 9: Indústria, Inovação e Infraestrutura.
+ABSTRACT
+This paper presents an architectural analysis for a modular real-time audio effects processing
+system. The objective is to propose an efficient hardware-software co-design method using the
+Zynq-7000 SoC platform. The employed methodology separates control tasks, executed on the
+Processing System (PS), from signal processing tasks, implemented on the FPGA (PL). The
+design details a flexible audio router in the programmable logic, managed by the Cortex-A9
+processor, allowing the system to operate with high-resolution audio. It is concluded that the
+proposed architecture offers a robust foundation for the future implementation and validation of
+complex audio effects on reconfigurable hardware.
+Keywords: Audio Processing in Real-Time. Hardware-Software Co-design. field programmable
+gate array (FPGA). Zynq-7000. audio effects.
+SDG: SDG 9: Industry, Innovation and Infrastructure.
+*pedroneves05@alu.ufc.br
+**davidgabriel2102@alu.ufc.br
+***lorenaepf@alu.ufc.br
+†fcmcneto@gmail.com
+‡cristianobac@ufc.br
+2
+1 INTRODUÇÃO
+O processamento de áudio para efeitos musicais, na literatura, é dividido em duas
+abordagens principais: analógica e digital. A abordagem analógica, apresenta desvantagens
+significativas em termos de custo, envelhecimento dos componentes e falta de flexibilidade,
+por se tratar de um hardware dedicado. Em contrapartida, o processamento digital oferece alta
+versatilidade, custo reduzido e repetibilidade, mas pode introduzir latência e artefatos indesejados
+se não implementado em plataformas de hardware adequadas. Field Programmable Gate Arrays
+(FPGAs) emergiu como uma poderosa plataforma para o desenvolvimento desse ambiente digital
+visto que sua capacidade de reconfiguração, paralelização dos subsistemas e sua baixa latência
+são vantagens reconhecidas e cruciais para aplicações de áudio em tempo real.
+Pesquisas e as aplicações de processamento de sinais em FPGA, em especial na área
+de áudio, têm crescido ao longo das últimas décadas. No artigo [1] é proposto uma arquitetura
+de co-design hardware-software em um Zynq-7000, onde a lógica programável (FPGA) é usada
+para o processamento de áudio pesado e paralelo, enquanto o processador ARM atua como
+interface de controle. No artigo [2], é descrita uma arquitetura modular para a placa Zedboard
+(Zynq-7000) que permite ao usuário rotear o sinal de áudio através de diferentes módulos de
+processamento implementados no FPGA. O artigo [3] foca na eficiência de recursos de hardware,
+propondo arquiteturas otimizadas para a implementação de efeitos de áudio clássicos em um
+FPGA Xilinx Artix 7.
+Baseado nesse contexto, este artigo tem como objetivo desenvolver e implementar
+efeitos de áudio na placa de desenvolvimento Zynq-7000. Esta plataforma SoC (System-on-Chip)
+integra um processador ARM Cortex-A9 dual-core (Processing System - PS) com a lógica de
+FPGA Xilinx 7-series (Programmable Logic - PL). Para a interface de áudio, será utilizado o
+codec SSM2603 presente na placa. Este dispositivo comunica-se com a lógica programável (PL)
+através do barramento I²S para a transmissão dos dados de áudio, e é configurado pelo sistema
+de processamento (PS) através do barramento I²C.
+Este trabalho está organizado da seguinte forma: a Seção II explica a metodologia
+sugerida para o desenvolvimento. Por fim, a Seção III apresenta as considerações finais do
+projeto e discute possíveis trabalhos futuros.
+2 DESENVOLVIMENTO
+A arquitetura proposta para o sistema é composta pelos dois núcleos da placa Zybo-
+7000: o Sistema de Processamento (PS), o processador cortex A9, e a Lógica Programável
+(PL), o FPGA. O PS será responsável por enviar os comandos de configuração do sistema via
+barramento I²C, enquanto todo o processamento de áudio ocorrerá na PL, conforme ilustra a
+Figura 1.
+A. Design dos Efeitos
+O primeiro passo consiste em projetar os filtros dos efeitos utilizando a ferramenta FDAtool
+do MATLAB [4]. O objetivo é ajustar os parâmetros do filtro para que sua resposta seja
+similar à de um Virtual Studio Technology effect (VSTfx). Como o foco deste artigo está
+no roteamento dos sinais e na sua gerência — controlada pelo processamento logico (PL)
+—, apenas alguns tipos de efeitos serão implementados, com foco em efeitos de modulação
+e efeitos dinâmicos [5].
+É possível gerar um arquivo Hardware Description Language (HDL) após configurar os
+parâmetros dos filtros e efeitos por meio de simulação no MATLAB [6]. A ferramenta
+3
+Figura 1 — Modelo proposto
+FDAtool oferece uma série de opções para a geração do arquivo HDL, como a linguagem
+de destino (VHDL ou Verilog) e a definição das portas de entrada/saída. Além disso, ela
+também gera testbenches para verificação.
+B. módulo de roteamento
+Após isso, será preciso desenvolver uma Finite State Machine (FSM) para gerenciar o
+roteamento do sinal de áudio na FPGA. Esta FSM controlará um roteador (matriz de
+comutação) ao qual os módulos dos efeitos serão conectados. O áudio, vindo do codec da
+placa, entrará neste roteador através de um módulo de protocolo I²S implementado na PL
+[7].
+Para a configuração do codec SSM2603, será preciso utilizar o IP Core LogiCORE™IP
+AXI IIC disponibilizado pela Xilinx. Este módulo atua como uma ponte (AXI-para-I²C),
+permitindo que o PS configure o codec. Já para a transmissão e recepção dos dados do
+sinal de áudio, será preciso utilizar o IP Core LogiCORE™I²S (transmissor e receptor) da
+Xilinx [8]. Este módulo permite a comunicação de dados entre o codec e o roteador de
+sinal no PL.
+Portanto, o módulo de roteamento de sinal de áudio será composto por uma FSM respon-
+sável por conectar os módulos dos efeitos e rotear o sinal entre eles. Este sistema também
+conterá o IP Core LogiCORE™I²S e o IP Core LogiCORE™IP AXI IIC, implementados
+através do Vivado Design Suite. O I²S será usado para a transferência de dados de áudio,
+enquanto o I²C será utilizado para a configuração do codec.
+C. Interface de Áudio
+A interface de áudio será dividida em dois caminhos distintos: o de transferência de dados
+e o de configuração. A transferência dos dados de áudio ocorre inteiramente na FPGA,
+onde o SSM2603 se comunica com os módulos de processamento de sinal através do
+protocolo I²S. Já a configuração é gerenciada pelo PS; para isso, o PS envia comandos
+4
+via barramento AXI para o IP Core AXI IIC, que atua como uma ponte, traduzindo os
+comandos AXI para o protocolo I²C e os enviando ao codec.
+Para este artigo, o formato dos dados foi definido para o padrão de áudio de alta resolução,
+utilizando uma taxa de amostragem de 96 kHz e uma profundidade de 24 bits por amostra.
+A operação do codec SSM2603 nesta taxa exige um Master Clock (MCLK) de alta precisão,
+256 vezes a taxa de amostragem [9]. Como a placa Zybo não possui um oscilador externo
+nesta frequência, o MCLK será gerado internamente. Utilizando um dos PLLs do Zynq, o
+PS será configurado para gerar um sinal de clock (FCLK) de 24.576 MHz. Este clock é
+então roteado do PS para a Lógica Programável, onde será usado para acionar tanto o pino
+MCLK do codec quanto os IP Cores I²S (transmissor e receptor), garantindo que toda a
+cadeia de processamento de áudio opere em perfeita sincronia.
+3 CONSIDERAÇÕES FINAIS
+Este artigo propôs o projeto de uma arquitetura modular para o processamento de
+efeitos de áudio em tempo real, baseada na plataforma SoC Zynq-7000. A principal contribuição
+deste trabalho foi o detalhamento de um sistema de co-design hardware-software, onde o Sistema
+de Processamento é dedicado à gerência e configuração, enquanto a Lógica Programável é
+reservada para o processamento do sinal de áudio em si, garantindo paralelismo e baixa latência.
+Como o projeto encontra-se em fase de modelagem e especificação, os trabalhos
+futuros se concentrarão na implementação física da arquitetura proposta. A próxima etapa
+consiste no desenvolvimento dos módulos de efeitosno HDL escolhido, no caso o Verilog,
+seguido pela implementação da FSM de roteamento. Em paralelo, será desenvolvido o software
+de controle no PS para gerenciar o codec e a FSM.
+Por fim, o sistema completo será validado e submetido a testes para medir o desem-
+penho e o uso de recursos de lógica na FPGA. Espera-se que o sistema tenha uma boa otimização,
+oferecendo um dispositivo robusto para pesquisas em processamento de áudio em tempo real em
+hardware reconfigurável, além de oferecer um equipamento prático e de baixo custo.
+REFERÊNCIAS
+[1]
+Anush Anand e Rajeshwari B. “Design and Implementation of Real-Time Audio Processing
+on Zynq-7000”. Em: 2023 International Conference on Computing, Communication, and
+Intelligent Systems (ICCCIS). 2023, pp. 286–291. DOI: 10.1109/ICCCIS60361.
+2023.10425313.
+[2]
+Dean Cannon, Tianyang Fang e Jafar Saniie. “Modular Delay Audio Effect System on
+FPGA”. Em: 2022 IEEE International Conference on Electro Information Technology (eIT).
+2022, pp. 248–251. DOI: 10.1109/eIT53891.2022.9813875.
+[3]
+Ciprian Dragoi et al. “Efficient FPGA Implementation of Classic Audio Effects”. Em: 2021
+13th International Conference on Electronics, Computers and Artificial Intelligence (ECAI).
+2021, pp. 1–6. DOI: 10.1109/ECAI52376.2021.9515041.
+[4]
+Shapna Rani Sutradhar et al. “IIR based digital filter design and performance analysis”.
+Em: 2017 2nd International Conference on Telecommunication and Networks (TEL-NET).
+2017, pp. 1–6. DOI: 10.1109/TEL-NET.2017.8343596.
+5
+[5]
+Jean-Michel Réveillac. Musical Sound Effects: Analog and Digital Sound Processing. ISTE
+Ltd e John Wiley & Sons, Inc., 2018. ISBN: 9781786301314.
+[6]
+Rajesh Kumar Dwivedi e Raghav Dwivedi. “FIR Filter Implementation using Matlab FDA-
+tool and Xilinx Vivado”. Em: International Journal of Engineering Research & Technology
+(IJERT) 6.10 (out. de 2017). DOI: 10.17577/IJERTV6IS100114. Disponível em
+http://dx.doi.org/10.17577/IJERTV6IS100114.
+[7]
+Digilent Inc. ZYBO FPGA Board Reference Manual. Applies to ZYBO rev. B, Revised
+April 11, 2016. Digilent Inc. Pullman, WA, abr. de 2016.
+[8]
+AMD/Xilinx. I2S Transmitter and I2S Receiver LogiCORE IP Product Guide. Product
+Guide PG308, v1.0. Ago. de 2025. Disponível em https://docs.amd.com/r/en-
+US/pg308-i2s.
+[9]
+Xilinx / AMD. Zynq-7000 SoC Technical Reference Manual. User Guide UG585 (v1.14).
+Jun. de 2023. Disponível em https://docs.amd.com/r/en-US/ug585-zynq-
+7000-SoC-TRM.

@@ -1,0 +1,155 @@
+UM RELATO DE EXPERIÊNCIA SOBRE O DESENVOLVIMENTO DE UM SUPER
+TRUNFO COM REALIDADE AUMENTADA PARA O MUSEU HISTÓRICO JACINTO
+DE SOUSA
+Heron Veríssimo de Souza*
+Mariana de Freitas Alves**
+Nico Rabelo Cavalcante***
+João Vilnei de Oliveira Filho†
+RESUMO
+O trabalho apresenta um relato de experiência de caráter descritivo, desenvolvido no âmbito do
+grupo Museus Aumentados, com o objetivo de documentar e analisar as atividades realizadas
+entre julho e outubro de 2025. A pesquisa aborda o desenvolvimento de um jogo de cartas com
+realidade aumentada baseado no acervo do Museu Histórico Jacinto de Sousa, articulando os
+conceitos de game design, realidade aumentada e experiência do visitante. O método adotado
+envolveu visitas ao museu para digitalização de peças, estudos sobre as tecnologias A-Frame
+e AR.js, e elaboração de protótipos para aplicação web. Os resultados indicaram viabilidade
+técnica para o desenvolvimento da aplicação, destacando a necessidade de atenção à iluminação,
+ao desempenho dos modelos tridimensionais e à hospedagem segura em domínio HTTPS. Além
+disso, as fotografias produzidas tornaram-se disponíveis para uso e releitura por parte do grupo e
+da equipe do museu. Conclui-se que o objetivo do relato foi alcançado, registrando o andamento
+do projeto e evidenciando o potencial da realidade aumentada como ferramenta de mediação
+cultural e educativa em ambientes museológicos.
+Palavras-chave: realidade aumentada; museus; game design; experiência do visitante; prototi-
+pação.
+ODS: 4. educação de qualidade; 8. trabalho decente e crescimento econômico; 9. indústria,
+inovação e infraestrutura.
+ABSTRACT
+This descriptive experience report presents the activities carried out within the Museus Au-
+mentados group between July and October 2025. The project documents the development of
+an augmented reality (AR) card game based on the collection of the Museu Histórico Jacinto
+de Sousa, integrating the concepts of game design, augmented reality, and visitor experience.
+The methodology involved field visits to the museum for the digitalization of artifacts, studies
+on A-Frame and AR.js technologies, and the prototyping of a web application. The results
+demonstrate the technical feasibility of the proposed game, highlighting the importance of
+environmental lighting, optimization of 3D models, and secure hosting in HTTPS domains for
+proper AR functionality. Additionally, the photographs produced are now available for use and
+reinterpretation by both the research group and the museum staff. The report concludes that
+the project’s objectives were achieved, showcasing the progress of the research and reinforcing
+*heron@alu.ufc.br
+**alvesmariana.fff@gmail.com
+***nrabelocavalcante@gmail.com
+†joaovilnei@gmail.com
+2
+the potential of augmented reality as a tool for cultural and educational mediation in museum
+environments.
+Keywords: palavra-chave 1. palavra-chave 2. palavra-chave 3. palavra-chave opcional.
+SDG: Escolher um dos tópicos em https://sdgs.un.org/goals
+1 INTRODUÇÃO
+O presente trabalho, de caráter descritivo, configura-se como um relato de experiência
+(Silva et al., 2021) e tem como objetivo apresentar as atividades desenvolvidas no grupo Museus
+Aumentados (2024), bem como aquelas realizadas durante o processo de elaboração do Trabalho
+de Conclusão de Curso do autor principal. As ações integraram os conceitos de game design
+(Chandler, 2012), realidade aumentada (Eliseu, 2016) e experiência do visitante (Falk; Dierking,
+2016), que se articularam de forma complementar no desenvolvimento de uma proposta prática:
+um jogo de cartas baseado em peças reais do acervo do Museu Histórico Jacinto de Sousa,
+concebido para promover o engajamento do público.
+Dessa forma, o relato busca articular teoria e prática, evidenciando como o uso de
+tecnologias digitais pode atuar como instrumento de mediação cultural em museus e contribuir
+para a criação de novas estratégias de aproximação entre o público e o patrimônio histórico local.
+Além disso, o texto documenta e reflete sobre o processo de desenvolvimento da aplicação em
+realidade aumentada, de modo a servir como referência para futuras iniciativas que explorem a
+integração entre tecnologia, design e educação patrimonial. Por fim, o problema que motivou o
+estudo está relacionado à necessidade de tornar a experiência de visitação mais atrativa, interativa
+e significativa, especialmente para públicos jovens, por meio de recursos tecnológicos acessíveis
+e de baixo custo.
+2 DESENVOLVIMENTO
+Os procedimentos desenvolvidos neste projeto dão continuidade às ações do grupo
+Museus Aumentados e correspondem às atividades realizadas entre julho e outubro de 2025.
+Essas ações ocorreram no Museu Histórico Jacinto de Sousa (MHJS), localizado no bairro Centro
+de Quixadá, Ceará, ao lado da Praça da Estação, também conhecida como Praça José de Barros,
+onde se encontra o Monumento ao Trabalhador, obra de Jacinto de Sousa, artista que dá nome ao
+museu. O espaço foi selecionado por reunir um acervo que favorece a integração entre práticas
+museológicas e experimentação tecnológica, em consonância com os objetivos do projeto.
+A experiência desenvolvida foi estruturada em três etapas interligadas: visitas ao
+museu, estudo das tecnologias A-Frame5 e AR.js6, incluindo participação na imersão em realidade
+aumentada do iRede7, e prototipação das telas principais do jogo. Durante o período mencionado,
+o grupo de bolsistas realizou visitas periódicas ao MHJS com o objetivo de digitalizar o acervo.
+Ao final do semestre, foram concluídas dez visitas, que resultaram na fotografia de quarenta e
+sete peças. Paralelamente, tiveram início os estudos de viabilidade técnica com as tecnologias
+A-Frame e AR.js, que subsidiaram a criação dos primeiros protótipos da aplicação web.
+A execução das atividades contou com o uso de câmeras fotográficas, miniestúdio
+e pontos de luz, e foi desenvolvida em colaboração com a equipe do museu, previamente
+5Site oficial do A-Frame. Mais informações em: https://aframe.io/ . Último acesso em: 19/10/2025.
+6Site oficial da documentação do AR.js. Mais informações em: https://ar-js-org.github.io/AR.js
+-Docs/ . Último acesso em: 19/10/2025.
+7Site oficial da Imersão em RA. Mais informações em: https://www.imersao-ra.irede.org.br/ .
+Último acesso em: 19/10/2025.
+3
+informada sobre os objetivos da pesquisa. O processo de digitalização foi acompanhado de
+registros fotográficos, anotações e observações diretas sobre a rotina do museu, abrangendo
+aspectos como horários de funcionamento, fluxo de visitantes e organização interna.
+As imagens registradas foram catalogadas e documentadas, originando um relatório
+parcial. No contexto do jogo, os dados coletados foram sistematizados no TCC 1 do autor princi-
+pal e servirão como base para as próximas etapas de desenvolvimento. Todas as atividades de
+digitalização foram supervisionadas pela equipe técnica do museu, com acompanhamento direto
+da coordenação, garantindo o respeito ao acervo e a utilização das informações exclusivamente
+para fins acadêmicos.
+3 RESULTADOS
+Os resultados obtidos concentram-se na digitalização do acervo e na etapa de viabili-
+dade técnica para o desenvolvimento do jogo em realidade aumentada. As fotografias realizadas
+estão agora disponíveis para uso e releitura pelo grupo Museus Aumentados e pela equipe do
+Museu Histórico Jacinto de Sousa, o que representa um avanço na documentação e no acesso ao
+acervo. A análise de viabilidade indicou que a aplicação apresenta potencial de funcionamento
+satisfatório, desde que observados três aspectos principais: iluminação adequada do ambiente
+para detecção de superfícies, otimização dos modelos tridimensionais com baixo número de
+polígonos para melhor desempenho e hospedagem em domínio com protocolo HTTPS8, condição
+necessária para o acesso aos sensores dos dispositivos móveis e para o rastreamento preciso das
+superfícies.
+Com base nessas análises, iniciou-se a elaboração do protótipo do jogo, etapa em
+que as decisões técnicas passaram a orientar o design da aplicação. Inicialmente, foi considerada
+uma interface visual semelhante a uma carta física (Figura 1)(a); entretanto, essa proposta foi
+posteriormente substituída por um modelo mais adequado ao uso em navegadores móveis. A
+partir dessa reformulação, avançou-se para o desenvolvimento de um protótipo voltado ao uso
+em smartphones, no qual as interações centrais, apresentadas adiante, correspondem à mecânica
+principal do jogo, composta pelas ações de seleção de atributo (Figura 1)(b) e compra de carta
+(Figura 1)(c), ambas adaptadas ao contexto dos dispositivos móveis.
+O processo de desenvolvimento também proporcionou experiências de aprendizado
+e integração entre pesquisa e prática. Destacam-se a colaboração contínua com a equipe do
+museu, o estudo das tecnologias A-Frame e AR.js, a participação na imersão em realidade
+aumentada promovida pelo iRede e o desenvolvimento de protótipos no Figma9. Essas atividades
+fortaleceram o domínio técnico e metodológico do grupo, consolidando as bases para as próximas
+etapas do projeto.
+4 CONSIDERAÇÕES FINAIS
+O objetivo do relato foi alcançado, o texto apresentou o andamento do projeto e do
+Trabalho de Conclusão de Curso, descrevendo as etapas realizadas, os resultados obtidos e as
+experiências envolvidas no processo. Além disso, o relato cumpriu sua função de registrar o
+desenvolvimento das atividades e refletir sobre os procedimentos adotados.
+8HTTPS, Hypertext Transfer Protocol Secure, é um protocolo de segurança que criptografa a comunicação entre o
+seu navegador e um site. Mais informações em: https://www.fortinet.com/br/resources/cyberglossary/what-is-https.
+Último acesso em: 19/10/2025.
+9Site oficial do Figma. Mais informações em: https://www.figma.com/. Último acesso em: 19/10/2025.
+4
+Figura 1 — Versões dos protótipos
+Fonte: Elaborado pelo autor
+Apesar disso, ainda há aspectos que podem ser ampliados em versões futuras do
+trabalho. Poderia ser incluída uma explicação mais detalhada dos aspectos técnicos da tecnologia
+de realidade aumentada, especialmente no que diz respeito à implementação das bibliotecas
+utilizadas, à estruturação do ambiente digital e às fases de concepção e prototipação do jogo. Essa
+complementação permitiria uma compreensão mais completa do processo de desenvolvimento e
+das soluções adotadas ao longo do projeto.
+REFERÊNCIAS
+CHANDLER, Heather Maxwell. Manual de Produção de Jogos Digitais. Porto Alegre:
+Bookman, 2012. p. 508. ISBN 978-85-407-0183-0.
+ELISEU, Sérgio Rafael Tomé Das Neves. O mundo como uma C.A.V.E. — estratégias
+narrativas em realidade aumentada. Jan. 2016. Tese de Mestrado – Universidade do Porto,
+Faculdade de Belas Artes. Acesso aberto. Identificador TID: 101383860. Disponível em
+https://repositorio-aberto.up.pt/handle/10216/102648.
+FALK, John H.; DIERKING, Lynn D. The Museum Experience. London: Routledge, 2016.
+Acesso em: 14 jul. 2025. Disponível em
+https://www.perlego.com/book/1569172/the-museum-experience.
+SILVA, Maria do Socorro Sousa da et al. Relato de experiência: a construção de um guia
+orientador para os Núcleos de Avaliação de Tecnologias em Saúde da Rede Ebserh. Educação
+em Revista, Universidade Federal de Minas Gerais, v. 37, n. 5, p. 1–15, 2021. DOI:
+10.1590/2178-26792021000500060. Disponível em http:
+//educa.fcc.org.br/scielo.php?script=sci_arttext&pid=S2178-
+26792021000500060.

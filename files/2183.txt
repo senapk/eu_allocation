@@ -1,0 +1,246 @@
+META-HEURÍSTICAS PARA O PROBLEMA DE ALOCAÇÃO QUADRÁTICA
+Francisco Paulino Arruda Filho*
+Claro Henrique Silva Sales**
+RESUMO
+O Problema de Alocação Quadrática (PAQ), é um problema clássico de otimização combinatória
+que busca minimizar o custo total de alocação de n facilidades em n localidades. Cada local
+deve receber exatamente uma facilidade, considerando tanto a distância entre os pontos quanto
+o fluxo entre as instalações. O PAQ é utilizado em diversas aplicações do mundo real, como
+a alocação de salas em hospitais. O presente trabalho tem como foco a comparação entre
+diferentes heurísticas aplicadas à resolução do problema, trata-se de uma pesquisa de caráter
+empírico, fundamentada na implementação e experimentação das heurísticas de colônia de
+formigas, algoritmo genético e ES-VND para a resolução do PAQ. Essas soluções citadas já
+estão presentes na litetatura, então busca-se realizar um estudo comparativo dessas soluções.
+Como colaboração adicional, implementamos também a heurística denominada ES-SA, uma
+solução mista entre o algoritmo Evolutivo e o recozimento Simulado. Após as implementações,
+foi realizada uma análise comparativa entre os métodos, utilizando diferentes instâncias do
+problema extraídas da biblioteca QAPLIB — um repositório bastante reconhecido na literatura,
+que reúne mais de 100 instâncias distintas do PAQ. Dessa forma, busca-se contribuir para a
+avaliação empírica e aprofundada das diferentes estratégias heurísticas aplicadas ao PAQ. Com as
+heurísticas desenvolvidas nesse trabalho tendo resultados melhores que a Otimização da colônia
+de formigas em algumas instâncias.
+Palavras-chave:
+Problema de alocação quadrática; meta-heurísticas; colônia de formigas;
+algoritmo genético; ES-VND
+ODS: Indústria, inovação e infraestrutura
+ABSTRACT
+The Quadratic Allocation Problem (QAP) is a classic combinatorial optimization problem that
+seeks to minimize the total cost of allocating n facilities to n locations. Each location must
+receive exactly one facility, considering both the distance between points and the flow between
+facilities. The QAP is used in several real-world applications, such as room allocation in hospitals.
+This work focuses on comparing different heuristics applied to solving the problem. It is an
+empirical study based on the implementation and experimentation of ant colony heuristics,
+genetic algorithm, and ES-VND to solve the QAP. These solutions are already presented in
+the literature, so we aim to conduct a comparative study of these solutions. As an additional
+collaboration, we also implemented the heuristic called ES-SA, a hybrid solution between the
+Evolutionary Algorithm and Simulated Recognition. After the implementations, a comparative
+analysis between the methods was performed using different problem instances extracted from
+the QAPLIB library—a well-recognized repository in the literature, which brings together over
+100 distinct PAQ instances. This aims to contribute to the empirical and in-depth evaluation of
+*paulinofilho@alu.ufc.br
+**clarosales@ufc.br
+2
+the different heuristic strategies applied to QAP. The heuristics developed in this work performed
+better than Ant Colony Optimization in some instances.
+Keywords:
+Quadratic Assignment Problem; heuristics; metaheuristics; ant colony; genetic
+algorithm; ES-VND
+SDG: Industry, innovation and infrastructure
+1 INTRODUÇÃO
+A otimização combinatória busca encontrar soluções de melhor custo ou desempenho
+em problemas discretos com alto número de combinações possíveis. Entre esses problemas está
+o Problema Quadrático de Alocação (PAQ), que consiste em alocar um conjunto de instalações a
+um conjunto de locais minimizando o custo total de interação entre elas (Koopmans; Beckmann,
+1957). Por ser classificado como NP-difícil, o tempo de execução dos métodos exatos cresce
+exponencialmente com o tamanho da instância, tornando-os inviáveis para grandes dimensões.
+Nesse contexto, heurísticas e meta-heurísticas tornam-se alternativas eficientes, capa-
+zes de gerar boas soluções em tempo razoável. Entre elas, destaca-se a Otimização por Colônia
+de Formigas (ACO) (Birattari; Di Caro; Dorigo, 2002) e as Estratégias Evolutivas combinadas
+com a Exploração por Vizinhanças Variáveis (ES-VND) (Oliveira, 2017), ambas aplicadas com
+sucesso ao PAQ. Apesar da popularidade do PAQ na literatura, ainda são raros os estudos que
+comparam sistematicamente essas abordagens sob as mesmas condições experimentais.
+Assim, este trabalho pretende comparar o desempenho das heurísticas ACO, ES-
+VND e ES-SA na resolução do PAQ, analisando a qualidade das soluções e o tempo de execução.
+A metodologia adotada envolve a implementação das duas heurísticas, sua aplicação a um
+conjunto de instâncias de grafos da QAPLib e a análise comparativa dos resultados obtidos.
+Espera-se, com isso, contribuir para uma melhor compreensão do comportamento dessas aborda-
+gens e auxiliar futuras pesquisas sobre o tema.
+2 DESENVOLVIMENTO
+2.1 Problema Da Alocação Quadrática
+O presente trabalho tem como propósito principal avaliar a eficácia de diferentes
+heurísticas na resolução do PAQ, por meio de uma análise comparativa baseada em experimentos
+que medem a qualidade e tempo de execução. O problema consiste em atribuir instalações a
+locais de forma que cada instalação seja designada a exatamente um local e cada local possui
+exatamente uma instalação. A otimização envolve duas matrizes quadradas d e f, onde di,j
+representa a distância entre a localidade i e a localidade j, enquanto fi,j que representa o fluxo
+entre duas instalações i e j. O objetivo é encontrar uma permutação π que minimize o custo total
+de alocação (Equação 1), calculado como a soma dos produtos da distância e o fluxo entre cada
+par de localidade e instalação.
+min
+n
+X
+i=1
+n
+X
+j=1
+fπ(i)π(j)dij
+(1)
+Na figura 1 pode ser observado um caso de aplicação desse problema, com um
+conjunto de fábricas, facilidades, alocadas em diversos locais tendo vértices ligando uma a outra,
+representando a distância e o fluxo.
+3
+Figura 1 — Exemplo de representação de uma instância do problema de alocação quadrático.
+Fonte: Adaptado de (Hexaly, 2024)
+2.2 Otimização Por Colônia De Formigas
+O algoritmo de Otimização por Colônia de Formigas (ACO) inicia com a definição
+dos parâmetros e a inicialização uniforme das trilhas de feromônio com um valor τ0 (Gendreau;
+Potvin, 2019). Em seguida, executa-se um laço iterativo composto por três etapas principais:
+1. Cada formiga constrói uma solução de forma independente, guiada pelas informações de
+feromônio de iterações passadas;
+2. Em seguida, as soluções geradas podem, opcionalmente, ser aprimoradas por meio de uma
+busca local;
+3. As trilhas de feromônio são atualizadas, reforçando as soluções de melhor qualidade e
+permitindo o aprendizado coletivo para as próximas iterações.
+2.3 Estratégia Evolutiva E Variable Neighborhood Descent
+Estratégia Evolutiva é uma meta-heurística inspirada nos princípios de seleção natu-
+ral, semelhante ao AG, que utiliza operadores de mutação, recombinação e seleção (Lee1998).
+Sua principal característica é a preservação dos melhores indivíduos (elitismo), o que garante
+convergência para o ótimo global com probabilidade um, desde que haja variabilidade suficiente
+na população.
+O trabalho de (Oliveira, 2017) propõe uma abordagem para o PAQ baseada em
+Estratégia Evolutiva. Neste trabalho, empregou-se o modelo (µ + λ), no qual µ representa o
+número de pais e λ o número de descendentes gerados em cada iteração. Visando aprimorar
+essa técnica e intensificar a exploração dos melhores descendentes, incorporou-se uma estratégia
+de vizinhança estruturada, permitindo visitar vizinhos progressivamente mais distantes. Essa
+modificação resulta em uma abordagem híbrida, conhecida como Estratégia Evolutiva com
+Variable Neighborhood Descent (VND). Para implementação do VND, (Oliveira, 2017) emprega
+nove funções de vizinhança adaptadas de (Prins, 2004) e permitem que algoritmo o equilibre a
+exploração global e a intensificação local da busca, melhorando o potencial de convergência para
+soluções de alta qualidade.
+4
+2.4 Estratégia Evolutiva E Recozimento Simulado
+No início do processo, é gerada uma população inicial de soluções aleatórias. Em
+cada iteração, os indivíduos são avaliados de acordo com sua aptidão e os µ melhores são
+selecionados para gerar novos descendentes. A mutação é aplicada para introduzir diversidade,
+enquanto a busca local via Simulated Annealing (SA) é empregada para refinar as soluções
+promissoras, explorando a vizinhança de forma controlada.
+O SA baseia-se em um processo análogo ao recozimento de metais, no qual uma
+solução ω é comparada com uma vizinha ω′. Melhoras são sempre aceitas, enquanto piores
+soluções podem ser aceitas com uma probabilidade dependente da temperatura T, conforme
+mostrado na Equação 2. Essa probabilidade decrescente permite escapar de ótimos locais no
+início da busca, promovendo exploração, enquanto o resfriamento gradual conduz à convergência.
+∆ω,ω′ = f(ω′) −f(ω)
+(2)
+O algoritmo híbrido ES-SA combina os princípios de exploração global da Estra-
+tégia Evolutiva com a intensificação local do Recozimento Simulado, conforme descrito no
+Algoritmo 1. Essa integração permite equilibrar a diversidade populacional e refinar as melhores
+soluções, resultando em um desempenho robusto para o QAP.
+Algoritmo 1: Estratégia Evolutiva com Recozimento Simulado (ES-SA)
+Input: Parâmetros (µ, λ), tempo máximo, taxas de mutação e busca local, matrizes de fluxo e
+distância
+Output: Melhor solução encontrada
+1 P ←população inicial de tamanho µ + λ;
+2 Melhor ←None;
+3 repeat
+4
+Avaliar aptidão de todos os indivíduos em P;
+5
+Selecionar os µ melhores →Q;
+6
+NovaGeracao ←Q;
+7
+for cada q ∈Q do
+8
+for λ/µ vezes do
+9
+ind ←Mutação(q) com probabilidade pm;
+10
+if rand(0,1) < pSA then
+11
+ind ←RecozimentoSimulado(ind);
+12
+NovaGeracao ←NovaGeracao ∪{ind};
+13
+P ←NovaGeracao;
+14
+Atualizar Melhor;
+15 until critério de parada;
+16 return Melhor
+O método foi implementado de forma a permitir o registro periódico dos resultados,
+incluindo o custo da melhor solução, o tempo decorrido e o uso de memória, conforme mostrado
+na função ES_SA() no código-fonte. Essa abordagem híbrida busca aliar a capacidade explora-
+tória das estratégias evolutivas à eficiência local do recozimento simulado, proporcionando uma
+busca balanceada entre exploração e intensificação.
+3 RESULTADOS
+O presente estudo empírico foi implementado na linguagem Python e executado
+em uma máquina local, um notebook da marca Acer, modelo Aspire 3, equipado com 8 GB de
+5
+memória RAM DDR4, com frequência de 2,42 GHz, e um processador Intel Core i5-1135G7, de
+11ª geração, que possui quatro núcleos físicos.
+Para medir a eficiência no tempo, as heurísticas citadas foram executadas com um
+critério de parada o limite de tempo de 10 minutos. O resultado é apresentado na Tabela 1.
+Tabela 1 — Comparação dos menores custos por instância e algoritmo
+Instância
+ACO
+ES_SA
+ES_VND
+Melhor Custo Conhecido
+Bur26a
+5601783
+5655669
+5655669
+5426670
+Chr12a
+18942
+9552
+9552
+9552
+Els19
+24771386
+17212548
+17212548
+17212548
+Esc16a
+76
+68
+68
+68
+Esc32a
+306
+336
+336
+260
+Had12
+1758
+1652
+1652
+1652
+Kra30a
+119090
+122270
+122270
+88900
+Lipa20a
+3869
+3683
+3683
+3683
+Tai256c
+50008224
+51213226
+51213226
+44759294
+Wil50
+55108
+54362
+54362
+48816
+Como pode ser observado, em um intervalo de tempo limitado de 10 minutos, o
+ES-SA e o ES-VND emparatam com os melhores resultados em 6 das 10 instâncias, enquanto o
+ACO obteve melhor desempenho em outras 4.
+4 CONSIDERAÇÕES FINAIS
+O trabalho tem por finalidade medir o desempenho das 3 abordagens citadas por meio
+do tempo, qualidade da solução e memória com o intuito de obter novos dados comparativos.
+Nesse primeiro momento foram mostrados os primeiros resultados, ou seja, o trabalho ainda está
+em desenvolvimento e é parte de uma monografia. Portanto, o próximo passo é buscar melhorar
+os resultados e testar as demais 122 instâncias do problema.

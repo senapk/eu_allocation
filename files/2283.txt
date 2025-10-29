@@ -1,0 +1,235 @@
+ 
+ 
+ 
+ 
+PESQUISA DE BOAS PRÁTICAS DE REALIDADE AUMENTADA E HSL EM 
+MUSEUS 
+ 
+Maria Aparecida Precebes da Silva1 
+Thaiza Rafaela de Freitas2 
+João Vilnei de Oliveira Filho3 
+ 
+ 
+RESUMO 
+ 
+O presente artigo faz parte do projeto PIBIC-UFC-FUNCAP “Museus Aumentados” e tem 
+como objetivo analisar os resultados da pesquisa realizada acerca de boas práticas de uso de 
+Realidade Aumentada (RA) e Hardware e Software Livre (HSL) em museus, a partir dos 
+anais de três relevantes eventos acadêmicos da área de arte. A metodologia utilizada consistiu 
+em pesquisa bibliográfica por meio da filtragem de palavras-chave dos trabalhos contidos nos 
+anais de cada evento e uma etapa qualitativa de análise dos resumos dos artigos selecionados. 
+Os resultados revelam que, embora os artigos que relacionam diretamente museus, RA e HSL 
+ainda sejam escassos, existe um número considerável de pesquisas acerca do uso dessas 
+tecnologias em outros contextos diversos ligados à imersão e interatividade, o que demonstra 
+um grande espaço de oportunidade para inovação e aprofundamento para trabalhos futuros 
+que envolvam os temas, bem como a ampliação de discussões sobre o papel das tecnologias 
+no campo das artes e da museologia. 
+ 
+Palavras-chave: Realidade Aumentada. Software Livre. Pesquisa Bibliográfica. 
+ODS: Educação de qualidade 
+ 
+ABSTRACT 
+ 
+This article is part of the PIBIC-UFC-FUNCAP project "Augmented Museums" and aims to 
+analyze the results of research on best practices with Augmented Reality (AR) and Free 
+Hardware and Software (HSL) in museums, based on the proceedings of three important 
+academic art events. The methodology used consisted of a bibliographic search by filtering 
+the papers contained in the proceedings of each event by keywords, followed by a qualitative 
+analysis of the abstracts of the selected articles. The results reveal that, although articles 
+directly relating museums, AR, and HSL are still scarce, there is a considerable amount of 
+research on the use of these technologies in other diverse contexts related to immersion and 
+interactivity. This demonstrates a significant opportunity for innovation and further 
+development in future work involving these topics, as well as for expanding discussions on 
+the role of technologies in the fields of art and museology. 
+ 
+Keywords: Augmented Reality. Open Source. Bibliographic Research. 
+SDG: Quality education 
+3 joaovilnei@gmail.com 
+2 thaizarafaela76@alu.ufc.br 
+1 mariaprec@alu.ufc.br 
+ 
+2 
+ 
+1 INTRODUÇÃO 
+ 
+O projeto “Museus Aumentados” surgiu em 2024 com a proposta de aproximar os 
+estudantes do curso de Design Digital, do Campus da Universidade Federal do Ceará em 
+Quixadá, ao Museu Histórico Jacinto de Sousa (MHJS). O projeto busca explorar as 
+habilidades técnicas e criativas desses estudantes no desenvolvimento de novas propostas de 
+interação com o espaço museológico a partir do uso de tecnologias de RA e HSL.  
+Pensado para ser realizado durante três anos, uma das etapas do projeto inclui 
+reunir fundamentação teórica e experiências brasileiras de uso dessas tecnologias em museus. 
+O presente artigo é parte dessa etapa e tem como objetivo apresentar os resultados da pesquisa 
+realizada acerca de boas práticas do uso de RA e HSL em museus, a partir dos anais dos 
+seguinte eventos acadêmicos de arte: CIACT-SAD4, ANPAP5 e #ART6, permitindo a 
+visualização de um panorama do que está sendo feito e registrado sobre o tema em eventos 
+acadêmicos nos últimos 5 anos. 
+Com base nisso, o artigo está organizado da seguinte maneira: a segunda seção, 
+aborda os referenciais teóricos utilizados para a compreensão do tema; a terceira seção detalha 
+a metodologia utilizada para a seleção e análise dos artigos dos anais; a quarta seção apresenta 
+os resultados obtidos pela pesquisa; e, por fim, a quinta seção traz as considerações em 
+relação aos resultados e possíveis trabalhos futuros. 
+ 
+2 FUNDAMENTAÇÃO TEÓRICA 
+ 
+2.1 Realidade Aumentada 
+ 
+A RA usa técnicas computacionais que geram, posicionam e mostram objetos 
+virtuais integrados ao cenário real (Tori, 2006). Ainda segundo Tori (2006), a RA pode ser 
+definida das seguintes  formas:   
+●​ é uma particularização da realidade misturada, quando o ambiente principal é 
+real ou há predominância do real;   
+●​ é o enriquecimento do ambiente real com objetos virtuais, usando algum 
+dispositivo tecnológico, funcionando em tempo real.  
+Já o autor Duarte (2021) afirma que atualmente muitas pessoas podem visualizar e 
+transformar o ambiente em sua volta a partir da tela de dispositivos móveis. O uso mais 
+popular da RA está normalmente associado ao entretenimento, com o uso de filtros para fotos 
+em aplicativos móveis de redes sociais ou em jogos. Porém, iniciativas que utilizam essa 
+ferramenta para aproximar pessoas da arte e de espaços museológicos estão cada vez mais 
+presentes em nossa sociedade. 
+ 
+2.2 Hardware e Software Livre 
+ 
+HSL fazem parte do conjunto de tecnologias que permitem o acesso total, o 
+estudo, a modificação e a distribuição de sistemas computacionais e dispositivos físicos. De 
+acordo com Stallman (2002) o software livre é definido como qualquer programa de 
+computador que garante ao usuário as seguintes liberdades essenciais: executar para qualquer 
+propósito, estudar e modificar o código-fonte, distribuir cópias e compartilhar melhorias. Já o 
+6 #ART 
+5 ANPAP Associação Nacional de Pesquisadores em Artes Plásticas 
+4 10º CIACT-SAD 2025 – Site do Congresso Internacional de Arte, Ciência e Tecnologia e Seminário de Artes 
+Digitais 
+ 
+3 
+conceito de hardware livre abrange dispositivos nos quais o projeto, esquemas elétricos, lista 
+de componentes e instruções de montagem são públicos, permitindo a reprodução, adaptação 
+e distribuição colaborativa (Santos, 2023). 
+ 
+3 METODOLOGIA 
+ 
+Para o levantamento dos dados, foram selecionados três eventos relevantes no 
+âmbito das Artes, são eles: CIACT-SAD, ANPAP E #ART, seguida da coleta dos anais dos 
+últimos cinco anos (2020 - 2024) de cada um dos eventos.  
+Tendo isso definido, a etapa seguinte foi a seleção dos artigos desses anais a partir 
+das palavras-chave: “realidade aumentada”, “museus”, “software livre”, “open source” ou 
+similares, como “realidade virtual”. A partir disso, foi realizada uma análise dos resumos de 
+cada um dos artigos selecionados, a fim de compreender o assunto tratado em cada trabalho. 
+ 
+4 RESULTADOS E ANÁLISE DA PESQUISA 
+ 
+A partir da filtragem dos artigos, foram selecionados 73 trabalhos que tratam 
+sobre RA, HSL, museus ou temas similares, sendo 24 pertencentes ao CIACT-SAD, 20 à 
+ANPAP e 29 ao #ART. Para organizar esses dados, foram criadas cinco categorias: 
+Relacionados, que reúne trabalhos que tratam diretamente do uso de RA e HSL em museus; 
+Similar, que abrange temas semelhantes, como multiverso, imersão, videomapping, ainda 
+ligados aos museus; Estudos com RA, que engloba pesquisas sobre o uso de RA ou 
+Realidade Virtual (RV) em outros contextos; Estudos com HSL, que contempla trabalhos 
+diversos acerca do uso de software livre; e Estudos com RA e HSL, que inclui pesquisas 
+diversas utilizando os dois temas em conjunto. 
+ 
+Gráfico 1 – Organização dos dados obtidos a partir da seleção dos 
+artigos 
+ 
+ 
+Em relação aos estudos que citam somente a RA, foram selecionados 39 artigos. 
+No CIACT-SAD, dez trabalhos abordaram o tema: três em 2020/2021, quatro em 2022, um 
+em 2023 e dois em 2024. Na ANPAP, sete artigos foram identificados, sendo um publicado 
+em 2021, dois em 2023 e quatro em 2024. O #ART apresentou o maior número de 
+publicações, somando 22 artigos, com duas publicações em 2020, duas em 2021, quatro em 
+ 
+4 
+2022 e sete em cada um dos anos de 2023 e 2024. Apesar dos trabalhos possuírem uma 
+grande diversidade de temas ligados à RA, alguns se destacaram por aparecerem de forma 
+recorrente, são eles: interatividade e imersão, com foco em experiências do público, curadoria 
+e educação. 
+Dos quatro artigos relacionados diretamente com o tema da pesquisa, três foram 
+publicados no CIACT-SAD, sendo dois em 2020/20217, e um em 2024. Já na ANPAP, apenas 
+um foi publicado, em 2023. Entre esses está o projeto acadêmico de Oliveira & Oliveira Filho 
+(2021) intitulado de "QuixadAR: Realidades Mistas e Realidade Aumentada em Museus do 
+Interior", trabalho que foca no uso de RA e HSL em museus, com o objetivo de aumentar a 
+interação dos visitantes com o acervo do MHJS utilizando tecnologias móveis e recursos de 
+acessibilidade. A segunda, no mesmo ano, é a pesquisa de Motta (2021), intitulado: “A 
+Mediação Cultural em Aplicativos Móveis de Museus de Arte” que analisa o uso de RA em 
+museus para aprimorar a experiência do público, promovendo uma fruição coletiva. O estudo 
+seguinte é fruto deste projeto, desenvolvido por Oliveira Filho & Cavalcante (2024), com o 
+título: “Museus Aumentados - uso da realidade aumentada para aproximar dois museus 
+separados pelo Atlântico” que destaca a importância do uso de tecnologias de RA e HSL em 
+espaços museológicos, desenvolvendo sistemas que ampliem e misturem museus municipais. 
+O último, do Lobato(2023), “Memórias interfaceadas: os museus entre Bits e Bytes”, explora 
+a digitalização de museus, RA e a utilização do Tainacan, aplicativo que usa tecnologia de 
+software livre para ampliar o alcance e interação com os museus.  
+Os estudos identificados só sobre o uso de HSL apresentam semelhanças, embora 
+cada um foque em aspectos distintos. Foram encontrados poucos estudos sobre HSL, sendo 
+apenas sete no total. Dentre eles, três no CIACT-SAD: um no ano de 2020/2021, um em 2022 
+e outro em 2023. Nenhum estudo sobre HSL foi encontrado nos anais da ANPAP, já no #ART, 
+foram encontrados quatro estudos, um no ano de 2022, e três no ano de 2024. Um exemplo 
+interessante é o de Vieira et al (2021), encontrado no CIACT-SAD com o título “Por uma Arte 
+Digital Povera”, que valoriza especialmente o uso de plataformas abertas como Arduino e 
+Pure Data, que permitem autonomia criativa, livre experimentação e baixo custo.  
+Foram selecionados também aqueles que retratam somente RA e HSL, sendo três 
+do CIACT-SAD: dois no ano de 2020/2021 e um no ano de 2022. Não foram encontrados 
+trabalhos relacionados a esses temas nos outros congressos pesquisados. Dentre os 
+encontrados um exemplo é o de Oliveira Filho, et al. (2021) intitulado “Bem-vindo Reitor - 
+Experiência com pure data, arte e tecnologia”, que explora o potencial na arte interativa com 
+HSL, exemplificando o uso político e crítico dessas tecnologias ao criar uma experiência 
+imersiva. Esses exemplos retratam bem os outros estudos que, apesar de terem objetivos 
+diferentes, compartilham da ideia de promover estudos sobre o uso de RA e HSL.  
+ 
+5 CONSIDERAÇÕES FINAIS 
+ 
+Os resultados obtidos por meio desta pesquisa nos levaram a conclusão de que a 
+RA é um assunto em crescimento no campo das Artes, principalmente no que diz respeito a 
+criação de ambientes imersivos. Ainda há uma certa escassez em publicações acerca do uso de 
+HSL nesse campo, o que demonstra um espaço com potencial para inovação e 
+aprofundamento no tema, foco do projeto “Museus Aumentados”.  
+No que se refere à RA, HSL e museus, observou-se que dentre os quatro artigos 
+que se relacionam diretamente com o tema e entre os que focam somente em HSL, três foram 
+desenvolvidos na Universidade Federal do Ceará, Campus Quixadá, o que demonstra uma 
+particularidade e aprofundamento no tema em questão. 
+7 Devido à pandemia de Covid-19, o evento não ocorreu em 2020. Por isso, as edições dos dois anos 
+foram unificadas e realizadas de forma remota em 2021.​  
+ 
+5 
+A partir da pesquisa realizada, a ideia é divulgar o referencial teórico recolhido, 
+promovendo novas pesquisas voltadas para esses temas e destacando a importância de 
+fomentar mais práticas envolvendo RA e HSL, incentivando o acesso democrático a essas 
+tecnologias. 
+ 
+REFERÊNCIAS 
+ 
+DUARTE, Felipe Bernardes. MAPEO: O ENCONTRO DE NOVAS PERSPECTIVAS 
+ATRAVÉS DA PROJEÇÃO. 2021. 
+ 
+FERREIRA, Diego Jorge Lobato. MEMÓRIAS INTERFACEADAS: OS MUSEUS ENTRE 
+BITS E BYTES. 2023. 
+ 
+MOTTA, Fernanda M. V. A mediação cultural em aplicativos para mídias móveis de museus 
+de arte: modelos de ativação da experiência dos usuários. 2021. 
+ 
+OLIVEIRA, Breno Nogueira; OLIVEIRA FILHO, João V. O Museu e a Cidade: a 
+Experiência de Desenvolvimento do Projeto QuixadAR. 2021. 
+ 
+OLIVEIRA FILHO, João V. O.; CAVALCANTE, Nico R. Museus Aumentados – o uso da 
+realidade aumentada para aproximar dois museus separados pelo Atlântico. In: (Resumo 
+expandido) CONGRESSO INTERNACIONAL DE ARTE, CIÊNCIA E TECNOLOGIA e 
+SEMINÁRIO DE ARTES DIGITAIS, 9, 2024, Belo Horizonte. Anais do 9º Congresso 
+Internacional de Arte, Ciência e Tecnologia e Seminário de Artes Digitais 2024. Belo 
+Horizonte: Labfront/UEMG, 2024. ISSN: 2674-7847. p.1-5. 
+ 
+OLIVEIRA FILHO, João V. O; SOARES, Paula; FILHO, Nery. Bem-vindo Reitor! - 
+Experiência com Pure Data, arte e tecnologia. 2021. 
+ 
+SANTOS, Lucas Ian Almeida Leal. Hardware Livre: um caminho para democratização da 
+automação industrial. Universidade Federal de Goiás, 2023. 
+ 
+STALLMAN, Richard. Free Software, Free Society: Selected Essays of Richard M. Stallman. 
+2. ed. Porto Alegre: Artmed, 2002. 
+ 
+TORI, Romero; KIRNER, Claudio; SISCOUTTO, Robson Augusto. Fundamentos e 
+tecnologias de realidade virtual e aumentada. 2006. 
+ 
+VIEIRA, Rômulo; PASSOS, Fábio; SILVA, Igino; SCHIAVONI, Flávio. Por uma Arte Digital 
+Povera. In: CONGRESSO INTERNACIONAL DE ARTE, CIÊNCIA E TECNOLOGIA 
+(CIACT). 2021. 
+ 
+ 

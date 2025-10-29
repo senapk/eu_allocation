@@ -1,0 +1,231 @@
+ 
+ 
+ 
+Explorando jogos empáticos: Análise de comentários do jogo 
+Don’t Starve Together com o Modelo MALTU 
+ 
+Levy Cauê Rodrigues Nascimento1 
+Carlos Eduardo Alves de Almeida2 
+Marcelo Martins da Silva3 
+ 
+RESUMO 
+ 
+Don’t Starve Together, por exemplo, aborda temas como colaboração, consequências de 
+ações, promovendo a reflexão através dos elementos do jogo. Objetivo: Este estudo analisou a 
+experiência do jogador e a usabilidade em Don’t Starve Together utilizando o método 
+MALTU — Modelo de Avaliação da Linguagem Textual do Usuário. Metodologia: Foram 
+classificados e analisados 300 comentários da plataforma de jogos Steam com base no 
+MALTU, após estudos relacionados a jogos empáticos. Resultados: O engajamento emocional 
+foi elevado, mas a imersão foi prejudicada por falhas técnicas e estratégias de monetização. 
+Conclusão: A eficácia dos jogos empáticos depende tanto da profundidade narrativa quanto da 
+qualidade técnica e de usabilidade. 
+ 
+Palavras-chave: Jogos Empáticos, Experiência do Usuário, MALTU, Don’t Starve Together, 
+Usabilidade. 
+ODS: Educação de Qualidade. 
+ 
+ABSTRACT 
+ 
+Don't Starve Together, for example, addresses themes such as collaboration and the 
+consequences of actions, promoting reflection through game elements. Objective: This study 
+analyzed the player experience and usability of Don’t Starve Together using the MALTU 
+method — Model for Assessing Textual Language in User Language. Methodology: 300 
+comments from the Steam gaming platform were classified and analyzed based on MALTU, 
+following studies related to empathetic games. Results: Emotional engagement was high, but 
+immersion was hampered by technical flaws and monetization strategies. Conclusion: The 
+effectiveness of empathetic games depends as much on narrative depth as on technical quality 
+and usability. 
+ 
+Keywords: Empathic Games, User Experience, MALTU, Don’t Starve Together, Usability. 
+SDG: Quality Education 
+ 
+1 INTRODUÇÃO 
+ 
+A indústria de jogos digitais é um fenômeno social e econômico em contínua 
+expansão (Pinheiro et al., 2024). Além do entretenimento, os jogos evoluíram para evocar 
+emoções complexas, formando conexões profundas com os jogadores (Sokka, 2025). 
+3 mmartins2016eng@gmail.com 
+2 eduardoalmeida55@alu.ufc.br 
+1 levycaue@alu.ufc.br 
+ 
+2 
+Nesse sentido, destacam-se os jogos empáticos — títulos que imergem os 
+jogadores em experiências alheias, abordando temas sensíveis da vida real, como luto, saúde 
+mental e questões sociais (Galvao, V. et al. 2025). É nesse contexto que se insere Don’t Starve 
+Together (Klei Entertainment, 2013), cuja narrativa explora temas relacionados à 
+sobrevivência e relações interpessoais em ambientes extremos, abordando questões 
+psicológicas como medo, cooperação, isolamento e enfrentamento de situações adversas. Por 
+meio de interações emergentes entre jogadores e da necessidade constante de tomar decisões 
+estratégicas para garantir a própria sobrevivência, o jogo incentiva a empatia, a colaboração e 
+a tomada de perspectiva diante de dilemas coletivos e individuais. 
+Embora já existam estudos sobre Don’t Starve Together, identifica-se uma lacuna 
+na compreensão de como os jogadores articulam textualmente suas experiências empáticas. A 
+análise do discurso gerado pelos próprios jogadores, como comentários em plataformas online 
+(PRUs), oferece informações valiosas sobre a recepção real do jogo. Assim, o objetivo deste 
+trabalho é investigar a usabilidade e a experiência de uso do jogo empático Don`t Starve 
+Together a partir da análise desses comentários, utilizando o modelo MALTU, contribuindo 
+para a discussão sobre empatia e cultura digital. 
+ 
+2 METODOLOGIA 
+ 
+Seguindo as normas do MALTU, a metodologia foi dividida em três etapas: 1) 
+Revisão bibliográfica; 2) Execução do MALTU; 3) Compilação e discussão dos 
+resultados. A etapa de Revisão Bibliográfica forneceu um embasamento teórico sobre o 
+entendimento dos principais conceitos que envolvem este estudo, a identificação dos trabalhos 
+relacionados e a seleção do jogo Don't Starve Together. A escolha do jogo se justifica por 
+múltiplos fatores: trata-se de um título de sobrevivência bem avaliado, de fácil acesso e com 
+um robusto componente cooperativo. Além disso, ele se destaca pelo seu potencial empático, 
+uma vez que a interação entre os jogadores fortalece a criação de vínculos (Schrier, 2019). 
+Essa dinâmica social, por sua vez, resulta em uma comunidade online ativa, que expressa suas 
+opiniões em comentários textuais, fornecendo o material para nossa análise. 
+Don't Starve Together, da Klei Entertainment, é a expansão multiplayer autônoma 
+do jogo Don't Starve. A jogabilidade exige que os usuários colaborem intensamente para 
+explorar o mundo, coletar recursos e sobreviver a perigos sazonais e criaturas hostis. A 
+mecânica central de interdependência é o núcleo da jogabilidade e um campo de estudo para a 
+colaboração humana sob pressão. Essa dinâmica força os jogadores a negociar prioridades, 
+dividir tarefas e gerenciar recursos compartilhados, estimulando interações que são um rico 
+material para a análise da experiência do usuário em cenários cooperativos. 
+Após a conclusão da Etapa 1, foram extraídos um total de 300 PRUs/comentários 
+da loja virtual Steam, referentes ao período de nove meses (01 de janeiro de 2025 a 10 de 
+outubro de 2025). Dos 300 comentários extraídos e analisados, 270 eram em português, 26 
+em inglês, 3 em espanhol e 1 em chinês. A extração das PRUs foi realizada por meio de uma 
+técnica chamada web scraping, definida como uma técnica automatizada que permite extrair 
+informações de documentos da Internet para posterior análise e armazenamento (Badaró 
+2023). Os dados foram, então, organizados em um arquivo no formato XLSX. Em seguida, na 
+Etapa 2, cada avaliação foi categorizada e analisada por dois avaliadores independentes. As 
+PRUs foram classificadas de acordo com as seguintes denominações sugeridas por (Mendes, 
+2015): i) Tipo; ii) Intenção do usuário; iii) Análise de sentimentos; iv) Funcionalidade; e 
+v) Critérios de qualidade de uso. 
+Por fim, na Etapa 3, a frequência dos resultados e os relacionamentos entre eles 
+foram analisados. As PRUs foram analisadas sob a ótica das classificações consolidadas 
+previamente pelo MALTU para, finalmente, estudarmos as percepções dos usuários a partir 
+ 
+3 
+das suas PRUs e como o modelo pode nos ajudar a entender a escala de aprendizagem 
+associada a dificuldade do jogo, além de jogadores veteranos e novos jogadores. Embora a 
+pesquisa não envolva experimentação direta com seres humanos, a pesquisa seguiu os 
+preceitos éticos (Resolução nº 510/2016), garantindo a privacidade dos usuários por meio da 
+anonimização dos dados, utilizando apenas o conteúdo dos comentários e suas datas para a 
+análise. 
+ 
+3 RESULTADOS E DISCUSSÕES 
+ 
+Aplicando a metodologia descrita na seção anterior, os primeiros resultados 
+quantitativos e qualitativos sobre a experiência do usuário (UX) em Don't Starve Together são 
+apresentados a seguir. Na Figura 2 é possível ter uma visão geral das avaliações dos usuários, 
+categorizadas por Tipo, Intenção, Funcionalidade, Usabilidade e Experiência do Usuário 
+(UX). 
+Figura 2. Visão Geral das PRUs pela ótica MALTU 
+​
+ 
+Fonte: elaborada pelos autores. 
+O gráfico evidencia que a vasta maioria das avaliações é um "Elogio" (249 
+ocorrências), superando em muito as "Críticas" (22 ocorrências). Por exemplo, enquanto 
+"Prazer" (199 ocorrências) e "Satisfação" (166 ocorrências) dominam as respostas positivas, 
+associadas à jogabilidade cooperativa e à direção de arte, a "Frustração" (37 ocorrências) e a 
+"Motivação" (37 ocorrências) estão concentradas na alta dificuldade e na curva de 
+aprendizado. 
+Ao analisar os sentimentos (UX), nota-se que o jogo desperta principalmente 
+reações positivas, com "Prazer" (199) sendo a mais frequente. Porém, também se obteve um 
+número expressivo de comentários negativos, totalizando 37 menções de "Frustração", 
+deixando claro que as reações à dificuldade do jogo se polarizam bastante. 
+Os comentários positivos ressaltam em sua maioria a direção de arte, a trilha 
+sonora e, principalmente, a funcionalidade multiplayer, destacando que a experiência imersiva 
+ 
+4 
+e o trabalho em equipe são os pontos fortes desta versão do jogo. Foi possível identificar esses 
+sentimentos nas seguintes PRUs: 
+ 
+●​ PRU 1: "O jogo tem meu coração. A arte, a musica, a história escondida e todo o 
+balanceamento para que os personagens fiquem emparelhados, realmente fazem o jogo 
+valer." 
+●​ PRU 2: "Finalmente lançaram o modo coop de Don't Starve! Para mim era oque 
+estava faltando nesse jogo. Assim ficou muito mais divertido de jogar :D Ficou muito 
+bom." 
+●​ PRU 4: "Gostei muito da jogabilidade do jogo, ele envolve bastante estratégia para 
+sobreviver, quanto trabalho em equipe se estiver jogando em coop." 
+Também é possível observar que o jogo sempre evoca sentimentos muito fortes 
+nos usuários. A principal fonte de polarização é a curva de dificuldade. Há uma parcela muito 
+satisfeita ("Satisfação", 166), mas também uma minoria significativa que relata "Frustração" 
+(37 ocorrências). Este cenário ocorre pois as mecânicas de sobrevivência são vistas como 
+"Motivação" por um grupo, mas causam grande irritação em outro. Segue um exemplo que 
+reflete essa frustração: 
+●​ PRU 5: "Este jogo é muito meme porque ha um báu que rebenta com tudo e depois 
+morro e depois perco a vida e depois não há comer e tenho que tar sempre a apanhar 
+coco de boi e os cães e os porcos e as aranhas são maus." 
+Nota-se que a experiência "Visceral" (135 ocorrências) é a mais comum, com 
+reações emocionais imediatas à jogabilidade. A quebra de imersão por conta da dificuldade ou 
+uma reação emocional forte de empolgação são respostas muito comuns do usuário: 
+●​ PRU 7 (Visceral): "um dos jogos mais vicientes e legais que já joguei, MUITO BOM 
+MAN!" 
+Em resumo, a análise dos comentários via MALTU revela que Don't Starve 
+Together proporciona uma experiência de usuário (UX) predominantemente positiva, 
+ancorada no "Prazer" e "Satisfação". O sucesso desta versão do jogo, segundo os jogadores, 
+deve-se à sua direção de arte (PRU 1), à sua jogabilidade estratégica (PRU 4) e, de forma 
+central, à adição bem-sucedida da funcionalidade cooperativa (PRU 2), que era o que faltava 
+no título original para muitos usuários. Contudo, essa experiência é polarizada: a mesma 
+dificuldade que gera "Motivação" para jogadores veteranos é a principal fonte de "Crítica" e 
+"Frustração" para outros perfis mais iniciantes (PRU 5). Fica evidente que a experiência é 
+majoritariamente "Visceral", com o jogo gerando fortes reações emocionais. 
+ 
+4 CONSIDERAÇÕES FINAIS 
+ 
+A análise realizada em Don’t Starve Together demonstra que o jogo proporciona 
+uma experiência empática significativa aos jogadores, pontualmente por meio de sua narrativa 
+de sobrevivência e modo cooperativa. Os resultados do MALTU indicam que sentimentos 
+como prazer, satisfação e motivação são predominantes, demonstrando que os jogadores 
+conectam-se emocionalmente com o jogo e principalmente com a dinâmica social que ele 
+proporciona. 
+Apesar de algumas problemáticas relatadas pelos jogadores, como a curva de 
+dificuldade elevada e pequenas falhas técnicas, são questões amplamente ofuscadas pelos 
+aspectos positivos da experiência. A satisfação gerada pela jogabilidade cooperativa, direção 
+de arte e interações estratégicas entre jogadores reforçou o fator central, que o engajamento 
+emocional e empatia podem superar os obstáculos técnicos e de design. 
+Em pesquisas futuras, seria relevante aprofundar a aplicação em diretrizes 
+específicas de design de jogos empáticos, como as propostas por (Rodrigues et al., 2021), para 
+ 
+5 
+obter um refinamento maior da análise de experiências emocionais. O MALTU, por sua 
+flexibilidade, pode ser adaptado para incorporar essas diretrizes, permitindo uma classificação 
+mais precisa diante da complexidade emocional evocada pelos jogos. Além disso, estudos 
+qualitativos, como entrevistas ou grupos focais, podem complementar a análise, oferecendo 
+maior compreensão do impacto das narrativas, mecânicas e aspectos técnicos na experiência 
+empática dos jogadores. 
+ 
+REFERÊNCIAS 
+ 
+BADARÓ, P. C. (2023). Web Scraping e Análise de Dados no Aperfeiçoamento do 
+Processo Seletivo de Programadores. [Monografia de Graduação], [Universidade Federal de 
+Juiz de Fora], Juiz de Fora. 
+ 
+GALVAO, V.; MACIEL, C.; NUNES, E.; RODRIGUES, K. (2025). A framework to 
+support the development of empathetic games. Journal on Interactive Systems, 16:15-23. 
+Disponível em: [URL]. Acesso em: 10 out. 2025. 
+ 
+MENDES, M. S. (2015). Maltu – um modelo para avaliação da interação em sistemas 
+sociais a partir da linguagem textual do usuário. [Tese de Doutorado], [Universidade 
+Federal do Ceará], Fortaleza. 
+ 
+MURAVEVSKAIA, E. (2024). Reflecting on current state and future research of empathy 
+assessment and development within the game- based learning community. European 
+Conference on Games Based Learning, 18:1049–1051. Disponível em: [URL]. Acesso em: 10 
+out. 2025. 
+ 
+PINHEIRO, T.; VALÉRIO, C.; MACIEL, C.; RODRIGUES, K.; NUNES, E. (2021). 
+Revisiting empathy games concept from user comments perspective. In: Anais do XX 
+Simpósio Brasileiro sobre Fatores Humanos em Sistemas Computacionais, Porto Alegre, RS, 
+Brasil. SBC. Disponível em: [URL]. Acesso em: 10 out. 2025. 
+ 
+RODRIGUES, K. R.; VALÉRIO, C. C.; PINHEIRO, T. S.; MACIEL, C.; NUNES, E. P. 
+(2021). Diretrizes para o design de jogos empáticos. In: Simpósio Brasileiro de Jogos e 
+Entretenimento Digital (SBGames), pages 86-95. SBC. Disponível em: [URL]. Acesso em: 
+10 out. 2025. 
+SCHRIER, K. (2019). Designing ourselves: Identity, bias, empathy, and game design a 
+report from the center for technology and society: A report from the center for 
+technology and society. page 29. Disponível em: [URL]. Acesso em: 10 out. 2025. 
+ 
+SOKKA, M.; NG, K.; KOKKO, S.; KOSKI, P. (2025). Introduction of the digital gaming 
+relationship. Media and Communication, v. 13. DOI: 10.17645/mac.8738. Disponível em: 
+https://doi.org/10.17645/mac.8738. Acesso em: 10 out. 2025. 
+ 
+ 

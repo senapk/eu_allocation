@@ -1,0 +1,40 @@
+AVALIAÇÃO DO IMPACTO DA INTELIGÊNCIA ARTIFICIAL ASSISTIVA
+NO PROCESSO DE PROTOTIPAÇÃO DE INTERFACES: UM ESTUDO
+COMPARATIVO ENTRE FIGMA AI E MÉTODOS MANUAIS
+Lorena Emanuele Pinheiro Ferreira, Lana Beatriz Mesquita
+lorenaepf@alu.ufc.br, lana.mesquita@ufc.br
+RESUMO
+No contexto atual do design de interfaces, destaco que a prototipação desempenha papel fun-
+damental na definição de experiências de usuário eficazes, permitindo validar ideias e iterar no
+desenvolvimento. Reconheço que recursos de inteligência artificial assistiva como o Figma AI
+vêm ganhando importância nesse processo por acelerar tarefas repetitivas e expandir possibi-
+lidades criativas. O meu objetivo com este trabalho foi avaliar comparativamente o impacto
+dessa IA assistiva no processo de prototipação de interfaces, em relação a métodos manuais
+tradicionais. Para fundamentar o trabalho, abordei conceitos de design de interação e design
+de interfaces, ressaltando que a prototipação iterativa é essencial para um processo de design
+centrado no usuário; também exploreio papel da IA no Figma, como a geração de protótipos
+interativos a partir de comandos de linguagem natural e o suporte à edição automática de
+layouts. Na metodologia, conduzi um experimento com participantes de perfil acadêmico na
+área de design, pedindo que cada um realizasse tarefas de prototipação em duas condições dife-
+rentes(com suporte do Figma AI (grupo experimental) e de forma totalmente manual(grupo de
+controle)) após um breve treinamento inicial. Desenvolvi procedimentos específicos para cada
+condição, aplicando uma avaliação heurística adaptada aos protótipos gerados e o questioná-
+rio SUS para mensurar a percepção de usabilidade dos protótipos. Registrei ainda o tempo
+de desenvolvimento como indicador de desempenho quantitativo e coletamos comentários qua-
+litativos e respostas de entrevistas sobre a experiência de desenvolvimento. Nos resultados,
+observamos que o uso da IA assistiva proporcionou ganho de tempo significativo, reduzindo em
+média o tempo de criação de protótipos em comparação aos métodos manuais. Nas discussões
+qualitativas, os participantes relataram que apreciaram a ajuda na agilidade de desenvolvi-
+mento e inspiração oferecidas pelo Figma AI, embora alguns tenham mencionado limitações na
+comunicabilidade dos recursos ou necessidade de correções manuais após a geração inicial. Nos
+comentários relacionados ao grupo de controle, os participante deram sugestões sobre o que na
+IA poderia facilitar no processo de criação de interfaces, sugestões essas que já são atendidas por
+recursos do Figma AI. O método manual concedeu maior controle sobre cada detalhe do design,
+mas demandou consideravelmente mais esforço e tempo. Nas considerações finais, refletimos
+que este trabalho contribui para a área de design de interfaces ao evidenciar o potencial da IA
+assistiva na otimização de processos criativos. Concluímos que a integração de ferramentas de
+design baseadas em IA, como o Figma AI, pode acelerar a prototipação, promovendo fluxos de
+trabalho mais eficientes para profissionais de design.
+Palavras-chave: Design de Interfaces, Prototipação, Figma AI, Inteligência Artificial.
+ODS: ODS 9 (Indústria, Inovação e Infraestrutura); ODS 8 (Trabalho Decente e Crescimento
+Econômico).

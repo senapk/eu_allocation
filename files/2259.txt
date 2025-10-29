@@ -1,0 +1,192 @@
+AVALIANDO AS HABILIDADES DE RACIOCÍNIO DO DEEPSEEK EM DEDUÇÃO
+NATURAL PARA LÓGICA PROPOSICIONAL
+Gabriely Correia Dealem*
+Augusto César Araújo De Oliveira**
+Maicon Silva do Nascimento***
+Maria Viviane de Menezes†
+RESUMO
+O avanço dos Large Language Models (LLMs) tem gerado novas oportunidades no campo da
+educação, embora a capacidade de raciocínio lógico complexo permaneça como um desafio
+significativo para esses sistemas. Este artigo investiga a capacidade do LLM DeepSeek, especifi-
+camente em sua versão com raciocínio reflexivo, na resolução de problemas de Dedução Natural
+em Lógica Proposicional, por meio de uma análise comparativa com seu modelo-base. Para o
+experimento, um conjunto de 20 exercícios acadêmicos foi submetido a ambos os modelos, utili-
+zando um prompt detalhado que descreve as regras de inferência. Os resultados demonstraram
+um desempenho superior da versão reflexiva, que alcançou 75% de acerto, em contraste com
+os 50% obtidos pela versão tradicional. A análise qualitativa indicou que o modelo tradicional
+apresentou falhas diversificadas, enquanto os erros do modelo reflexivo foram sistemáticos
+e concentraram-se na aplicação da regra de Redução ao Absurdo (RAA). Conclui-se que a
+arquitetura reflexiva confere ao DeepSeek um desempenho mais robusto para a tarefa proposta,
+embora as falhas persistentes limitem sua confiabilidade em contextos que exigem elevado rigor
+formal.
+Palavras-chave:
+Grandes Modelos de Linguagem. Raciocínio Lógico. Dedução Natural.
+DeepSeek.
+ODS: Grandes Modelos de Linguagem. Raciocínio Lógico. Dedução Natural. DeepSeek.
+ABSTRACT
+The advancement of Large Language Models (LLMs) has created new opportunities in education,
+although complex logical reasoning remains a significant challenge for these systems. This
+paper investigates the capability of the LLM DeepSeek, specifically in its reflective reasoning
+version, in solving Natural Deduction problems in Propositional Logic through a comparative
+analysis with its base model. For the experiment, a set of 20 academic exercises was submitted
+to both models using a detailed prompt that outlined the inference rules. The results showed a
+superior performance by the reflective version, which achieved 75% accuracy, in contrast to the
+50% obtained by the traditional version. Qualitative analysis indicated that the traditional model
+exhibited diverse failures, whereas the reflective model’s errors were systematic and concentrated
+on the application of the Reductio ad Absurdum (RAA) rule. It is concluded that the reflective
+architecture provides DeepSeek with a more robust performance for the proposed task, although
+persistent flaws limit its reliability in contexts requiring high formal rigor.
+Keywords: Large Language Models. Logic Reasoning. Natural Deduction. DeepSeek.
+SDG: 9 - Industry, Innovation and Infrastructure.
+*gabrielyc749@gmail.com
+**augustces@alu.ufc.br
+***maicon.silvadonascimento078@gmail.com
+†vivianemenezes@ufc.br
+2
+1 INTRODUÇÃO
+O recente avanço dos Large Language Models (LLMs) tem viabilizado um espectro
+crescente de aplicações, dada sua notável capacidade de compreensão e geração de texto. No
+âmbito educacional, essas tecnologias representam uma oportunidade promissora para apoiar
+o processo de ensino-aprendizagem (Chang et al., 2024). No entanto, apesar dos progressos
+significativos, os LLMs ainda demonstram limitações em tarefas que demandam raciocínio lógico
+estrito (Ando et al., 2023) . Para mitigar essa deficiência, surgiram arquiteturas com pensamento
+reflexivo, que analisam e ajustam suas próprias inferências de forma iterativa, como é o caso do
+DeepSeek (Guo et al., 2025). A Lógica Proposicional, e em particular o sistema de Dedução
+Natural, constitui um pilar fundamental nos cursos de graduação da área de Computação. A
+construção de uma prova por dedução natural é uma atividade inerentemente criativa, pois exige
+a escolha estratégica de regras e a ordem correta de sua aplicação para derivar uma conclusão a
+partir de um conjunto de premissas (Martins et al., 2025). Diante desse cenário, o presente artigo
+tem como objetivo central avaliar o desempenho do LLM DeepSeek, em sua versão dotada de
+raciocínio reflexivo, na resolução de exercícios de Dedução Natural. Para determinar se essa
+abordagem é mais adequada para tais problemas, realizamos uma análise comparativa de seu
+desempenho com o da versão tradicional do modelo.
+2 FUNDAMENTAÇÃO TEÓRICA
+2.1 Lógica Proposicional
+A Lógica Proposicional trata de fórmulas construídas a partir de proposições atômicas
+(como “P: o dólar sobe”) e conectivos lógicos: negação (¬), conjunção (∧), disjunção (∨) e
+implicação (→). Essas fórmulas podem ser representadas por uma gramática formal de Backus-
+Naur (BNF), permitindo a construção de expressões complexas e a análise sintática rigorosa.
+2.2 Dedução Natural
+A Dedução Natural é um sistema formal utilizado para derivar conclusões a partir de
+premissas, por meio de regras de inferência. As provas são organizadas sequencialmente, com
+justificativas para cada linha, podendo incluir subprovas delimitadas por caixas (estilo Fitch),
+que representam hipóteses temporárias.
+2.2.1 Premissas
+O primeiro passo em uma demonstração em Dedução Natural no estilo Fitch é
+enumerar as premissas da prova. A Figura 1 apresenta a estrutura geral da regra das premissas, na
+qual φ1, φ2, . . . , φn são representadas em uma linha cada, seguindo uma numeração sequencial
+e como justificativa “premissa”.
+1.
+φ1
+premissa
+2.
+φ2
+premissa
+...
+...
+...
+n.
+φn
+premissa
+Figura 1 — Enumeração das premissas
+3
+2.2.2 Conjunção Introdução (∧i)
+A regra da introdução da conjunção (∧i) é apresentada na Figura 2, na qual a
+fórmula φ ∧ψ pode ser concluída em uma linha p se φ e ψ foram demonstradas nas linhas
+m e n, respectivamente, anteriores à linha p e que não foram descartadas. A Figura 3 exibe a
+aplicação ∧i da fórmula A ∧B na linha 3 a partir das fórmulas A e B, definidas nas linhas 1 e 2,
+respectivamente, que são anteriores à linha 3.
+m.
+φ
+n.
+ψ
+p.
+φ ∧ψ
+∧i m, n
+Figura 2 — Conjunção Introdução (∧i)
+1.
+A
+premissa
+2.
+B
+premissa
+3.
+A ∧B
+∧i 1, 2
+Figura 3 — Exemplo de aplicação de ∧i
+Por limitações de espaço, as definições das demais regras não serão detalhadas neste
+artigo. Para mais detalhes, acesse o link: https://x.gd/Ne1vs
+2.3 DeepSeek
+O DeepSeek (Guo et al., 2025) é uma série de Large Language Models (LLMs)
+desenvolvida para aprimorar as capacidades de raciocínio em tarefas que exigem lógica complexa.
+Diferente de arquiteturas mais tradicionais, os modelos da família DeepSeek, como o recém-
+lançado DeepSeek-R1-Release, utilizam um processo de raciocínio reflexivo.
+Essa abordagem permite que o modelo reavalie suas respostas antes de gerar uma
+saída final, identificando possíveis erros ou melhorias e reformulando a solução para maior
+precisão e coerência. O treinamento específico do DeepSeek-R1-Release com dados técnicos e
+matemáticos aprimora ainda mais sua capacidade de lidar com problemas estruturados e código
+(Liu et al., 2024), tornando-o uma ferramenta promissora para aplicações que vão além da
+simples geração de texto (Chang et al., 2024; Yao et al., 2024).
+3 DESENVOLVIMENTO
+3.1 Metodologia
+A metodologia adotada, ilustrada na Figura 4, consistiu em uma avaliação com-
+parativa entre as versões tradicional e reflexiva do LLM DeepSeek no domínio da Dedução
+Natural.
+4
+Figura 4 — Passos metodológicos executados.
+Foi selecionado um conjunto de 20 questões de Lógica Proposicional, tipicamente
+utilizadas em disciplinas de graduação em Computação. Para contextualizar os modelos, foi ela-
+borado um prompt único e detalhado https://x.gd/cw7sk , onde é descrito formalmente
+o conjunto de regras de introdução e eliminação dos conectivos lógicos, seguindo o sistema de
+dedução no estilo Fitch. Nesse formato, introduz-se subprovas dentro de blocos delimitados por
+caixas, que representam hipóteses temporárias. Estas caixas servem para mostrar o escopo de
+suposições auxiliares que podem ser abertas e fechadas conforme o desenvolvimento da prova.
+A submissão dos exercícios e a coleta das respostas ocorreram por meio da interface de chat
+do DeepSeek, onde o sistema deveria gerar uma prova formal para cada enunciado proposto.
+Abaixo, na Figura 5, temos uma demonstração de como é a saída gerada pelo DeepSeek.
+Figura 5 — Passos metodológicos executados.
+3.1.1 Resultados
+A análise dos dados coletados disponíveis em um Excel https://x.gd/icIZU
+revelou uma performance significativamente superior da versão reflexiva do DeepSeek, que
+solucionou corretamente 15 das 20 questões (75% de acerto), enquanto a versão tradicional logrou
+êxito em apenas 10 questões (50% de acerto). Observou-se que as falhas do modelo tradicional
+foram diversificadas, incluindo desde a aplicação incorreta de regras até a incapacidade de lidar
+5
+com fórmulas de maior complexidade, sugerindo uma compreensão instável do sistema dedutivo.
+Em contrapartida, os erros da versão reflexiva mostraram-se sistemáticos, concentrando-se
+exclusivamente na aplicação incorreta da regra de Redução ao Absurdo (RAA). Tal padrão
+sugere que o modelo reflexivo possui uma compreensão mais robusta do processo de dedução,
+embora interprete uma de suas regras de maneira equivocada. A persistência de erros lógicos em
+ambas as versões, contudo, compromete a sua confiabilidade para aplicações que exigem alto
+rigor formal, como a validação de provas em ambientes educacionais.
+4 CONSIDERAÇÕES FINAIS
+Este trabalho apresentou uma análise comparativa da capacidade do LLM DeepSeek,
+em suas versões tradicional e reflexiva, na resolução de problemas de Dedução Natural em
+Lógica Proposicional. Os experimentos demonstraram que, embora ambos os modelos sejam
+suscetíveis a erros, a arquitetura reflexiva exibe um raciocínio mais estável e adequado para a
+tarefa, o que se reflete em uma taxa de acerto superior e em falhas de natureza mais sistemática.
+Apesar dos resultados promissores da versão reflexiva, as incorreções identificadas reforçam que
+o raciocínio lógico do modelo ainda é imperfeito, o que restringe sua aplicação em contextos de
+alta exigência formal. Como trabalhos futuros, pretende-se ampliar o escopo experimental, com
+a inclusão de um conjunto mais vasto e diversificado de problemas, bem como a avaliação do
+desempenho dos modelos em outros sistemas dedutivos.
+REFERÊNCIAS
+ANDO, Risako et al. Evaluating Large Language Models with NeuBAROCO: Syllogistic
+Reasoning Ability and Human-like Biases. In: CHATZIKYRIAKIDIS, Stergios;
+PAIVA, Valeria de (ed.). Proceedings of the 4th Natural Logic Meets Machine Learning
+Workshop. Nancy, France: Association for Computational Linguistics, jun. 2023. p. 1–11.
+Disponível em https://aclanthology.org/2023.naloma-1.1.
+CHANG, Yupeng et al. A Survey on Evaluation of Large Language Models. ACM Trans. Intell.
+Syst. Technol., Association for Computing Machinery, New York, NY, USA, v. 15, n. 3, mar.
+2024. ISSN 2157-6904. DOI: 10.1145/3641289.
+GUO, Daya et al. Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement
+learning. arXiv preprint arXiv:2501.12948, 2025.
+LIU, Aixin et al. Deepseek-v3 technical report. arXiv preprint arXiv:2412.19437, 2024.
+MARTINS, Francisco Leonardo Batista et al. Avaliando a habilidade do ChatGPT de realizar
+provas de Dedução Natural em Lógica Proposicional e Lógica de Predicados. Revista
+Brasileira de Informática na Educação, v. 33, p. 244–278, maio 2025. DOI:
+10.5753/rbie.2025.4500. Disponível em https://journals-
+sol.sbc.org.br/index.php/rbie/article/view/4500.
+YAO, Yifan et al. A Survey on Large Language Model (LLM) Security and Privacy: The Good,
+The Bad, and The Ugly. High-Confidence Computing, v. 4, n. 2, p. 100211, 2024. ISSN
+2667-2952. DOI: https://doi.org/10.1016/j.hcc.2024.100211.

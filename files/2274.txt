@@ -1,0 +1,113 @@
+MINICURSO NARRATIVAS DE DADOS COM IA
+Francisco Moreira*
+Nome Marcelo Martins**
+RESUMO
+Este minicurso de 4 horas aborda a aplicação de Modelos de Linguagem de Grande
+Escala (LLMs) em interfaces conversacionais (chatbots) para transformar grandes volumes de
+dados em narrativas coerentes e acionáveis. Em um momento de proliferação de ferramentas de
+IA (como ChatGPT), é essencial que profissionais e pesquisadores saibam não apenas gerar texto,
+mas controlar a factualidade, a coerência e a estrutura da saída. Exploraremos as capacidades
+generativas dos LLMs e, criticamente, suas limitações. O foco estará em técnicas de Prompt
+Engineering, e metodologias de avaliação e o básico de estatística e probabilidade, permitindo aos
+participantes gerar narrativas de dados controladas, estruturadas e de alta qualidade diretamente
+através de chats de IA.
+Palavras-chave: Narrativas de Dados. Inteligência artificial. Minicurso.
+ODS: Educação de qualidade
+ABSTRACT
+This 4-hour mini-course addresses the application of Large Language Models (LLMs) in conver-
+sational interfaces (chatbots) to transform large volumes of data into coherent and actionable
+narratives. In a time of proliferating AI tools (such as ChatGPT), it is essential for professionals
+and researchers to know not only how to generate text, but also how to control the factuality,
+coherence, and structure of the output. We will explore the generative capabilities of LLMs and,
+critically, their limitations. The focus will be on Prompt Engineering techniques, evaluation
+methodologies, and the basics of statistics and probability, allowing participants to generate
+controlled, structured, and high-quality data narratives directly through AI chats.
+Keywords: Data Storytelling. Artificial Intelligence. minicourse.
+SDG: Quality education
+1 INTRODUÇÃO E JUSTIFICATIVA
+A comunicação eficaz de dados é um pilar fundamental tanto na pesquisa quanto
+no ambiente profissional. A IA oferece um potencial transformador para sintetizar informações
+complexas, descobrir conexões latentes e propor novas direções de análise.
+Para que a IA seja uma ferramenta poderosa na criação de narrativas de dados, é
+imperativo que os usuários saibam como controlar a saída do modelo. Este minicurso justifica-se
+por:
+1. Necessidade assertividade: Aborda a precisão factual e a coerência das respostas,
+ensinando como utilizar o prompt para mitigar a alucinação. 2. Controle e Estrutura: Capacita os
+participantes a dominar a Engenharia de Prompt avançada, que é essencial para alinhar a saída do
+*fcmcneto@gmail.com
+**martings2016eng@gmail.com
+2
+LLM (como no uso de prompts de sistema) com os objetivos de comunicação. 3. Fundamentação
+Estatística e Probabilística: Para construir narrativas de dados consistentes e interpretáveis, é
+essencial que os participantes compreendam conceitos básicos de estatística e probabilidade.
+Esses fundamentos permitem interpretar corretamente padrões, identificar relações significativas
+e evitar inferências equivocadas, além de oferecer uma base sólida para avaliar a confiabilidade
+dos resultados gerados por modelos de IA.
+2 OBJETIVOS
+Objetivo Geral Capacitar os participantes a conceber, controlar e avaliar narrativas
+de dados apoiados por LLMs em interfaces conversacionais, utilizando o domínio da Engenharia
+de Prompt e interpretação crítica para garantir a precisão, a coerência e a relevância do conteúdo.
+Objetivos Específicos 1. Fundamentação em LLMs e Limitações: Compreender as
+propriedades únicas dos LLMs, como a capacidade generativa e os comportamentos emergentes,
+que tornam a avaliação desafiadora, e reconhecer o fenômeno da alucinação.
+2. Domínio da Engenharia de Prompt e notebooks: Desenvolver prompts de sistema
+(System Prompts) eficazes, aplicando técnicas de Role Prompting para direcionar o LLM a gerar
+narrativas de dados formatadas e acionáveis, além de conseguir utilizar notebooks para rodar
+bibliotecas Python e gerar gráficos relevantes. 3. Refinamento Iterativo: Implementar o ciclo
+de feedback da LLM para refinar e aprimorar as narrativas geradas, abordando os problemas de
+coerência, precisão e novidade.
+3 METODOLOGIA
+O minicurso será conduzido em um formato híbrido, mesclando exposição conceitual
+com atividades práticas hands-on.
+1. Exposição Conceitual: Apresentação dos fundamentos de LLMs, estatística e
+probabilidade e notebooks com Python. 2. Demonstração Guiada: Demonstração prática do
+desenvolvimento de prompts para moldar a resposta da LLM. 3. Atividades Práticas Hands-
+on: Os participantes irão praticar a Engenharia de Prompt para a geração de narrativas de
+dados (exemplo: síntese de teses acadêmicas, simulando o ambiente de chat). 4. Iteração e
+Refinamento: Os participantes serão orientados a usar o senso crítico e as próprias LLMs para
+refinar iterativamente suas narrativas, buscando melhorias na novidade e na qualidade geral.
+CRONOGRAMA DO MINICURSO: DATA STORYTELLING COM IA
+Módulo I – Fundamentos de Dados, Estatística e Modelos de Linguagem
+• Noções essenciais de estatística e probabilidade aplicadas à análise de dados.
+• Entendendo médias, distribuições e variabilidade como base para narrativas confiá-
+veis.
+• Introdução aos Modelos de Linguagem (LLMs): o que são, como funcionam e como
+produzem textos.
+• Desafios de precisão e coerência nas respostas geradas por IA.
+• Estratégias iniciais para garantir consistência e confiabilidade nas narrativas de dados.
+Módulo II – Técnicas de Criação de Prompts para Controle e Estrutura das Respostas
+3
+• Estrutura de um prompt: como definir o papel da IA, o tom e o estilo da resposta.
+• Técnicas de controle: direcionamento da linguagem, formato e objetivos comunicaci-
+onais.
+• Estratégias práticas para aumentar a precisão e a clareza.
+• Atividade prática 1: criação guiada de prompts para geração de narrativas de dados.
+Módulo III – Avaliação da Qualidade das Respostas com Apoio da IA
+• A importância da avaliação humana e o conceito de “IA como avaliadora” (IA-juíza).
+• Critérios de avaliação: coerência, relevância, precisão, originalidade e viabilidade.
+• Como identificar e corrigir inconsistências e imprecisões nas narrativas.
+Módulo IV – Refinamento e Aplicações Avançadas
+• Como utilizar a própria IA para revisar e aprimorar respostas.
+• Avaliando originalidade e precisão das informações geradas.
+• Aplicações práticas em contextos de pesquisa, educação e comunicação.
+• Atividade prática 2: aplicação do ciclo de revisão e aprimoramento de narrativas
+geradas pela IA.
+4 RESULTADOS ESPERADOS E MATERIAIS NECESSÁRIOS
+Ao final do minicurso, o participante estará apto a: 1. Utilizar LLMs para criar
+narrativas de dados factualmente consistentes. 2. Aplicar técnicas de Engenharia de Prompt
+para controlar o formato, o tom e a estrutura das saídas do LLM. 3. Utilizar metodologias de
+avaliação de LLMs. 4. Implementar fluxos de trabalho que integram feedback e refinamento
+iterativo, equilibrando a produtividade da IA com a necessidade de precisão e originalidade.
+Carga Horária e Recursos Necessários
+• Carga Horária Total: 4 horas.
+• Recursos Necessários:
+• Projetor e tela de projeção.
+• Conexão estável à Internet
+• Laboratório com computadores .
+Breve Perfil do Ministrante
+Francisco Moreira é estudante de Design Digital pela UFC. Sua experiência abrange
+a análise qualitativa e quantitativa de dados, tendo trabalhado com a análise de mais de 2.000$
+avaliações de usuários utilizando Python e bibliotecas Python em Notebooks para gerar insights
+acionáveis, publicando 4 artigos em 2 simpósios a partir dessas avaliações. Possui experiência
+na manipulação de dados através de IA, tem certificação no curso de 80h sobre análise de dados
+ministrado pela PM3.

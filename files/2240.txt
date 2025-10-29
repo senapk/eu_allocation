@@ -1,0 +1,239 @@
+ 
+ 
+AUTOQUIZ: Geração Automática de Quizzes com PLM e LLM’s 
+ 
+Ana Beatriz Tomaz da Silva1 
+Marcos Devaner do Nascimento2 
+ 
+RESUMO 
+ 
+O Projeto AUTOQUIZ aborda a integração da Inteligência Artificial (IA) na educação, 
+propondo a criação automática de quizzes como ferramenta de apoio ao aprendizado. 
+Fundamentado em conceitos de Processamento de Linguagem Natural (PLN) e Grandes 
+Modelos de Linguagem (LLM), buscando automatizar a elaboração de questionários, 
+superando o tempo e o esforço exigidos na produção manual. A metodologia do projeto é 
+estruturada em quatro macroetapas: Data Lake de Conteúdos Digitais, Módulo de 
+Processamento de Conteúdo Multimídia, Gerador de Quiz e Prova de Conceito em Plataforma 
+EaD. O objetivo é oferecer uma solução inovadora que torne o ensino mais dinâmico e 
+eficiente, ampliando a escala e personalização dos quizzes utilizados em sala de aula. Como 
+limitação, destaca-se o desafio de definir o nível de dificuldade das questões, indicando 
+possibilidades de aprimoramento futuro com o uso de Machine Learning. 
+ 
+Palavras-chave: Inteligência Artificial. Educação. Quizzes. 
+ODS: Educação de qualidade 
+ 
+ABSTRACT 
+ 
+The AUTOQUIZ Project addresses the integration of Artificial Intelligence (AI) into 
+education, proposing the automatic creation of quizzes as a learning support tool. Based on 
+concepts from Natural Language Processing (NLP) and Large Language Models (LLM), it 
+aims to automate quiz creation, overcoming the time and effort required for manual 
+production. The project methodology is structured in four macro-stages: Digital Content Data 
+Lake, Multimedia Content Processing Module, Quiz Generator, and Proof of Concept on a 
+Distance Learning Platform. The goal is to offer an innovative solution that makes teaching 
+more dynamic and efficient, expanding the scale and customization of quizzes used in the 
+classroom. One limitation is the challenge of defining the difficulty level of the questions, 
+indicating possibilities for future improvement with the use of Machine Learning. 
+ 
+Keywords:Artificial Intelligence. Education. Quizzes. 
+SDG: Quality Education 
+ 
+1 INTRODUÇÃO 
+ 
+No mundo atual, onde as constantes e rápidas alterações forçam cada uma das 
+áreas da sociedade a se moldarem ao novo modo de viver, se torna urgente que as bases da 
+educação se reinventem, se tornando mais próximas das tecnologias aplicadas no restante das 
+instituições sociais, como saúde e infraestrutura. Moran (2008, p 2), em seu artigo sobre a 
+contribuição da tecnologia para uma educação inovadora, diz: “As tecnologias são só apoio, 
+2 marcosdevaner@ufc.br 
+1 beatriztomaz10@alu.ufc.br 
+ 
+2 
+meios. Mas elas nos permitem realizar atividades de aprendizagem de formas diferentes às de 
+antes.”, assim sendo, a educação pode se renovar e incorporar modernidades que aprimorem a 
+transmissão de conhecimento, como pode ser observado durante a pandemia de COVID-19 
+com a utilização de ambientes virtuais de educação. 
+A incorporação de novos métodos tecno-educacionais “[...] podem reforçar a 
+contribuição dos trabalhos pedagógicos e didáticos contemporâneos, pois permitem que sejam 
+criadas situações de aprendizagens ricas, complexas, diversificadas” (Perrenoud, 2000, 
+p.139). Nesse sentido, seguindo a corrente das demais áreas que compõem nossa sociedade, 
+surge a integração de Inteligência Artificial (IA) em ambientes de educação tanto físico, 
+representado pelo uso dessa ferramenta na detecção de plágio em trabalho e correção 
+gramatical de textos utilizados em sala, e em ambientes virtuais como o NotebookLM,3 
+suporte de IA para pesquisa, escrita e estudo de conteúdos. 
+Abordando ainda o tópico de inovação e métodos que melhoram a forma de 
+repassar conteúdo didático para os alunos, deve ser citado um método usado tanto no ensino 
+básico quanto nos níveis de educação superior para fixação de conteúdo: os quizzes. 
+Utilizados como jogo ou no formato de teste, os quizzes se tornaram uma forma popular de 
+conferir conhecimento sobre um assunto e assim validar com uma pontuação o quanto se 
+aprendeu acerca do tema, podendo ser encontrado tanto em sites de cultura pop ou em 
+plataformas utilizadas em sala de aula como o Kahoot4!. Entretanto, ainda que seja um 
+artifício de ensino/aprendizado útil, quando elaborado, demanda um esforço para a leitura do 
+conteúdo base das perguntas, revisão, aplicação e correção, etapas que demandam um tempo 
+às vezes curto, tornando-se necessária uma forma mais ágil para sua elaboração. 
+Partindo desse cenário que apresenta uma urgência de uma educação inovadora e 
+tecnológica, além da eficácia reconhecida dos quizzes como uma ferramenta de fixação de 
+conteúdo, percebe-se que o problema mora na sua produção. À frente da demanda por 
+métodos mais ágeis de elaboração e do avanço das tecnologias de Inteligência Artificial para 
+processamento e geração de conteúdo, o presente trabalho apresenta o Projeto AUTOQUIZ, 
+com foco no planejamento de produção e implementação de modelos avançados de IA, de 
+Processamento de Linguagem Natural (PLN) e Grandes Modelos de Linguagem (LLM), para 
+a criação automática de quizzes a partir da análise de materiais digitais. 
+Este trabalho está organizado em uma estrutura de seções onde a Seção 2 aborda 
+os principais conceitos relacionados ao projeto, a Seção 3 apresenta a metodologia de 
+produção da ferramenta proposta e por fim a Seção 4 contém as considerações finais deste 
+trabalho, com foco no objetivo, contribuições, limitações e trabalhos futuros relacionados ao 
+Projeto AUTOQUIZ. 
+ 
+2 REFERENCIAL TEÓRICO  
+ 
+Visando aprofundar os tópicos abordados na introdução desse trabalho é 
+apresentar os pilares teóricos do Projeto AUTOQUIZ, essa seção entrega um aprofundamento 
+sobre a eficácia de questionários no processo de aprendizado e seu uso em sala de aula, além 
+de se inteirar sobre os modelos de IA, PLN e LLM, que servirão de base para a geração 
+automática desses quizzes. 
+ 
+2.1 Quizzes como ferramentas de avaliação e revisão 
+ 
+O quiz “[...] se apresenta como uma base de perguntas rápidas e objetivas para 
+fixação de conteúdos e memorização de situações apresentadas. Esse modelo é apresentado 
+4 https://kahoot.it/ 
+3 https://notebooklm.google/ 
+ 
+3 
+em formato de múltipla escolha” (Bastos e Oliveira, 2020, p. 2). Com uso dessa ferramenta 
+sendo aplicado no diagnóstico, preparo de alunos para avaliações, aprendizagem diferenciada, 
+reforço dos conhecimentos teóricos trabalhados e outros mais (Thalhermer, 2003 apud Cruz. 
+2016. p 2), sendo assim amplamente utilizado visando que seus benefícios interfiram nas 
+experiências dos alunos, benefícios esses apresentados na Imagem 1.  
+ 
+Imagem 1 – Dez benefícios dos testes 
+ 
+Fonte: (Roediger, Putnam e Smith, 2011, p.4) 
+ 
+Assim, torna-se evidente que os quizzes são artifícios pedagógicos de grande valor, cujo 
+potencial se mostra nos dez benefícios que perpassam do reforço, uma melhor organização do 
+conhecimento até o incentivo ao estudo, como mostrado na Tabela 1. Entretanto, o sucesso 
+dessa abordagem pede que a frequência e qualidade das questões sejam mantidas sem a 
+sobrecarga do esforço do docente, significando o principal obstáculo para uma implementação 
+em maior escala. É nesse ponto que a tecnologia surge com uma solução. A necessidade de 
+ultrapassar as limitações do processo manual e mecanizar a geração de um conteúdo de 
+qualidade mais alta justifica a procura por métodos computacionais mais avançados, como o 
+Processamento de Linguagem Natural (PLN) e os Grandes Modelos de Linguagem (LLM), 
+que serão detalhados a seguir. 
+ 
+2.2 Modelos avançados de IA: PLN e LLM 
+ 
+Processamento de Linguagem Natural (PLN) é um subcampo da Inteligência 
+Artificial que permite a compreensão e linguagem humana, escrita e falada, seja entendida e 
+processada, combinando linguística computacional e aprendizado de máquina para a análise 
+de texto e fala, sendo encontrados em objetos eletrônicos do cotidiano como Alexa e Siri, 
+chatbot’s e tradução automática. Fazendo uso da análise fonética (reconhecimento de fala), 
+análise morfológica (que estuda a formação, estrutura e classificação das palavras), análise 
+semântica (analisa o significado da palavra e seu relacionamento na frase) e análise sintática 
+(identifica como as palavras interagem entre si), resumindo “[...] o PLN visa fazer o 
+computador se comunicar em linguagem humana, nem sempre necessariamente em todos os 
+níveis de entendimento e/ou geração de sons, palavras, sentenças e discursos” (Gonzalez; 
+Lima. 2003. p 3). 
+ 
+4 
+Casando com o conceito de PLN, o Grande Modelo de Linguagem, do inglês 
+Large Linguage Model (LLM), é um programa de IA que utiliza técnicas de aprendizado 
+profundo que processa e gera textos de forma semelhante à humana, sendo treinados com base  
+em grandes volumes de dados oriundos da internet para aprenderam raciocínio, gramática, 
+padrões e fatos, sendo amplamente utilizados em chatbot’s como ChatGPT, Bard (Google) e 
+Bing (Microsoft). Como foi citado parafraseando outros autores sobre este tema “Destacam-se 
+os modelos LLM, que contam com bilhões de parâmetros e têm demonstrado resultados 
+excepcionais, principalmente na geração de textos e em cenários com recursos limitados, 
+conforme demonstrado por diversos pesquisadores” (Conceição et al., 2025, p. 5). 
+Por fim, quando a capacidade de análise do PLN se encontra com o potencial 
+generativo do LLM, é fornecida uma estrutura tecnológica ideal de automação para o 
+processo de criação de quizzes. Desta forma, o Projeto AUTOQUIZ pode superar as 
+limitações ligadas ao desenvolvimento manual de quizzes, ao passo que garante qualidade e o 
+conteúdo preciso para o reforço do aprendizado. 
+ 
+3 METODOLOGIA 
+ 
+A metodologia do Projeto AUTOQUIZ se baseia no desenvolvimento de 
+componentes independentes e funcionais, baseados em Inteligência Artificial e Processamento 
+de Linguagem Natural, visando gerar quizzes automáticos e personalizados, se dividindo em 
+quatro macroentregas principais, segundo a Estrutura Analítica do Projeto (EAP) são elas: 
+Data Lake de Conteúdos Digitais em TIC; Módulo de Processamento de Conteúdo 
+Multimídia, essa divida em duas sub etapas que são Pré-Processamento de Mídias e 
+Interpretação de Conteúdo; Gerador de Quizz e Prova de Conceito em Plataforma EaD. 
+Cada uma das macroentregas estão apresentadas a seguir.  
+ 
+3.1 Macroentregas 
+ 
+●​ Data Lake de Conteúdos Digitais em TIC: Criação de um repositório de 
+armazenamento e organização dos conteúdos digitais utilizados, servindo de base para 
+o treinamento dos modelos de LLM e PLN. 
+ 
+●​ Módulo de Processamento de Conteúdo Multimídia: Este módulo é parte crucial, 
+pois atua como responsável pela análise e interpretação de variados formatos de 
+conteúdos educacionais. 
+ 
+●​ Pré-processamento e interpretação: Tem como função a preparação inicial dos 
+materiais digitais usados, antes da aplicação de técnicas avançadas de PLN e análise 
+de conteúdo. 
+É nessa fase também que ocorre a interpretação e análise dos textos gerados, extraindo 
+informações e compreendendo o conteúdo, para dar suporte a geração automática de 
+quizzes.  
+ 
+●​ Gerador de Quiz: Sendo o componente central do projeto, ele capitaliza as análises 
+realizadas pelo Módulo de Processamento de Conteúdo e o vasto repositório 
+construído na primeira macroentrega.  
+ 
+●​ Prova de Conceito em Plataforma EaD: Esta última fase visa, integrada com uma 
+plataforma de Educação a Distância (EaD), demonstrar a eficácia e viabilidade do 
+projeto, sendo uma etapa crucial para validação das funcionalidades do sistema, 
+ 
+5 
+avaliar uma integração com plataformas EaD e medir o impacto de tal experiência 
+para professores e alunos, juntamente com uma análise comparativa entre quizzes 
+gerados por IA e aqueles criados por professores conteudistas. 
+ 
+ 
+4 CONSIDERAÇÕES FINAIS 
+ 
+Este trabalho se propõe a apresentar o planejamento de produção do Projeto 
+AUTOQUIZ, que procura proporcionar a criação automática e personalizada de quizzes, a 
+partir do uso de modelos de linguagem, que possui um planejamento metodológico dividido 
+em quatro macroentregas. O referido projeto almeja contribuir com uma produção em maior 
+escala e mais personalizada dos quizzes utilizados em sala, tornando o processo de 
+desenvolvimento mais ágil para os docentes que utilizam esse tipo de questionário em sala.  
+Em contrapartida, as limitações iniciais do projeto, como a indefinição do nível de 
+dificuldade das questões geradas e a limitação linguística oriunda do treinamento dos modelos 
+de IA feito somente com conteúdo em língua portuguesa, reforçam que a solução proposta 
+nesta fase se concentra na geração de conteúdo validado quanto à conformidade e coerência, 
+sem considerar essas limitações específicas. 
+Como sugestão de trabalho futuro pode ser desenvolvido uma incorporação de 
+Machine Learning ao processo de criação das questões, tendo foco a superação da limitação 
+quanto ao nível de dificuldade das questões geradas, podendo classificar a dificuldade e 
+adaptar essas questões ao nível de desempenho do aluno, cumprindo de forma mais eficiente a 
+capacidade do AUTOQUIZ de apoiar uma educação mais adaptativa.  
+ 
+REFERÊNCIAS 
+ 
+BASTOS, Luciane Conceição Silva; OLIVEIRA, Lainne da Silva. Quiz como ferramenta 
+motivacional e avaliativa no ensino-aprendizado de química, Salvador, 2020. 
+ 
+CONCEIÇÃO, J. da S.; ARAÚJO FILHO, R. B. de; SANTOS, I. T. O. dos; PINHEIRO, O. 
+R. Estudo comparativo de modelos LLM para classificação de documentos. 
+OBSERVATÓRIO DE LA ECONOMÍA LATINOAMERICANA, 2025. 
+ 
+CRUZ, Sónia. Quizzes: vantagens da sua utilização na avaliação formativa. Em 3.º 
+Encontro sobre Jogos e Mobile Learning, 2016. 
+ 
+GONZALEZ, Marco; LIMA, Vera L. S. de. Recuperação de Informação e Processamento 
+da Linguagem Natural. Porto Alegre, 2003. 
+ 
+MORAN, José Manuel, A contribuição das tecnologias para uma educação inovadora. 
+Contrapontos (UNIVALI), Itajaí, 2004. 
+ 
+PERRENOUD, Phelipe. Dez novas competências para ensinar. Porto Alegre, 2000. 
+ 
+ROEDIGER, H. L. III, PUTNAM, A. L., & SMITH, M. A. (2011). Ten benefits of testing 
+and their applications to educational practice. In J. P. Mestre & B. H. Ross (Eds.), The 
+psychology of learning and motivation: Cognition in education, 2011. 
+ 

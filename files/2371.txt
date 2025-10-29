@@ -1,0 +1,252 @@
+ 
+ 
+ 
+PRIMEIRO ANO DE ATIVIDADES DO PROJETO PIBIC “MUSEU AUMENTADOS” 
+ 
+Nico Rabelo Cavalcante1 
+Mariana de Freitas Alves2 
+Heron Veríssimo de Souza 
+3Yuri Lima Gondim4 
+Prof. Dr. João Vilnei de Oliveira FIlho5 
+ 
+RESUMO 
+ 
+Este artigo apresenta os resultados do primeiro ano de atividades do projeto PIBIC “Museus 
+aumentados”. Os objetivos eram digitalizar todas as obras do Museu Histórico Jacinto de 
+Sousa (MHJS) e reunir fundamentação teórica e boas experiências de uso de Realidade 
+Aumentada (RA) e Hardwares e Softwares Livres (HSL) em museus. Ao final desse período, 
+o grupo realizou sete cursos sobre acervos e museus, oferecidos pela Escola Nacional de 
+Administração Pública (ENAP), digitalizou quarenta e sete peças do MHJS e deu início ao 
+desenvolvimento de uma plataforma online para o projeto. Para o novo ciclo da pesquisa, 
+iniciado em 2025.2, espera-se terminar o processo de digitalização, focando nas maiores peças 
+do acervo, que são mais difíceis de serem fotografadas por conta de seu tamanho. Pode-se 
+afirmar que ao final do primeiro ano da pesquisa, o processo de digitalização possibilitou que 
+os bolsistas entrassem em contato com objetos que fazem parte da história da cidade, se 
+apropriando dessa história e, a partir daí, se inspirando para criar maneiras de tornar o acervo 
+do MHJS mais acessível para mais pessoas. 
+ 
+Palavras-chave: Museu Histórico Jacinto de Sousa. Acervo. Realidade Aumenta. Hardware e 
+Software livre. 
+ODS: Tópico 4 - Educação de qualidade 
+ 
+ABSTRACT 
+ 
+This article presents the results of the first year of activities of the PIBIC project “Augmented 
+Museums.” The objectives were to digitize all the collections of the Historical Museum 
+Jacinto de Sousa  (MHJS) and to gather theoretical foundations and good practices in the use 
+of Augmented Reality (AR) and Free/Libre and Open Source Software (FLOSS) in museums. 
+By the end of this period, the group had completed seven courses on collections and 
+museums, offered by the National School of Public Administration (ENAP), digitized 
+forty-seven pieces from the MHJS, and begun developing an online platform for the project. 
+For the new research cycle, which began in 2025.2, the goal is to complete the digitization 
+process, focusing on the largest pieces in the collection, which are more difficult to 
+photograph due to their size. It can be stated that by the end of the first year of research, the 
+digitization process enabled the scholarship holders to come into contact with objects that are 
+5 joaovilnei@gmail.com 
+4 yuriyu18@alu.ufc.br 
+3 heron@alu.ufc.br 
+2 alvesmariana.fff@gmail.com 
+1 nrabelocavalcante@gmail.com 
+ 
+2 
+part of the city's history, allowing them to appropriate this history and, from there, be inspired 
+to create ways to make the MHJS collection more accessible to more people. 
+ 
+Keywords: Historical Museum Jacinto de Sousa. Collection. Augmented Reality. Free/Libre 
+and Open Source Software. 
+SDG: Goal 4 - Quality education 
+ 
+1 INTRODUÇÃO 
+ 
+Este trabalho tem como objetivo relatar o primeiro ano de pesquisa do Projeto 
+PIBIC Museus Aumentados. O projeto foi pensado para ser realizado durante 3 anos. Neste 
+primeiro, os objetivos específicos eram reunir fundamentação teórica e boas experiências 
+brasileiras (estudos e casos) de uso de RA e HSL em museus e digitalizar todas as obras do 
+MHJS. 
+Em relação à fundamentação teórica, no decorrer do semestre de 2024.2, a equipe 
+da pesquisa, formada por dois bolsistas PIBIC remunerados, um bolsista PPCA remunerado e 
+4 bolsistas voluntários, concluiu sete cursos oferecidos pela Escola Nacional de 
+Administração Pública (ENAP) que tratavam de museologia e conservação e organização de 
+acervos museológicos. Os cursos realizados foram: Acessibilidade em Museus; Conservação 
+Preventiva para Acervos Museológicos; Documentação de Acervo Museológico; Inventário 
+Participativo; Plano Museológico: Planejamento estratégico para museus; Para fazer uma 
+exposição.6 
+O semestre de 2025.1 foi reservado para a digitalização do acervo do MHJS. 
+Durante esse período, 47 peças foram digitalizadas e organizadas em oito categorias  e o 
+protótipo de um site foi criado, para organizar e disponibilizar essas peças e suas releituras, 
+futuramente, ao público.  
+A forma escolhida para a digitalização do acervo foi fotografar os itens com boa 
+qualidade utilizando máquinas fotográficas digitais. Também foi pensado em fazer releituras 
+dessas peças, se utilizando da capacidade técnica e criativa dos alunos para se apropriar e 
+reimaginar a história da cidade. As oito categorias escolhidas para organizar os itens do 
+acervo digitalizados foram: aparelhos telefônicos; equipamentos fotográficos; utensílios de 
+cozinha; mídias analógicas da segunda metade do séc xx; iluminação; utensílios domésticos; 
+objetos diversos; utensílios de trabalho. 
+No semestre de 2025.2, os bolsistas do projeto de pesquisa cursaram as disciplinas 
+Projeto Integrado III e Projeto de Interface Web, em que espera-se que os estudantes criem um 
+sistema web como solução digital para um problema da sociedade. Por isso, surgiu a ideia de 
+desenvolver uma aplicação específica para organizar essas obras e suas releituras e 
+disponibilizá-las para o público, a partir disso um protótipo de alta fidelidade7, integrando 
+ensino e pesquisa, um dos objetivos do projeto. 
+Além disso, a equipe também começou a organizar os materiais para construir um 
+estúdio fotográfico maior para conseguir fotografar as obras maiores e assim prosseguir com a 
+digitalização do acervo. 
+Neste artigo, serão apresentados os resultados do primeiro ano da pesquisa, assim 
+como sua fundamentação teórica e os processos para chegar a esses resultados. 
+ 
+2 FUNDAMENTAÇÃO TEÓRICA 
+7  O protótipo pode ser acessado no repositório:  https://github.com/marisqra/Museus-aumentados 
+6  Links para os cursos: Acessibilidade em Museus, Conservação preventiva para acervos museológicos, 
+Documentação de acervo museológico, Inventário participativo, Plano museológico: planejamento estratégico 
+para museus, Para fazer uma exposição. 
+ 
+3 
+ 
+De acordo com Simone Ferreira (2021), a digitalização dos acervos museológicos não 
+trata-se apenas de um processo de reprodução digital de objetos do museu, mas sim, um meio 
+estratégico para a ampliação do acesso público ao patrimônio cultural, assegurando sua 
+preservação e promovendo novas formas de experimentação e mediação do acervo para a 
+população. De modo que, ao promover o acervo de um museu no meio digital, novos públicos 
+podem ser alcançados e contribuições para novas políticas de inclusão sejam desenvolvidas. 
+Além disso, em seu trabalho Simone Ferreira (2021), também destaca a que o processo de 
+digitalização pode ser considerado multifacetado, pois envolve diferentes técnicas de 
+catalogação e preservação digital, buscando conhecimento em diferentes campos de 
+conhecimento. 
+ 
+3 METODOLOGIA 
+ 
+Este trabalho possui caráter descritivo, com enfoque na apresentação dos 
+resultados do primeiro ano de atividades do projeto PIBIC “Museus aumentados”.  
+ 
+ 
+4 RESULTADOS 
+ 
+Como explicado anteriormente, o primeiro ano da pesquisa aqui apresentada 
+inicialmente tinha dois objetivos específicos. O primeiro objetivo era reunir fundamentação 
+teórica e boas experiências brasileiras (estudos e casos) de uso de RA e HSL em museus e o 
+segundo era a digitalização do acervo do MHJS. Com o decorrer da pesquisa e do processo de 
+digitalização surgiu a necessidade de organizar as peças digitalizadas e, com isso, um terceiro 
+objetivo específico: criar um site para organizar as obras digitalizadas. 
+ 
+4.1 Reunir fundamentação teórica e boas experiências brasileiras de uso de RA e HSL 
+em museus 
+ 
+Em relação ao objetivo “reunir fundamentação teórica e boas experiências 
+brasileiras (estudos e casos) de uso de RA e HSL em museus”, o grupo acabou focando mais 
+na parte de reunir fundamentação teórica. Seguindo a organização apresentada no artigo 
+“Planejamento de atividades do primeiro ano do projeto PIBIC ‘Museus aumentados’” 
+(Oliveira Filho et al., 2024), o grupo iniciou suas atividades no semestre de 2024.2 com uma 
+etapa de formação realizando sete cursos oferecidos pela Escola Nacional de Administração 
+Pública (ENAP). Os cursos foram escolhidos para nivelar o conhecimento dos participantes 
+do grupo de pesquisa e para embasar teoricamente as decisões que envolvem a digitalização 
+das obras do MHJS (Oliveira Filho et al., 2024). 
+Todos os cursos foram finalizados e discutidos em reunião com o grupo e 
+trouxeram insights importantes, uma vez que a maioria dos membros não estava familiarizada 
+com a forma de organização dos museus e seus acervos. Esses estudos e discussões, ao trazer 
+informações organizadas por historiadores e pesquisadores da área da museologia, ajudaram a 
+embasar teoricamente o novo objetivo da pesquisa: Criar uma aplicação para organizar e 
+disponibilizar releituras das peças digitalizadas. No entanto, houve uma carência de 
+sistematização em relação ao ponto de reunir boas experiências brasileiras de uso de RA e 
+HSL. Com o intuito de resolver esse problema, o grupo de pesquisa, em setembro de 2025, 
+iniciou um processo de organização dessas referências, o qual está previsto para ser concluído 
+até o final do segundo ciclo de pesquisa. 
+ 
+4 
+ 
+4.2 Digitalização do acervo do MHSJ 
+ 
+Sobre o objetivo “Digitalização do acervo” do MHJS, essa etapa do processo teve 
+início no decorrer de 2025.1 e foram utilizados os seguintes equipamentos: Dois tripés, um 
+mini estúdio de fotografia e três câmeras (Cybershot W330, Cybershot HX200V e uma Canon 
+Mirrorless). É importante ressaltar que, apesar de terem sido usadas duas câmeras fotográficas 
+de modelo cybershot, se tratavam de equipamentos diferentes, por isso, elas foram 
+consideradas como versões diferentes no processo de digitalização. Enquanto a Sony 
+Cyber-shot WW30 é uma câmera automática simples, ou seja, não é possível fazer muitas 
+alterações nas configurações das fotografias, por ser um equipamento de 2006, a qualidade 
+das imagens ficam ainda mais datadas em relação a qualidade das câmeras mais recentes que 
+utilizamos. Por isso, optou-se por tirar algumas fotografias do acervo usando essa câmera de 
+forma a ter imagens que propositalmente têm marcas e limitações da tecnologia do início do 
+séc. XXI. Por sua vez, a Sony Cyber-shot DSC-HX200V é um modelo lançado no ano de 
+2012 que fica entre as câmeras automáticas simples e câmeras profissionais. As fotos tiradas 
+na câmera, por terem uma boa qualidade, foram organizadas como as versões “oficiais” do 
+processo de digitalização. 
+Esse processo foi dividido informalmente entre um período de adaptação dos 
+bolsistas com os materiais de fotografia e um período em que as fotos oficiais foram tiradas.      
+Dentre as três câmeras utilizadas pelo grupo de pesquisa, apenas as cybershot pertenciam 
+oficialmente ao grupo de pesquisa, a câmera Canon foi emprestada ao grupo e, por isso, foi 
+utilizada apenas nos primeiros registros fotográficos enquanto o grupo obtinha suas câmeras 
+oficiais. A primeira fase de testes durou cerca de quatro dias, nos quais foram tiradas 367 
+fotografias de 20 objetos. Esse período de adaptação foi fundamental para que os bolsistas se 
+familiarizassem com os equipamentos fotográficos, decidissem quais peças priorizar durante o 
+processo, e definissem como as fotos seriam padronizadas.  
+Após esse período, com as câmeras oficiais do projeto, as fotos que haviam sido 
+registradas anteriormente foram analisadas e separadas entre dois grupos: o de fotos boas, as 
+quais puderem ser aproveitadas, e o de fotos ruins, que precisavam ser refeitas. Os erros 
+foram corrigidos e o processo de digitalização avançou. Ao final do semestre, 10 visitas foram 
+feitas ao MHJS com o intuito de fazer as fotografias, 47 peças do acervo foram digitalizadas 
+e, até o momento da escrita deste artigo, 70 fotos foram tratadas entre versões oficiais e 
+releituras. Essas peças foram divididas em oito categorias: Aparelhos telefônicos; 
+equipamentos fotográficos; utensílios de cozinha; mídias analógicas da segunda metade do 
+séc. XX; iluminação; utensílios domésticos; objetos diversos; utensílios de trabalho. 
+ 
+4.3 Criação de um site para organizar as obras digitalizadas 
+ 
+​
+Enquanto era realizado o processo de digitalização de obras, o grupo identificou a 
+necessidade da criação de um espaço digital no qual o acervo ficaria armazenado e o público 
+pudesse ter acesso às obras digitalizadas. A partir dessa percepção, surgiu a ideia de criar um 
+site, que foi chamado “Museus Aumentados”. Esse site foi prototipado e programado em 
+React, usando as linguagens de programação CSS e JavaScript, durante as disciplinas de 
+Projeto de Interface Web e Projeto Integrado III, que estavam sendo cursadas pelos bolsistas 
+na época8. O site permite que objetos sejam cadastrados e registrados, informações sejam 
+adicionadas e editadas pelos cuidadores do site, que novos museus possam participar do 
+projeto, e usuários conheçam o acervo por meio de filtros. O objetivo é que, no futuro, esse 
+8 O trabalho também foi desenvolvido com a aluna Mariana Siqueira que, apesar de não fazer parte do grupo de 
+pesquisa, também estava cursando as disciplinas. 
+ 
+5 
+site faça parceria com novos museus e os usuários tenham a possibilidade de enviar suas 
+próprias releituras de obras existentes no acervo. 
+ 
+Foto 1 – Página inicial do site Museus Aumentados 
+ 
+Fonte: Acervo do grupo de pesquisa. 
+ 
+ 
+5 CONSIDERAÇÕES FINAIS 
+ 
+Os resultados aqui apresentados estão de acordo com o planejamento do primeiro 
+ano de pesquisa, o qual propunha não apenas o uso de tecnologias de RA e de HLS, como 
+interações dos envolvidos no projeto com os objetos do Museu Jacinto de Sousa. Todavia, por 
+tratar-se de uma pesquisa a longo prazo, apesar dos avanços no processo de digitalização do 
+acervo - com 47 peças já fotografadas com boa qualidade -, vale ressaltar que ainda há tarefas 
+e atividades a serem desenvolvidas, como a finalização da digitalização  e o aprimoramento 
+do site. 
+A maior parte dos objetos que ainda precisam ser digitalizados são objetos de 
+maior porte, como por exemplo um projetor de filmes do século XX que ocupa boa parte da 
+sala do Museu dedicada a telefones, aparelhos de escrita e máquinas diversas utilizadas no 
+século passado.  
+O site, por sua vez, terminou o primeiro ano da pesquisa como um protótipo. Por 
+isso, planeja-se no decorrer de 2025.2 torná-lo uma aplicação funcional, utilizando o 
+Wordpress. 
+Com o encerramento bem sucedido do primeiro ano do projeto, marca o fim de 
+um ciclo, mas também simboliza o início de uma nova etapa da pesquisa. Assim, novas 
+atividades serão iniciadas no projeto a partir das novas demandas e desafios do campo, 
+enquanto as atividades que já foram iniciadas serão continuadas. Assim, o projeto segue 
+buscando fazer com que os estudantes entrem em contato com objetos que fazem parte da 
+história da cidade, se apropriando dessa história e criando maneiras de tornar o acervo do 
+MHJS mais acessível para mais pessoas. 
+ 
+REFERÊNCIAS 
+ 
+OLIVEIRA FILHO, J. V. ; CAVALCANTE, N. R ; PIRES, C. A. R. ; ALVES, M. F. ; 
+CASTRO, R. B. M. ; PACHECO, S. T. . Planejamento de atividades do primeiro ano do 
+projeto PIBIC 'Museus aumentados'. In: Encontros Universitários do Campus da UFC em 
+ 
+6 
+Quixadá, 2024, Quixadá. Anais dos Encontros Universitários do Campus da UFC em 
+Quixadá. Quixadá: Campus da UFC em Quixadá, 2024. p. 445-449. 
+ 
+FERREIRA, Maria De Simone. Acervos Museológicos em Ambiente Digital. Revista 
+Museologia & Interdisciplinaridade, v. 10, p. 9, 2021. 
+ 

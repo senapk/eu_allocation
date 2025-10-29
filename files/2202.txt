@@ -1,0 +1,245 @@
+AVALIAÇÃO DA USABILIDADE, MOTIVAÇÃO E JOGABILIDADE EM UMA
+PLATAFORMA GAMIFICADA PARA O ENSINO DE PROGRAMAÇÃO
+Victor Martins Vieira*
+Antonia Diana Braga Nogueira**
+RESUMO
+O presente trabalho analisa a percepção de estudantes de graduação da UFC Quixadá sobre a
+plataforma web gamificada Koding, um protótipo de alta fidelidade desenvolvido para o ensino
+de fundamentos de programação. O estudo investigou a aplicação de elementos de gamificação
+no protótipo e seus efeitos sobre usabilidade, motivação e jogabilidade, utilizando avaliação de
+usabilidade e questionários pré e pós-teste aplicados a cinco participantes do primeiro semestre.
+Os resultados indicam alta usabilidade, com média de 92,5 na escala SUS, e percepção positiva
+de valor, interesse e autonomia. A jogabilidade foi bem avaliada, destacando imersão, clareza de
+objetivos e progressão de aprendizado, embora o sistema de recompensas apresente oportunidades
+de aprimoramento.
+Palavras-chave: Gamificação. Usabilidade. Motivação. Jogabilidade. Ensino de Programação.
+ODS: Educação de Qualidade.
+ABSTRACT
+This study analyzes the perception of undergraduate students at UFC Quixadá regarding the
+gamified web platform Koding, a high-fidelity prototype developed for teaching programming
+fundamentals. The research investigated the application of gamification elements in the prototype
+and their effects on usability, motivation, and playability, using a usability evaluation and pre-
+and post-test questionnaires applied to five first-semester students. The results indicate high
+usability, with an average score of 92.5 on the SUS scale, and positive perception of value,
+interest, and autonomy. Playability was also well evaluated, highlighting immersion, clarity
+of objectives, and progressive learning, although the reward system showed opportunities for
+improvement.
+Keywords: Gamification. Usability. Motivation. Playability. Programming Education.
+SDG: Quality Education.
+1 INTRODUÇÃO
+O avanço da internet e das tecnologias da informação tem impulsionado novas
+práticas educacionais mediadas por ambientes digitais, como as plataformas de e-learning. No
+ensino superior, cursos da área de Tecnologia da Informação (TI) têm sido particularmente
+impactados por essas inovações (Aljawarneh, 2020). Ainda assim, persistem desafios no ensino
+de fundamentos de programação, caracterizado por altas taxas de evasão e dificuldades na
+aplicação prática dos conceitos (Cheah, 2020).
+*martinsvictor6781@gmail.com
+**diana@ufc.br
+2
+A motivação dos estudantes é reconhecida como fator essencial para a aprendizagem
+e o engajamento, sendo determinante para a permanência e o desempenho acadêmico. Nesse
+contexto, estratégias de ensino que estimulem o interesse e a participação ativa tornam-se
+fundamentais (Ryan; Deci, 2000).
+Entre essas estratégias, destaca-se a gamificação — o uso de elementos de design de
+jogos em contextos não lúdicos (Deterding et al., 2011) —, que tem demonstrado potencial para
+aumentar o engajamento e a motivação de estudantes, especialmente em contextos educacionais
+(Shahid et al., 2019). Contudo, ainda é necessário compreender como seus elementos influenciam
+a percepção e o comportamento dos alunos no aprendizado de programação, em que a motivação
+é um fator crítico para o sucesso (Shahid et al., 2019).
+Diante desse cenário, o presente trabalho visa analisar o potencial da gamificação
+como estratégia para promover o engajamento e a aprendizagem de fundamentos de programação,
+por meio de um protótipo de alta fidelidade de um sistema web de ensino, denominado Koding,
+desenvolvido pelos autores e voltado para estudantes do ensino superior da Universidade Federal
+do Ceará, Campus de Quixadá. A análise concentra-se nos aspectos de usabilidade, jogabilidade
+e motivação.
+2 METODOLOGIA
+A metodologia adotada baseou-se no teste de usabilidade proposto por (Barbosa;
+Silva, 2010), adaptado para incluir dimensões de motivação e jogabilidade. O processo foi
+organizado em etapas de planejamento, aplicação dos instrumentos de coleta e análise dos
+resultados, conforme ilustrado na Figura 1.
+Figura 1 — Metodologia
+Fonte: elaborada pelo autor
+O checklist foi organizado em planilha eletrônica, e os questionários foram aplicados
+remotamente via Google Forms e Google Meet, com registro das sessões para análise posterior.
+O questionário pré-teste teve como objetivo compreender o perfil geral dos participantes,
+dividido em três seções: Apresentação, para dados demográficos; Você e a Programação, para
+perspectivas sobre programação; e Uso de ferramentas gamificadas, para informações sobre a
+interação com ferramentas gamificadas.
+Questionário pós-teste teve como objetivo avaliar a experiência dos participantes em
+três dimensões: usabilidade, motivação e jogabilidade. Para Avaliação da usabilidade baseou-
+se na System Usability Scale (SUS) (Brooke, 1996). Para a Avaliação da motivação, utilizou-se
+o Inventário de Motivação Intrínseca (IMI) (Ryan, 1982), instrumento multidimensional voltado
+à análise da experiência subjetiva do participante. Já a Avaliação da jogabilidade foi composta
+por 10 questões em escala Likert, adaptadas das heurísticas HEP (Heuristics for Evaluating
+Playability) (Desurvire; Caplan; Toth, 2004).
+Um teste piloto com dois voluntários foi conduzido em 11/07/2025 para validar a
+3
+estrutura da pesquisa. A coleta final envolveu cinco estudantes do primeiro semestre da UFC
+Quixadá, conforme a amostragem recomendada por (Nielsen, 2000), com sessões de cerca de 40
+minutos realizadas entre 17 e 22 de julho de 2025.
+3 RESULTADOS E DISCUSSÃO
+3.1 Questionário Pré-teste
+A partir dos dados do questionário pré-teste, observou-se que a maioria dos parti-
+cipantes (80%) era composta por estudantes de Sistemas de Informação, e um cursava Redes
+de Computadores. Para 60%, o primeiro contato com programação ocorreu durante a gradua-
+ção, enquanto os demais já possuíam alguma formação técnica prévia. Todos consideraram a
+prática de programação divertida, sendo que 60% concordaram totalmente com essa afirmação.
+Em relação aos desafios, 40% demonstraram alto interesse, e o restante mostrou concordância
+parcial. Quanto às motivações para estudar programação, todos os participantes destacaram o
+desenvolvimento intelectual, e 60% também mencionaram as oportunidades de emprego como
+fator relevante. Em termos de habilidades, 80% dos participantes afirmaram compreender os
+fundamentos e conceitos básicos da área, enquanto os demais mantiveram posição neutra. Todos
+já haviam utilizado ferramentas gamificadas para aprendizagem, embora apenas 80% as tivessem
+aplicado especificamente em atividades de programação. A percepção sobre o impacto positivo
+dessas experiências variou de frequente a rara. Com base nos dados coletados, é possível notar
+que os participantes apresentam motivações tanto de cunho intrínseco quanto extrínseco, além
+de demonstrarem interesse por abordagens gamificadas, apesar de não relatarem resultados
+significativamente positivos em suas experiências anteriores.
+3.2 Execução Das Atividades Com Os Participantes
+Os participantes PA_01 e PA_02 concluíram todas as atividades sem dificuldades. O
+participante PA_03 não realizou as atividades 16 (Submeter uma resposta errada) e 17 (Tentar
+responder novamente), pois respondeu corretamente na primeira tentativa, impossibilitando a
+execução das etapas subsequentes. Também não completou a atividade 23 (Comprar uma dica
+com IA), possivelmente devido a falhas de comunicação ou interferências de rede que o levaram
+a selecionar uma dica simples em vez da opção com IA. Os participantes PA_04 e PA_05 apre-
+sentaram dificuldades na atividade 3 (Visualizar sua posição no ranking). O primeiro conseguiu
+realizá-la de forma independente, porém com dificuldade; o segundo necessitou de intervenção
+do pesquisador. Esses resultados indicam a necessidade de aprimorar a forma de exibição do
+ranking. Ressalta-se que, no protótipo, o nome exibido era fictício e não personalizável, o que
+pode ter dificultado a identificação do usuário, uma limitação que provavelmente não ocorreria
+em um cenário real. De modo geral, os resultados sugerem que os participantes apresentaram
+boa compreensão e facilidade de navegação nos fluxos avaliados.
+3.3 Questionário Pós-Teste
+As médias coletadas para cada indicador das dimensões avaliadas no pós-teste
+estão sintetizadas na Tabela 1, juntamente com seus respectivos desvios-padrão amostrais. A
+usabilidade, medida pela escala SUS, obteve média geral de 92,5 e desvio padrão de 6,61,
+resultando em classificação A, o que indica que, na perspectiva dos participantes, o protótipo
+apresenta excelente usabilidade.
+Para motivação, a subcategoria Valor e Utilidade apresentou média geral acima de
+4,5, indicando percepção positiva de valor e relevância do protótipo. Quanto à subcategoria
+4
+Tabela 1 — Médias e Desvios-Padrão dos Indicadores por Dimensão.
+Dimensão
+Indicador
+Média
+Desvio Padrão
+Usabilidade
+SUS (System Usability Scale)
+92,5
+6,61
+Motivação
+Valor e Utilidade
+4,6
+0,50
+Motivação
+Interesse e Prazer
+4,7
+0,42
+Motivação
+Escolha Percebida
+4,6
+0,42
+Jogabilidade
+Variedade de atividades e adequação de ritmo
+4,6
+0,54
+Jogabilidade
+Imersão Visual e Funcional
+4,8
+0,44
+Jogabilidade
+Comunicação dos Objetivos
+4,8
+0,44
+Jogabilidade
+Flexibilidade de Progressão
+4,6
+0,89
+Jogabilidade
+Interesse e Engajamento
+4,8
+0,44
+Jogabilidade
+Aprendizado Progressivo
+4,8
+0,44
+Jogabilidade
+Sistema de Recompensas
+4,4
+0,89
+Jogabilidade
+Desafios e Motivação Contínua
+4,8
+0,44
+Jogabilidade
+Acompanhamento do Progresso e Metas Futuras
+4,6
+0,89
+Jogabilidade
+Navegação e Interações
+4,8
+0,44
+Fonte: Dados da pesquisa.
+Interesse e Prazer, a média foi de 4,7, sugerindo que os participantes consideraram as atividades
+prazerosas e envolventes, indicando um impacto positivo na motivação dos participantes ao
+interagir com a aplicação. A subcategoria Escolha Percebida alcançou média de 4,6, indicando
+percepção favorável de autonomia durante a interação com a aplicação. Esses dados podem
+indicar indícios positivos para a autonomia no aprendizado, reforçando a motivação intrínseca,
+conforme sugere (Ryan; Deci, 2000).
+A jogabilidade foi avaliada em diferentes aspectos, com médias entre 4,4 e 4,8 e
+baixos desvios padrão (0,44 a 0,89). Aspectos como Imersão Visual e Funcional, Comunicação
+dos Objetivos, Interesse e Engajamento, Aprendizado Progressivo, Desafios e Motivação Contí-
+nua e Navegação e Interações obtiveram a maior média (4,8), indicando percepção positiva dos
+participantes. O Sistema de Recompensas apresentou a menor média (4,4) e maior desvio padrão
+(0,89), evidenciando a necessidade de ajustes para maior consistência e atratividade.
+4 CONSIDERAÇÕES FINAIS
+Avaliar empiricamente o uso de elementos lúdicos em plataformas educacionais
+permite compreender como diferentes mecânicas influenciam o comportamento e a autonomia
+dos usuários, ampliando a discussão sobre o papel das experiências gamificadas no ensino.
+Os resultados indicam que o protótipo apresentou bom desempenho nas dimensões
+avaliadas, reforçando a gamificação como estratégia para tornar o ensino mais atrativo e eficaz.
+Na usabilidade, os participantes relataram experiência positiva, destacando a navegação intuitiva
+e coerência dos fluxos. No aspecto motivacional, observou-se alto engajamento, percepção
+de valor, prazer e autonomia, sugerindo que os elementos de gamificação contribuíram para
+o interesse e a participação ativa. Quanto à jogabilidade, os participantes apontaram boa
+imersão visual e funcional, clareza nos objetivos e progressão consistente, embora tenham sido
+identificados ajustes desejáveis no sistema de recompensas e acompanhamento de metas.
+5
+Como trabalhos futuros, propõe-se a implementação do protótipo em ambientes reais
+de ensino, buscando a coleta de evidências empíricas sobre seu impacto no aprendizado e na
+motivação dos estudantes. Recomenda-se, ainda, a realização de avaliações de acessibilidade,
+garantindo que a aplicação atenda a diferentes perfis de usuários, ampliando seu alcance e
+promovendo a inclusão.
+REFERÊNCIAS
+ALJAWARNEH, Shadi A. Reviewing and exploring innovative ubiquitous learning tools in
+higher education. Journal of computing in higher education, Springer, v. 32, n. 1, p. 57–73,
+2020.
+BARBOSA, S.; SILVA, B. Interação Humano-Computador. Edição: Elsevier Brasil. Brasil:
+Elsevier Brasil, 2010. ISBN 9788535211207. Disponível em
+https://books.google.com.br/books?id=qk0skwr_cewC.
+BROOKE, John. SUS: A ’Quick’ and ’Dirty’ Usability Scale. In: JORDAN, Patrick W. et al.
+(ed.). Usability Evaluation in Industry. London: Taylor e Francis, jun. 1996. Original SUS
+paper by Brooke (1996). cap. 21, p. 189–194. ISBN 9780748404605.
+CHEAH, Chin Soon. Factors contributing to the difficulties in teaching and learning of computer
+programming: A literature review. Contemporary Educational Technology, Bastas, v. 12, n. 2,
+ep272, 2020.
+DESURVIRE, Heather; CAPLAN, Martin; TOTH, Jozsef A. Using heuristics to evaluate the
+playability of games. Association for Computing Machinery, Vienna, Austria, p. 1509–1512,
+2004. DOI: 10.1145/985921.986102.
+DETERDING, S. et al. From game design elements to gamefulness: defining "gamification". In:
+PROCEEDINGS of the 15th International Academic MindTrek Conference: Envisioning Future
+Media Environments. Tampere, Finland: Association for Computing Machinery, 2011. p. 9–15.
+Disponível em https://doi.org/10.1145/2181037.2181040. Acesso em: 28 out.
+2025.
+NIELSEN, Jakob. Why You Only Need to Test with 5 Users. [S. l.: s. n.], mar. 2000. Nielsen
+Norman Group Alertbox. Disponível em
+https://www.nngroup.com/articles/why-you-only-need-to-test-
+with-5-users/.
+RYAN, Richard M. Intrinsic Motivation Inventory (IMI). Rochester, NY, 1982. Manuscrito
+não publicado.
+RYAN, Richard M.; DECI, Edward L. Intrinsic and Extrinsic Motivations: Classic Definitions
+and New Directions. Contemporary Educational Psychology, v. 25, n. 1, p. 54–67, 2000.
+ISSN 0361-476X. Disponível em https://doi.org/10.1006/ceps.1999.1020.
+SHAHID, Mahwish et al. A Review of Gamification for Learning Programming Fundamental.
+In: 2019 International Conference on Innovative Computing (ICIC). [S. l.: s. n.], 2019. p. 1–8.
+DOI: 10.1109/ICIC48496.2019.8966685.

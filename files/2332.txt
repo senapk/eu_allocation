@@ -1,0 +1,201 @@
+ANÁLISE COMPARATIVA DE MODELOS DE LINGUAGEM DE LARGA ESCALA
+COM ENGENHARIA DE PROMPT APLICADOS À ENGENHARIA DE REQUISITOS
+Kauan Oliveira Perdigão Lopes*
+Prof. Dr. Emanuel Ferreira Coutinho**
+RESUMO
+O avanço dos Modelos de Linguagem de Larga Escala (LLMs) tem ampliado o uso da Inteli-
+gência Artificial (IA) na Engenharia de Software (ES), especialmente em tarefas relacionadas
+à Engenharia de Requisitos (ER). Este trabalho tem como objetivo analisar o desempenho dos
+modelos ChatGPT-5 e Gemini Pro 2.5 na geração e classificação automática de requisitos de
+software, considerando os critérios de qualidade definidos pela norma (ISO/IEC/IEEE. . ., 2018).
+Foram aplicadas técnicas de engenharia de prompt — zero-shot, few-shot e chain of thought
+— a um sistema em desenvolvimento, avaliando as respostas segundo os critérios de clareza,
+completude e consistência. Os resultados demonstraram que o ChatGPT-5 apresentou maior
+precisão e padronização textual, enquanto o Gemini Pro 2.5 obteve desempenho satisfatório,
+porém com maior variação no detalhamento. Conclui-se que os LLMs podem apoiar de forma
+eficaz a ER, desde que orientados por estratégias adequadas de engenharia de prompt.
+Palavras-chave: Engenharia de Requisitos. Modelos de Linguagem. Inteligência Artificial.
+Engenharia de Prompt.
+ODS: 4 – Educação de qualidade.
+ABSTRACT
+The advancement of Large Language Models (LLMs) has expanded the use of Artificial Intelli-
+gence (AI) in Software Engineering (SE), particularly in Requirements Engineering (RE) tasks.
+This study aims to analyze the performance of the ChatGPT-5 and Gemini Pro 2.5 models in the
+automatic generation and classification of software requirements, following the quality criteria
+established by (ISO/IEC/IEEE. . ., 2018). The prompt engineering techniques — zero-shot, few-
+shot and chain of thought — were applied to a system under development, and the results were
+evaluated based on clarity, completeness, and consistency. The findings show that ChatGPT-5
+achieved higher precision and textual consistency, while Gemini Pro 2.5 produced satisfactory
+but more variable outputs. It is concluded that LLMs can effectively support RE processes when
+guided by well-structured prompt engineering strategies.
+Keywords:
+Requirements Engineering. Language Models. Artificial Intelligence. Prompt
+Engineering.
+SDG: 4 - Quality Education.
+*kauanperdigao531@gmail.com
+**emanuel.coutinho@ufc.br
+2
+1 INTRODUÇÃO
+Os avanços em Inteligência Artificial (IA) têm impulsionado o uso de Modelos
+de Linguagem de Larga Escala (LLMs) na Engenharia de Software, especialmente em tarefas
+ligadas à Engenharia de Requisitos (ER). Esses modelos, como o ChatGPT-5 e o Gemini Pro
+2.5, baseados na arquitetura Transformer (Vaswani et al., 2017), são capazes de compreender
+e gerar textos com coerência e precisão semântica (Brown et al., 2020). Na ER, a definição e
+análise de requisitos claros e consistentes são fundamentais para o sucesso do projeto (Reinehr,
+2020)(Pressman; Maxim, 2021). A norma ISO/IEC/IEEE 29148:2018 estabelece critérios de
+qualidade — como clareza, completude e consistência — que orientam a elaboração desses
+artefatos. Assim, este trabalho avalia o desempenho dos modelos ChatGPT-5 e Gemini Pro
+2.5 na geração e classificação automática de requisitos de software, observando sua aderência
+aos critérios normativos e a influência das técnicas de engenharia de prompt. Sendo assim,
+este trabalho tem por objetivo conduzir uma análise comparativa de LLMs quanto à geração e
+classificação de requisitos de software voltada a critérios de qualidade.
+2 DESENVOLVIMENTO
+Esta seção é dedicada ao processo de desenvolvimento deste trabalho. A seguir, serão
+destacadas a base teórica que sustenta o trabalho, como: Engenharia de Requisitos e Modelos de
+Linguagem de Larga Escala; os trabalhos relacionados e os passos da metodologia.
+2.1 Fundamentação Teórica E Trabalhos Relacionados
+A Engenharia de Requisitos (ER) é responsável por identificar e documentar as
+necessidades do sistema, sendo fundamental para o sucesso de projetos de software (Reinehr,
+2020). Requisitos bem definidos reduzem ambiguidades e retrabalho, garantindo alinhamento
+entre as partes envolvidas (Pressman; Maxim, 2021). Com o avanço da Inteligência Artificial
+(IA), os Modelos de Linguagem de Larga Escala (LLMs), baseados na arquitetura Transformer
+(Vaswani et al., 2017), passaram a ser aplicados na ER para auxiliar na geração e classifica-
+ção de requisitos (Brown et al., 2020); (Bommasani; Hudson; Adeli et al., 2021). A norma
+ISO/IEC/IEEE 29148:2018 define critérios de qualidade para requisitos, como clareza, comple-
+tude e consistência, utilizados neste trabalho como base para análise dos resultados.
+Tabela 1 — Exemplos de critérios de qualidade segundo a (ISO/IEC/IEEE..., 2018)
+Critério
+Descrição
+Clareza
+O requisito deve ser expresso de forma que permita apenas uma interpretação.
+Completude
+O requisito deve conter todas as informações necessárias à sua compreensão.
+Consistência
+O requisito não deve entrar em conflito com outros requisitos do sistema.
+Fonte: Elaborado pelo autor com base em (ISO/IEC/IEEE..., 2018).
+Pesquisas recentes indicam que os LLMs podem apoiar a automação de tarefas da
+ER, melhorando a clareza e padronização dos artefatos (Amorim; Barros; Paiva, 2023); (Arora;
+Grundy; Abdelrazek, 2024); (Zhao et al., 2023), embora ainda apresentem limitações quanto à
+confiabilidade e dependência de contexto (Rajan; Wahl, 2023).
+3
+2.2 Metodologia
+A pesquisa possui caráter aplicado e exploratório, voltado à análise do uso de
+Modelos de Linguagem de Larga Escala (LLMs) na geração e classificação de requisitos de
+software. Foram utilizados os modelos ChatGPT-5 e Gemini Pro 2.5, aplicados a um sistema real
+em desenvolvimento (Sistema de Gestão de Riscos da Universidade Federal do Ceará), com o
+objetivo de avaliar a clareza, completude e consistência dos requisitos gerados, conforme a norma
+(ISO/IEC/IEEE..., 2018). Vale ressaltar que, os prompts foram gerados para especificações
+provisórias do sistema, que ainda está em fase inicial de implementação. Foram definidas seis
+combinações experimentais de prompts, variando as técnicas de engenharia de prompt (zero-shot,
+few-shot e chain of thought) para cada modelo, conforme apresentado na Tabela 2.
+Tabela 2 — Combinações dos prompts
+Nº
+Técnica de prompt
+LLM
+1
+Zero-shot
+ChatGPT 5
+2
+Few-shot
+ChatGPT 5
+3
+Chain of thought
+ChatGPT 5
+4
+Zero-shot
+Gemini Pro 2.5
+5
+Few-shot
+Gemini Pro 2.5
+6
+Chain of thought
+Gemini Pro 2.5
+Fonte: Elaborado pelo autor.
+As respostas geradas foram avaliadas qualitativamente segundo os critérios da
+(ISO/IEC/IEEE..., 2018) e a escala (Likert, 1932) para avaliar a aderência dos requisitos a
+cada um dos critérios normativos, permitindo comparar o desempenho das técnicas e dos mode-
+los. Essa análise evidenciou a influência direta da formulação dos prompts sobre a qualidade dos
+requisitos produzidos. Ao final deste arquivo, estão disponibilizados nos apêndices os prompts
+utilizados para a coleta dos resultados experimentais.
+3 EXPERIMENTOS E RESULTADOS
+Os experimentos tiveram como objetivo comparar o desempenho dos modelos
+ChatGPT-5 e Gemini Pro 2.5 na geração e classificação automática de requisitos de software.
+As seis combinações apresentadas na Tabela da metodologia abrangeram as técnicas de prompt
+engineering — zero-shot, few-shot e chain of thought. Ambos os modelos receberam as mesmas
+instruções textuais, extraídas das descrições funcionais do sistema em desenvolvimento, com
+parâmetros controlados para garantir a comparabilidade.
+Os resultados indicaram que as técnicas few-shot e chain of thought produziram
+respostas mais completas, organizadas e próximas da estrutura esperada para requisitos bem
+formulados. Já a técnica zero-shot, embora mais rápida, apresentou maior variabilidade e omissão
+de detalhes importantes. O ChatGPT-5 obteve o melhor desempenho geral, demonstrando
+maior capacidade de interpretação contextual e aderência aos critérios de qualidade da norma
+ISO/IEC/IEEE 29148:2018. O Gemini Pro 2.5, por sua vez, apresentou resultados satisfatórios,
+mas com maior redundância em alguns requisitos não funcionais e menor consistência textual.
+A avaliação qualitativa considerou os critérios de clareza, completude e consistência
+definidos pela ISO/IEC/IEEE 29148:2018, com pontuação atribuída em escala de 0 a 5 conforme
+(Likert, 1932). O ChatGPT-5 alcançou média global de 4,8, superando o Gemini Pro 2.5, que
+obteve 4,4. Em termos comparativos, o modelo da OpenAI se destacou pela padronização e pela
+4
+coerência entre os requisitos gerados, enquanto o modelo da Google mostrou maior sensibilidade
+a variações na formulação dos prompts.
+Figura 1 — Comparação entre GPT-5 e Gemini Pro 2.5 na geração e classificação de requisitos.
+De modo geral, os resultados confirmam que a qualidade das respostas depende
+diretamente da técnica de prompt empregada e da clareza das instruções fornecidas. As aborda-
+gens que orientam o raciocínio do modelo (few-shot e chain of thought) apresentaram melhor
+desempenho, reforçando a importância da engenharia de prompt como fator determinante na
+aplicação prática dos Modelos de Linguagem de Larga Escala à Engenharia de Requisitos.
+4 CONSIDERAÇÕES FINAIS
+Os resultados demonstram que os Modelos de Linguagem de Larga Escala (LLMs)
+podem apoiar de forma eficaz a Engenharia de Requisitos, especialmente na geração e classi-
+ficação automática de artefatos. O ChatGPT-5 apresentou melhor desempenho geral, seguido
+pelo Gemini Pro 2.5, confirmando a influência das técnicas de prompt engineering na quali-
+dade dos requisitos. Conclui-se que a aplicação dos LLMs, aliada a práticas normativas como
+as da (ISO/IEC/IEEE..., 2018), representa um avanço promissor para automatizar etapas da
+Engenharia de Software sem comprometer a consistência e a clareza dos resultados.
+APÊNDICE A — PROMPTS UTILIZADOS NOS EXPERIMENTOS
+Seguem os prompts aplicados aos modelos ChatGPT-5 e Gemini Pro 2.5 nas três téc-
+nicas de engenharia de prompt (zero-shot, few-shot, chain of thought), conforme as combinações
+da Tabela 1 na metodologia. Os prompts foram construídos a partir de descrições textuais de um
+sistema real em desenvolvimento, mantendo o mesmo contexto para ambos os modelos.
+Prompt 1 — Zero-shot (geração direta, sem exemplos)
+Com base na descrição do sistema abaixo, gere uma lista de requisitos funcionais e não
+funcionais claros, objetivos e numerados. Utilize terminologia técnica e linguagem
+formal de Engenharia de Requisitos.
+Prompt 2 — Few-shot (com exemplos)
+A seguir, veja um exemplo:
+RF1 — O sistema deve permitir o cadastro de usuários com nome, e-mail e senha.
+RNF1 — O sistema deve responder a solicitações em até 2 segundos.
+5
+Agora, com base na descrição do sistema a seguir, gere novos requisitos seguindo o
+mesmo padrão e separando-os em funcionais e não funcionais.
+Prompt 3 — Chain of thought (raciocínio passo a passo)
+Analise passo a passo a descrição do sistema, identifique funcionalidades e restrições
+e, a partir disso, gere requisitos funcionais e não funcionais. Apresente brevemente o
+raciocínio antes de listar os requisitos finais.
+REFERÊNCIAS
+AMORIM, J. A.; BARROS, M. O.; PAIVA, F. M. Exploring the Use of Large Language Models
+for Requirements Engineering Tasks. In: IEEE International Requirements Engineering
+Conference (RE). [S. l.]: IEEE, 2023.
+ARORA, C.; GRUNDY, J.; ABDELRAZEK, M. Advancing Requirements Engineering
+Through Generative AI: Assessing the Role of LLMs. In: GENERATIVE AI for Effective
+Software Development. [S. l.]: Springer, 2024. p. 105–120.
+BOMMASANI, Rishi; HUDSON, Drew A.; ADELI, Ehsan et al. On the Opportunities and
+Risks of Foundation Models. [S. l.], 2021.
+BROWN, Tom B. et al. Language Models are Few-Shot Learners. In: ADVANCES in Neural
+Information Processing Systems (NeurIPS). [S. l.: s. n.], 2020. v. 33, p. 1877–1901.
+INTERNATIONAL ORGANIZATION FOR STANDARDIZATION. ISO/IEC/IEEE
+29148:2018 — Systems and Software Engineering — Life Cycle Processes — Requirements
+Engineering. Geneva, Switzerland, 2018. International Organization for Standardization (ISO).
+LIKERT, Rensis. A Technique for the Measurement of Attitudes. Archives of Psychology,
+Columbia University Press, v. 22, n. 140, p. 1–55, 1932.
+PRESSMAN, Roger S.; MAXIM, Bruce R. Engenharia de Software. 9. ed. [S. l.]: McGraw
+Hill Brasil, 2021.
+RAJAN, A.; WAHL, D. Challenges in Applying Large Language Models to Requirements
+Engineering Tasks. Design Science, 2023.
+REINEHR, Silvia. Engenharia de Requisitos: Fundamentos, Métodos e Práticas. Rio de
+Janeiro: Editora Ciência Moderna, 2020.
+VASWANI, Ashish et al. Attention Is All You Need. In: ADVANCES in Neural Information
+Processing Systems (NeurIPS). [S. l.: s. n.], 2017. p. 6000–6010.
+ZHAO, Y. et al. A Systematic Review of the Application of Large Language Models in
+Requirements Engineering. In: PROCEEDINGS of the 31st IEEE International Requirements
+Engineering Conference (RE 2023). [S. l.]: IEEE, 2023. p. 45–55.

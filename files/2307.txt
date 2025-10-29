@@ -1,0 +1,180 @@
+ANÁLISE DA EXPERIÊNCIA DO USUÁRIO SOB AS CINCO DIRETRIZES DA
+ARQUITETURA DA INFORMAÇÃO PERVASIVA E UBÍQUA NA AMAZON
+BRASIL
+Pedro Henrique Gomes Lima1
+Marcelo Martins da Silva2
+RESUMO
+O presente estudo busca avaliar a experiência do usuário no site da Amazon Brasil com base
+nas cinco diretrizes da arquitetura da informação pervasiva e ubíqua de Andreas Resmini e
+Luca Rosati (2011). A escolha da Amazon se justifica por sua relevância no comércio digital
+brasileiro, que possui uma diversificada massa de usuários no qual a arquitetura da
+informação precisa abranger. O processo metodológico adotado é de natureza qualitativa,
+configurado como um estudo de caso descritivo, que busca inspecionar como o modelo
+conceitual da
+arquitetura da informação da Amazon estrutura a experiência do usuário. A
+análise foi conduzida de forma restrita a apenas o canal interno do sistema, ou seja apenas um
+único canal, o website. A avaliação do site foi realizada em uma conta anônima, sem login,
+para verificar como o modelo conceitual potencializa ou não as diretrizes, cada uma delas
+funciona como um critério de avaliação para inspecionar o modelo do site.
+Palavras-chave: Arquitetura da informação. Amazon. experiência do usuário.
+ODS: 9 - Indústria, Inovação e Infraestrutura
+ABSTRACT
+The present study seeks to evaluate the user experience on the Amazon Brazil website based
+on the five guidelines of pervasive and ubiquitous information architecture by Andreas
+Resmini and Luca Rosati (2011). Amazon was chosen due to its relevance in the Brazilian
+digital commerce landscape, which has a diverse user base that its information architecture
+must encompass. The adopted methodological process is qualitative in nature, configured as a
+descriptive case study that aims to inspect how Amazon's conceptual information architecture
+model structures the user experience. The analysis was restricted to the system's internal
+channel, meaning only a single channel, the website. The website evaluation was conducted
+using an anonymous, non-logged-in account to verify how the conceptual model enhances or
+fails to enhance the guidelines, with each guideline serving as an evaluation criterion to
+inspect the site's model.
+Keywords: Information Architecture. Amazon. User experience.
+SDG: 9 - Industry, innovation and infrastructure
+1 INTRODUÇÃO
+De acordo com Jesse James Garrett (2003, p.81), Arquitetura da Informação é
+responsável pela estruturação da experiência do usuário, determina como as informações são
+2 Endereço eletrônico.
+1 pedrohenriquegomeslima@ufc.br
+2
+transmitidas. Considera que é uma área sobre entender como o indivíduo percebe e processa
+cognitivamente
+as
+informações.
+Dessa
+forma
+a
+Arquitetura
+da
+Informação
+integra
+conhecimentos da Sociologia, da Etnografia, da Psicologia e da Antropologia a fim de ter
+maior chance em ter uma experiência de sucesso.
+Nessa integração de disciplinas ligadas ao indivíduo e modelos conceituais de
+arquitetura da informação, Andrea Resmini e Luca Rosati (2011,p.54-55) defendem que os
+modelos possuam uma pluralidade de direções e perspectivas, que uma rigidez imposta no
+modelo pode limitar sua capacidade de gerar novos conhecimentos e insights durante a
+interpretação.
+Com isto, a finalidade deste trabalho é avaliar a experiência do usuário de um
+canal interno, no caso o site da Amazon Brasil, com a perspectiva das cinco diretrizes de
+arquitetura da informação. Foi adotado uma abordagem qualitativa de estudo de caso para
+inspecionar e verificar como o modelo conceitual de arquitetura da informação da Amazon
+possui estratégias que potencializam as diretrizes.
+2 FUNDAMENTAÇÃO TEÓRICA
+Ao definirem o conceito de cada diretriz, os autores Resmini e Rosati (2011) o
+dividem em dois níveis. O interno, que é como aquela diretriz, pode ser aplicada em um único
+canal ou meio. Já o externo lida com a experiência em vários canais, o que eles descrevem
+como uma experiência multimídia.
+Por não abranger a experiência multimídia(externo), as diretrizes na seção de
+análise serão apenas relacionadas à perspectiva interna, ou seja a apenas um canal, este
+trabalho tem como foco principal a explicação do conceito e suas atribuições no caso
+selecionado.
+2.1 Diretrizes
+3 METODOLOGIA
+A presente pesquisa adotou uma abordagem qualitativa em um estudo de caso,
+com o objetivo de avaliar a experiência de usuário no site da Amazon Brasil a partir das
+diretrizes de Arquitetura da Informação Pervasiva de Resmini e Rosati (2011). A metodologia
+se baseia na verificação das características do site que potencializa ou não as diretrizes
+apresentadas na fundamentação teórica.
+3
+A escolha da Amazon Brasil justifica-se por sua relevância no cenário do
+comércio digital e pela complexidade de sua arquitetura da informação, que abrange uma
+vasta quantidade de dados, produtos e serviços.
+Devido à limitação do trabalho, a avaliação se restringe à diretriz interna do
+sistema, um único canal, o próprio website. Cada diretriz será utilizada como um critério de
+avaliação para inspecionar o modelo conceitual de arquitetura da informação do site da
+Amazon, e será feito em uma conta anônima, sem login.
+A diretriz de criação de lugar avalia como a interface do site ajuda o usuário a se
+orientar e a construir um senso de familiaridade, considerando sua capacidade de reduzir a
+desorientação e aumentar a legibilidade dos caminhos. Resiliência analisa a flexibilidade do
+site em acomodar diferentes estratégias de busca e navegação. Redução examina as estratégias
+de organização e apresentação das informações e produtos para minimizar a sobrecarga
+cognitiva e o estresse do usuário durante o processo de escolha. Correlação, como o site
+sugere conexões relevantes entre produtos e informações para ajudar os usuários a atingir seus
+objetivos a fim de criar uma experiência personalizada. Consistência, verifica a coesão interna
+do site e o seu modelo conceitual de arquitetura da informação.
+4 RESULTADOS
+4.1 Criação de lugar
+A Amazon no Brasil é uma empresa do varejo digital, a ausência de pontos de
+venda físicos é compensada pela aplicação do isotipo em um elemento que se torna o
+principal ponto de contato material com o indivíduo, a caixa de embalagem. É utilizada para
+criar uma memória afetiva e tangível.
+Essa embalagem não é apenas um item utilitário, mas, sim, como um veículo de
+comunicação da marca Amazon, transformando um objeto comum em um ativo de marketing
+que vincula a experiência de compra online a uma experiência física positiva de receber o
+produto comprado. Essa estratégia reforça o reconhecimento da marca e consolida uma
+conexão emocional com o indivíduo, apesar de ser uma empresa de vendas exclusivamente
+digital, isso é evidenciado na tela inicial que utiliza diversas caixas e outros objetos com o
+isotipo a fim de ambientar o usuário.
+4.2 Resiliência
+Na tela inicial, a Amazon oferece duas formas de acesso à informação, que
+predominantemente são produtos. A primeira forma é a procura ativa, no qual o indivíduo tem
+noção do que deseja e quer buscar diretamente, para isso a Amazon disponibiliza a barra de
+pesquisa. A segunda estratégia que cobre os demais métodos de busca de Bates(2002) é pela
+apresentação de uma catalogação que apresenta imagens com objetos(produtos) relacionados
+4
+a essa categoria. Por exemplo, a seção que possui a categoria de dia das crianças com
+brinquedos infantis.
+4.3 Redução
+Para mitigar a sobrecarga cognitiva, a Amazon emprega uma estratégia de
+agrupamento e progressão hierárquica na sua tela inicial. Em vez de expor todos os seus
+produtos de uma vez, a interface reduz a visibilidade ao apresentar os produtos por
+progressão. Por exemplo, o grande grupo Ambiente é separado por quarto, sala, cozinha e
+escritório e ao selecionar um deles aparece uma lista com objetos comuns nesse ambiente,
+para aí sim, apresentar os diversos produtos dessa categoria.
+4.4 Correlação
+Essa diretriz é prejudicada pela ausência de um perfil individual consolidado, ou
+seja, pela falta de dados específicos sobre o comportamento ou as preferências do usuário.
+Contudo, o sistema ainda consegue fornecer algumas recomendações de correlação
+contextuais baseadas em dados gerais de outros usuários. Por exemplo, se alguém compra
+itens de escritório, o sistema consegue recomendar outros objetos comuns que são comprados
+juntos, outro exemplo é ao tentar comprar um instrumento musical ele sugere um afinador e
+um suporte.
+4.5 Consistência
+5
+A avaliação demonstra que a Amazon projeta uma estrutura de mediação
+informacional consistente na tela inicial do cliente. A redução na interface otimiza a
+navegação ao apresentar produtos por progressão e categorias, facilitando o processamento da
+informação pelo usuário. A Resiliência garante que diferentes estilos de busca sejam
+suportados. Ao transformar um elemento físico utilitário da caixa em um ativo de marca
+(Criação de Lugar), e ao manter a relevância das sugestões (Correlação), a Amazon alinha
+seus sistemas de catalogação e classificação aos objetivos do usuário, reforçando a percepção
+de um sistema coeso e adaptativo.
+4 CONCLUSÃO
+Este estudo teve como objetivo analisar a experiência do usuário no site da
+Amazon Brasil com base nas cinco diretrizes de Arquitetura da Informação Pervasiva
+propostas por Resmini e Rosati (2011). Foi percebido que há uma aplicação estratégica para
+cada diretriz, para criação de lugar houve um esforço em utilizar a caixa da embalagem em
+um componente para vincular o reconhecimento da marca e uma conexão ao indivíduo; A
+interface é altamente adaptável a diferentes formas de busca para diferentes intenções
+potencializando a resiliência; Para a redução a tela inicial apresenta os itens por agrupamento
+de uma grande categoria e progressão hierárquica, o que reduz a visibilidade de itens com
+menor interesse, que por consequência diminui a sobrecarga cognitiva; Correlação foi afetada
+devido a falta de um perfil individual, apesar disso foi possível observar que ele ainda realiza
+sugestões de acordo com o contexto de compra; O modelo demonstra uma estrutura de
+mediação informacional consistente na tela inicial, no qual todas as outras diretrizes se
+alinham para manter a coesão e ser adaptativo. Com isso é possível afirmar que o site da
+Amazon Brasil possui um modelo de arquitetura da informação capaz de criar uma
+experiência de usuário estruturada, adaptável e com conexão emocional, o que auxilia no
+desafio de atender um grande público devido a seu modelo de negócio.
+REFERÊNCIAS
+BATES, Marcia J. Toward an Integrated Model of Information Seeking and Searching.
+Fourth International Conference on Information Needs: Seeking and Use in Different
+Contexts, Lisbon, Portugal, v. 3, p. 1-15, 11 set. 2002. Disponível em: https://pages.gseis.ucla
+.edu/faculty/bates/articles/info_SeekSearch-i-030329.html. Acesso em: 14 jun. 2025.
+DOURISH, Paul; HARRISON, Steve. Re-Place-ing Space: The Roles of Place and Space in
+Collaborative
+Systems.
+ACM
+CONFERENCE
+ON
+COMPUTER
+SUPPORTED
+COOPERATIVE WORK, Boston, MA, EUA, p. 67-76, 1996. DOI 10.1145/240080.240193.
+Disponível em: http://sonify.psych.gatech.edu/~ben/references/harrison_re-place-ing_space.
+pdf. Acesso em: 18 jun. 2025.
+GARRETT, Jesse James. The elements of user experience: User-centered design for the web
+and beyond. 2. ed. New Riders, 2003.
+RESMINI, Andrea; ROSATI, Luca. Pervasive Information Architecture: Designing
+Cross-Channel User Experiences. 1. ed. Morgan Kaufmann, 2011.

@@ -1,0 +1,57 @@
+APOIO ACADÊMICO EM FUNDAMENTOS DA PROGRAMAÇÃO E PROGRAMAÇÃO 
+ORIENTADA A OBJETOS: EXPERIÊNCIA NO PROGRAMA DE INICIAÇÃO ACADÊMICA 
+ 
+Kelton Martins Nojosa de Oliveira, David Sena Oliveira 
+ 
+Universidade Federal do Ceará(UFC) - Campus Quixadá 
+Av. José de Freitas Queiroz, 5003 – Cedro, 63902-580 - Quixadá-CE 
+keltonmartins@ufc.br, sena@ufc.br 
+ 
+RESUMO 
+ 
+Iniciamos o projeto “Monitoria de Programação Integrada” a partir da observação de que a maioria 
+dos estudantes apresenta grandes dificuldades no aprendizado inicial de programação, um desafio 
+recorrente em cursos de Tecnologia da Informação devido, sobretudo, à falta de prática contínua e à 
+complexidade dos conceitos. Em Fundamentos da Programação, identificamos que os alunos 
+geralmente enfrentam problemas para converter a lógica desenvolvida em sala de aula em códigos. 
+Já em Programação Orientada a Objetos, as maiores limitações envolvem a assimilação da sintaxe 
+específica da linguagem adotada e a compreensão dos conceitos, por meio de exemplos 
+insuficientemente estruturados. Essa dificuldade inicial compromete o desempenho acadêmico e 
+contribui para elevados índices de reprovação nas disciplinas subsequentes. O objetivo deste 
+trabalho é oferecer um suporte acadêmico especializado e contínuo aos estudantes, atuando de 
+forma proativa junto àqueles que demonstram esforço, mas encontram obstáculos técnicos, e, 
+principalmente, os alunos mais retraídos que dificilmente pedem ajuda. Visamos diretamente a 
+redução das taxas de reprovação e uma base sólida de conhecimento em programação, essencial 
+para o sucesso dos alunos nos semestres seguintes, sendo este o produto principal que entregamos. 
+A fundamentação teórica que sustenta o projeto apoia-se na compreensão de que a prática reflexiva 
+e constante é o pilar para a aprendizagem de programação. Reconhecemos que o domínio de 
+habilidades lógicas e sintáticas exige que o aluno se engaje na resolução frequente de desafios e 
+exercícios. Acreditamos que, ao forçar o aluno a 'debugar' o próprio código, estamos estimulando 
+não apenas a aplicação, mas a análise e o desenvolvimento de novas soluções, levando a um 
+aprendizado mais profundo. Essa abordagem de aprendizagem ativa prioriza a fixação do conteúdo, 
+reforçando a neuroplasticidade e a capacidade de resolver problemas complexos. Utilizamos essa 
+premissa para guiar todas as nossas interações, garantindo que o aprendizado seja duradouro e 
+aplicável no dia a dia. A metodologia que adotamos consistiu na implementação de monitorias 
+presenciais e regulares nos laboratórios de informática. Realizamos as atividades com turmas de 
+aproximadamente 25 a 50 alunos, garantindo um alcance significativo. Preparamos materiais 
+suplementares, como listas de exercícios e guias de referência rápida (disponíveis em ambientes de 
+prática como "FUP IS FUN" e "POO IS FUN" no Moodle, além da biblioteca TKO do GitHub), que 
+complementam o apoio individualizado. O procedimento central envolveu o monitor fornecer um 
+apoio individualizado e detalhado, que incluiu a análise dos códigos desenvolvidos pelos alunos, a 
+identificação e explicação dos bugs e da sintaxe, o esclarecimento de dúvidas e a proposição de 
+boas práticas de programação para otimizar o código. Com a execução das monitorias, os resultados 
+esperados são bastante promissores e abrangentes. Antecipamos uma melhoria mensurável no 
+desempenho geral dos estudantes, refletida nas notas e na taxa de conclusão das disciplinas. 
+Projetamos a construção de uma base de conhecimento mais robusta que servirá como alavanca 
+para os semestres posteriores. Destacamos o impacto na confiança dos alunos ao programar e a 
+maior participação ativa daqueles que, no início, se mostravam retraídos, fato que demonstra o 
+sucesso da abordagem personalizada. Avaliamos que a intervenção atua diretamente na motivação 
+intrínseca e na autoeficácia do estudante. Concluímos, portanto, que a monitoria integrada 
+desempenha um papel insubstituível no processo de aprendizagem de programação. O projeto 
+servirá para complementar de maneira eficaz a atuação do professor em turmas numerosas, 
+preenchendo as lacunas de compreensão que o ensino massivo inevitavelmente deixa. Garantimos 
+que o estudante receba a atenção que ele precisa, para formar profissionais mais competentes e 
+confiantes. 
+ 
+Palavras-chave: Monitoria. Programação. Aprendizagem.  
+ODS: 4, Educação de qualidade 

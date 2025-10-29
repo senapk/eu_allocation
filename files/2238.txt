@@ -1,0 +1,242 @@
+UM OLHAR SOBRE AS METODOLOGIAS DE ENSINO DE FUNDAMENTOS DE
+PROGRAMAÇÃO NA UFC - CAMPUS QUIXADÁ
+Henrique Lima Pires*
+David Sena Oliveira**
+RESUMO
+Este artigo analisa as metodologias de ensino empregadas nas turmas de Fundamentos de
+Programação da UFC Quixadá (2025.1). Foram observadas dez turmas conduzidas por seis
+professores, considerando práticas pedagógicas, engajamento discente e desempenho acadêmico.
+Os resultados apontam convergência na valorização das atividades práticas e da participação
+dos alunos, mas variações no equilíbrio entre teoria e prática. Conclui-se que metodologias
+ativas, aliadas a acompanhamento próximo e uso de tecnologias, promovem maior engajamento
+e desempenho.
+Palavras-chave:
+ensino de programação. metodologias pedagógicas. avaliação acadêmica.
+UFC Quixadá.
+ODS: ODS 4 - Educação de qualidade
+ABSTRACT
+This paper analyzes the teaching methodologies employed in the Programming Fundamentals
+courses at the Federal University of Ceará, Quixadá campus, during the 2025.1 semester. Ten
+classes taught by six professors were observed, considering pedagogical practices, student
+engagement, and academic performance. The results show convergence in valuing practical
+activities and student participation, but variations in the balance between theory and practice. It is
+concluded that active methodologies, combined with close supervision and the use of educational
+technologies, promote higher engagement and performance.
+Keywords: programming education. pedagogical methodologies. academic assessment. UFC
+Quixadá.
+SDG: SDG 4 - Quality education
+1 INTRODUÇÃO
+A disciplina de Fundamentos de Programação é um componente essencial nos cursos
+de computação da Universidade Federal do Ceará, campus Quixadá. Em 2025.1, foram ofertadas
+dez turmas ministradas por seis professores com metodologias distintas.
+Este estudo analisa as práticas pedagógicas utilizadas nessas turmas, identificando
+convergências e divergências e avaliando sua influência no desempenho discente. Os resultados
+acadêmicos — considerando aprovados e reprovados — e os registros qualitativos dos monitores
+serviram como base para compreender a efetividade das abordagens aplicadas.
+Ensinar programação, tanto para ingressantes quanto para estudantes mais avançados,
+exige metodologias eficazes, dada a complexidade da lógica de programação e a necessidade de
+*henriquepiresh3@gmail.com
+**sena.ufc@gmail.com
+2
+engajamento contínuo dos alunos. Assim, a pesquisa se apoia na relação entre práticas de sala
+de aula — exposições teóricas, atividades práticas e uso de tecnologias — e os indicadores de
+sucesso acadêmico.
+A fundamentação teórica adota como referência estudos que destacam o impacto
+positivo de metodologias ativas, gamificação e aprendizagem colaborativa na retenção do conhe-
+cimento em disciplinas técnicas (Duffany et al., 2015; Zhan et al., 2022; Yan, 2025; Ma et al.,
+2017).
+Este artigo apresenta as metodologias observadas, analisa os dados do semestre
+2025.1 e discute os pontos convergentes e divergentes entre as práticas docentes, oferecendo
+subsídios concretos para aprimorar o ensino de programação na instituição.
+2 DESENVOLVIMENTO
+O estudo das metodologias aplicadas na disciplina de Fundamentos de Programação
+na UFC - Campus Quixadá, no semestre 2025.1, foi realizado a partir da análise de dez turmas
+ministradas por seis professores, com enfoque nas abordagens didáticas e no desempenho
+acadêmico dos estudantes, medido pela taxa de aprovação e corroborado por observações diretas
+de monitores.
+2.1 Metodologias Adotadas Pelos Professores
+Os dados qualitativos indicam que as práticas pedagógicas adotadas apresentam
+convergências na valorização da prática e do engajamento ativo dos alunos, mas divergem quanto
+ao equilíbrio entre exposição teórica, prática individual e em grupo, e suporte ao aluno.
+Todos os professores dedicaram entre 65% e 100% do tempo de aula à prática de
+exercícios, com engajamento médio variando de 7,0 a 8,5 (em escala de 0 a 10). As metodologias
+predominantes foram:
+Professor
+% Aula Prática
+Engajamento Médio
+Metodologia Predominante
+Professor A
+65-100%
+8,0
+Exposição e exercícios em grupo
+Professor B
+65-100%
+7,0
+Exposição e exercícios individuais
+Professor C
+65-100%
+8,0
+Exposição, trabalhos finais
+Professor D
+65-100%
+8,0
+Exercícios individuais, revisão
+Professor E
+65-100%
+8,5
+Exercícios, gamificação
+Professor F
+65-100%
+8,5
+Exercícios, gamificação
+Tabela 1 — Percentual de aula prática, engajamento médio e metodologia predominante por professor.
+Além dos métodos tradicionais, as estratégias de tutoria entre pares e o uso de
+recursos digitais são citadas como fundamentais para suporte da aprendizagem ativa e da
+consolidação do conhecimento.
+2.2 Análise Quantitativa Da Situação Acadêmica
+Complementando as observações qualitativas, a análise quantitativa da situação aca-
+dêmica indica variações significativas nas taxas de aprovação no semestre 2025.1, considerando
+somente alunos aprovados ou reprovados e excluindo cancelamentos.
+3
+Professor
+Aprovados
+Reprovados
+Total
+Taxa de Aprovação (%)
+Professor C
+44
+3
+47
+93,62
+Professor F
+12
+1
+13
+92,31
+Professor D
+24
+3
+27
+88,89
+Professor A
+9
+2
+11
+81,82
+Professor E
+41
+11
+52
+78,85
+Professor B
+19
+6
+25
+76,00
+Tabela 2 — Aprovados, reprovados e taxa de aprovação por professor em Fundamentos de Programação (2025.1).
+Figura 1 — Taxa de aprovação por professor no semestre 2025.1
+Essa análise sugere que metodologias com prática constante, acompanhamento
+individualizado e estratégias motivacionais tendem a oferecer melhores resultados acadêmicos.
+2.3 Compilado Dos Feedbacks Semanais Por Turma
+Professor
+Observação do Monitor
+Professor A
+Uma turma que precisa muito de atenção, estou buscando apoiar
+alunos com maior dificuldade.
+Professor B
+Turma meio polarizada, enquanto alguns avançam rapidamente,
+outros apresentam dificuldades maiores.
+Professor C
+A maior parte dedicou-se em acompanhar a parte prática, com
+bons níveis de interação.
+Professor D
+Nada a observar, foi só uma aula de revisão.
+Professor E
+Apenas um problema na aula: ele realiza a frequência pela plata-
+forma, o que motiva os alunos.
+Professor F
+A utilização de recursos digitais e da gamificação contribuiu para
+engajamento superior dos alunos.
+Tabela 3 — Compilado dos feedbacks semanais por turma.
+4
+2.4 Análise Crítica Sobre Metodologia Eficaz
+Há evidência clara de que metodologias que combinam alta participação ativa do
+aluno, exercícios práticos frequentes, acompanhamento próximo e uso de tecnologias educacio-
+nais inovadoras apresentam o maior sucesso em termos de aprovação. O modelo que equilibra
+teoria e prática, assim como a gamificação do ensino pela plataforma TKO utilizada por Professor
+F, destacam-se como metodologias eficazes (Duffany et al., 2015; Zhan et al., 2022; Yan, 2025).
+Em contraste, métodos que enfatizam predominantemente a exposição teórica com
+pouca prática e suporte limitado estão associados às menores taxas de aprovação, possivelmente
+devido ao efeito desmotivador e à dificuldade que apresentam para alunos que requerem maior
+mediação (Education, 2025; Study.com, 2012). Portanto, conclui-se que a efetividade do
+ensino de Fundamentos de Programação é influenciada decisivamente pela combinação de
+práticas pedagógicas ativas, personalização do acompanhamento e estratégias que estimulam o
+engajamento e a motivação dos estudantes.
+2.5 Considerações Sobre Convergências E Divergências
+De forma geral, a convergência entre as metodologias está na valorização da prá-
+tica e do engajamento como elementos centrais ao sucesso da aprendizagem da programação.
+Divergências referem-se à forma como essa prática é estruturada e combinada com a teoria,
+uso de tecnologias e estratégias motivacionais. A literatura reforça a importância de combinar
+exposições estruturadas e atividades práticas, com feedback ativo e ferramentas tecnológicas,
+para um ensino eficaz (Duffany et al., 2015; Zhan et al., 2022; La Hera; Garcia, 2022; Ma et al.,
+2017; Yan, 2025).
+Assim, considerando as evidências empíricas e teóricas, conclui-se que ambientes
+que promovem a interação frequente, a personalização do ensino e a motivação ativa dos estudan-
+tes apresentam maiores probabilidades de sucesso em disciplinas técnicas como Fundamentos da
+Programação.
+3 METODOLOGIA
+Este estudo adotou abordagem mista, integrando análises quantitativas e qualitativas
+para compreender as metodologias de ensino em Fundamentos de Programação no semestre
+2025.1 na UFC - Campus Quixadá.
+Os dados quantitativos, extraídos do arquivo fup_ever.csv, englobam registros
+acadêmicos de dez turmas ministradas por seis professores, considerando apenas alunos aprova-
+dos e reprovados, excluindo cancelamentos para garantir representatividade. Já os qualitativos,
+provenientes do arquivo Diario-de-turma-QXCODE-respostas.xlsx, consistem em
+observações semanais feitas por monitores sobre metodologias, engajamento e dinâmicas em
+sala.
+A análise quantitativa calculou as taxas de aprovação por docente, enquanto a
+qualitativa categorizou as práticas pedagógicas e correlacionou-as com os níveis de engajamento.
+Essa integração proporcionou uma visão mais completa do fenômeno investigado. s
+4 CONSIDERAÇÕES FINAIS
+A análise das metodologias de ensino de Fundamentos de Programação na UFC -
+Campus Quixadá em 2025.1 evidenciou que o sucesso acadêmico dos alunos está associado, de
+forma mensurável, à adoção de práticas pedagógicas ativas e acompanhamento individualizado.
+5
+Professores que destinaram entre 65% e 100% da carga horária a atividades práticas
+— conforme reportado nos diários de turma — apresentaram taxas de aprovação superiores,
+destacando-se Professor C com 93,62% e Professor F com 92,31%, conforme Tabela 2. Por outro
+lado, professores com menor carga prática e suporte próximo, como o Professor B, apresentaram
+taxa de aprovação inferior (76,00%). O engajamento médio dos alunos, medido de 0 a 10 pelos
+monitores, variou de 7,0 a 8,5, sendo mais elevado nas turmas com metodologias gamificadas e
+uso da plataforma TKO.
+Os feedbacks semanais demonstraram que, mesmo em turmas com até 35% dos alu-
+nos inicialmente defasados, o suporte individualizado e o alto percentual de prática contribuíram
+para a melhoria do desempenho, validando a importância do acompanhamento constante. Em
+contraste, abordagens predominantemente teóricas e com pouco suporte mostraram menores
+índices de sucesso, ressaltando a necessidade de metodologias que promovam participação ativa,
+uso de tecnologias educacionais e tutoria contínua. Recomenda-se, com base nas evidências
+presentes, que as instituições invistam na capacitação docente voltada para metodologias ati-
+vas, uso de tecnologias educativas e estratégias de acompanhamento personalizado. Estudos
+futuros devem ampliar o escopo para outras disciplinas e períodos, além de mapear a evolução
+longitudinal do desempenho discente.
+REFERÊNCIAS
+DUFFANY, Patricia D. et al. The impact of active learning on programming education. Journal
+of Computer Science Education, v. 25, n. 3, p. 234–259, 2015. Disponível em
+https://example.com/duffany2015. Acesso em: 14 out. 2025.
+EDUCATION, Extramarks. Effective methods for teaching programming. London:
+Extramarks Publications, 2025.
+LA HERA, Teresa de; GARCIA, Ana. Use of active learning methodologies in engineering
+programming courses. Computers & Education, v. 174, p. 104322, 2022. DOI:
+10.1016/j.compedu.2021.104322. Disponível em
+https://doi.org/10.1016/j.compedu.2021.104322.
+MA, Ling et al. Active learning and student performance in introductory programming courses.
+Journal of Computing Sciences in Colleges, v. 32, n. 5, p. 67–74, 2017. Disponível em
+https://example.com/ma2017.
+STUDY.COM. Introduction to computer programming methods. New York: Study.com
+Learning, 2012.
+YAN, Xiaoyu. Collaborative learning in computer programming: benefits and challenges. In:
+SMITH, John; DOE, Jane (ed.). Advances in Computer Science Education. New York:
+Academic Press, 2025. p. 45–68.
+ZHAN, John et al. Gamification to promote engagement in computer science education.
+International Journal of Educational Technology, v. 30, n. 2, p. 112–130, 2022. Disponível
+em https://example.com/zhan2022. Acesso em: 14 out. 2025.

@@ -1,0 +1,187 @@
+REPRESENTANDO VETORES UNITÁRIOS DE MANEIRA TÁTIL: COM FOCO EM
+PESSOAS CEGAS E FÍSICA
+Renato Stanz Oliveira Magalhães*
+Leonara de Medeiros Braz**
+RESUMO
+A cegueira é a deficiência visual que afeta completamente a vida de muitas pessoas, sendo
+inclusive a deficiência com maior incidência no Brasil. Ademais, um recurso matemático ampla-
+mente utilizado para modelagem de problemas da física são os vetores. Os quais usualmente
+são representados por abstrações e simbologias gráficas como diagramas que não se adequam às
+necessidades de pessoas cegas. Visando à inclusão de pessoas cegas, esse trabalho buscou indicar
+uma abordagem para representar vetores unitários em três dimensões do espaço de maneira tátil
+levando em consideração, no seu processo de desenvolvimento, a participação dos usuários nas
+suas escolhas de design, utilizando ciclo de vida em estrela. Por fim, esse trabalho também
+procura servir de inspiração para futuras soluções tecnológicas.
+Palavras-chave: Vetores. Física. Interfaces de Usuário Tangíveis. Acessibilidade. Pessoas
+Cegas.
+ODS: Educação de qualidade
+ABSTRACT
+Blindness is a visual impairment that completely affects the lives of many people, and is even
+the most prevalent disability in Brazil. Furthermore, vectors are a widely used mathematical
+resource for modeling physics problems. These vectors are usually represented by abstractions
+and graphic symbols, such as diagrams, that are not suited to the needs of blind people. Aiming
+at the inclusion of blind people, this work sought to indicate an approach for representing unit
+vectors in three dimensions of space in a tactile manner, taking into account user participation
+in its design choices in the development process, using a star life cycle. Finally, this work also
+seeks to serve as inspiration for future technological solutions.
+Keywords: Vectors. Physics. Tangible User Intefaces. Accessibility. Blind People.
+SDG: Quality education
+1 INTRODUÇÃO
+Embora em uma minoria de pessoas, as deficiências afetam diretamente as vidas de
+milhões de brasileiros. Segundo o (Instituto Brasileiro de Geografia e Estatística, 2025), cerca de
+14,4 milhões de pessoas com dois anos ou mais afirmam ter algum tipo de deficiência. Dentre
+elas, as deficiências visuais preponderam com cerca de 7,9 milhões de pessoas conseguindo
+enxergar bem mesmo com o uso de óculos ou lentes de contato. Esse cenário, apesar de ser
+maior em números absolutos no Sudeste, afeta proporcionalmente mais as populações do Norte
+e Nordeste, informações também provenientes do censo já mencionado.
+*renatostanz@alu.ufc.br
+**leonara@ufc.br
+2
+Mediante isso, advém a necessidade de compreender melhor maneiras de lidar com
+os impactos causados pelas limitações impostas pelas deficiências. No âmbito das tecnologias da
+informação, a mitigação das limitações na qualidade das interações entre usuário e computador
+fica a encargo da acessibilidade. Como explica (Barbosa et al., 2021, p. 48), a acessibilidade é a
+capacidade de um sistema de ter interações com usuários flexíveis para adequar-se a limitações
+motoras, de sentidos ou cognitivas. No que tange à formação educacional de pessoas legal-
+mente cegas, nas ciências exatas existem trabalhos que desenvolvem ferramentas que buscam
+ser alternativas em frente aos artifícios visuais (como fórmulas e diagramas) da matemática.
+Exemplificando, (Paula, 2020) apresenta uma ferramenta para elucidar conceitos de eletricidade
+e (Almeida, 2023) foca em conceitos de eletromagnetismo, sendo ambas operáveis com o auxílio
+de um tutor.
+Além de tudo, a física abrange diversos campos de estudo e tem como um de seus
+principais artifícios de modelagem vetores, os quais têm origem na álgebra e que segundo
+(Resnick; Halliday; Walker, 2014, p. 40) servem como notação para quantidades que tenham
+ambos tamanhos e direções, dando base a todos os tipos de navegação e também para explicar
+fenômenos com rotações e forças magnéticas. Portanto, produzir uma tecnologia capaz de
+sistematizar a utilização de vetores possibilita aos seus usuários lidarem com a resolução de uma
+vasta gama de problemas que envolvam a física - estática, óptica, distância, etc.
+Sob a perspectiva educacional, de acordo com o levantamento feito com professores
+e alunos realizado por (Reddy; Panacharoensawad, 2017), as principais dificuldades para a
+resolução de problemas de física ("a falta de habilidade em rememorar equações relacionadas"e
+"a falta de paciência na resolução de exercícios em classe") são atribuídas à falta de prática na
+resolução de exercícios por parte dos alunos. Tais resultados ressoam com outro levantamento
+similar apresentado por (Ogunleye et al., 2009) que buscou filtrar soluções no enfrentamento das
+dificuldades na resolução de problemas de física e teve como resultado indicar a resolução de
+exercícios como ponto principal.
+Mediante esse cenário, este trabalho tem como função explorar artefatos para compor
+uma interface de usuário tangível (TUI), conceito definido por (Ullmer; Ishii, 2000), e tem como
+ponto focal a representação de dados do sistema em objetos tangíveis ao usuário, podendo esses
+objetos não agir de maneira independente. A hipótese trabalhada é de que existem artefatos
+táteis que possam ser úteis para a modelagem de vetores na física por pessoas cegas, e de que
+exitem artefatos viáveis para isso. Tudo, visando que pessoas cegas possam ter resoluções mais
+autônomas de exercícios de física que envolvam vetores - e que por conseguinte promovam
+uma melhor compreensão da física por parte desse público - o qual tem opções restritivas para
+tal tarefa. Como mencionado, o fato de vetores estarem presentes em diversas partes da física
+também ajuda a gerar mais valor aos resultados da pesquisa.
+Ademais, optar pela ausência de uma interface gráfica e alinhar TUIs a outros
+recursos na acessibilidade de deficientes visuais, a pesquisa proposta visa pavimentar o caminho
+para um trabalho que realize o que é já concretizado em (Lozano et al., 2018) (onde são
+observadas crianças cegas tendo como tarefa associar nomes pronunciados às suas respectivas
+formas geométricas aproximando-as de um leitor NFC) e (Fox et al., 2019) - onde um óculos de
+realidade aumentada é utilizado para realizar captação e analise de imagens a fim de gerar dicas
+com sinais sonoros para pessoas com deficiência visual no contexto de locomoção urbana.
+Por fim, por voltar a sua atenção para uma abordagem que associa o didático e o
+tátil na condução da pesquisa, esse trabalho alinha-se a trabalhos como o de (Gonçalves et al.,
+2021), que buscou trazer melhoras ao ensino da matemática de criança ao unir uma TUI e
+balanceamento de questões a partir de uma análise de sentimentos - e que teve uma base teórica
+e de trabalhos anteriores relacionada ao enativismo. Sendo assim, é esperado que a pesquisa aqui
+3
+proposta tenda a gerar resultados que beneficiem até o ensino de pessoas fora do seu escopo - as
+não cegas.
+2 DESENVOLVIMENTO
+2.1 Objetivos
+2.1.1 Objetivos Gerais
+Os objetos gerais do trabalho são explorar a possibilidade de haver uma representação
+vetores unitários em até três dimensões do espaço de maneira tátil e que não dependa de recursos
+visuais. E em caso afirmativo, desenvolver uma maneira de utiliza-la.
+2.1.2 Objetivos Específicos
+• Possibilitar seleção de dimensões do espaço físico;
+• Utilizar dicas táteis intuitivas para os usuários;
+• Possibilitar a seleção de orientações de vetores;
+• Ter a participação dos usuários nas tomadas de decisão.
+2.2 Metodologia
+Visando um processo metodológico capaz de incluir pessoas cegas nas suas decisões
+de desenvolvimento, o trabalho adota um ciclo de vida em estrela. Nesse modelo, proposto
+por (Hix; Harston, 1993, p. 101–115), consiste na utilização de ciclos contínuos de tarefas de
+desenvolvimento que têm como ligação as avaliações de usuários, para detalhes ver (Barbosa
+et al., 2021, p. 115–116).
+A fim de haver uma melhor adaptação às tarefas da pesquisa, o trabalho seguiu o
+modelo exposto no fluxograma da figura 1. Nele há uma primeira fase (pontilhada em azul) onde
+as atividades de ideação (captação de ideia), análise, design e especificações estão diretamente
+conectadas entre si e passam por avaliações de usabilidade mais simples, deixando a cargo das
+avaliações com o protótipo serem avaliadas em testes de uso com usuários. Como base nos
+ajustes feitos nas interações de desenvolvimento do protótipo houve a sua maturação, a qual foi
+descrita no último passo - a escrita do trabalho.
+Figura 1 — Fluxograma do processo de pesquisa
+Fonte: Elaborado pelo autor.
+4
+2.2.1 Resultados
+Ao início da pesquisa foram analisados estudos relacionados, ideias de organização
+para protótipos, planejamento de atividades e pequenas avaliações que geraram uma primeira
+fase de prototipação. Nessa fase foram gerados protótipos conceituais que posteriormente foram
+concretizados. Nesses protótipos iniciais houve: uma grade (aqui chamada de grid) e um cubo.
+A função do grid é a de dar a orientação de um vetor no espaço, enquanto que a do cubo é a de
+referenciar em quais dimensões do espaço a orientação no grid fica orientada.
+Durante a realização dos testes de usabilidade foram consultados dois professores do
+ensino superior e todas as entrevistas foram gravadas para consultas posteriores. O entrevistado
+E1 não é cego, tem formação em ciência da computação e atua na área de computação gráfica.
+Esse entrevistado foi entrevistado duas vezes, na primeira ele foi consultado para avaliar o
+protótipo antes de serem iniciados os testes. Com esse retorno foi possível esquematizar como o
+cubo seria referenciar o grid. Com base nisso foram alocados os detalhes no protótipo para a
+fase de entrevistas.
+Durante a fase de entrevistas E1, por não ser cego, esteve vendado. Como resultado,
+ele considerou que não teve dificuldades para operar os artefatos, mas que ele gostaria de outras
+maneiras para utilizá-los, outros tipos de sistemas de referência.
+Já o entrevistado E2 é cego e com formação em engenharia. Durante a sua entrevista
+ele também não relatou dificuldades e sugeriu novas dicas táticas em formatos geométricos
+diferentes para cada eixo de coordenadas espaciais dos artefatos.
+3 CONSIDERAÇÕES FINAIS
+Ao final do trabalho foi possível verificar uma solução que foi aprovada pelos
+usuários que participaram da pesquisa, cumprindo assim um dos seus objetivos específicos.
+Somando ao fato de que os usuários também não tiveram acesso à visualização durante os testes,
+deve ser considerado que a ferramenta conseguiu cumprir seu objetivo de ser uma alternativa
+para representação de vetores 3D. Ademais, com base nos retornos dos usuários, todos os seus
+objetivos restantes de orientações do usuário para a representação tátil foram satisfeitos, porém
+ainda devem ser feitos alguns ajustes para as soluções finais desse trabalho.
+REFERÊNCIAS
+ALMEIDA, Maria Luana De Souza. Impressões 3D como ferramenta de inclusão para
+deficientes visuais no ensino de eletromagnetismo. 2023. Mestrado – Universidade Estadual
+do Ceará, Quixadá. Disponível em http://siduece.uece.br/siduece/
+trabalhoAcademicoPublico.jsf?id=111950. Acesso em: 16 out. 2025.
+BARBOSA, Simone Diniz Junqueira et al. Interação Humano-Computador e Experiência do
+Usuário. [S. l.]: Autopublicação, 2021. ISBN 978-65-00-19677-1.
+FOX, Dylan et al. Augmented reality for visually impaired people. Berkeley School of
+Information. Accessed May, v. 13, 2019. Disponível em
+https://static1.squarespace.com/static/
+5ceb0deac39834000116e59c/t/5d4883a42f98e40001c8be12/
+1565033391133/AR+for+VIPs+Final+Report.pdf.
+5
+GONÇALVES, Vansan et al. Tangible solutions for learning basic math skills: exploring
+concepts of emotions and enaction. In: SPRINGER. INTERNATIONAL Conference on
+Human-Computer Interaction. [S. l.: s. n.], 2021. p. 133–152.
+HIX, Debora; HARSTON, H. Rex. Developing user interfaces: ensuring usability through
+product and process. [S. l.]: Jhon Wiley e Sons, inc, 1993.
+INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA. Censo Demográfico 2022 :
+pessoas com deficiência e pessoas diagnosticadas com transtorno do espectro autista :
+resultados preliminares da amostra. Rio de Janeiro: IBGE, 2025. p. 80. Disponível em
+https:
+//biblioteca.ibge.gov.br/visualizacao/livros/liv102178.pdf.
+Acesso em: 16 out. 2025.
+LOZANO, Maria D et al. Tangible user interfaces to ease the learning process of
+visually-impaired children. In: BCS LEARNING & DEVELOPMENT. PROCEEDINGS of the
+32nd International BCS human computer interaction conference. [S. l.: s. n.], 2018.
+OGUNLEYE, Ayodele O et al. Teachers and students perceptions of students problem-solving
+difficulties in physics: Implications for remediation. Journal of College Teaching & Learning
+(TLC), v. 6, n. 7, 2009.
+PAULA, Pedro Arly de Abreu. Ensino-aprendizagem de eletricidade para alunos com
+deficiência visual. 2020. Mestrado – Universidade Estadual do Ceará, Quixadá. Disponível em
+https:
+//siduece.uece.br/siduece/trabalhoAcademicoPublico.jsf?id=97586.
+Acesso em: 16 out. 2025.
+REDDY, M; PANACHAROENSAWAD, Buncha. Students Problem-Solving Difficulties and
+Implications in Physics: An Empirical Study on Influencing Factors. Journal of Education and
+Practice, ERIC, v. 8, n. 14, p. 59–62, 2017.
+RESNICK, Robert; HALLIDAY, David.; WALKER, Jearl. Fundamental of physics. 10th.
+[S. l.]: Wiley, 2014. cap. 3. ISBN 978-1-118-23072-5.
+ULLMER, Brygg; ISHII, Hiroshi. Emerging frameworks for tangible user interfaces. IBM
+systems journal, IBM, v. 39, n. 3.4, p. 915–931, 2000.

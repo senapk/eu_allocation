@@ -1,0 +1,54 @@
+ 
+DESENVOLVIMENTO DE UM SISTEMA WEB DE APOIO À GESTÃO DO CONHECIMENTO PARA 
+GRUPOS PET 
+ 
+Francisco Victor Soares de Lima, Jefferson de Carvalho Silva 
+{victorsoareslm, jeffersoncarvalho}@alu.ufc.br, @ufc.br 
+RESUMO 
+O Programa de Educação Tutorial (PET) da Universidade Federal do Ceará (UFC) é 
+constituído por 24 grupos distribuídos em diferentes campi, os quais promovem atividades de 
+ensino, pesquisa e extensão que geram conhecimento abundante ao longo dos anos. 
+Entretanto, a ausência de mecanismos eficientes para administrar esse conhecimento resulta 
+na perda de informações ao longo do tempo e dificulta a troca de experiências entre os 
+grupos, uma vez que cada grupo PET adota formas distintas de documentação, tendo como 
+única centralização os relatórios anuais enviados ao comitê gestor, que não são 
+disponibilizados publicamente. Diante desse cenário, o objetivo deste trabalho consiste em 
+desenvolver um sistema web de apoio à gestão do conhecimento para os grupos PET-UFC, 
+facilitando o compartilhamento, a organização e o acesso a informações relevantes 
+produzidas pelas atividades dos grupos. Para fundamentar essa proposta, adota-se o conceito 
+de Gestão do Conhecimento, que compreende um conjunto de processos, estratégias e 
+práticas utilizadas por uma organização para capturar, armazenar, compartilhar e aplicar o 
+conhecimento de forma eficaz, seguindo a espiral do conhecimento composta pelas fases de 
+socialização, externalização, combinação e internalização. Com base nesse referencial 
+teórico, a metodologia adotada incluiu inicialmente uma análise documental de relatórios 
+anuais e regulamentos do PET, seguida de entrevistas semi-estruturadas com tutores e 
+bolsistas de três grupos PET de diferentes campi da UFC. A partir dos dados coletados, 
+realizou-se a elicitação de requisitos via histórias de usuário e a prototipação de alta 
+fidelidade utilizando a ferramenta Figma, culminando no desenvolvimento incremental do 
+sistema empregando Node.js no backend, MongoDB para persistência de dados, Meilisearch 
+para busca e indexação, React.js no frontend e RadixUI para componentes acessíveis. As 
+entrevistas revelaram diferentes níveis de maturidade na gestão do conhecimento entre os 
+grupos, 
+variando 
+desde 
+organização 
+administrativa 
+básica 
+com 
+armazenamento 
+descentralizado até estruturas digitalizadas com múltiplas ferramentas, o que orientou a 
+estruturação do sistema em módulos funcionais de Gestão de Usuários e Autenticação, 
+Gestão de Conhecimento, Busca e Descoberta, e Gestão de Grupos. O protótipo desenvolvido 
+foi validado via feedbacks coletados junto aos grupos PET participantes, que avaliaram a 
+adequação das funcionalidades propostas às suas necessidades reais. Como resultados, o 
+sistema desenvolvido demonstra potencial para atender às necessidades identificadas, 
+proporcionando uma plataforma centralizada para documentação, compartilhamento e 
+recuperação do conhecimento gerado. Espera-se que a solução proposta contribua 
+significativamente para a melhoria dos processos de gestão do conhecimento nos grupos PET, 
+facilitando a replicação de atividades exitosas entre diferentes grupos e instituições, evitando 
+a perda de conhecimento devido à rotatividade de membros, e promovendo a integração e 
+colaboração entre os grupos PET-UFC. 
+ 
+Palavras-chave: Gestão do Conhecimento. Repositório Digital. Programa de Educação 
+Tutorial. Sistema Web. 
+ODS: Educação de Qualidade. 

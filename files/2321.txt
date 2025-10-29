@@ -1,0 +1,182 @@
+APLICAÇÃO DA METODOLOGIA SCRUM NO DESENVOLVIMENTO DE UM
+SISTEMA DE GESTÃO PARA ARENAS ESPORTIVAS
+Sávio de Carvalho Soares*
+Francisco Samuel Cabral Leitão**
+Leonara de Medeiros Braz***
+RESUMO
+A gestão de agendamentos em centros esportivos de pequeno e médio porte, como a Arena
+Júnior Bocão em Floriano-PI, frequentemente depende de métodos manuais como cadernos,
+planilhas ou aplicativos de mensagens. Tais abordagens são suscetíveis a falhas humanas,
+como o sobreagendamento (duplo booking), dificuldade no controle financeiro e ausência de
+métricas para a tomada de decisão estratégica, limitando o potencial de crescimento do negócio.
+Diante deste cenário, o objetivo deste trabalho é apresentar o processo de desenvolvimento
+do ArenaHub, um sistema web projetado para otimizar e automatizar a gestão de horários,
+pagamentos e comunicação em quadras esportivas.
+Palavras-chave: Engenharia de Software. Metodologias Ágeis. Scrum. Sistema de Agenda-
+mento. Gestão Esportiva.
+ODS: Trabalho Decente e Crescimento Econômico.
+ABSTRACT
+The management of sports centers often relies on manual methods prone to human errors, such
+as double bookings, and lacks proper financial control and performance metrics. This paper
+presents the development process of ArenaHub, a web system designed to optimize and automate
+the management of sports venues. The project was conducted using the Scrum framework,
+organized in 15-day Sprints and in direct collaboration with a real client. The resulting system
+features a centralized calendar, online booking, automated payments via Pix with a reservation
+expiration logic, and a management dashboard with key performance indicators. This work
+demonstrates the viability of applying agile practices to develop high-impact technological
+solutions for businesses, addressing practical management challenges.
+Keywords: Software Engineering. Agile Methodologies. Scrum. Scheduling System. Sports
+Management.
+SDG: Decent Work and Economic Growth.
+1 INTRODUÇÃO
+A gestão de centros esportivos de pequeno e médio porte, como quadras de areia
+e campos society, enfrenta desafios operacionais significativos. A dependência de métodos
+manuais (cadernos, planilhas ou aplicativos de mensagens) é suscetível a falhas como o sobrea-
+gendamento (duplo booking), além de dificultar o controle financeiro e a coleta de dados para
+*saviocarvalho@alu.ufc.br
+**fsamuel@alu.ufc.br
+***leonara@ufc.br
+2
+decisões estratégicas. Tais limitações representam um obstáculo para a otimização da receita e o
+crescimento sustentável do negócio.
+Diante desse cenário, este trabalho apresenta o processo de desenvolvimento do
+ArenaHub, um sistema web concebido para automatizar e profissionalizar a administração
+de arenas esportivas, centralizando o calendário de horários, o agendamento e o pagamento
+via Pix. O objetivo principal deste artigo é descrever a aplicação da metodologia ágil Scrum
+no desenvolvimento desta solução de software para um cliente real, a arena Júnior Bocão,
+detalhando as etapas do processo desde o levantamento de requisitos até a implementação das
+funcionalidades em ciclos incrementais.
+A metodologia adotada para a condução do projeto foi o Scrum, um framework ágil
+que permite a entrega de valor de forma contínua e adaptativa (Schwaber; Sutherland, 2020).
+O trabalho foi organizado em Sprints de 15 dias, com cerimônias regulares para planejamento,
+sincronização e revisão. Este estudo demonstra a viabilidade de aplicar práticas formais de
+engenharia de software para criar soluções tecnológicas de alto impacto para pequenas empresas,
+resolvendo problemas práticos de gestão e gerando um produto de software escalável.
+2 DESENVOLVIMENTO
+O desenvolvimento do ArenaHub foi motivado pela necessidade de transpor os
+desafios operacionais e de gestão de receita identificados em centros esportivos de pequeno
+porte. A fase de Discovery foi conduzida em parceria direta com a Arena Júnior Bocão, que
+atuou como cliente real e stakeholder, validando como desafios principais a eliminação do duplo
+booking e a automação do controle financeiro. Para definir os requisitos do sistema, o processo
+de elicitação foi realizado por meio de entrevistas semiestruturadas, método que permitiu à
+equipe explorar as dores e necessidades do gestor, capturando insights práticos não mapeados
+previamente.
+A gestão do projeto foi inteiramente estruturada com base na metodologia Scrum
+(Brod, 2015). A adoção do framework ágil foi crucial para garantir que o produto final atendesse
+às demandas do cliente de forma adaptativa e eficiente, sendo o trabalho organizado em Sprints
+de 15 dias. O gerenciamento do Product Backlog e do Sprint Backlog foi realizado através
+da ferramenta ClickUp, garantindo transparência e rastreabilidade das atividades ao longo do
+desenvolvimento.
+A aplicação do Scrum exigiu um time multifuncional e auto-gerenciável, composto
+por cinco membros do corpo discente, cujos papéis estão detalhados na Tabela 1. A multifun-
+cionalidade dos Developers garantiu todas as habilidades necessárias para criar valor a cada
+Sprint, incluindo a criação do plano diário, a introdução de qualidade pela Definição de Pronto e
+a adaptação em direção à Meta da Sprint (Brod, 2015). As cerimônias de sincronização e revisão
+foram estabelecidas com a seguinte frequência: A estrutura de papéis foi definida da forma que é
+apresentada na Tabela 1. A multifuncionalidade do time (Developers) permitiu que os membros
+possuíssem todas as habilidades necessárias para criar valor a cada Sprint. As responsabilidades
+dos Developers incluíram a criação do plano diário na Daily Scrum, a introdução de qualidade
+pela Definição de Pronto e a adaptação do plano em direção à Meta da Sprint (Brod, 2015). As
+cerimônias de sincronização e revisão foram estabelecidas com a seguinte frequência:
+• Daily Scrum (Reuniões Diárias): Realizadas pontualmente às 19:30 (de segunda a sexta-
+feira) para garantir o alinhamento técnico da equipe, discutir o progresso diário e remover
+impedimentos.
+• Sprint Planning, Retrospective e Review: Conduzidas em conjunto no dia seguinte ao
+término de cada Sprint (geralmente às 19:30). O ciclo integrado permitiu uma rápida
+3
+adaptação e o planejamento imediato do próximo ciclo de desenvolvimento.
+• Mentoria e Revisão (Professora Braz): A Sprint Review contou com a participação
+periódica da Professora Leonara Braz (UFC Quixadá), que forneceu orientação estratégica
+e técnica, sendo fundamental para o sucesso e o rigor acadêmico do projeto.
+Tabela 1 — Composição e Responsabilidades do Time Scrum
+Membro (Nome Fic-
+tício)
+Papel no Scrum
+Foco Principal e Responsabilidades
+Sávio Soares
+Scrum Master
+Responsável por estabelecer o Scrum e treinar o
+time em autogerenciamento. Liderou as cerimônias
+diárias e atuou na remoção de impedimentos.
+Rian Lima
+Developer Back-end / Ar-
+quiteto
+Responsável pelo desenvolvimento da lógica de
+negócio, persistência (JPA/PostgreSQL) e integra-
+ções críticas (PIX/Asaas).
+Samuel Leitão
+Developer Front-end /
+UX
+Focado na experiência do usuário e na implemen-
+tação da interface (Next.js/React). Garantiu o in-
+cremento inspecionável.
+Renan Soares
+Developer Back-end /
+Analista de Requisitos
+Atuou na tradução das necessidades do cliente
+(Arena Júnior Bocão) em itens claros do Product
+Backlog e no desenvolvimento de features críticas.
+Douglas Eduardo
+Developer Front-end
+Focado
+na
+implementação
+da
+interface
+(Next.js/React).
+Garantiu o incremento ins-
+pecionável.
+O compromisso com a qualidade do software foi reforçado pela adoção das práticas
+de TDD (Test-Driven Development) e BDD (Behavior-Driven Development), sob a orientação
+da Professora Paulyne Jucá (UFC Quixadá).
+Figura 1 — Exemplo de Requisito de Geração de PIX para Agendamento Fixo formatado em BDD no ClickUp.
+Fonte: Elaborado pelos autores
+4
+2.1 Produto Desenvolvido
+O principal requisito funcional, a Busca e Reserva Online, permite que os usuários
+visualizem a disponibilidade de todas as quadras em tempo real e realizem o agendamento de
+forma autônoma, eliminando a dependência de métodos manuais e a possibilidade de erros.
+Para garantir a eficiência financeira, o sistema conta com a Automação de Paga-
+mentos via Pix. Uma vez que o atleta escolhe um horário, uma reserva provisória é criada e
+cancelada automaticamente caso o pagamento não seja confirmado em até 10 minutos. Essa
+lógica de expiração assegura que os horários não fiquem bloqueados indevidamente, otimizando
+a taxa de ocupação e a receita da arena.
+Pensando no engajamento da comunidade de atletas, foram desenvolvidas features
+sociais. A funcionalidade de Jogos Abertos permite que jogadores encontrem partidas com vagas
+disponíveis, facilitando a organização de "rachas". Complementando essa função, o Sorteador
+de Times oferece uma ferramenta simples para dividir os jogadores de forma justa.
+Para a melhoria contínua dos serviços, o sistema inclui um Módulo de Avaliações,
+onde os atletas podem fornecer feedback sobre a infraestrutura e o atendimento. Todas as
+interações, como agendamentos e pagamentos, geram Notificações em Tempo Real, mantendo
+todos informados.
+Finalmente, para o gestor da arena, o Painel de Gestão centraliza todas as operações.
+Ele oferece uma visão completa dos indicadores de desempenho, como taxa de ocupação e
+faturamento, e permite o gerenciamento completo das quadras, incluindo a configuração de
+preços e horários.
+Figura 2 — Busca de horários de uma Arena
+Fonte: Elaborado pelos autores
+3 CONSIDERAÇÕES FINAIS
+Este artigo descreveu a aplicação bem-sucedida da metodologia Scrum no desenvol-
+vimento do ArenaHub para um cliente real. A utilização do framework ágil foi fundamental para
+a organização, o aprendizado prático da equipe e a entrega contínua de um produto de software
+de qualidade. A colaboração contínua com a arena parceira, estruturada pelos eventos do Scrum,
+confirmou a eficácia do método para projetos acadêmicos com interação externa, servindo como
+uma ponte valiosa entre o conhecimento formal de engenharia de software e os desafios do
+mercado.
+5
+O ArenaHub, como produto final, responde diretamente aos problemas operacionais
+levantados, mitigando o duplo booking pela centralização do calendário, otimizando o controle
+financeiro com a automação via Pix e oferecendo métricas para a tomada de decisão estratégica.
+Como próximos passos, reconhecemos a necessidade de validação e refinamento da solução.
+Pretendemos realizar testes de usabilidade e avaliar a experiência com o cliente real, garantindo
+a melhoria contínua do sistema.
+REFERÊNCIAS
+BROD, César. Scrum: Guia Prático para Projetos Ágeis. 2. ed. [S. l.]: Novatec, 2015.
+SCHWABER, Ken; SUTHERLAND, Jeff. O Guia do Scrum: O Guia Definitivo para o
+Scrum: As Regras do Jogo. [S. l.: s. n.], 2020. Disponível em: https://scrumguides.org/. Acesso
+em: 10/10/2025.
+AGRADECIMENTOS
+Os membros da equipe agradece principalmente à Leonara Brás por todo o empenho,
+coordenação e por acreditar na idéia do projeto desde o começo. Posteriormente, vai nossos
+agradecimentos ao resto da equipe que participaram do desenvolvimento mas não quiseram fazer
+parte desse trabalho, são eles: Renan Alencar, Rian Lima e Douglas Eduardo.

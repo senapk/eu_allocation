@@ -1,0 +1,35 @@
+SEMEANDO TALENTOS EM COMPUTAÇÃO: UM RELATO DE EXPERIÊNCIA 
+Calebe Sucupira de Oliveira, Antônio Gustavo Gomes Silva, Roberto Cabral Rabêlo Filho 
+calebesucupira@alu.ufc.br, antoniogustavogomes@alu.ufc.br, rbcabral@ufc.br  
+ 
+RESUMO 
+ 
+Este trabalho relata a experiência do projeto de extensão “Semeando Talentos em Computação”, 
+desenvolvido na região de Quixadá com o objetivo de despertar o interesse de estudantes do ensino 
+fundamental pela Computação e atrair novos talentos para a área. A iniciativa fundamenta-se no 
+estímulo ao Raciocínio Computacional. A escolha por esse público se deve ao propósito de estimular 
+desde cedo o interesse pela área e criar uma base sólida antes da fase técnica ou profissional, a 
+habilidade de resolver problemas de forma lógica e estruturada, competência cada vez mais 
+essencial no século XXI, que pode ser desenvolvida antes mesmo do conhecimento formal em 
+programação. A metodologia partiu inicialmente de visitas presenciais nas escolas do município para 
+a apresentar a proposta desse projeto, o que resultou na participação de duas escolas: a EMEF 
+Antônio Martins de Almeida, da rede pública, com 37 alunos, e o Colégio Diocesano Valdemar 
+Alcântara, de rede privada, com 105 alunos. A estratégia central foi mobilizar e preparar esses 
+estudantes para a Olimpíada Brasileira de Informática (OBI), na modalidade de iniciação. Como 
+forma de preparação foram oferecidos encontros assíncronos, utilizando materiais autorais em 
+formato de slides que focavam na resolução detalhada de questões de edições passadas, 
+familiarizando os participantes com o formato da prova e fortalecendo suas capacidades lógicas. 
+Como principais resultados, o projeto alcançou a expressiva adesão de 142 alunos na primeira fase, 
+dos quais 32 avançaram para a segunda fase e 2 obtiveram classificação para fase nacional, um feito 
+que demonstra o impacto positivo nas aulas de preparação e o potencial dos estudantes da região. 
+Esses números crescem ainda mais quando comparados ao cenário estadual e nacional da 
+Olimpíada Brasileira de Informática (OBI), que reúne anualmente milhares de participantes de todo o 
+país. Conclui-se que a abordagem é uma estratégia de alto potencial para fomentar o interesse pela 
+computação desde cedo, servindo como um modelo eficaz de descobrir novos talentos. Entre eles, 
+destaca-se a realização de um minicurso de fundamentos de programação — previsto desde a 
+metodologia inicial — que será oferecido aos estudantes classificados para a segunda fase, com o 
+objetivo de capacitá-los a competir, futuramente, na modalidade de programação da OBI. 
+ 
+Palavras-chave: Computação na Educação; Raciocínio Computacional; Olimpíada Brasileira de 
+Informática. 
+ODS: Educação de Qualidade. 

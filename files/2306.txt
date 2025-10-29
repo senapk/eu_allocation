@@ -1,0 +1,208 @@
+ESTRUTURA EM SETORES PARA O SUCESSO DO WORKSHOP DE TECNOLOGIA
+DA INFORMAÇÃO DO SERTÃO CENTAL 2025: UM RELATO DE EXPERIÊNCIA
+Elysson Alves de Lacerda *
+Iara da Silva Lima **
+Milena de Almeida Chaves ***
+Igor Farias de Souza Velozo †
+Kalmax Dos Santos Souza ‡
+Rainara Maia Carvalho ¶
+RESUMO
+Este artigo relata a experiência da organização do Workshop de Tecnologia da Informação do
+Sertão Central (WTISC) 2025, na UFC - Campus Quixadá, destacando a divisão em 10 setores
+colaborativos como fator chave para o sucesso. Com mais de 300 inscritos, a abordagem favore-
+ceu integração, eficiência e inovação na gestão, oferecendo referência para eventos acadêmicos e
+desenvolvimento regional.
+Palavras-chave: Organização de eventos. Gestão colaborativa. Voluntariado. Comunicação.
+Inovação.
+ODS: Educação de qualidade.
+ABSTRACT
+This paper reports the experience of organizing the 2025 Sertão Central Information Technology
+Workshop (WTISC) at UFC - Campus Quixadá, emphasizing the division into 10 collaborative
+teams as a key success factor. With over 300 participants, this approach promoted integration,
+efficiency, and innovation in management, providing a reference for academic events and regional
+development.
+Keywords: Event organization. Collaborative management. Volunteering. Communication.
+Innovation.
+SDG: Quality education.
+1 INTRODUÇÃO
+O Workshop de Tecnologia da Informação do Sertão Central (WTISC), promovido
+pelo Programa de Educação Tutorial de Sistemas de Informação (PET-SI) da Universidade
+Federal do Ceará, campus Quixadá, consolidou-se como evento fundamental na agenda acadê-
+mica regional. Sua edição de 2025 enfrentou o desafio de organizar atividades para um público
+crescente, adotando para isso um modelo de gestão colaborativa em setores operacionais.
+*elyssonalvs@alu.ufc.br
+**iaraslima@alu.ufc.br
+***milenachaves@alu.ufc.br
+†igorzip@alu.ufc.br
+‡kalmaxs@alu.ufc.br
+¶rainara@ufc.br
+2
+Este artigo relata a experiência da comissão organizadora na implementação desse
+modelo, detalhando a estrutura adotada e compartilhando lições aprendidas. A abordagem parte
+do princípio de que quando uma equipe reflete em conjunto sobre sua própria prática, ela gera
+um conhecimento valioso para a organização (Souza-Silva; Davel, 2007). Nosso objetivo foi,
+justamente, transformar a experiência prática deste evento em um conhecimento sistematizado
+para edições futuras.
+2 TRABALHOS RELACIONADOS
+Em seu relato de experiência, Rivero, Silva e Santos (2020) descrevem o processo
+de adaptação de um evento acadêmico do formato presencial para o virtual, uma transição
+impulsionada pela pandemia. Os autores detalham as dificuldades e as soluções encontradas,
+como a escolha de plataformas e as novas estratégias de engajamento. A experiência deles
+oferece um paralelo relevante com os desafios contemporâneos da organização de eventos, que
+frequentemente envolvem um componente digital ou híbrido.
+De forma complementar, Paz (2011) retrata a relevância da organização de eventos
+acadêmicos como ferramenta pedagógica na formação de estudantes, utilizando o evento “Bi-
+oVertentes” como estudo de caso. O autor argumenta que a participação ativa na organização
+desenvolve competências que vão além do conhecimento técnico, como liderança, gestão de
+projetos e trabalho em equipe.
+3 METODOLOGIA
+A organização do WTISC 2025 foi fundamentada em um modelo de gestão cola-
+borativa, estruturado em setores operacionais autônomos, porém integrados. O objetivo desta
+metodologia foi distribuir responsabilidades de forma clara, otimizar a alocação das pessoas e
+fomentar a agilidade na execução das tarefas. Cada setor possuía metas específicas, mas operava
+sob uma coordenação central que garantia o alinhamento estratégico e a comunicação fluida entre
+as equipes. A Tabela 1 ilustra a divisão dos setores que compuseram a estrutura organizacional
+do evento, os quais são descritos a seguir.
+Tabela 1 — Responsabilidades por Setor do Evento
+Setor
+Descrição
+Coordenação
+Responsável pela cooperação e gerenciamento de atividades entre os setores.
+Infraestrutura
+Montagem dos equipamentos para transmissão em plataformas de streaming e palestras presenciais e online.
+Design
+Definir cores e elementos, representando o tema do evento artisticamente e auxiliando na captação de recursos.
+Patrocínios
+Busca de patrocínios.
+Credenciamento/Sympla
+Controle de fluxo de pessoas no evento, cadastro de minicursos e palestras.
+Cenários/Decoração
+Planejamento e compra de materiais para o cenário do evento baseado no tema.
+Comunicação
+Elaboração de um plano de postagens e cronograma de divulgação do evento.
+Coffee Break
+Logística de produção e disponibilidade de alimentos no evento.
+Financeiro
+Organização da captação de recursos e fluxo de caixa.
+Site
+Front-end do evento.
+Coordenação:
+Atuou como setor central para sinergia entre equipes e convergência de obje-
+tivos, articulando frentes de trabalho e coordenando dependências críticas, conforme modelo
+de Olsson et al. (2024). Implementou ecossistema digital com planilhas para planejamento,
+ClickUp para tarefas e WhatsApp para comunicação ágil - essencial para performance coletiva
+3
+em equipes voluntárias, como destaca Reeves, Xyrichis e Zwarenstein (2018). Processos bem
+definidos permitiram autonomia dos setores mantendo unidade e execução eficiente.
+Design:
+Responsável pela identidade visual do tema “Carreiras Tech”, aplicando as quatro
+etapas da metodologia Double Diamond (Cavallo, 2024). O framework foi fundamental para
+guiar o processo criativo, do descobrimento de ideias à entrega da identidade final. Desenvolveu-
+se um logotipo integrando a Galinha Choca – símbolo de Quixadá – com ícones de tecnologia,
+usando uma paleta de cores vibrante (Roxo #673FC2, Laranja #FF5C39 e Amarelo #FFC03F).
+A identidade foi materializada nas camisas do evento, cuja venda de 132 unidades atestou seu
+sucesso e aceitação pelo público.
+Cenário:
+Adotou modelo híbrido com fornecedores locais para estruturas principais e gestão
+interna de decoração. A ambientação visual mostrou-se crucial para percepção e engajamento,
+conforme Majiid et al. (2025), gerando profissionalismo mas evidenciando a necessidade de
+maior consistência visual e melhor dimensionamento de voluntários para evitar sobrecarga.
+Coffee Break:
+Esse setor focou em promover networking e bem-estar aos participantes, seguiu
+uma metodologia dividida em fases de planejamento prévio, que incluiam a seleção de fornece-
+dores e a definição do cardápio; ações logísticas na semana anterior ao evento para confirmação
+de entregas e verificação da infraestrutura; e o gerenciamento em tempo real durante o Workshop
+para garantir o abastecimento contínuo.
+Patrocínios:
+O setor de Patrocínios foi fundamental para a viabilização financeira e material
+do evento. A prospecção utilizou Media Kits profissionais em português e inglês, combinando
+abordagens online com visitas presenciais a empresas, essenciais para engajar o comércio local
+na participação do WTISC. Como resultado, o evento obteve diversos apoios. A experiência
+evidenciou a necessidade de preparar os Media Kits com antecedência e a eficácia das visitas
+presenciais, sugerindo a criação de um e-mail exclusivo para otimizar futuras edições.
+Voluntários:
+Realizou processo seletivo para 14 membros, priorizando habilidades específicas
+como Figma, com comunicação via WhatsApp. A realocação emergencial durante o evento,
+especialmente para o Coffee Break, evidenciou a necessidade de plano de contingência e canal
+centralizado, conforme Aurélio (2015). Aprendizados incluem padronização da comunicação,
+sistema de alocação dinâmico e formalização de líderes como gestores diretos.
+Palestrantes:
+Responsável pela curadoria de conteúdo, selecionando profissionais alinhados
+ao tema central via LinkedIn. Os palestrantes confirmados enviaram previamente temas e neces-
+sidades técnicas, permitindo planejamento logístico e divulgação antecipada. O setor realizou
+o acolhimento com suporte logístico e brindes, concedendo autonomia para as abordagens das
+palestras e promovendo diversidade intelectual.
+Comunicação:
+Setor responsável pela estratégia de divulgação e engajamento. A metodologia
+baseou-se em análise prévia do Instagram para identificar formatos de conteúdo e horários de
+maior alcance, resultando em um cronograma de postagens antecipado. Incluiu ainda cobertura
+em tempo real e disponibilização de registros fotográficos, maximizando a interação com o
+público, conforme destacado por Salim (2025).
+4
+Infraestrutura:
+Garantiu a excelência técnica do evento presencial e das transmissões simultâ-
+neas no YouTube e Instagram. Realizou testes rigorosos de equipamentos, com ênfase no sistema
+de áudio, utilizando configuração com mesa de som, microfones, OBS Studio para streaming
+multiplataforma e plugin ERA 6 Bundle Pro para qualidade de áudio. Em conjunto com o
+Credenciamento, utilizou a plataforma Sympla para gerenciamento de participantes, inscrições e
+controle de acesso.
+Financeiro:
+Setor central para a sustentabilidade econômica do evento, gerindo fluxo de caixa,
+recursos de patrocínios e venda de itens personalizados (camisetas, adesivos e bottons). O
+processo envolveu controle rigoroso de despesas e receitas, alinhando padrões de qualidade
+à identidade visual. Essa integração foi crucial para criar uma experiência envolvente, fator
+diretamente ligado ao engajamento do público, conforme Kraus et al. (2020) e Sneath, Finney e
+Close (2005).
+4 RESULTADOS E CONSIDERAÇÕES FINAIS
+A organização do WTISC 2025, baseada em um modelo colaborativo de setores,
+alcançou resultados expressivos. O evento registrou alta adesão, com mais de 300 inscritos,
+superando expectativas e consolidando-se na comunidade de TI do Sertão Central. O feedback
+positivo dos participantes como apresentado na Figura 1, coletado via formulários e contatos
+informais, atestou a organização profissional, atribuída à sinergia entre os setores. Além do mais,
+a viabilidade financeira foi garantida pela captação de patrocínios, e a estratégia de comunicação
+digital ampliou o alcance através de transmissões ao vivo.
+Figura 1 — Comentarios feitos pelos alunos ao evento
+Além disso, a experiência do evento destaca a necessidade de aprimoramento da
+gestão dele. Embora eficiente, o modelo de setores demanda mecanismos mais dinâmicos, como
+um plano de contingência para realocação de voluntários em setores com demanda variável (ex.:
+Coffee Break). A padronização de processos e a formalização da gestão por líderes de setor são
+melhorias essenciais. Conclui-se que o potencial da gestão colaborativa é maximizado quando
+combinado com um planejamento rigoroso — como a preparação antecipada de Media Kits — e
+sistemas flexíveis para resposta a imprevistos, garantindo adaptabilidade e inovação.
+REFERÊNCIAS
+5
+AURÉLIO, Adriana. Voluntariado: A Prática e a Gestão. Revista Brasileira de Inovação em
+Comunicação, v. 8, n. 2, p. 2311, 2015. Disponível em https:
+//revistas.intercom.org.br/index.php/inovcom/article/view/2311.
+CAVALLO, Tito. Proposed Extended Design Process for Sustainable Development and
+Innovation. Journal of Enterprise and Business Intelligence, v. 4, n. 2, p. 073–082, abr. 2024.
+DOI: 10.53759/5181/JEBI202404008.
+KRAUS, C. B. et al. Satisfação e engajamento de visitantes à festivais: Análise empírica de uma
+Oktoberfest [Satisfaction and Engagement of Festival Visitors: Empirical Analysis of an
+Oktoberfest]. Podium, v. 9, n. 2, p. 308–336, 2020. DOI: 10.5585/podium.v9i2.14683.
+MAJIID, Aliffi et al. Approach to Visual Attractiveness of Event Space Through Data-Driven
+Environment and Spatial Perception. arXiv preprint arXiv:2503.15499, 2025. Disponível em
+https://arxiv.org/abs/2503.15499.
+OLSSON, Tomas et al. When project outcomes matter: Organizational integration in managing
+long-term target benefits. International Journal of Project Management, v. 42, n. 8, p. 1–16,
+2024. DOI: 10.1016/j.ijproman.2024.102648.
+PAZ, J. R. L. da. A Importância da Organização de Eventos Acadêmicos na Formação do
+Biólogo: A Iniciativa do BioVertentes. Extensio: Revista Eletrônica de Extensão, v. 13, n. 22,
+p. 102–114, 2011.
+REEVES, Scott; XYRICHIS, Andreas; ZWARENSTEIN, Merrick. Teamwork, collaboration,
+coordination, and networking: Why we need to distinguish between different types of
+interprofessional practice. Journal of Interprofessional Care, v. 32, n. 1, p. 1–3, 2018. DOI:
+10.1080/13561820.2017.1400150.
+RIVERO, Luis J. E.; SILVA, Ana C.; SANTOS, Roberta A. Um Relato de Experiência da
+Adaptação de um Evento Acadêmico Presencial para o Contexto Virtual em Tempos de
+Pandemia. Revista Brasileira de Informática na Educação, v. 28, n. 2, p. 1–15, 2020. DOI:
+10.14393/REE-v13n12014_rel04.
+SALIM, M. A. M. The Effectiveness of Instagram in Event Marketing. Daengku Journal, 2025.
+Disponível em https://www.theseus.fi/handle/10024/52919?show=full.
+SNEATH, Julie Z.; FINNEY, R. Zachary; CLOSE, Angeline G. An IMC Approach to Event
+Marketing: The Effects of Sponsorship and Experience on Customer Attitudes. Journal of
+Advertising Research, v. 45, n. 4, p. 373–381, 2005. DOI:
+10.1017/S0021849905050440.
+SOUZA-SILVA, Jader C. de; DAVEL, Eduardo. Da ação à colaboração reflexiva em
+comunidades de prática. Revista de Administração de Empresas, v. 47, n. 3, p. 53–65, 2007.
+DOI: 10.1590/S0034-75902007000300005.

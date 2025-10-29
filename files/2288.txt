@@ -1,0 +1,41 @@
+ 
+VÍDEOS TUTORIAIS COMO RECURSO DE APOIO PEDAGÓGICO: EXPERIÊNCIA EM 
+MONITORIA UNIVERSITÁRIA 
+ 
+Luiza Delfino da Silva, Tarcísio Bezerra Martins Filho, João Vilnei de Oliveira Filho 
+{luizadelfino}@alu.ufc.br, {tarcisiobmf }@ufc.br, {joaovilnei}@gmail.com 
+ 
+RESUMO 
+ 
+A Monitoria é uma atividade pedagógica que tem como objetivo oferecer apoio e incentivo aos 
+estudantes no desenvolvimento de suas atividades acadêmicas, especialmente nas disciplinas de 
+Multimídia, Modelagem Tridimensional e Edição Digital de Imagens. O programa utiliza os 
+laboratórios institucionais equipados com os softwares necessários, além do acompanhamento 
+presencial dos monitores, que auxiliam na resolução de dúvidas e no andamento das práticas. Com o 
+intuito de ampliar o alcance desse suporte, também foi adotada a produção de vídeos tutoriais 
+voltados para dúvidas específicas, possibilitando o acompanhamento remoto. Essa iniciativa surgiu 
+da necessidade observada em relatos de alunos que não podiam comparecer aos encontros 
+presenciais. Assim, os vídeos foram elaborados para sanar dificuldades pontuais e garantir que todos 
+os estudantes tivessem oportunidades igualitárias de aprendizagem. As dúvidas eram encaminhadas 
+pelos alunos por meio do WhatsApp, e as respostas eram produzidas em formato de vídeo tutorial. 
+Esses materiais eram compartilhados no próprio aplicativo ou publicados em um canal do YouTube 
+dedicado a conteúdos de modelagem. A produção dos vídeos seguiu os princípios da Metodologia de 
+Microaprendizagem (Microlearning ), proposta por Héctor Correa em The Economics of Human 
+Resources, que consiste em organizar o conteúdo em pequenas unidades de estudo, cada uma 
+abordando um único tópico. Essa abordagem favorece a assimilação gradual do conhecimento e 
+oferece flexibilidade, já que o material permanece disponível online para consultas posteriores. 
+Inicialmente, os vídeos foram produzidos para atender dúvidas individuais relacionadas ao uso de 
+ferramentas do Blender e à correção de erros de modelagem. Posteriormente, foram elaborados 
+tutoriais mais abrangentes, abordando temas discutidos em sala de aula, como a modelagem de 
+objetos e o uso de recursos específicos do software. Quando já existiam tutoriais de qualidade 
+disponíveis, esses eram recomendados como complemento ao estudo, otimizando o tempo e 
+ampliando as referências dos alunos. A adoção da metodologia de microaprendizagem mostrou-se 
+eficaz ao permitir que os alunos revisem conteúdos de forma prática, objetiva e acessível, 
+fortalecendo o papel da monitoria como um espaço de apoio complementar às atividades em sala de 
+aula. A experiência demonstrou que o uso de vídeos tutoriais como recurso pedagógico é uma 
+estratégia eficiente para ampliar o acesso ao conhecimento e atender às necessidades individuais 
+dos estudantes. Os materiais produzidos contribuíram para o nivelamento das habilidades da turma, 
+promovendo maior equidade no processo de aprendizagem. 
+Palavras-chave: Monitoria. Aprendizagem personalizada. Produção de conteúdo didático. 
+ODS: 4 Educação de Qualidade 
+ 

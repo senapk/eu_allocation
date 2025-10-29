@@ -1,0 +1,222 @@
+ANÁLISE DE SOLUÇÕES PARA O PROBLEMA “COLLATZ POLINOMIAL” DA
+MARATONA DE PROGRAMAÇÃO DA SBC 2025
+Francisco Djalma Pereira da Silva Júnior*
+Paulo Henrique Macedo de Araújo**
+RESUMO
+Este artigo analisa o problema "Collatz Polinomial", proposto na Maratona de Programação da
+SBC 2025. O desafio estende a Conjectura de Collatz para polinômios com coeficientes binários.
+São apresentadas duas abordagens de resolução: uma forma intuitiva, baseada em vetores, e
+outra que utiliza manipulação de bits (bitmasking). A análise mostra que, devido à limitação
+no grau do polinômio (N ≤20), ambas as abordagens são viáveis, com a versão baseada em
+bitmasking se destacando por ser mais concisa e direta por mapear as operações polinomiais para
+deslocamentos e XOR em nível de bits.
+Palavras-chave: collatz polinomial. maratona de programação. manipulação de bits. complexi-
+dade de algoritmos.
+ODS: 4 - Educação de Qualidade.
+ABSTRACT
+This paper analyzes the problem "Polynomial Collatz", proposed in the 2025 SBC Programming
+Marathon. The challenge extends the Collatz Conjecture to polynomials with binary coefficients.
+Two solution approaches are presented: an intuitive one based on vectors, and another using
+bit manipulation (bitmasking). The analysis shows that, due to the limited polynomial degree
+(N ≤20), both approaches are viable, with the bitmasking-based version standing out for being
+more concise and direct by mapping polynomial operations to bitwise shifts and XOR.
+Keywords: polynomial collatz. programming marathon. bit manipulation. algorithm comple-
+xity.
+SDG: 4 - Quality Education.
+1 INTRODUÇÃO
+A Maratona de Programação da Sociedade Brasileira de Computação (SBC) é um
+evento anual, existente desde 1996, que desafia equipes de estudantes a resolver problemas
+complexos sob restrições de tempo e memória (Ramos; Costa Jr.; Borges, 2025). A competi-
+ção estimula a criatividade e o trabalho em equipe, sendo uma importante ferramenta para o
+desenvolvimento de habilidades em algoritmos e resolução de problemas, com impacto direto na
+formação e empregabilidade dos estudantes (Nair, 2020; Sousa et al., 2021).
+Na edição de 2025, um dos desafios propostos foi o problema Collatz Polinomial,
+uma adaptação da clássica Conjectura de Collatz (Andrei; Masalagiu, 1998) para o domínio
+de polinômios com coeficientes binários. O objetivo é determinar o número de transformações
+iterativas necessárias até que o polinômio se reduza a P(x) = 1.
+*junior.silva@alu.ufc.br
+**phmacedoaraujo@ufc.br
+2
+Este artigo apresenta uma análise detalhada de duas formas de resolver o problema:
+uma abordagem intuitiva, baseada em vetores, e uma abordagem que utiliza a técnica de manipu-
+lação de bits (bitmasking). Ambas são viáveis para os limites estabelecidos, e sua comparação
+destaca como diferentes representações de dados influenciam a clareza e a eficiência de um
+algoritmo.
+2 DESENVOLVIMENTO
+2.1 Descrição Do Problema
+O problema propõe uma variação da Conjectura de Collatz aplicada a polinômios
+com coeficientes binários (0 ou 1). O processo iterativo de transformação é definido por duas
+regras, dependendo do termo constante do polinômio P(x):
+• Se o polinômio possui termo constante, ele é multiplicado por (x + 1) e somado a 1, com
+a regra de que qualquer coeficiente resultante de valor 2 é descartado (reduzido a 0).
+• Se o polinômio não possui termo constante, ele é dividido por x.
+O processo se repete até que o polinômio se reduza a P(x) = 1. Essa formulação segue a
+descrição oficial apresentada no editorial da Maratona de Programação da SBC 2025 (Sociedade
+Brasileira de Computação, 2025).
+Entrada.
+A entrada consiste em um inteiro N (0 ≤N ≤20), indicando o grau do polinômio,
+seguido de N + 1 inteiros binários que representam os coeficientes aN, aN−1, . . . , a0.
+Saída.
+A saída deve ser uma única linha contendo o número total de operações necessárias
+para que o polinômio se torne P(x) = 1.
+2.2 Abordagem Intuitiva
+A primeira forma de resolução é uma simulação direta das operações, representando
+o polinômio como um vetor de coeficientes binários. Cada posição do vetor indica se o termo
+correspondente está presente (1) ou ausente (0). Essa forma é mais intuitiva e reflete diretamente
+as regras do problema, sendo útil para validação e entendimento conceitual. Por exemplo, o
+polinômio P(x) = x3 + x + 1 pode ser representado pela lista de coeficientes [1, 1, 0, 1], onde o
+primeiro elemento corresponde ao termo constante (a0) e o último ao termo de maior grau (a3).
+Neste método, as operações seguem exatamente as regras do problema, como deta-
+lhado no Algoritmo 1.
+Análise De Complexidade Computacional
+A complexidade da abordagem intuitiva, detalhada no Algoritmo 1, é determinada
+pelo custo das operações sobre o vetor P. Como a remoção de elementos e a criação de vetores
+temporais para a multiplicação têm um custo linear em relação ao grau do polinômio (N), cada
+uma das T iterações da simulação tem um custo de O(N). Isso resulta na complexidade total
+apresentada na Equação 1.
+O(T · N)
+(1)
+Apesar de aceitável para o limite de N = 20, essa complexidade cresce linearmente com o grau
+do polinômio.
+3
+Algoritmo 1: Abordagem Intuitiva do Collatz Polinomial
+Input: N: grau do polinômio, coeffs: vetor de coeficientes
+Output: operations: número de operações
+1 P ←coeffs;
+2 operations ←0;
+3 while P ̸= {1} do
+4
+if P[0] = 1 then
+5
+Q ←novo vetor de tamanho |P| + 1 com zeros;
+6
+for i ←0 to |P| −1 do
+7
+Q[i + 1] ←P[i];
+8
+for i ←0 to |P| −1 do
+9
+Q[i] ←(Q[i] + P[i]) (mod 2);
+10
+Q[0] ←(Q[0] + 1) (mod 2);
+11
+P ←Q;
+12
+else
+13
+Remove o primeiro elemento de P;
+14
+Remove zeros à direita de P;
+15
+operations ←operations + 1;
+16 return operations;
+2.3 Abordagem Com Manipulação De Bits
+Nesta abordagem, polinômios binários são representados como inteiros, com cada
+bit correspondendo a um coeficiente de x em GF(2) (0 ou 1). As operações do problema são
+mapeadas para operações de bits:
+• Soma de polinômios: P ⊕Q, pois 1 + 1 = 0 em GF(2).
+• Multiplicação por x: P ≪1 (deslocamento à esquerda).
+• Divisão por x: P ≫1 (deslocamento à direita).
+A operação P(x) × (x + 1) + 1 é, portanto, traduzida para a operação de bits da
+Equação 2.
+P ←(P ≪1) ⊕P ⊕1
+(2)
+O Algoritmo 2 implementa essa lógica de forma compacta e eficiente.
+Análise De Complexidade Computacional
+A complexidade da abordagem com bitmasking, detalhada no Algoritmo 2, é mais
+baixa que a da abordagem intuitiva. A análise formal depende do modelo de computação Word
+RAM, que assume que operações em uma "palavra"de máquina de w bits (usualmente 32 ou 64)
+têm custo constante.
+A inicialização (linhas 2–4), que constrói a representação do polinômio, tem um custo
+de O(N). Cada iteração do laço principal (linhas 6–11) envolve operações de bits. De forma
+rigorosa, a complexidade de uma operação de bits sobre um número de N bits é O(⌈N/w⌉),
+pois a operação precisa ser aplicada a cada uma das ⌈N/w⌉palavras necessárias para representar
+os N bits.
+4
+Algoritmo 2: Abordagem com Manipulação de Bits
+Input: N: grau do polinômio, coeffs: lista de coeficientes binários
+Output: operations: número de operações
+1 P ←0;
+2 for i ←0 to N do
+3
+if coeffs[i] = 1 then
+4
+P ←P ∨(1 ≪(N −i));
+5 operations ←0;
+6 while P ̸= 1 do
+7
+if P ∧1 then
+8
+P ←(P ≪1) ⊕P ⊕1;
+9
+else
+10
+P ←P ≫1;
+11
+operations ←operations + 1;
+12 return operations;
+Assim, a complexidade geral e mais precisa para a simulação é dada pela Equação 3.
+O(N + T · ⌈N/w⌉)
+(3)
+No contexto específico deste problema, a restrição de N ≤20 garante que o poli-
+nômio sempre caiba em uma única palavra de máquina (w ≥32). Portanto, o termo ⌈N/w⌉
+simplifica para 1. Isso reduz a complexidade total para a forma apresentada na Equação 4, que é
+a complexidade efetiva para a solução do problema.
+O(N + T)
+(4)
+2.4 Análise Comparativa
+A Tabela 1 resume as principais diferenças entre as duas abordagens de resolução,
+destacando como a escolha da representação de dados impacta a eficiência e a complexidade do
+algoritmo.
+Tabela 1 — Comparativo entre as Abordagens de Resolução.
+Critério
+Abordagem Intuitiva 1
+Abordagem com Bitmasking 2
+Representação
+Vetor de inteiros
+Inteiro único
+Uso de Memória
+O(N)
+O(1)
+Custo por Iteração
+O(N)
+O(1)
+Complexidade Total
+O(T · N)
+O(N + T)
+*Custo efetivo de O(1) para N ≤w, onde w é o tamanho da palavra da máquina (usualmente 32 ou 64 bits).
+Fonte: Elaborado pelos autores.
+5
+Embora ambas as soluções sejam viáveis para a restrição de N ≤20 do problema, a
+análise assintótica revela que a abordagem com bitmasking é mais escalável. Em um cenário
+hipotético com um grau N maior, a solução O(T · N) rapidamente se tornaria inviável, enquanto
+a solução O(N + T) permaneceria eficiente.
+3 CONSIDERAÇÕES FINAIS
+Este artigo apresentou duas abordagens para resolver o problema "Collatz Polino-
+mial", proposto na Maratona de Programação da SBC 2025. Ambas são corretas e adequadas
+aos limites do problema.
+A análise detalhada mostrou que, embora a abordagem intuitiva tenha custo O(T ·N)
+e a com bitmasking O(N + T), a diferença prática é pequena para N ≤20. Entretanto, a versão
+com bitmasking se destaca pela clareza matemática e elegância computacional.
+O estudo evidencia como diferentes representações de dados podem alterar a efici-
+ência e a expressividade de um algoritmo. Além disso, conecta a resolução de um problema
+competitivo com conceitos teóricos de aritmética em corpo finito (GF(2)), frequentemente
+aplicados em criptografia(Lidl; Niederreiter, 1997), compressão e teoria da computação.
+REFERÊNCIAS
+ANDREI, ¸Stefan; MASALAGIU, Cristian. About the Collatz conjecture. Acta Informatica,
+Springer-Verlag, v. 35, n. 2, p. 167–179, 1998. DOI: 10.1007/s002360050092.
+LIDL, Rudolf; NIEDERREITER, Harald. Finite Fields. 2. ed. [S. l.]: Cambridge University
+Press, 1997.
+NAIR, Prashant R. Increasing Employability of Indian Engineering Graduates through
+Experiential Learning Programs and Competitive Programming: Case Study. Procedia
+Computer Science, v. 172, p. 831–837, 2020.
+RAMOS, G. N.; COSTA JR., E. A.; BORGES, V. R. P. Maratona de Programação: Rumo ao
+Futuro. Computação Brasil, n. 53, p. 24–28, 2025. DOI:
+10.5753/compbr.2025.53.5588.
+SOCIEDADE BRASILEIRA DE COMPUTAÇÃO. Maratona de Programação da SBC 2025 -
+Editorial. [S. l.: s. n.], 2025.
+https://maratona.sbc.org.br/editorialPrimFase25.pdf. Acesso em: 16
+out. 2025.
+SOUSA, P. et al. Preparação para Olimpíada Brasileira de Informática Nível Sênior: Um Relato
+de Experiência. In: ANAIS do XXIX Workshop sobre Educação em Computação. Porto Alegre,
+RS, Brasil: SBC, 2021. p. 101–110.

@@ -1,0 +1,185 @@
+ 
+ 
+FERRAMENTA INTEGRADA PARA EXTRAÇÃO E VISUALIZAÇÃO DE DADOS 
+PARLAMENTARES ABERTOS 
+ 
+Wesley Freitas Sobrinho1 
+George Felipe Placido Nogueira2 
+David Sena Oliveira3 
+ 
+RESUMO 
+ 
+A transparência dos dados governamentais é essencial para o controle social, porém, a 
+complexidade técnica e o volume de informações disponíveis em portais públicos representam 
+uma barreira significativa para o cidadão comum. Este artigo apresenta uma ferramenta de 
+software integrada, distribuída como um aplicativo executável, projetada para simplificar a 
+coleta, o armazenamento e a análise de dados abertos da Câmara dos Deputados do Brasil. O 
+objetivo do projeto é empoderar usuários sem conhecimento técnico em programação a 
+realizar análises sobre a atividade parlamentar. A solução consiste em um sistema 
+automatizado que extrai e estrutura dados de deputados, despesas, partidos e sessões e 
+votações em um banco de dados local. Uma API local serve esses dados para uma interface de 
+visualização dinâmica em HTML, que apresenta gráficos interativos sobre as principais 
+consultas de interesse público, como gastos por parlamentar e alinhamento de votos. Ao 
+encapsular a complexidade da coleta de dados em um executável de fácil utilização, a 
+ferramenta reduz drasticamente a barreira de entrada para a fiscalização legislativa, 
+promovendo a transparência e a participação cívica. 
+ 
+Palavras-chave: dados abertos, transparência, fiscalização cidadã, visualização de dados, 
+câmara dos deputados. 
+ 
+ABSTRACT 
+ 
+Government data transparency is essential for social oversight; however, the technical 
+complexity and volume of information available on public portals represent a significant 
+barrier for the average citizen. This paper presents an integrated software tool, distributed as 
+an executable application, designed to simplify the collection, storage, and analysis of open 
+data from the Brazilian Chamber of Deputies. The project's objective is to empower users 
+without technical programming knowledge to perform analyses of parliamentary activity. The 
+solution consists of an automated system that extracts and structures data on deputies, 
+expenses, parties, and voting sessions into a local database. A local API serves this data to a 
+dynamic HTML visualization interface, which presents interactive graphs on key queries of 
+public interest, such as spending per parliamentarian and voting alignment. By encapsulating 
+the complexity of data collection into an easy-to-use executable, the tool drastically lowers 
+the entry barrier for legislative oversight, promoting transparency and civic participation. 
+ 
+Keywords: open data, transparency, citizen auditing, data visualization, chamber of deputies. 
+ 
+3 sena.ufc@gmail.com 
+2 georgelipe2003@gmail.com 
+1 wesleyfr.sobrinho@gmail.com 
+ 
+2 
+1 INTRODUÇÃO 
+ 
+A disponibilidade de dados governamentais abertos é uma conquista fundamental 
+para as democracias modernas, prometendo um nível de transparência sem precedentes. O 
+portal da Câmara dos Deputados do Brasil, por exemplo, oferece um volume massivo de 
+informações sobre a atuação dos parlamentares. Contudo, a mera existência desses dados não 
+garante a transparência. O "dilúvio de dados" , sem as ferramentas adequadas para sua 
+interpretação, pode ofuscar em vez de esclarecer. Para que um cidadão possa realizar análises  
+significativas, é necessário superar barreiras técnicas, como o conhecimento em programação 
+para interagir com APIs e a capacidade de processar grandes volumes de dados em formatos 
+diversos (JSON, CSV, XML). 
+A ferramenta de software apresentada neste artigo, concebida e implementada por 
+seus autores, é uma solução completa que visa eliminar essas barreiras. A principal 
+contribuição deste trabalho é o projeto de um ecossistema de análise local, encapsulado em 
+um aplicativo desktop executável. A solução automatiza todo o ciclo de vida dos dados, desde 
+a coleta a partir das fontes oficiais até a apresentação visual. 
+ 
+2 ARQUITETURA E DESENVOLVIMENTO 
+ 
+A solução foi projetada como um sistema integrado composto por componentes 
+que trabalham em conjunto. A Figura 1 ilustra a arquitetura de ponta a ponta da aplicação. 
+ 
+    Figura 1 – Arquitetura de Ponta a Ponta da Ferramenta 
+ 
+Fonte: elaborada pelos autores. 
+ 
+2.1 O desafio da coleta: Robustez e Performance 
+ 
+O núcleo da ferramenta é um coletor de dados automatizado, desenvolvido em 
+Python. Este módulo enfrenta os desafios inerentes à interação com APIs públicas em larga 
+escala. Para garantir a confiabilidade, algumas estratégias foram implementadas: 
+Resiliência a falhas de rede: APIs públicas são notoriamente instáveis. Erros de 
+TimeOut são comuns. A solução implementa uma sessão de requisições com uma estratégia 
+de tentativas automáticas e espera exponencial. Se uma requisição falha, o sistema aguarda 
+um tempo e tenta novamente, aumentando o intervalo a cada nova falha, garantindo que o 
+processo não seja interrompido. 
+Otimização com Processamento Concorrente: Em vez de fazer uma requisição de 
+cada vez, o sistema dispara até 10 requisições em paralelo, reduzindo drasticamente o tempo 
+ 
+3 
+total gasto esperando pela rede. Essa abordagem foi calibrada para não evitar bloqueios por 
+excesso de requisições. 
+Idempotência e Integridade de Dados: A ferramenta foi projetada para ser 
+idempotente, o que significa que pode ser executada várias vezes sem criar dados duplicados.  
+ 
+2.2 API local e armazenamento 
+ 
+Uma API local leve, executada em segundo plano, serve os dados armazenados no 
+banco SQLite. Essa abordagem desacopla o armazenamento da apresentação, permitindo que 
+os dados sejam consumidos não somente pela interface padrão, mas também por outras 
+ferramentas de análise. A API oferece endpoints pré-definidos, como “total de despesas por 
+partido anualmente”. 
+ 
+Figura 2 – Modelagem do banco de dados 
+ 
+Fonte: elaborada pelos autores. 
+ 
+2.3 Interface de visualização e análise de dados 
+ 
+A experiência do usuário é focada em um painel de controle construído com a 
+biblioteca Chart.js, que abre automaticamente no navegador após a coleta de dados. A 
+interface foi projetada não apenas para exibir dados, mas para ser um ponto de partida para a 
+geração de insights. Ao cruzar informações de forma visual, o usuário pode descobrir padrões 
+e fazer questionamentos, transformando dados brutos em um ponto de partida para a 
+investigação jornalística, a pesquisa acadêmica ou o simples exercício da cidadania. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4 
+Figura 3 – Interface Gráfica do Usuário (GUI) da Aplicação 
+ 
+Fonte: elaborada pelos autores. 
+ 
+ 
+    Figura 4 – Gráfico de Análise de Gastos por Partido Político - 2011 
+ 
+Fonte: elaborada pelos autores. 
+ 
+ 
+ 
+ 
+ 
+5 
+3 CARÁTER EXTENSIONISTA E COLABORATIVO 
+ 
+A ferramenta foi concebida para ser um bem público, com seu código-fonte aberto 
+e disponível para a comunidade. Ao disponibilizar uma solução de fácil acesso, o projeto 
+incentiva ativamente a fiscalização cidadã e o engajamento cívico, capacitando indivíduos e 
+organizações a realizarem suas próprias investigações. 
+Além disso, a natureza de código aberto da ferramenta é um convite à 
+colaboração. Desenvolvedores, cientistas de dados e especialistas em políticas públicas 
+podem contribuir para a evolução do projeto, seja criando consultas mais complexas ou 
+aprimorando a interface.  
+ 
+ 
+4 CONSIDERAÇÕES FINAIS 
+ 
+Este trabalho demonstrou a viabilidade e o impacto de uma ferramenta que 
+encapsula a complexidade da engenharia de dados para torná-la acessível. Ao entregar um 
+aplicativo executável que automatiza a coleta, o armazenamento e a visualização de dados 
+parlamentares, o projeto cumpre seu objetivo de reduzir a barreira técnica para o exercício do 
+controle social. A solução transforma dados brutos e de difícil acesso em informações visuais 
+e compreensíveis, permitindo que qualquer cidadão possa, com autonomia, investigar e tirar 
+suas próprias conclusões sobre a atuação de seus representantes. A arquitetura modular com 
+uma API local facilita futuras expansões, consolidando a ferramenta como uma plataforma 
+robusta para a fiscalização parlamentar. Como trabalhos futuros, a ferramenta pode ser 
+expandida para incluir análises mais sofisticadas. 
+ 
+ 
+REFERÊNCIAS 
+CÂMARA DOS DEPUTADOS. Dados abertos. Brasília, [2025]. Disponível em: 
+https://dadosabertos.camara.leg.br/. Acesso em: 3 out. 2025. 
+HAHN, T. M. Administração pública orientada por dados: governo aberto e infraestrutura 
+nacional de dados abertos. Revista de Direito Administrativo e Gestão Pública, [S.l.]: [s.n.], 
+v. 6, n. 1, p. 1–24, jan./jun. 2020.  
+RIBEIRO, Claudio José Silva; ALMEIDA, Reinaldo Figueiredo de. Dados abertos 
+governamentais (Open Government Data): instrumento para exercício de cidadania pela 
+sociedade. 
+In: 
+ENCONTRO 
+NACIONAL 
+DE 
+PESQUISA 
+EM 
+CIÊNCIA 
+DA 
+INFORMAÇÃO, 12., 2011, Brasília. Anais eletrônicos... Brasília: [s.n.], 2011. p. 1–14.  
+ 
+ 

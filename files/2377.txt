@@ -1,0 +1,46 @@
+Competições de IOT 
+ 
+Vitória das Graças Silva, Antônio Sávio do Nascimento Pinheiro e Marcelo Martins da Silva 
+vitoriadasgracas@alu.ufc.br, saviox.np@gmail.com, martins2016eng@gmail.com 
+ 
+RESUMO 
+ 
+A Internet das Coisas (IoT) é uma das áreas de maior crescimento dentro da Engenharia da 
+Computação, permitindo a integração entre dispositivos físicos e sistemas digitais de forma 
+inteligente e autônoma. Diante desse contexto, o presente projeto tem como objetivo capacitar 
+estudantes da Universidade Federal do Ceará (UFC) para o desenvolvimento de soluções voltadas a 
+competições tecnológicas de IoT, promovendo o aprendizado prático e o trabalho em equipe. A 
+proposta incentiva a aplicação de conhecimentos teóricos em situações reais, envolvendo eletrônica, 
+programação embarcada e integração de hardware e software. Como parte das atividades, estão 
+sendo desenvolvidos dois protótipos principais: um carrinho seguidor de linha e um carrinho seguidor 
+de linha com desvio de obstáculos. Ambos utilizam a plataforma Arduino como unidade de controle, 
+sensores infravermelhos para detecção de obstáculos e um módulo seguidor de linha para o 
+reconhecimento do trajeto. Esses projetos servem como base para compreender princípios 
+fundamentais de robótica móvel, controle automático e sensoriamento, além de preparar o grupo 
+para competições práticas que exigem precisão, velocidade de resposta e eficiência energética. O 
+desenvolvimento dos carrinhos estimula a interdisciplinaridade entre áreas como sistemas 
+embarcados, lógica de programação, circuitos eletrônicos, comunicação entre sensores e atuadores, 
+além do planejamento e execução de testes em campo. Durante o processo, os estudantes adquirem 
+experiência com metodologias de prototipagem rápida e trabalho colaborativo, características 
+essenciais para o ambiente de inovação tecnológica. O projeto se insere em um cenário mais amplo 
+de incentivo à inovação no Campus da UFC em Quixadá, que tem se destacado nacionalmente em 
+competições e desafios de tecnologia. Recentemente, estudantes da UFC participaram da Etapa 
+Estadual do Desafio Liga Jovem do Sebrae, apresentando um leitor digital em Braille de baixo custo, 
+voltado à inclusão de pessoas com deficiência visual. Além disso, alunos de Engenharia de 
+Computação conquistaram o segundo lugar na maratona tecnológica Ideathon da Saúde (2025), com 
+uma solução baseada em inteligência artificial aplicada ao atendimento médico. Essas conquistas 
+reforçam o potencial inovador e a capacidade criativa dos estudantes do campus. Historicamente, a 
+UFC também obteve resultados expressivos em competições nacionais, como a Huawei ICT 
+Competition Brazil, alcançando o 3.º lugar nacional em 2021 e o 4.º lugar em edições seguintes. 
+Essa trajetória inspira o grupo a seguir ampliando a participação da universidade em eventos 
+voltados à tecnologia e à IoT, fortalecendo a integração entre ensino, pesquisa e extensão. O projeto 
+se alinha ao Objetivo de Desenvolvimento Sustentável (ODS) 9 – Indústria, Inovação e Infraestrutura, 
+ao fomentar a criação de soluções tecnológicas inovadoras e promover o desenvolvimento de 
+competências voltadas à transformação digital. Também dialoga com o ODS 4 – Educação de 
+Qualidade, ao incentivar a aprendizagem prática, colaborativa e interdisciplinar dentro do ambiente 
+universitário. Assim, mesmo antes da participação direta em competições, a preparação já 
+representa um avanço significativo na formação de futuros engenheiros capazes de aplicar a 
+tecnologia para resolver problemas reais de forma criativa e sustentável. 
+ 
+Palavras-chave:Internet das Coisas; Inovação; Competição; Educação Tecnológica; IoT. 
+ODS: ODS 4. 

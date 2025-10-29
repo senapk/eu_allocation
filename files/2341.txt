@@ -1,0 +1,233 @@
+ 
+ 
+ 
+SUPERANDO A FALTA DE CONECTIVIDADE NO SEMIÁRIDO: 
+DESENVOLVIMENTO OFFLINE DO APLICATIVO REVISE! 
+ 
+Emilly Paiva Belo¹, 
+Antônio Rafael Braga¹ 
+ 
+ 
+RESUMO 
+ 
+Considerando o obstáculo da conectividade limitada nas áreas rurais,  esse projeto teve como 
+objetivo principal implementar um modo de revisão offline. A metodologia adotada consistiu 
+no desenvolvimento e integração de uma funcionalidade que permite aos apicultores registrar 
+dados das colmeias sem acesso à internet, sincronizando-os posteriormente. Como resultado, 
+o aplicativo agora oferece plena funcionalidade em localidades remotas, solucionando uma 
+barreira significativa para o uso contínuo da ferramenta. Conclui-se que a adição do modo 
+offline amplia o alcance e a eficácia do aplicativo Revise!, se adaptando à realidade dos 
+apicultores. Paralelamente, o trabalho detalha a atualização técnica da base do aplicativo, da 
+versão 0.68 para a 0.78 do React Native, um resultado que assegura a compatibilidade com 
+sistemas Android recentes e garante a longevidade e a segurança da aplicação. 
+ 
+Palavras-chave:Desenvolvimento Offline. Apicultura de Precisão. Conectividade Limitada. 
+ODS: Fome Zero e Agricultura Sustentável. 
+ABSTRACT 
+ 
+Considering the obstacle of limited connectivity in rural areas, this project's main objective 
+was to implement an offline review mode. The adopted methodology consisted of the 
+development and integration of a feature that allows beekeepers to record hive data without 
+internet access, synchronizing it later. As a result, the application now offers full functionality 
+in remote locations, solving a significant barrier to the tool's continuous use. It is concluded 
+that the addition of the offline mode expands the reach and effectiveness of the Revise! 
+application, adapting to the beekeepers' reality. In parallel, the work details the technical 
+update of the application's base from version 0.68 to 0.78 of React Native, a result that 
+ensures compatibility with recent Android systems and guarantees the application's longevity 
+and security. 
+ 
+Keywords: Offline Development. Precision Beekeeping. Limited Connectivity. 
+SDG: Zero Hunger and Sustainable Agriculture. 
+ 
+1 INTRODUÇÃO 
+ 
+A apicultura desenvolvida no sertão cearense enfrenta dificuldades principalmente 
+causadas por secas que ocasionam abandono das colmeias ou pela falta de manejo adequado. 
+Com base nisso, o projeto Colonymon desenvolve soluções digitais para auxiliar os 
+apicultores. Porém, outro obstáculo surge no dia a dia: a falta constante de conexão à internet 
+ou sinal telefônico nas áreas onde as colmeias habitam (Milanez, 2020; Ministério da 
+ 
+2 
+Agricultura, 2020; Bernardocki, 2023). A partir disso, o objetivo deste trabalho foi 
+implementar a funcionalidade de realizar revisões offline no aplicativo, permitindo que os 
+apicultores registrem os dados de qualquer localidade, sem impedimentos. Junto com essa 
+nova função, também foi feita uma grande atualização técnica, modernizando a base do 
+aplicativo da versão 0.68 para a 0.78 do React Native, com o objetivo de manter a aplicação 
+funcionando em Androids mais recentes e garantir sua segurança e escalabilidade. 
+ 
+2 METODOLOGIA 
+ 
+O processo da implementação das revisões serem possíveis offline veio como uma 
+necessidade recorrente dos apicultores de realizar essas inspeções em locais afastados e sem 
+conectividade. Antes da atualização da funcionalidade, o apicultor tinha que selecionar quais 
+apiários ele gostaria de salvar para realizar as revisões offline antes de ir ao campo. Isso 
+afetava negativamente essa funcionalidade, uma vez que se o apicultor esquecer programar 
+essa funcionalidade, ele não conseguiria realizar a revisão. Assim, o foco foi salvar os dados 
+sem que o usuário tenha que progamar isso antes. Conhecendo essa demanda, foi 
+implementado  uma abordagem de arquitetura conhecida como offline-first (Pothineni, 2024; 
+Android Developers, 2024). Na prática, isso significa que o aplicativo foi reestruturado para 
+priorizar o armazenamento dos dados diretamente no celular do usuário. Quando um apicultor 
+realiza uma revisão em campo, todas as informações são salvas instantaneamente em um 
+banco de dados interno, garantindo que nenhum dado seja perdido. Assim que o celular se 
+conecta a uma rede Wi-Fi ou de dados móveis, o sistema inicia o envio automático e seguro 
+de todas as revisões pendentes para o servidor principal, sem que o usuário precise fazer nada. 
+Essa abordagem garante que nenhum dado seja perdido e otimiza a experiência do usuário 
+mesmo em regiões com conectividade limitada (Bytespark Digital, 2024). 
+ 
+Com a funcionalidade offline finalizada e operando como esperado, o próximo 
+passo era disponibilizar a atualização para os usuários na Google Play Store. Foi exatamente 
+neste momento que um novo desafio técnico surgiu. Percebemos que a base tecnológica do 
+aplicativo, o React Native na versão 0.68, já era considerada antiga e não atendia plenamente 
+às novas exigências da Google para a publicação de atualizações. Manter essa versão antiga 
+significaria correr o risco de o aplicativo se tornar incompatível com versões futuras do 
+Android, apresentar falhas de segurança ou até mesmo ter sua distribuição na loja limitada 
+(Median, 2025). Portanto, a atualização do React Native deixou de ser uma melhoria opcional 
+e se tornou uma etapa obrigatória para garantir a longevidade e a segurança do projeto. 
+ 
+A implementação da atualização foi um processo consideravelmente mais 
+complexo do que a criação da funcionalidade offline. Migrar o React Native da versão 0.68 
+para a 0.78 (React Native, 2025)  não se resumiu a apenas alterar a versão principal. Exigiu 
+uma revisão completa de praticamente todas as bibliotecas de terceiros que o aplicativo 
+utilizava, pois muitas se tornaram incompatíveis e precisaram ser substituídas ou atualizadas. 
+Parte do código existente teve que ser reescrita para se adequar aos novos padrões e 
+exigências da versão mais recente do framework. Aproveitando este processo de 
+modernização, foi realizada também uma atualização no design da página principal, tanto em 
+sua versão online quanto offline, garantindo um visual mais moderno e melhorando a 
+usabilidade para o usuário. Após a conclusão da migração, foi necessária uma fase intensiva 
+de testes, na qual cada tela e cada funcionalidade do aplicativo  foi  verificada para garantir 
+que a transição não havia introduzido novos erros ou quebrado funcionalidades antigas. 
+ 
+ 
+3 
+Finalmente, com o aplicativo totalmente estabilizado na nova base tecnológica e 
+com o modo offline funcionando perfeitamente, a versão final foi compilada e empacotada. O 
+novo arquivo foi então enviado para a Google Play Store, passando por todos os processos de 
+revisão e conformidade da plataforma. Após a aprovação, a atualização foi oficialmente 
+publicada e distribuída para todos os usuários, que passaram a contar com um aplicativo não 
+só mais funcional e adaptado à sua realidade de campo, mas também mais rápido, seguro e 
+preparado para o futuro. 
+ 
+ 
+Figura 1. Telas do antigo ínicio.       Figura 2. Telas do novo ínicio.  
+ 
+3 RESULTADOS  
+Para validar o impacto dessas mudanças, foi conduzida uma avaliação com os apicultores. 
+Esta coleta foi realizada através de um questionário digital (Forms), com encontros online via 
+meet, ou pessoalmente, no qual os participantes foram instruídos a baixar e utilizar a nova 
+versão do aplicativo e, em seguida, avaliar sua experiência. O formulário aplicou o método 
+consolidado UEQ (User Experience Questionnaire), com 6 parâmetros: atratividade, 
+facilidade, eficiência, confiabilidade, estímulo, e originalidade. Cada pergunta tinha um par de 
+palavras opostas em uma escala de 1 a 7.  O entrevistado era orientado a  marcar o número 
+que mais  representava sua opinião. 
+ 
+A análise dos dados coletados comprova diretamente a importância das implementações. O 
+cenário de conectividade foi confirmado, com a maioria dos participantes relatando acesso 
+"Ruim – raramente tenho acesso" ou "Não tenho acesso à internet no local". Isso valida a 
+funcionalidade offline como a solução para o problema mais urgente da ferramenta, 
+ampliando seu alcance e sua eficácia.  
+ 
+A percepção do produto após as atualizações, medida pelos fatores do UEQ, é 
+majoritariamente positiva. O aplicativo foi avaliado com pontuações elevadas em Facilidade 
+de Uso (média de 6.60) e Originalidade (6.60), indicando que a nova funcionalidade foi 
+integrada de forma intuitiva e inovadora. A Atratividade (6.47) e Confiabilidade (6.53) 
+também se destacaram, reforçando que o aplicativo é visto como agradável e previsível. As 
+pontuações de Eficiência (5.60) e Estímulo (5.60), embora positivas, apontam para 
+oportunidades de melhoria na agilidade das tarefas e no engajamento. 
+ 
+ 
+4 
+ 
+Figura 3. Entrevista presencial com o apicultor Wanderley Barbosa.  
+ 
+4 CONCLUSÕES  
+ 
+Conclui-se que a implementação do modo offline do aplicativo Revise! representa mais do 
+que uma solução técnica — é um passo significativo em direção a uma apicultura mais 
+inclusiva e sustentável no semiárido cearense. Ao permitir que os apicultores registrem seus 
+dados de manejo mesmo sem acesso à internet, a ferramenta se adapta à realidade do campo e 
+valoriza o trabalho de quem mantém vivas as colmeias em condições muitas vezes 
+desafiadoras. A abordagem offline-first mostrou-se essencial para garantir continuidade, 
+confiança e autonomia aos produtores. A avaliação dos usuários confirmou essa importância, 
+revelando altos índices de Facilidade de Uso, Confiabilidade e Atratividade, o que reforça o 
+impacto positivo da iniciativa. 
+Além disso, trazendo a atualização tecnológica para a versão 0.78 do framework React Native 
+assegurou maior compatibilidade, segurança e durabilidade à aplicação, consolidando o 
+Revise! como uma ferramenta moderna, acessível e alinhada às demandas reais da apicultura 
+de precisão no contexto do semiárido. Mantendo essa confiabilidade, o projeto contribui para 
+o cuidado com as abelhas — seres fundamentais para a polinização, o equilíbrio ambiental e, 
+consequentemente, para a nossa própria sobrevivência. Cada melhoria técnica reflete, 
+portanto, um compromisso com a preservação da vida e com a valorização de quem cuida 
+dela diariamente.  
+ 
+REFERÊNCIAS 
+Android Developers. (2024). Build an offline-first app | App architecture. Disponível em: 
+https://developer.android.com/topic/architecture/data-layer/offline-first 
+ 
+Bytespark Digital. (2024). Offline-First Applications: Why They’re Essential in Emerging 
+Markets. 
+Disponível 
+em: 
+https://bytesparkdigital.com/offline-first-apps-why-theyre-essential-in-emerging-market
+s 
+ 
+Median. (2025). Google Play Target API level requirement for Android apps in 2025. 
+Disponível 
+em: 
+https://median.co/blog/google-plays-target-api-level-requirement-for-android-apps. 
+Acesso em: 20 out. 2025. 
+ 
+Milanez, A. Y. (2020). Conectividade rural: situação atual e alternativas para a 
+superação da principal barreira à agricultura 4.0 no Brasil. BNDES Setorial, 26(52), 
+ 
+5 
+7-43. 
+Disponível 
+em:https://web.bndes.gov.br/bib/jspui/bitstream/1408/20180/1/PR_Conectividade%20ru
+ral_BD.pdf. 
+ 
+React Native. (2025). Upgrading to new versions. React Native Documentation. 
+Disponível em: https://reactnative.dev/docs/next/upgrading 
+ 
+ 
+ 
+ 
+APÊNDICE A – INSTRUMENTO DE COLETA DE DADOS 
+ 
+QUESTIONÁRIO 
+ 
+ 
+A.​ Termo de consentimento: 
+​
+☐ Aceito participar  ☐ Não aceito participar 
+ 
+B. Sobre Você 
+ 
+Profissão: ___________________________________________ 
+Nome: ______________________________________________ 
+Gênero: 
+☐ Masculino  ☐ Feminino  ☐ Prefiro não dizer  ☐ Outro 
+ 
+C. Avaliação da Experiência 
+ 
+(Apresentada agrupada por dimensão, com escala de 1 a 7, onde 1 representa o extremo 
+negativo e 7 o extremo positivo.) 
+ 
+1. Atratividade 
+Desagradável – Agradável  ·  Antipático – Simpático  · Feio – Bonito 
+ 
+2. Facilidade (Perspicuidade) 
+Complicado – Fácil · Confuso – Claro · Difícil aprendizagem – Fácil aprendizagem 
+ 
+3. Eficiência 
+Lento – Rápido · Desorganizado – Organizado · Ineficiente – Eficiente 
+ 
+4. Confiabilidade (Dependabilidade) 
+Imprevisível – Previsível · Inseguro – Seguro · Não atende às expectativas – Atende às 
+expectativas 
+ 
+5. Estímulo 
+Desinteressante – Interessante · Aborrecido – Empolgante · Desmotivante – Motivante 
+ 
+6. Originalidade 
+Convencional – Criativo · Comum – Inovador · Conservador – Moderno 
+ 

@@ -1,0 +1,286 @@
+ 
+ 
+ 
+USO DE eBPF/XDP COMO FERRAMENTA PARA ACELERAR O 
+PROCESSAMENTO DE PACOTES EM REDES DE ALTA VELOCIDADE 
+ 
+George Ricardo Rodrigues Silva1 
+Michel Sales Bonfim2 
+ 
+RESUMO 
+ 
+O aumento exponencial do tráfego de dados, impulsionado pela expansão das redes IoT e 5G, 
+demanda novas estratégias para o processamento de pacotes com baixa latência e alta 
+escalabilidade. O modelo tradicional de rede, baseado na pilha do kernel, apresenta gargalos 
+significativos sob cargas massivas. Nesse contexto, o Extended Berkeley Packet Filter (eBPF) 
+e o eXpress Data Path (XDP) surgem como soluções capazes de executar instruções lógicas 
+diretamente no kernel do sistema operacional, reduzindo o overhead decorrente das transições 
+entre os espaços de usuário e do kernel. Este trabalho apresenta uma análise detalhada das 
+vantagens do eBPF em relação ao modelo convencional, evidenciando seus ganhos em 
+desempenho, eficiência e flexibilidade. Conclui-se que o eBPF representa um avanço 
+arquitetural para redes modernas, ao combinar alto desempenho, segurança e adaptabilidade 
+em um mesmo ecossistema. 
+ 
+Palavras-chave: eBPF. XDP. Processamento de pacotes. Kernel. 
+ODS: Indústria, Inovação e Infraestrutura. 
+ 
+ABSTRACT 
+ 
+The exponential growth of data traffic driven by the expansion of IoT and 5G networks 
+demands new strategies for packet processing with low latency and high scalability. The 
+traditional network model, based on the kernel stack, exhibits significant bottlenecks under 
+massive loads. In this context, the Extended Berkeley Packet Filter (eBPF) and the eXpress 
+Data Path (XDP) emerge as solutions capable of executing logical instructions directly within 
+the operating system kernel, thereby reducing the overhead associated with user–kernel space 
+transitions. This paper provides a detailed analysis of the advantages of eBPF compared to the 
+conventional model, emphasizing its performance, efficiency, and flexibility benefits. It 
+concludes that eBPF represents an architectural breakthrough for modern networks, 
+combining high performance, security, and adaptability within a unified ecosystem. 
+ 
+Keywords: eBPF. XDP. Packet processing. Kernel. 
+ODS: Industry, Innovation and Infrastructure. 
+ 
+ 
+ 
+ 
+ 
+ 
+2 michelsb@ufc.br 
+1 georgerrsilva@alu.ufc.br 
+ 
+2 
+1 INTRODUÇÃO 
+ 
+A contínua expansão das redes e a crescente densidade de dispositivos conectados 
+têm imposto desafios cada vez mais complexos ao processamento de pacotes de dados 
+(Freitas, 2022). O avanço de aplicações sensíveis à latência, como computação de borda, 
+realidade aumentada e sistemas baseados em IoT, tornou insuficiente o modelo tradicional da 
+pilha de rede presente em sistemas operacionais como o Linux. Esse modelo depende de 
+múltiplas camadas de abstração e de cópias sucessivas de dados entre o espaço do kernel e o 
+espaço do usuário, o que eleva significativamente o custo computacional e compromete o 
+desempenho geral da rede. O aumento da demanda por processamento de pacotes evidenciou 
+os limites estruturais dessa abordagem convencional, reforçando a necessidade de soluções 
+capazes de mitigar tais restrições e de garantir maior eficiência no tratamento do tráfego em 
+tempo real (Freitas, 2022). 
+Nesse cenário, torna-se evidente a necessidade de arquiteturas de rede mais 
+flexíveis e eficientes, capazes de realizar o processamento de pacotes próximo à interface de 
+rede, reduzindo a dependência da pilha tradicional do kernel. Abordagens de alto 
+desempenho, como o Data Plane Development Kit (DPDK) e o Netmap (Rizzo, 2012) 
+surgiram como alternativas para contornar as limitações de cópias e interrupções excessivas. 
+No entanto, essas soluções impõem desafios relacionados à complexidade de implementação, 
+à necessidade de acesso exclusivo à interface de rede e à dificuldade de integração com as 
+ferramentas e mecanismos de segurança nativos do sistema operacional (Cerovic, 2018).  
+Em resposta a essas limitações, o eBPF emergiu como uma tecnologia que 
+redefine o paradigma de processamento de pacotes. O eBPF permite a execução de programas 
+seguros e verificáveis diretamente no kernel, sem a necessidade de modificar o código-fonte 
+ou recompilar o sistema. Essa capacidade é complementada pelo XDP, um mecanismo que 
+processa pacotes imediatamente no ponto de entrada da interface de rede, antes da alocação de 
+estruturas como sk_buff. Em conjunto, eBPF e XDP permitem a implementação de filtros, 
+redirecionamentos e políticas de controle de tráfego em nível de kernel, eliminando camadas 
+intermediárias e reduzindo significativamente a latência (Freitas, 2022). Além de 
+proporcionar ganhos de desempenho, essas tecnologias oferecem programabilidade e 
+segurança, tornando-se uma base sólida para aplicações modernas que exigem processamento 
+de dados em tempo real. 
+ 
+2 PROCESSAMENTO DE PACOTES EM REDES DE ALTO DESEMPENHO 
+ 
+A compreensão do fluxo de pacotes e de como ocorre seu tratamento dentro do 
+sistema operacional é essencial para entender as vantagens do eBPF e do XDP. Esta seção 
+apresenta o funcionamento do modelo tradicional da pilha do kernel e, em seguida, contrasta 
+com o modelo baseado em eBPF, destacando suas diferenças estruturais e de desempenho. 
+ 
+2.1 Modelo tradicional de processamento na pilha do kernel 
+ 
+O processamento tem início quando um pacote chega à interface de rede. A 
+Network Interface Card (NIC) armazena esse pacote em sua fila de buffer e aciona o sistema 
+operacional por meio de uma interrupção, sinalizando a chegada de novos dados. Em seguida, 
+o pacote é transferido da NIC para o espaço do kernel por meio de uma operação de Direct 
+Memory Access (DMA) e encapsulado em uma estrutura denominada sk_buff, utilizada 
+internamente para o gerenciamento dos pacotes. A partir daí, o pacote percorre a pilha de 
+protocolos, sendo analisado em diferentes camadas onde são verificadas informações como o 
+cabeçalho, tipo de protocolo, estado da conexão e portas da conexão. Após esse 
+ 
+3 
+processamento, o pacote é inserido na fila de recebimento dos sockets correspondentes, onde 
+aguarda ser lido pela aplicação. Quando a aplicação realiza uma chamada de sistema para 
+acessar os dados, ocorre a cópia do conteúdo da memória do kernel para o espaço do usuário, 
+utilizando estruturas como iovec, que definem os buffers de leitura e escrita. Essa cópia 
+adicional é um dos principais fatores de ineficiência do modelo tradicional, tornando-se um 
+gargalo especialmente em cenários de alta vazão (Freitas, 2022). 
+A Figura 1 ilustra o fluxo clássico de recepção e processamento dos pacotes no 
+modelo convencional. 
+ 
+  Figura 1 - Caminho dos dados no modelo tradicional 
+ 
+   Fonte: elaborado pelo autor. 
+ 
+Esse fluxo, embora modular e compatível com a pilha TCP/IP completa, impõe 
+alto custo computacional. Cada pacote sofre múltiplas cópias de memória, verificações 
+redundantes e mudanças de contexto entre o espaço do kernel e o do usuário. Além disso, as 
+filas de recepção, conhecidas como filas RX, podem gerar sobrecarga de interrupções, 
+levando a atrasos e perda de pacotes em situações onde a rede está sob altas taxas de 
+ 
+4 
+transmissão de dados. Em aplicações críticas que fazem o monitoramento contínuo através de 
+sensores, como as indústrias que utilizam dispositivos IoT para sensoriar o ambiente de 
+produção (Afrin, 2025), esse comportamento torna-se um gargalo evidente. 
+ 
+2.2 Arquitetura baseada em eBPF/XDP 
+ 
+O eBPF é uma infraestrutura de execução interna ao kernel que provê uma 
+máquina virtual de registradores capaz de executar programas verificados de forma segura. 
+Embora o nome remeta originalmente a filtragem de pacotes, o eBPF evoluiu para uma 
+infraestrutura genérica aplicável a várias finalidades (Vieira, 2020; Miano, 2021). Programas 
+escritos numa versão restrita de C são compilados para bytecode e passam por um verificador 
+no kernel que impede comportamentos inseguros. Após a verificação, o bytecode pode ser 
+compilado para código nativo, garantindo desempenho próximo ao de funções kernel nativas. 
+Essa combinação oferece um equilíbrio entre segurança e eficiência, permitindo que lógica 
+customizada rode dentro de áreas privilegiadas do kernel do sistema operacional sem 
+modificar o código-fonte ou carregar módulos binários inseguros. 
+O XDP é um caso de uso do eBPF especificamente desenhado para o caminho de 
+dados de pacotes. Ele posiciona a execução dos programas no ponto mais precoce possível do 
+pipeline de recepção: nos ganchos do driver de dispositivo, antes mesmo da alocação da 
+estrutura sk_buff. Assim que um pacote chega à NIC, o driver XDP dispara um evento que 
+invoca o programa eBPF associado. Esse programa então recebe o pacote diretamente do 
+dispositivo, com a vantagem de evitar despesas fixas associadas à alocação de buffers e o 
+processamento nas camadas superiores da pilha. Por operar nesse ponto inicial, os programas 
+XDP conseguem executar ações em alta taxa com latência mínima (Bertrone, 2018). 
+A Figura 2 ilustra a arquitetura de funcionamento do eBPF/XDP dentro do 
+sistema operacional. 
+ 
+     Figura 2 – Arquitetura do eBPF/XDP. 
+ 
+         Fonte: (Freitas, 2022). 
+ 
+5 
+ 
+Os programas eBPF/XDP podem realizar parsing e manipulação direta do 
+conteúdo do pacote, como leitura e escrita de cabeçalhos, e também invocar helpers 
+disponibilizados pelo kernel. Helpers são funções auxiliares que permitem acessar serviços 
+essenciais como consultas em tabelas de roteamento e operações de checksum sem precisar 
+atravessar toda a pilha, dessa forma tornando o eBPF uma ferramenta amplamente explorada 
+para manipulação de pacotes de dados (Vieira, 2020). 
+ 
+3 APLICAÇÕES E CENÁRIOS QUE DEMANDAM O USO DE eBPF EM REDES 
+MODERNAS 
+ 
+3.1 Telemetria e observabilidade 
+ 
+A telemetria moderna depende da coleta contínua e precisa de métricas de tráfego, 
+uso de recursos e eventos de rede. Ferramentas tradicionais operam de forma amostral, 
+oferecendo visões agregadas e não instantâneas. O eBPF permite a instrumentação de funções 
+do kernel em tempo real, coletando métricas como latência, round-trip time (RTT), estatísticas 
+de pacotes, uso de memória e contadores de interface, sem necessidade de reinicializar o 
+sistema. Essa abordagem, conhecida como in-kernel observability, elimina o uso de agentes 
+de usuários e reduz consideravelmente o consumo de CPU (Miano, 2021). 
+ 
+3.2 Redes 5G e IoT 
+ 
+O uso do eBPF pode ser vantajoso em redes 5G onde a eficiência do plano de 
+dados e a capacidade de adaptação em tempo real são essenciais. Nesses cenários, a densidade 
+de dispositivos, a mobilidade e o volume de fluxos curtos exigem soluções que processam 
+pacotes com baixa latência e garantem vazão elevada sem perda de integridade dos dados, 
+sem afetar a experiência do usuário negativamente (Zhou, 2023). 
+ 
+3.3 Segurança e monitoramento 
+ 
+O eBPF tem sido amplamente empregado em segurança de redes e detecção de 
+intrusões em tempo real. Sua capacidade de interceptar pacotes ainda na camada de driver 
+permite implementar mecanismos de filtragem e mitigação extremamente rápidos, 
+fundamentais para conter ataques volumétricos, como ataques de negação de serviço (DoS) e 
+de negação de serviço distribuído (DDoS). Outra característica importante é a segurança do 
+próprio ambiente de monitoramento ao se utilizar o eBPF, pois como as máquinas virtuais 
+criadas por ele são executadas em ambientes sandboxes dentro do kernel, ele mantém as 
+proteções de memória e isolamento de processos, evitando vulnerabilidades comuns em 
+soluções bypass que acessam o hardware diretamente, garantindo assim segurança 
+operacional sem comprometer o desempenho do sistema. 
+Em (Wang, 2022) os autores propõem um sistema de detecção de intrusão baseado 
+em eBPF que realiza a filtragem e checagem de informações do cabeçalho e do payload dos 
+pacotes que trafegam na rede e podem ser processados diretamente no kernel do sistema. Os 
+autores comparam a abordagem proposta com sistemas de detecção de intrusão já conhecidos, 
+como o Snort que é uma aplicação executada no espaço do usuário. 
+A Figura 3 apresenta um comparativo no throughput entre o Snort e o sistema 
+desenvolvido. É possível perceber uma diferença significativa entre as duas abordagens, 
+indicando que o eBPF é capaz de processar uma quantidade maior de pacotes, o que pode ser 
+refletido em uma identificação precoce de ameaças à rede. 
+ 
+6 
+     Figura 3 – Comparativo de throughput máximo entre Snort e o 
+sistema proposto em Wang, 2022. 
+ 
+     Fonte: (Wang, 2022). 
+ 
+ 
+4 CONCLUSÃO OU CONSIDERAÇÕES FINAIS 
+ 
+O avanço do tráfego de dados, aliado à crescente densidade de dispositivos 
+conectados e à complexidade das redes modernas, evidencia a limitação do modelo tradicional 
+de processamento de pacotes. Nesse cenário, o eBPF e o XDP se consolidam como 
+tecnologias que podem ser exploradas na construção de infraestruturas de rede mais 
+adaptativas, eficientes e seguras. Ao permitir a execução de programas em contextos 
+privilegiados dentro do kernel, essas soluções eliminam a necessidade de múltiplas cópias, 
+possibilitando o tratamento de pacotes diretamente na interface de rede com overhead 
+mínimo. 
+Além do aspecto de desempenho, o eBPF se destaca pela segurança e isolamento, 
+características garantidas pela execução de sandboxes dentro do kernel. Diferentemente de 
+soluções de kernel bypass, o eBPF mantém as proteções e abstrações nativas do sistema 
+operacional, evitando vulnerabilidades e conflitos de acesso ao hardware. Essa característica o 
+torna uma escolha ideal para ambientes produtivos e distribuídos, em que confiabilidade e 
+integridade são requisitos necessários. 
+Os estudos analisados mostram ganhos significativos de desempenho e eficiência 
+ao utilizar o eBPF em aplicações práticas. Trabalhos recentes demonstram que o uso dessas 
+tecnologias podem reduzir a latência, aumentar o throughput em múltiplos fatores e melhorar 
+a responsividade de sistemas de segurança e monitoramento. Tais resultados evidenciam os 
+benefícios ao se utilizar o eBPF na modernização das arquiteturas de rede e no suporte a 
+sistemas de alto desempenho. 
+ 
+ 
+7 
+REFERÊNCIAS 
+ 
+AFRIN, S.; RAFA, S. J.; KABIR, M.; FARAH, T.; ALAM, M. S. B.; LAMEESA, A.; 
+AHMED, S. F.; GANDOMI, A. H. Industrial Internet of Things: Implementations, 
+challenges, and potential solutions across various industries. Computers in Industry, v. 
+170, p. 104317, 2025. ISSN 0166-3615. 
+Disponível em: https://www.sciencedirect.com/science/article/pii/S016636152500082X. 
+ 
+BERTRONE, M.; MIANO, S.; RISSO, F.; TUMOLO, M. Accelerating Linux security with 
+BPF iptables. In: Proceedings of the ACM SIGCOMM 2018 Conference on Posters and 
+Demos. New York, NY, USA: Association for Computing Machinery, 2018. (SIGCOMM 
+’18), p. 108–110. ISBN 9781450359153. 
+Disponível em: https://doi.org/10.1145/3234200.3234228. 
+ 
+CEROVIC, D.; PICCOLO, V. D.; AMAMOU, A.; HADDADOU, K.; PUJOLLE, G. Fast 
+packet processing: A survey. IEEE Communications Surveys Tutorials, v. 20, n. 4, p. 
+3645–3676,2018. 
+ 
+FREITAS, E.; DE OLIVEIRA FILHO, A. T.; DO CARMO, P. R.; SADOK, D.; KELNER, J. 
+A survey on accelerating technologies for fast network packet processing in Linux 
+environments. Computer Communications, v. 196, p. 148–166, 2022. ISSN 0140-3664. 
+Disponível em: https://www.sciencedirect.com/science/article/pii/S0140366422003917. 
+ 
+MIANO, S.; RISSO, F.; BERNAL, M. V.; BERTRONE, M.; LU, Y. A framework for 
+ebpf-based network functions in an era of microservices. IEEE Transactions on Network 
+and Service Management, v. 18, n. 1, p. 133–151, 2021. 
+ 
+RIZZO, L. Revisiting network I/O APIs: The Netmap framework. Queue, Association for 
+Computing Machinery, New York, NY, USA, v. 10, n. 1, p. 30–39, jan. 2012. ISSN 
+1542-7730. 
+Disponível em: https://doi.org/10.1145/2090147.2103536. 
+ 
+VIEIRA, M. A. M.; CASTANHO, M. S.; PACÍFICO, R. D. G.; SANTOS, E. R. S.; JÚNIOR, 
+E. P. M. C.; VIEIRA, L. F. M. Fast packet processing with eBPF and XDP: Concepts, 
+code, challenges, and applications. ACM Computing Surveys, Association for Computing 
+Machinery, New York, NY, USA, v. 53, n. 1, fev. 2020. ISSN 0360-0300. 
+Disponível em: https://doi.org/10.1145/3371038. 
+ 
+WANG, S.-Y.; CHANG, J.-C. Design and implementation of an intrusion detection system 
+by using extended BPF in the Linux kernel. Journal of Network and Computer 
+Applications, v. 198, p. 103283, 2022. ISSN 1084-8045. 
+Disponível em: https://www.sciencedirect.com/science/article/pii/S1084804521002769. 
+ 
+ZHOU, J.; MA, Z.; TU, W.; QIU, X.; DUAN, J.; LI, Z.; LI, Q.; ZHANG, X.; LI, W. Cable: A 
+framework for accelerating 5G UPF based on eBPF. Computer Networks, v. 222, p. 
+109535, 2023. ISSN 1389-1286. 
+Disponível em: https://www.sciencedirect.com/science/article/pii/S1389128622005692. 
+ 

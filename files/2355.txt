@@ -1,0 +1,42 @@
+BOOKWORMS: INCENTIVO À LEITURA ESCOLAR POR MEIO DE UMA
+REDE SOCIAL EDUCACIONAL
+Bruno da Silva Lustosa de Melo, Gabriel Alves Pessoa, Lorena Emanuele Pinheiro Ferreira,
+Robson Jose Dias Venancio, Tiago Tito Sampaio, Antonia Diana Braga Nogueira
+RESUMO
+A prática da leitura constitui um elemento essencial para o desenvolvimento cognitivo e social
+dos estudantes. No entanto, observa-se um declínio significativo no hábito de ler. Neste traba-
+lho, detalha-se a especificação de requisitos do sistema BookWorms, uma rede social de leitura
+dirigida exclusivamente aos alunos do Ensino Médio e terá como foco princiapl os alunos da
+escola EEMTI Adelino Cunha Alcântara. Nosso ponto de partida é o reconhecimento de que
+o envolvimento genuíno dos estudantes com a leitura tem sido insuficiente, conforme mostram
+pesquisas recentes. Esses baixos índices de leitura se associam a queda no desempenho escolar
+em disciplinas básicas, evidenciando a necessidade de novas abordagens educacionais. Esta
+pesquisa faz uma análise também que as ações tradicionais de incentivo à leitura realizadas
+na escola (por exemplo, sorteios vinculados à retirada de livros) dificilmente se traduzem em
+prática de leitura consistente, porque focam em recompensas extrínsecas. Desse modo, este
+trabalho propõe o desenvolvimento de uma plataforma cujo propósito seja estimular o hábito
+de ler e trocar opiniões sobre livros dentro da escola. Nesse sentido, definimos como metas es-
+pecíficas do projeto: (1) permitir que os alunos registrem suas leituras e criem conteúdo sobre
+livros lidos (avaliações e resenhas); (2) oferecer recomendações entre pares; (3) viabilizar um
+canal de comunicação sobre literatura, tornando a leitura uma experiência social. Espera-se
+que o BookWorms transforme o ato de ler: de uma tarefa solitária em uma atividade coletiva.
+O feedback positivo de colegas gere motivação adicional. Desta forma, alinham-se os objetivos
+com práticas já observadas em comunidades de leitores online de sucesso. O sistema foi con-
+ceitualizado como um produto mínimo viável (MVP) focado no essencial para a experiência
+comunitária, inspirado em plataformas de nicho (como Letterboxd, Skoob e Goodreads), mas
+com o diferencial de ser uma rede exclusiva para a comunidade escolar local. Adotamos uma
+metodologia que inclui análise de domínio, estudo de alternativas e concorrência (analisando
+funcionalidades e percepção dos usuários por meio de avaliações públicas), ideação para po-
+sicionamento do produto e especificação de requisitos funcionais no formato de Histórias de
+Usuário. Começamos planejando testes iniciais e coleta de feedback dos alunos. Definimos os
+resultados esperados descritos nos requisitos, delineando as funcionalidades essenciais do MVP,
+que incluem gerenciamento de contas de usuário (cadastro e login), uma estante virtual (com
+categorias "Lidos", "Lendo", "Quero Ler"), busca de livros (utilizando a API externa Open
+Library quando necessário), criação de avaliações (notas e resenhas) e interações sociais (seguir
+outros usuários e um feed de atividades). Conclui-se que este trabalho fornece a base para
+uma solução que combate a superficialidade do engajamento atual por meio de um ambiente
+digital contínuo e colaborativo, transformando a leitura em uma atividade social e fortalecendo
+a leitura na instituição.
+Palavras-chave: Leitura colaborativa, Engajamento estudantil, Rede social educacional
+ODS: ODS 9 (Indústria, Inovação e Infraestrutura); ODS 8 (Trabalho Decente e Crescimento
+Econômico); ODS 11 (Cidades e Comunidades Sustentáveis).

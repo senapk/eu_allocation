@@ -1,0 +1,58 @@
+ 
+ 
+ 
+ 
+Manual de Serviços da unidade de saúde do TRE-CE: o papel dos estagiárias(os) na 
+modelagem e documentação interna como estratégia de melhoria institucional 
+Marcus Vinicius Alves Nogueira 1, Iasmyn Ingrid Angelino1 , Maurício Miranda Carneiro 1, 
+Pamela Pereira do Nascimento 1 , Kaio Costa de Sousa 2 , Gervina Brady Moreira 
+Holanda 1,2 
+¹Universidade Federal do Ceara (UFC)  
+2 Tribunal Regional Eleitoral do Ceará (TRE-CE) 
+ 
+{ marcusnogueira@alu.ufc.br, iasmynangelino@alu.ufc.br, 
+mauriciomiranda@alu.ufc.br, pamelapereira@design.ufc.br, cskaio@tre-ce.jus.br,  
+gervina@tre-ce.jus.br} 
+ 
+RESUMO 
+O trabalho apresenta os resultados de um projeto piloto desenvolvido por 
+estagiários(as) da Universidade Federal do Ceará (UFC) no Tribunal Regional 
+Eleitoral do Ceará (TRE-CE). As (Os) estudantes foram selecionadas(os) para o 
+estágio a partir do I Hackathon TRE-UFC, evento de inovação aberta que estabeleceu 
+a parceria entre a universidade e o tribunal. O projeto tem como objetivo modelar e 
+documentar os processos de trabalho da Assessoria de Atenção à Saúde e à 
+Qualidade de Vida no Trabalho (ASAUD), unidade vinculada à Secretaria de Gestão 
+de Pessoas (SGP) do TRE-CE, resultando na criação de um Manual de Serviços que 
+consolida fluxos e rotinas da área. A documentação de processos foi identificada 
+como ferramenta essencial para o desenvolvimento organizacional, a padronização 
+de tarefas e o treinamento de novas(os) colaboradoras(es). Após diagnóstico inicial, 
+verificou-se que a ASAUD, apesar de sua relevância institucional, carecia de um 
+registro sistematizado de seus processos, o que dificultava a integração de novas(os) 
+servidoras(es) e a transmissão do conhecimento. Com base nesse cenário, a equipe 
+estruturou um projeto fundamentado na gestão do conhecimento como estratégia de 
+melhoria contínua. A metodologia adotada seguiu um modelo de mapeamento com 
+baixa interferência, buscando minimizar o impacto da atuação da equipe nas 
+atividades cotidianas da unidade. O processo foi conduzido em quatro etapas 
+principais: (1) entrevistas e imersão prática para levantamento de informações; (2) 
+estruturação e modelagem dos dados coletados; (3) alinhamento e validação com 
+as(os) responsáveis por cada processo; e (4) implementação das correções com base 
+nos feedbacks recebidos. Como resultado esperado, prevê-se a criação de um 
+Manual de Serviços com identidade visual padronizada, reunindo descrições claras e 
+acessíveis de cada fluxo de trabalho. Entregas parciais já estão sendo 
+implementadas, fomentando uma cultura de apropriação do mapeamento de 
+processos e demonstrando o valor agregado da iniciativa, antes mesmo da finalização 
+do projeto. Conclui-se que a atuação dos(as) estagiários(as) nesse projeto não 
+ 
+ 
+ 
+ 
+apenas supre uma lacuna documental relevante sem sobrecarregar o corpo funcional 
+do TRE-CE, mas também se mostra uma estratégia eficaz de fortalecimento 
+institucional. O trabalho contribui para a preservação do conhecimento 
+organizacional, a otimização das rotinas da unidade e a preparação para futuras 
+ações de Dimensionamento da Força de Trabalho (DFT), configurando um exemplo 
+prático de inovação aplicada à gestão pública. 
+Palavras-chave: gestão do conhecimento. mapeamento de processos. inovação 
+institucional. eficiência pública. 
+ODS relacionado: ODS 16 – Paz, Justiça e Instituições Eficazes. 
+ 

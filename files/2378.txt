@@ -1,0 +1,312 @@
+AVALIAÇÃO DO VERSTICK: TECNOLOGIA VESTÍVEL PARA PESSOAS COM
+DOENÇA DE PARKINSON
+Alberth Araujo da Silva*
+Maria Eduarda Lima Mota coautor**
+Marcelo Martins da Silva coautor***
+Paulo Armando Cavalcante Aguilar coautor†
+Rubens Fernandes Nunes orientador‡
+RESUMO
+A Doença de Parkinson (DP) é uma condição neurodegenerativa que afeta a independência em
+Atividades da Vida Diária (AVDs) devido a sintomas como o tremor. Tecnologias Assistivas
+vestíveis (wearables), como o dispositivo modular VerStick, surgem como solução. Contudo,
+a eficácia do dispositivo depende criticamente da usabilidade e aceitação pelos usuários. Este
+trabalho apresenta a avaliação de um protótipo aprimorado do VerStick, com foco em sua
+performance técnica e na Experiência do Usuário (UX). A metodologia envolveu testes em
+laboratório para aferir a eficácia na supressão de tremores e uma avaliação de usabilidade com
+usuários de DP, utilizando cenários de AVDs, escala MDS-UPDRS e entrevistas. Os resultados
+preliminares indicam a viabilidade do design modular e geram diretrizes para o aprimoramento
+da interação, visando um dispositivo que seja não apenas funcional, mas acessível e aceito.
+Palavras-chave: Tecnologia Assistiva. Doença de Parkinson. Usabilidade. Wearable. VerStick.
+ODS: Saúde e Bem-Estar (ODS 3).
+ABSTRACT
+Parkinson’s Disease (PD) is a neurodegenerative condition that affects independence in Activities
+of Daily Living (ADLs) due to symptoms like tremor. Wearable Assistive Technologies (ATs),
+such as the modular VerStick device, emerge as a solution. However, the device’s effectiveness
+critically depends on usability and user acceptance. This work presents the evaluation of an
+enhanced VerStick prototype, focusing on its technical performance and User Experience (UX).
+The methodology involved lab tests to assess tremor suppression efficacy and a usability evalua-
+tion with PD users, using ADL scenarios, the MDS-UPDRS scale, and interviews. Preliminary
+results indicate the feasibility of the modular design and provide guidelines for interaction
+refinement, aiming for a device that is not only functional but accessible and accepted.
+Keywords: Assistive Technology. Parkinson’s Disease. Usability. Wearable. VerStick.
+SDG: Good Health and Well-Being (SDG 3).
+*alberth@alu.ufc.br
+**eduarda05@alu.ufc.br
+***martins2016eng@gmail.com
+†pauloaguilar@ufc.br
+‡rubensfn@gmail.com
+2
+1 INTRODUÇÃO
+A Doença de Parkinson (DP) é uma condição neurodegenerativa progressiva, mar-
+cada pela deficiência de dopamina, que resulta em sintomas motores como bradicinesia e tremor
+em repouso (Williams; Obeso; Jahanshahi, 2020). A perda de independência em tarefas coti-
+dianas, como manusear talheres ou vestir-se, impõe desafios frustrantes. Nesse contexto, as
+Tecnologias Assistivas (TAs), em especial os dispositivos vestíveis (wearables),são potenciais
+aliados para monitorar sintomas e promover maior autonomia e qualidade de vida (Xu et al.,
+2025; Zeagler et al., 2022). Contudo, a eficácia dessas soluções é limitada pela usabilidade,
+visto que os tremores e o declínio cognitivo dificultam a manipulação de interfaces complexas,
+levando a altas taxas de abandono tecnológico (Wang et al., 2021).
+Como resposta a essa necessidade, foi desenvolvido o VerStick, uma tecnologia
+assistiva vestível concebida como uma plataforma versátil para auxiliar pessoas com DP na
+execução de múltiplas atividades com as mãos. Seu diferencial é a modularidade, permitindo o
+acoplamento de diferentes utensílios (colher, garfo, pente, etc.), transcendendo o foco exclusivo
+na alimentação comum a outras soluções de mercado.
+Dada a complexidade dos desafios de interação, a transição de um protótipo funcional
+para uma ferramenta de impacto exige uma avaliação rigorosa em duas frentes: desempenho téc-
+nico (eficácia na supressão de tremores) e usabilidade/Experiência do Usuário (UX) (viabilidade
+de uso no mundo real, conforto e aceitação). O objetivo geral deste trabalho é, portanto, Avaliar
+e melhorar um dispositivo vestível de tecnologia assistiva que auxilia pessoas com Doença de
+Parkinson na execução de atividades com as mãos, através de uma investigação que combina
+testes de desempenho e análise de interação com o usuário.
+2 FUNDAMENTAÇÃO TEÓRICA
+2.1 Tecnologias Assistivas
+Campo interdisciplinar que engloba produtos, recursos e serviços para promover a
+funcionalidade, autonomia e inclusão social de pessoas com deficiência (Bersch, 2008; Galvão
+Filho, 2009). Seu objetivo é proporcionar maior independência na comunicação, mobilidade,
+controle de seu ambiente e nas habilidades de aprendizado e trabalho .
+2.2 Sistemas Embarcados
+Conjunto especializado de hardware e software projetado para executar poucas
+funções dedicadas com precisão e consistência dentro de um sistema maior (Sztipanovits et al.,
+2005). Caracterizam-se por serem de baixo custo, compactos, confiáveis e capazes de resposta
+em tempo real, crucial para sistemas de controle (Navigator, 2024; Sztipanovits et al., 2005).
+2.3 VerStick
+Tecnologia assistiva vestível, concebida como uma plataforma versátil para auxiliar
+pessoas com DP em atividades manuais (Silva; Branco; Barbosa, 2025). Seu sistema embarcado
+detecta e compensa os tremores para estabilizar utensílios acopláveis, sendo a versatilidade
+modular seu principal diferencial (Silva; Branco; Barbosa, 2025).
+2.4 Trabalhos Relacionados
+Estudos prévios têm proposto dispositivos para atenuar o tremor na DP, com foco
+majoritário na tarefa de alimentação (Talaei e Kargar, 2023; Shreeshayana et al., 2024). Enquanto
+3
+essas soluções visam um sintoma específico, o VerStick diferencia-se pela sua proposta de
+versatilidade, sendo concebido como uma plataforma modular para múltiplas atividades da vida
+diária (AVDs), abrangendo não só alimentação, mas também higiene pessoal e autocuidado.
+A arquitetura do VerStick baseia-se em um sistema embarcado com microcontrolador, sensor
+inercial e micro-servomotores para compensação de movimento em dois eixos, utilizando o
+Filtro de Kalman e um algoritmo de controle inspirado no PID para estabilização, visando uma
+solução eficaz e, mais importante, multiuso.
+Tabela 1 — Tabela comparativa dos trabalhos relacionados com a proposta do VerStick.
+Critério
+Sarkar et al. (2019)
+Talaei
+&
+Kargar
+(2023)
+Shreeshayana et al.
+(2024)
+Ryden et al. (2020)
+VerStick (Proposta)
+Objetivo Principal
+Estabilizar um utensí-
+lio para reduzir tremo-
+res em pacientes com
+DP e tremor essencial.
+Desenvolver uma co-
+lher eletrônica para
+atenuar tremores du-
+rante a alimentação.
+Criar uma colher ergo-
+nômica e autoestabili-
+zadora para alimenta-
+ção.
+Avaliar a eficácia de
+uma colher com esta-
+bilização giroscópica.
+Avaliar o desempenho
+e a usabilidade de
+um dispositivo versá-
+til para auxiliar pes-
+soas com DP em múlti-
+plas atividades com as
+mãos.
+Tecnologia / Meca-
+nismo
+Um motor, sensor iner-
+cial e resistor sensível
+à força para ajuste do
+usuário.
+Dois motores perpen-
+diculares, sensores no
+cabo,
+microcontrola-
+dor e filtro de frequên-
+cia (>3 Hz).
+Dois motores ortogo-
+nais, sensores inerci-
+ais e microcontrolador
+com algoritmo sim-
+ples.
+Mecanismo
+giros-
+cópico interno para
+manter a estabilidade
+da colher.
+Dois
+micro-
+servomotores,
+acele-
+rômetro e giroscópio
+(IMU), e algoritmo
+com Filtro de Kalman.
+Eixos de Atuação
+1 eixo de rotação.
+2 eixos (vertical e ho-
+rizontal).
+2 eixos (vertical e ho-
+rizontal).
+Múltiplos eixos (implí-
+cito pelo giroscópio).
+2 eixos para compen-
+sação de movimento.
+Versatilidade / Apli-
+cação
+Foco em um utensí-
+lio por vez (ex:
+co-
+lher).
+Dispositivo é
+um "cabo estabiliza-
+dor".
+Foco
+exclusivo
+em
+uma colher eletrônica
+para alimentação.
+Foco
+exclusivo
+em
+uma colher ergonô-
+mica para alimenta-
+ção.
+Foco
+exclusivo
+em
+uma colher para ali-
+mentação.
+Plataforma com en-
+caixes para múltiplos
+utensílios
+(colher,
+garfo, pente, escova
+de dentes).
+Método de Validação
+Testes em plataforma
+de vibração que simu-
+lava tremores.
+Testes
+laboratoriais
+com medição da redu-
+ção do movimento em
+eixos.
+Testes práticos com di-
+ferentes tipos de ali-
+mentos (secos e úmi-
+dos).
+Testes funcionais cro-
+nometrados com paci-
+entes (transferência de
+arroz).
+Avaliação de desem-
+penho
+em
+laborató-
+rio e testes de intera-
+ção com usuários ana-
+lisando os tremores.
+(observação e entrevis-
+tas).
+Principal Achado /
+Limitação
+Redução de 85,8% do
+tremor, mas limitado a
+1 eixo e dependente de
+fios.
+Redução de até 75%
+no eixo vertical e 35%
+no horizontal. Baixo
+custo e leveza.
+Desempenho
+variou
+com o tipo de alimento
+(melhor com secos).
+Ineficaz. O desempe-
+nho dos pacientes foi
+pior com o dispositivo
+ativado.
+A
+avaliação
+com
+usuários
+identificou
+desafios
+de
+design
+(peso, tamanho, en-
+caixes) para futuras
+iterações.
+3 METODOLOGIA
+O presente estudo adota uma abordagem mista para a avaliação do protótipo aprimo-
+rado do VerStick, seguindo as seguintes etapas:
+3.1 Avaliação De Desempenho
+Nesta etapa, o foco será a análise técnica e o aperfeiçoamento do hardware e software
+do VerStick, visando garantir sua prontidão para as avaliações com os participantes. Serão
+realizadas revisões detalhadas dos componentes eletrônicos (como microcontrolador, sensores
+e sistema de alimentação), com ênfase na confiabilidade das leituras, estabilidade do sinal e
+integridade das conexões. No que se refere ao circuito, será validado o layout da placa, o
+isolamento de ruído e a eficiência energética do sistema. Paralelamente, o firmware será revisado
+para assegurar o correto funcionamento das funcionalidades implementadas, como a detecção de
+4
+movimentos, resposta do atuador (caso existente), e registro interno de dados.
+3.2 Avaliação Da Interação Com O Usuário
+Participantes e Ética: Serão recrutados voluntários com diagnóstico de Doença de
+Parkinson que apresentem tremores funcionais nas mãos, com idade a partir de 18 anos. O
+protocolo do estudo será submetido e aprovado pelo Comitê de Ética em Pesquisa, e todos os
+participantes assinarão o Termo de Consentimento Livre e Esclarecido (TCLE).
+Procedimentos: Serão realizados testes de usabilidade em ambiente controlado, com
+acompanhamento de avaliadores. A sessão utilizará um roteiro de atividades pré-definido, que
+inclui quatro cenários relevantes para as atividades diárias (AVDs): 1) Conexão no pulso (encaixe
+e ligação); 2) Manuseio de Talher (simulação de alimentação); 3) Manuseio de Pente (simulação
+de pentear o cabelo); e 4) Manuseio de Escova (simulação da escovação).
+Coleta de Dados: Serão utilizados instrumentos quantitativos e qualitativos:
+• Escala MDS-UPDRS (Seções da M-EDL): Para avaliação do comprometimento motor
+em tarefas específicas de alimentação e higiene.
+• Roteiro de Observação: Registro sistemático de erros, dificuldades, tempo de execução e
+pontos de frustração do usuário.
+• Entrevista Pós-Teste Semiestruturada: Coleta de impressões qualitativas sobre conforto,
+eficácia percebida, usabilidade e sugestões de melhoria para o dispositivo.
+4 ANÁLISE DOS DADOS E RESULTADOS
+Os dados coletados serão analisados por meio de métodos quantitativos e qualitati-
+vos. A análise quantitativa envolverá a comparação dos desempenhos com base nas medidas
+registradas (ex.: tempo, erros, estabilização dos movimentos), enquanto a qualitativa abrangerá a
+codificação e interpretação das respostas dos participantes nos questionários e entrevistas.
+Será realizada triangulação entre: (i) observações dos avaliadores; (ii) feedback
+espontâneo dos participantes; e (iii) respostas formais nas entrevistas, de forma a consolidar os
+resultados e gerar recomendações de melhorias. Espera-se que os achados contribuam tanto para
+a evolução do VerStick quanto para o avanço da pesquisa em tecnologias assistivas voltadas para
+a Doença de Parkinson.
+REFERÊNCIAS
+BERSCH, Rita. Introdução à tecnologia assistiva. Porto Alegre: CEDI, v. 21, p. 1–20, 2008.
+GALVÃO FILHO, Teófilo Alves. A Tecnologia Assistiva: de que se trata. Conexões: educação,
+comunicação, inclusão e interculturalidade, Redes Editora Porto Alegre, v. 1, p. 207–235,
+2009.
+NAVIGATOR, IEEE Technology. Embedded Systems. IEEE Technology Navigator, 2024.
+SILVA, Marcelo M; BRANCO, Adriano; BARBOSA, Simone DJ. VerStick: Device to Help
+People with Parkinson’s Disease to Perform Tasks with Their Hand. In: SPRINGER. IFIP
+Conference on Human-Computer Interaction. [S. l.: s. n.], 2025. p. 356–378.
+5
+SZTIPANOVITS, Janos et al. Introducing embedded software and systems education and
+advanced learning technology in an engineering curriculum. ACM Transactions on Embedded
+Computing Systems (TECS), ACM New York, NY, USA, v. 4, n. 3, p. 549–568, 2005.
+WANG, Yuntao et al. Facilitating text entry on smartphones with QWERTY keyboard for users
+with Parkinson’s disease. In: PROCEEDINGS of the 2021 CHI Conference on Human Factors
+in Computing Systems. [S. l.: s. n.], 2021. p. 1–12.
+WILLIAMS, Isobel A; OBESO, Ignacio; JAHANSHAHI, Marjan. Dopaminergic medication
+improves cognitive control under low cognitive demand in Parkinson’s disease.
+Neuropsychology, American Psychological Association, v. 34, n. 5, p. 551, 2020.
+XU, Shuai et al. Digital health technology for Parkinson’s disease with comprehensive
+monitoring and artificial intelligence-enabled haptic biofeedback for bulbar dysfunction.
+Journal of Parkinson’s Disease, SAGE Publications Sage UK: London, England, v. 15, n. 3,
+p. 630–645, 2025.
+ZEAGLER, Clint et al. Wearable Technology Design and Accessibility Considerations Studio.
+In: SIXTEENTH International Conference on Tangible, Embedded, and Embodied Interaction.
+[S. l.: s. n.], 2022. p. 1–2.

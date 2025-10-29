@@ -1,0 +1,244 @@
+ 
+ 
+ 
+USO DE IA GENERATIVA PARA A CRIAÇÃO DE VÍDEOS FALSOS: MODELOS IA 
+FEMININAS COMENTANDO SOBRE FUTEBOL 
+ 
+Letícia de Araújo Silva1 
+Valdemir Pereira de Queiroz Neto2 
+ 
+RESUMO 
+ 
+Com a IA cada vez mais presente no nosso dia a dia, é crescente também a necessidade de 
+reflexão sobre alguns fenômenos que vão emergindo. Muitas pessoas acabam sendo iludidas 
+por conteúdos falsos. Diante disso, optou-se por analisar como essas questões estão presentes 
+na rede social TikTok. Nesta rede social, selecionou-se 4 (quatro) perfis que criam modelos 
+IA femininas que fazem comentários sobre futebol, vídeos que deixam explícito que elas 
+farão lives só de lingerie caso tal time seja o vencedor do confronto citado por elas. Para 
+analisar este fato, escolheu-se os vídeos mais vistos e mais comentados de cada perfil. A partir 
+disso, separou-se em 7 (sete) categorias de análise que vissem a englobar a maioria dos 
+comentários. Com isso, concluiu-se que pessoas digitalmente vulneráveis são realmente 
+enganadas ao acessarem esses conteúdos, tendo a possibilidade até de pagarem diretamente 
+para os criadores. Pelo lado de quem cria, é uma forma de obter uma renda fácil, visto que o 
+TikTok monetiza a partir de 1000 visualizações em cada vídeo. 
+ 
+Palavras-chave: IA generativa. Modelos IA. Futebol. 
+ODS: Objetivo 9 - Construir infraestruturas resilientes, promover a industrialização inclusiva 
+e sustentável e fomentar a inovação. 
+ 
+ABSTRACT 
+ 
+With AI increasingly present in our daily lives, there is also a growing need to reflect on some 
+emerging phenomena. Many people end up being misled by fake content. Therefore, we 
+decided to analyze how these issues are present on the social network TikTok. On this social 
+network, we selected four profiles that create female AI models that comment on soccer 
+videos that explicitly state that they will perform live streams in lingerie if their chosen team 
+wins the match. To analyze this, we selected the most viewed and most commented videos 
+from each profile. From this, we separated them into seven categories to encompass the 
+majority of comments. We concluded that digitally vulnerable people are indeed deceived 
+when accessing this content, even having the possibility of paying the creators directly. For 
+creators, it's a way to earn easy income, as TikTok monetizes videos starting at 1,000 views. 
+ 
+Keywords: Generative AI. AI models. Football. 
+SDG: Goals 9 - Build resilient infrastructure, promote inclusive and sustainable 
+industrialization and foster innovation 
+ 
+ 
+2 valdemirpsiqueiroz@gmail.com. 
+1 leticiade.araujo@ufc.br 
+ 
+2 
+1 INTRODUÇÃO 
+ 
+Atualmente, muito se fala sobre Internet das Coisas (IoT), armazenamento em nuvem 
+e, principalmente, sobre Inteligência Artificial (IA). A IA que vem ganhando os noticiários e 
+o dia a dia das pessoas é a IA generativa (IA gen), que é capaz de criar textos longos, 
+imagens, áudios e vídeos originais mediante prompts textuais.  
+Com o uso e disseminação desses conteúdos, há pessoas que conseguem diferenciar os 
+que são reais e que são criados por IA gen, porém há uma grande parcela que não consegue 
+fazer essa distinção, acaba sendo enganada e espalha informações falsas, sem a consciência 
+disso. Segundo Anderson Rocha, professor do Instituto de Computação da Unicamp, “Hoje, 
+se você olha um vídeo ou imagem gerada por inteligência artificial, muito provavelmente 
+você, como humano, não vai identificar que ela é falsa. Você precisa realmente de uma outra 
+inteligência artificial para identificar” (Rocha, 2025). 
+Diante disso, foi feita uma pesquisa no TikTok por fenômenos em que utilizasse a IA 
+gen para a criação de conteúdos e chegou-se a diversos perfis que usam modelos IA femininas 
+comentando sobre futebol e que fazem falsas promessas. Com isso, buscou-se entender quem 
+é atingido por esse fenômeno, como são atingidos  e com que finalidade as pessoas produzem 
+esses conteúdos. 
+2 REFERENCIAL TEÓRICO 
+ 
+A evolução dos computadores busca, dentre outras coisas, um maior processamento e 
+uma diminuição dos dispositivos, tornando-os cada vez mais portáteis e completos. De acordo 
+com Pierre Lévy (1999), “desde o início da informática, as memórias têm evoluído sempre em 
+direção a uma maior capacidade de armazenamento, maior miniaturização, maior rapidez de 
+acesso e confiabilidade, enquanto seu custo cai constantemente” (Lévy, 1999, p. 34). 
+O avanço desses hardwares permitiu que os grandes meios de comunicação e que a 
+forma de comunicar mudassem. Se na era da televisão os telespectadores tinham participação 
+apenas passiva ao assistir aos programas, agora - na era dos smartphones - ao mesmo tempo 
+que consomem, os usuários produzem conteúdos. Esse cenário está muito presente nas redes 
+sociais, salientando vídeos que são produzidos com IA generativa. 
+Isso marca também uma transição da ideia de sociedade de massa para uma sociedade 
+fragmentada. De acordo com o que propõe Youichi Ito (1991), sociedade fragmentada é “[...] 
+resultante das novas tecnologias de comunicação que enfocam a informação especializada, 
+diversificada, tornando a audiência cada vez mais segmentada por ideologias, valores, gostos 
+e estilos de vida.” (Ito, 1991 apud Castells, 1999).  
+Atualmente no TikTok, há uma grande quantidade de perfis que são baseados em criar 
+modelos femininas que comentam futebol. Entretanto, os vídeos presentes nos perfis 
+apresentam as modelos objetificando seus corpos, afirmando que farão lives só de lingerie se 
+naquele jogo - aparece um print na tela de qual é o jogo que elas estão comentando - tal time 
+vencer o confronto. Geralmente o público masculino está bem presente nos posts, visto que o 
+futebol é tido ainda como um esporte majoritariamente masculino. 
+Diante do grande avanço da era da informação, como esses conteúdos vão ficando 
+cada vez mais individualizados e específicos, é imprescindível a preocupação com o impacto 
+que os diversos significados podem gerar, pois são conteúdos que refletem um recorte da 
+sociedade, mas além deles estarem presentes na realidade, também estão presentes nos 
+ 
+3 
+ambientes virtuais. Segundo Umberto Eco (1977), “A mensagem tem uma forma significante 
+que pode ser completada com diferentes significados” (Eco, 1977 apud Castells, 1999).  
+Um conceito importante para o entendimento dessa nova gama de significado é o de 
+hipertexto em que Pierre Lévy (1993) afirma ser uma metáfora essencial para entendermos 
+não apenas os processos de comunicação, mas também as formas como construímos 
+significados, organizamos o pensamento e nos relacionamos social e tecnicamente. Dentro 
+desse conceito geral, existem alguns princípios, dentre eles os de metamorfose, 
+heterogeneidade e mobilidade dos centros. O primeiro tem ligação com a eterna modificação 
+das redes. O segundo tem conexão com a mistura de palavras, contextos e diversas emoções e 
+o terceiro evidencia a descentralização dos conteúdos, ou seja, em um devido momento um 
+conteúdo pode ser o centro ou o mais acessado, horas, outro. 
+Toda essa questão do hipertexto corrobora também com o que Pierre Lévy (1996) 
+chama de virtualização do corpo humano, dizendo ser um processo de transformação 
+simbólica e cultural que amplia as formas de presença, expressão e interação na era digital. 
+Essa múltipla presença nas redes expõe as pessoas a cenários que não eram possíveis antes, 
+como romper os limites de espaço ou mesmo expor o corpo a controle, manipulação e 
+vigilância. 
+Além de pensarmos no lado de quem é afetado com essas criações fakes, é interessante 
+olhar para o lado de quem as produz. Atualmente, o TikTok monetiza vídeos a partir de 1000 
+visualizações e isso abre um mercado muito grande para quem idealiza esses vídeos, pois 
+geralmente eles viralizam, seja pelo nível de absurdo ou pelo encantamento de acreditar que 
+aquele conteúdo realmente é verdade, ou seja, independente do impacto produzido pelos 
+vídeos, o objetivo é gerar alguma renda. 
+3 METODOLOGIA 
+ 
+Para adentrar em exemplos reais de uso da IA e analisar como a enganação acontece, 
+foi decidido pela escolha de perfis na rede social TikTok e foram buscados perfis que aliassem 
+futebol com IA. Com isso, chegou-se a 4 (quatro) perfis de modelos IA que se utilizaram de 
+alguns confrontos do Mundial de Clubes masculino de 2025 e nestes vídeos, as modelos 
+prometiam fazer lives de lingerie caso algum time brasileiro ganhasse. Foram observados os 
+comentários dos vídeos mais visualizados de cada um dos perfis e todos eles tinham essa 
+mesma promessa de live.  
+Figura 1 – Captura de tela dos perfis em que foram retirados os 
+vídeos. 
+ 
+ 
+ 
+ 
+ 
+ 
+Fonte: elaborado pelo autor.
+ 
+ 
+4 
+4 CATEGORIAS DE ANÁLISE 
+ 
+Após os passos anteriores, foram criadas 7 (sete) categorias de análise que a abarcasse 
+os comentários escolhidos. As categorias se encontram a seguir: 
+●​ Bots: Nesta categoria, entram os diversos comentários apenas com emojis. Não 
+são comentários que dizem muita coisa, mas mostram que aqueles usuários se 
+fazem presentes naquele conteúdo. 
+●​ Eu pago: Aqui estão categorizados alguns comentários em que os usuários 
+demonstram disponibilidade para pagarem por um conteúdo de modelos IA, 
+muito provavelmente sem nem saberem que não são conteúdos reais. 
+●​ Que linda: Estão presentes aqui comentários elogiando as modelos IA que 
+aparecem nos vídeos. É perceptível elogios físicos ou mesmo da vestimenta 
+que as modelos usam, pois algumas delas estão realmente de lingerie. 
+●​ Esperançosos: Neste montante, estão os usuários que aguardam ansiosamente 
+para o dia em que as modelos IA irão realmente postar os tais vídeos 
+prometidos. Alguns deles demonstram que não querem mesmo perder esse 
+conteúdo. 
+●​  Cobradores: Nesta categoria, os usuários cobram os perfis, afirmando que 
+“promessa é dívida” e que estarão exigindo o pagamento da tal promessa. É 
+imaginado que esses usuários também não tenham consciência de que as 
+modelos IA não são reais. 
+●​ Desacreditados: Este grupo já está desacreditado no pagamento das promessas 
+das modelos IA. Eles sabem que aquilo não será cumprido, mas não 
+demonstram ter consciência do porquê não haverá efetivamente o 
+cumprimento. 
+●​ Conscientes da IA: Nesta categoria, estão os usuários que são conscientes do 
+que está acontecendo nos perfis das modelos IA e eles até se divertem vendo 
+como outras pessoas acreditam naqueles vídeos. É interessante perceber que 
+eles falam “sabendo que é IA”, mas para o público que não é conhecedor dessa 
+tecnologia ou mesmo da detecção dela, não é tão simples assim de reconhecer. 
+5 CONSIDERAÇÕES FINAIS 
+ 
+Diante de todo esse cenário que foi analisado, é perceptível que a enganação acontece 
+efetivamente e pode ser mais do que somente um compartilhamento de notícia falsa ou crença 
+naquela informação, é uma possível forma de tirar dinheiro de pessoas que são digitalmente 
+vulneráveis e que não entendem sobre que aqueles vídeos são fictícios. 
+​
+Além disso, é apontado para uma conjuntura em que as pessoas que produzem esses 
+conteúdo são monetizadas por plataformas como o TikTok, o que acaba impulsionando mais e 
+mais a criação de perfis e vídeos com modelos IA com temáticas que gerem polêmica ou que 
+não sejam comprometidas com a verdade, pois isso gera engajamento acaba por facilitar o 
+alcance a metas que tornam o vídeo apto a produzir lucro. 
+REFERÊNCIAS 
+ 
+CAKTO. Plataforma de pagamento. São Paulo, 2025. Disponível em: 
+https://www.cakto.com.br/. Acesso em: 28 set. 2025. 
+CASTELLS, Manuel. A sociedade em rede, a era da informação: economia, sociedade e 
+cultura, v. I. Trad. Roneide Venâncio Majer e Jussara Simões. São Paulo: Paz e Terra, 1999. 
+ 
+5 
+ 
+CNN BRASIL. Com IAs realistas, futuro da informação depende da capacidade de 
+desconfiar. CNN Brasil, [s. d.]. Disponível em: 
+https://www.cnnbrasil.com.br/tecnologia/com-ias-realistas-futuro-da-informacao-depende-da-
+capacidade-de-desconfiar/. Acesso em: 16 jun. 2025. 
+ 
+G1 GLOBO. Novos vídeos hiper-realistas feitos com inteligência artificial criam desafio 
+de distinguir o que é real. Fantástico (G1), 8 jun. 2025. Disponível em: 
+https://g1.globo.com/fantastico/noticia/2025/06/08/novos-videos-hiper-realistas-feitos-com-in
+teligencia-artificial-criam-desafio-de-distinguir-o-que-e-real.ghtml. Acesso em: 10 jun. 2025. 
+ 
+GAROTADOFUTBR [perfil]. TikTok, s.d. Disponível em: 
+https://www.tiktok.com/@garotadofutbr?_t. Acesso em: 21 ago. 2025 
+GAROTADOFUTBR 
+[vídeo]. 
+TikTok, 
+s.d. 
+Disponível 
+em: 
+https://vm.tiktok.com/ZMA5xuc8m/. Acesso em: 28 set. 2025. 
+INTERNATIONAL BUSINESS MACHINES CORPORATION – IBM. Artificial 
+intelligence. IBM Think – Tecnologia & Tendências, [s. d.]. Disponível em: 
+https://www.ibm.com/br-pt/think/topics/artificial-intelligence. Acesso em: 17 jun. 2025.  
+ 
+LÉVY, Pierre. As Tecnologias da Inteligência – o futuro do pensamento na era da 
+informática, Rio de Janeiro: Editora 34, (1ª ed 1990), 1993. 
+ 
+LIVIA.LIVESS [perfil]. TikTok, s.d. Disponível em: 
+https://www.tiktok.com/@livia.livess?_t. Acesso em: 21 ago. 2025  
+ 
+LIVIA.LIVESS [vídeo]. TikTok, s.d. Disponível em: https://vm.tiktok.com/ZMA5xBhAC/. 
+Acesso em: 28 set. 2025. 
+LÉVY, Pierre. Cibercultura. São Paulo: Ed. 34, 1999. 264 p. 
+ 
+LÉVY, Pierre. O Que é o Virtual? Rio de Janeiro: Editora 34, 1996. 
+NINA.LIVES [perfil]. TikTok, s.d. Disponível em: https://www.tiktok.com/@nina.lives?_t. 
+Acesso em: 21 ago. 2025. 
+NINA.LIVES [vídeo]. TikTok, s.d. Disponível em: https://vm.tiktok.com/ZMA5xm2A9/. 
+Acesso em: 28 set. 2025. 
+TIKTOK. How rewards work. TikTok Support, [s.l.], 2025. Disponível em: 
+https://support.tiktok.com/en/business-and-creator/creator-rewards-program/how-rewards-wor
+k. Acesso em: 28 set. 2025. 
+ 
+VICTORIA_REACT [perfil]. TikTok, s.d. Disponível em: 
+https://www.tiktok.com/@victoria_react?_t. Acesso em: 21 ago. 2025. 
+VICTORIA_REACT 
+[vídeo]. 
+TikTok, 
+s.d. 
+Disponível 
+em: 
+https://vm.tiktok.com/ZMA5xr6MB/. Acesso em: 28 set. 2025. 
+ 

@@ -1,0 +1,178 @@
+ 
+ 
+ANÁLISE DE SISTEMAS DE TELESSAÚDE: BENCHMARKING E BOAS 
+PRÁTICAS 
+ 
+ 
+Marcos Vinícius da Silva Freires¹ 
+Paulo Victor Costa Ferreira²  
+Orientador Prof. Dr. Paulo Armando Cavalcante Aguilar³ 
+ 
+RESUMO 
+O presente trabalho faz parte do programa PET-Saúde Digital, GAT5 – 
+Telediagnóstico em apoio à Atenção Primária à Saúde (APS), que integra o Programa de 
+Educação Tutorial (PET) ao campo da saúde digital, promovendo aprendizado prático, 
+pesquisa e inovação no âmbito do Sistema Único de Saúde (SUS). O trabalho apresenta uma 
+análise de boas práticas de três sistemas de telessaúde: Conexa Saúde, Telessaúde Bahia e 
+Telessaúde Ceará, com o objetivo de identificar funcionalidades recorrentes, oportunidades de 
+melhoria e elementos aplicáveis ao projeto PET-Saúde Digital. Apenas o Conexa Saúde pôde 
+ser acessado diretamente para avaliação das telas, devido ao acesso restrito dos sistemas 
+públicos. Assim, a análise visual concentrou-se no Conexa Saúde, enquanto os demais 
+serviram como referências funcionais. A metodologia combinou análise visual, pesquisa 
+documental e estudo descritivo, considerando categorias como usabilidade, acessibilidade, 
+fluxo de navegação, diversidade de serviços, suporte técnico e inovação tecnológica. 
+Conclui-se que o estudo contribui para aprimorar a atuação do grupo PET-Saúde e se alinha 
+ao ODS 3 – Saúde e Bem-Estar. 
+Palavras-chave: Telessaúde; Atenção Primária; Saúde Digital; Benchmarking; 
+ODS:  3 – Saúde e Bem-Estar. 
+ 
+ABSTRACT 
+This work is part of the PET-Digital Health program, GAT5 – Telediagnosis in 
+Support of Primary Health Care (PHC), which integrates the Tutorial Education Program 
+(PET) into the field of digital health, promoting practical learning, research, and innovation 
+within the scope of the Brazilian Unified Health System (SUS). The study presents an 
+analysis of best practices from three telehealth systems: Conexa Saúde, Telessaúde Bahia, and 
+Telessaúde Ceará, aiming to identify recurring features, improvement opportunities, and 
+elements applicable to the PET-Digital Health project. Only Conexa Saúde could be directly 
+accessed for interface evaluation due to restricted access to public systems. Thus, the visual 
+analysis focused on Conexa Saúde, while the others served as functional references. The 
+methodology combined visual analysis, document research, and descriptive study, considering 
+categories such as usability, accessibility, navigation flow, service diversity, technical support, 
+and technological innovation. It is concluded that the study contributes to enhancing the 
+PET-Health group’s performance and aligns with SDG 3 – Good Health and Well-being. 
+Keywords: Telehealth; Primary Health Care; Digital Health; Benchmarking. 
+SDG: 3 – Good Health and Well-being. 
+1 INTRODUÇÃO  
+O presente trabalho faz parte do programa PET-Saúde Digital, GAT 5 – 
+Telediagnóstico em apoio à Atenção Primária à Saúde (APS), que faz parte do projeto “Saúde 
+Digital: Ferramentas e Estratégias de Fortalecimento do Cuidado, Gestão e Empoderamento 
+em Saúde, Experiências da Universidade Federal do Ceará (UFC)”. O referido projeto foi 
+preparado para submissão ao Edital Conjunto SEIDIGI/SGTES-MS Nº 1/2025. Essa iniciativa 
+integra o Programa de Educação Tutorial (PET) ao campo da saúde digital, promovendo o 
+aprendizado prático, a pesquisa e a inovação no âmbito do Sistema Único de Saúde (SUS). 
+Nesse contexto, este trabalho tem como objetivo descrever uma atividade 
+(benchmarking) de análise de três sistemas de telessaúde: Conexa Saúde, Telessaúde Ceará e  
+Telessaúde Bahia, que recentemente foi renovado para STT Bahia (Sistema de Telemedicina e 
+Telessaúde da Bahia), passou a operar exclusivamente sob essa nova estrutura (BAHIA, 
+2025). O intuito é identificar boas práticas, funcionalidades recorrentes e oportunidades de 
+melhoria que possam ser incorporadas ao projeto.  
+Entretanto, apenas o Conexa Saúde pôde ser acessado diretamente para avaliação das 
+telas, já que os sistemas públicos exigem cadastro restrito aos usuários. Dessa forma, a análise 
+visual se concentra no Conexa Saúde, enquanto os demais são apresentados como referência 
+de funcionamento.  
+2 METODOLOGIA 
+A metodologia adotada foi de caráter analitico e descritivo, estruturada em duas 
+etapas: (1) Análise visual do sistema Conexa Saúde, acessado diretamente e avaliado quanto 
+às suas telas, funcionalidades e design de interface; (2) Pesquisa documental sobre as 
+plataformas Telessaúde Bahia e Telessaúde Ceará, baseada em informações públicas, 
+relatórios técnicos, vídeos institucionais e publicações de documentos. A análise seguiu 
+princípios de Interação Humano‑Computador (IHC), área que “se preocupa com o design, a 
+avaliação e a implementação de sistemas computacionais interativos para uso humano e com 
+o estudo de fenômenos importantes que os rodeiam” (MOREIRA; MELARE; MICALI, 
+2010). 
+Para o benchmarking, foram definidas características de análise que envolveram: 
+usabilidade e design (navegação, clareza de ícones, legibilidade e hierarquia visual); 
+acessibilidade (linguagem simples, uso multiplataforma e inclusão de diferentes perfis de 
+usuários); fluxo de atendimento (etapas até a consulta, clareza do processo e suporte técnico); 
+funcionalidades (teleconsulta, agendamento, histórico clínico e suporte nutricional); 
+integração e interoperabilidade (conexão entre dados e acompanhamento dos pacientes); e 
+inovação tecnológica (uso de IA, automação, telemonitoramento e recursos multimídia). 
+ 
+3 ANÁLISE E DISCUSSÃO 
+Esta seção apresenta, a partir dos aspectos citados na metodologia, as análises 
+individuais das plataformas estudadas, destacando suas boas práticas e contribuições.  
+3.1 Conexa Saúde 
+A Conexa Saúde é uma healthtech privada que atua em todo o Brasil, oferecendo 
+serviços de telemedicina voltados a pacientes e empresas. Sua plataforma possibilita consultas 
+online, pronto atendimento e acompanhamento em diversas especialidades, incluindo saúde 
+mental. O design privilegia a experiência do usuário leigo, com interface simples, intuitiva e 
+acessível por aplicativo ou web. Devido à abrangência do sistema e à limitação de páginas 
+deste resumo expandido, foram incluídas apenas as telas mais representativas da análise, 
+priorizando aquelas que evidenciam boas práticas de usabilidade e experiência do usuário. 
+●​ Página Inicial: design limpo e chamativo, com mensagens claras sobre o serviço 
+(“maior ecossistema digital de saúde física e mental”); o botão de login/cadastro 
+poderia ter maior destaque. 
+        Figura 1 -  Tela entrada do sistema Conexa Saúde 
+ 
+         Fonte: Conexa Saúde (2025). 
+●​ Tela de Início (Home): separação clara entre “Pronto Atendimento” e “Agendar 
+Consultas”, com ícones bem definidos e acesso rápido a funcionalidades extras, como 
+o “Clari Nutri”, ferramenta de IA que analisa refeições. 
+            Figura 2  -  Tela de início (home) Conexa Saúde 
+ 
+        Fonte: Conexa Saúde (2025). 
+●​ Tela de Consultas: apresenta histórico dividido entre consultas agendadas, realizadas e 
+canceladas; a ausência de consultas é acompanhada de mensagem e ilustração, 
+humanizando a experiência. 
+         Figura 3 - Tela de consultas Conexa Saúde 
+ 
+           Fonte: Conexa Saúde (2025). 
+●​ Escolha de Especialidade: lista organizada, com descrições curtas e destaque para 
+encaixes disponíveis. 
+             Figura 4 - Tela de especialidade Conexa Saúde 
+ 
+           Fonte: Conexa Saúde (2025). 
+●​ Triagem e Cadastro: coleta de dados pessoais e de saúde antes da consulta, com etapas 
+bem delimitadas. 
+                    Figura 7 - Tela de triagem e cadastro Conexa Saúde 
+ 
+            Fonte: Conexa Saúde (2025). 
+ 
+3.2 STT Bahia 
+O STT Bahia (anteriormente Telessaúde Bahia), desenvolvido em parceria com a 
+Universidade 
+Federal 
+de 
+Santa 
+Catarina, oferece teleconsultoria, telediagnóstico, 
+teleeducação, teleinterconsulta, teletriagem, telemonitoramento e suporte remoto. O sistema já 
+realizou um milhão de diagnósticos, sendo referência nacional em telessaúde e oferecendo 
+diversas modalidades de apoio a profissionais da Atenção Básica, incluindo teleconsultorias 
+síncronas e assíncronas, teleinterconsultas e suporte por voz (0800) para enfermeiros e 
+cirurgiões-dentistas. 
+3.3 Telessaúde Ceará 
+Também de maneira resumida, o Sistema de Telessaúde do Ceará, coordenado pela 
+Secretaria da Saúde (Sesa), amplia o acesso à assistência médica, especialmente em regiões 
+remotas e com poucos especialistas. A iniciativa integra recursos tecnológicos e protocolos 
+clínicos para oferecer suporte remoto, consultas e interconsultas entre profissionais da rede 
+pública. Em 2022, o Núcleo de Telessaúde realizou a primeira teleconsulta com um interno do 
+sistema prisional, ampliando o serviço para contextos mais vulneráveis e reforçando o 
+compromisso com a equidade e a inclusão (CEARÁ, 2022).  
+O sistema também incentiva o uso de tecnologias de teleassistência e teleconsultoria, 
+reduzindo deslocamentos, otimizando atendimentos e fortalecendo a educação permanente em 
+saúde. Além disso, a Sesa publicou a nota técnica “Orientações para Atendimentos de 
+Telessaúde” (2018, revisada em 2025), que define fluxos, competências, requisitos 
+tecnológicos e princípios éticos, assegurando a qualidade e segurança dos atendimentos 
+digitais em conformidade com as diretrizes nacionais de saúde digital (CEARÁ, 2025). 
+4 CONSIDERAÇÕES FINAIS 
+Em suma, a análise dos sistemas permitiu compreender o funcionamento local da 
+telessaúde com o Telessaúde Ceará e identificar referências inspiradoras, como o STT Bahia, 
+pela abrangência e integração de serviços, e o Conexa Saúde, cujo design centrado no usuário 
+pode oferecer experiência intuitiva  a depender do seu público. 
+Ademais, o estudo fortalece a formação prática e evidência o telediagnóstico e a 
+telessaúde como instrumento de inovação e equidade, alinhando-se ao ODS 3 – Saúde e 
+Bem-Estar. 
+5 REFERÊNCIAS 
+MOREIRA, M.; MELARE, A.; MICALI, E. A Interação do Homem com o Computador 
+(IHC). In: Revista SAPERE, v. X, n. 1, 2010. Disponível em: 
+http://www.revistasapere.inf.br/site2/artigos/2010-1/MOREIRA_MELARE_MICALI.pdf. 
+Acesso em: 19 out. 2025. 
+CONEXA SAÚDE. Conexa — o maior ecossistema digital de saúde física e mental. 
+Disponível em: https://www.conexasaude.com.br/. Acesso em: 02 out. 2025. 
+GOVERNO DO ESTADO DA BAHIA. STT Bahia e Serviços Digitais: soluções assistenciais 
+em saúde digital. Disponível em: https://telessaude.saude.ba.gov.br/. Acesso em: 10 out. 2025. 
+BAHIA. Telessaúde passa a funcionar exclusivamente pelo novo STT Bahia. Bahia: 
+Telessaúde Bahia, 11 ago. 2025. Disponível em: 
+https://telessaude.saude.ba.gov.br/telessaude-passa-a-funcionar-exclusivamente-pelo-novo-stt-
+bahia/. Acesso em: 17 out. 2025. 
+SECRETARIA DA SAÚDE DO ESTADO DA BAHIA. Telessaúde Bahia alcança a marca de 
+1 milhão de laudos emitidos por telediagnóstico. 11 mar. 2025. Disponível em: 
+https://www.saude.ba.gov.br/2025/03/11/telessaude-bahia-alcanca-a-marca-de-1-milhao-de-la
+udos-emitidos-por-telediagnostico/. Acesso em: 11 out. 2025. 
+SECRETARIA DA SAÚDE DO ESTADO DO CEARÁ. Orientações para Atendimentos de 
+Telessaúde. 2018 (revisto 2025). Disponível em: Nota Técnica __ Telessaúde _ 2025 .pptx. 
+Acesso em:  11 out. 2025. 
+GOVERNO DO ESTADO DO CEARÁ. Telessaúde da Sesa realiza primeira teleconsulta com 
+interno de unidade prisional. 13 out. 2022. Disponível em: 
+https://www.ceara.gov.br/2022/10/13/telessaude-da-sesa-realiza-primeira-teleconsulta-com-int
+erno-de-unidade-prisional/. Acesso em:  11 out. 2025. 

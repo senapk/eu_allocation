@@ -1,0 +1,270 @@
+ 
+ 
+ 
+A DESMOTIVAÇÃO ACADÊMICA AO DESENVOLVIMENTO DE JOGOS 
+DIGITAIS NO CAMPUS UFC QUIXADÁ 
+ 
+Carla Cristina Sousa Araújo1 
+Kaylanne de Jesus Sousa Sátiro2 
+David Sena Oliveira3 
+ 
+RESUMO 
+ 
+Este artigo analisa os fatores da desmotivação acadêmica ao desenvolvimento de jogos 
+digitais na Universidade Federal do Ceará no campus de Quixadá. O estudo investiga as 
+causas dessa desmotivação, considerando a percepção discente e a estrutura curricular. A 
+metodologia aplica uma abordagem mista, combinando a análise documental das grades 
+curriculares dos cursos de tecnologia do campus, uma entrevista semiestruturada com um 
+discente de referência e um questionário digital aplicado aos estudantes. Os resultados 
+revelam uma discrepância entre a alta expectativa inicial dos alunos e a realidade enfrentada 
+durante o curso. A análise aponta como causas principais: uma fragilidade estrutural, a miopia 
+institucional, a ausência de incentivo contínuo e uma “pedagogia da exclusão” que limita o 
+potencial criativo. O estudo conclui que a desmotivação não surge do desinteresse discente, 
+mas de limitações estruturais, pedagógicas e institucionais, sugerindo a criação de disciplinas 
+progressivas, projetos práticos integrados e maior apoio institucional. 
+ 
+Palavras-chave: desmotivação acadêmica. jogos digitais. estrutura curricular. 
+ODS: Educação de Qualidade 
+ 
+ABSTRACT 
+ 
+This article analyzes the factors contributing to academic demotivation in the development of 
+digital games at the Federal University of Ceará, Quixadá campus. The study investigates the 
+causes of this demotivation by considering students’ perceptions and the curricular structure. 
+The methodology adopts a mixed approach, combining a documentary analysis of the 
+technology programs’ curricula, a semi-structured interview with a reference student, and a 
+digital questionnaire administered to the student body. The results reveal a gap between 
+students’ high initial expectations and the reality encountered throughout the course. The 
+analysis identifies key causes such as structural fragility, institutional shortsightedness, lack of 
+continuous encouragement, and a “pedagogy of exclusion” that limits creative potential. The 
+study concludes that demotivation does not stem from a lack of student interest, but from 
+structural, pedagogical, and institutional limitations, suggesting the implementation of 
+progressive courses, integrated practical projects, and stronger institutional support. 
+ 
+Keywords: academic demotivation. digital games. curricular structure. 
+SDG: Quality Education 
+ 
+3 sena@ufc.br 
+2 kaylannesatiro@alu.ufc.br 
+1 carlacristinasousaaraujo@alu.ufc.br 
+ 
+2 
+1 INTRODUÇÃO 
+ 
+A indústria de jogos digitais cresce exponencialmente no Brasil e no mundo, 
+superando inclusive setores tradicionais do entretenimento e impulsionando a demanda por 
+profissionais qualificados (NEWZOO, 2024). Essa expansão revela o potencial dos jogos 
+como campo de inovação tecnológica, artística e educacional. No entanto, enquanto o 
+mercado se desenvolve rapidamente, o ambiente acadêmico ainda enfrenta dificuldades em 
+manter o interesse e o engajamento dos estudantes que desejam atuar nessa área. Conforme 
+Ryan e Deci (2000), a motivação acadêmica está diretamente ligada ao sentimento de 
+pertencimento e de propósito do aluno em relação ao conteúdo estudado, elementos que, 
+quando ausentes, favorecem a desmotivação e a evasão. 
+No Campus da Universidade Federal do Ceará (UFC) em Quixadá, polo de 
+referência em Tecnologia da Informação, observa-se que muitos ingressantes demonstram 
+forte interesse pelo desenvolvimento de jogos digitais, mas acabam se distanciando dessa área 
+ao longo do curso. A partir de observações empíricas e diálogos com o corpo discente, 
+levantam-se hipóteses de que fatores como a escassez de disciplinas específicas, a falta de 
+progressão curricular e o baixo incentivo institucional contribuem para esse cenário. 
+Assim, este artigo busca analisar os fatores que influenciam a desmotivação 
+acadêmica ao desenvolvimento de jogos digitais no Campus da UFC Quixadá, considerando a 
+percepção discente e a estrutura curricular dos cursos de Tecnologia da Informação (TI). 
+ 
+2 METODOLOGIA 
+2.1 Coleta e análise de dados 
+ 
+Foram realizadas três tipos de coletas de dados. O primeiro tipo de coleta de 
+dados envolveu a análise aprofundada das grades curriculares disponíveis nos sites dos cursos 
+da UFC em Quixadá. Os seis cursos presentes até o momento foram examinados nesta etapa e 
+a ementa das disciplinas de Introdução ao Desenvolvimento de Jogos e Jogos Eletrônicos 
+foram examinadas mais a fundo. 
+O segundo método de coleta foi uma entrevista semiestruturada com um discente 
+do Campus. Esta ocorreu presencialmente no Campus, com gravação de áudio. A escolha do 
+entrevistado ocorreu devido ao mesmo ser uma referência na área e a fim de preservar a 
+imagem do entrevistado, o mesmo será tratado adiante como Entrevistado1. As falas foram 
+organizadas em eixos como expectativas iniciais, estrutura curricular, percepção 
+institucional e motivação acadêmica, sintetizando os principais aspectos do fenômeno 
+estudado. Os dados qualitativos, obtidos por meio dessa entrevista e da análise documental, 
+foram examinados mediante Análise de Conteúdo Temática, com categorização manual das 
+unidades de sentido. 
+Paralelamente a entrevista foi aplicado um questionário de forma digital por meio 
+de grupos de WhatsApp. Seu público-alvo foram os discentes de todos os cursos e semestres, 
+buscando uma visão mais ampla acerca do tema. O questionário contou com o total de 20 
+perguntas, sendo elas de múltipla escolha, seleção e apenas uma aberta. O período que o 
+mesmo ficou disponível foi dos dias 23 de setembro de 2025 ao dia 14 de outubro de 2025. 
+Ao final da coleta foram obtidas o total de 53 respostas válidas que foram analisadas a partir 
+das estatísticas geradas automaticamente pelo formulário, considerando frequências, 
+percentuais e tendências gerais das respostas. O formulário e as respostas podem ser 
+integralmente consultados no seguinte link4. 
+A análise dos dados foi conduzida integradamente, combinando abordagens 
+quantitativas e qualitativas para uma compreensão ampla do fenômeno estudado. 
+4 https://github.com/CarlaCristinaSA/formulario_eu2025 
+ 
+3 
+ 
+ 
+3 RESULTADOS E DISCUSSÃO 
+3.1 O abismo entre a expectativa e a realidade 
+ 
+​
+O primeiro ponto percebido e analisado foi a relevante diferença entre a 
+expectativa antes de entrar no curso e depois de cursar alguns semestres. De acordo com o 
+questionário aplicado, verificou-se que 66% dos respondentes que entraram no ramo de TI 
+tinham o desenvolvimento de jogos digitais como um dos objetivos para a escolha da área e 
+que 77,4% dos respondentes gostariam de trabalhar com desenvolvimento de jogos digitais 
+antes de entrar em seus respectivos cursos. Esse dado revela que o desenvolvimento de jogos 
+digitais era um ponto pertinente na escolha de vida profissional de muitos jovens. Paralelo a 
+isso, ao entrar em seus cursos a mudança de comportamento é drástica, mostrando que 62,3% 
+dos discentes questionados preferem seguir uma área de trabalho relacionada a seu curso, em 
+vez do desenvolvimento de jogos. 
+Na entrevista, o Entrevistado1 demonstra sua opinião a respeito do tópico, 
+revelando que os cursos, na percepção do mesmo, não abordam o desenvolvimento de jogos 
+como escolha de carreira, uma omissão que, em suas palavras, “matam essa ideia”.  
+O resultado da análise revela haver uma quebra evidente de expectativa do 
+discente, a partir do momento que chega e no decorrer do curso, isso demonstra uma 
+desmotivação da parte acadêmica ao desenvolvimento de jogos digitais devido à falta de 
+incentivo por parte da estrutura acadêmica. 
+ 
+3.2 Estrutura curricular e ausência de base 
+A análise das grades curriculares evidencia uma fragilidade estrutural na formação 
+em desenvolvimento de jogos. A escassez de disciplinas específicas limita o acesso e o 
+avanço dos estudantes na área. Em todo o campus, somente duas disciplinas tratam 
+diretamente do tema: Introdução ao Desenvolvimento de Jogos (QXD0078), presente nos 
+cursos de Engenharia de Software e Ciência da Computação, e Jogos Eletrônicos (QXD0205), 
+ofertada ao curso de Design Digital. Ambas são optativas, limitando o ingresso e aumentando 
+a concorrência pelas vagas.  
+Os dados reforçam essa desigualdade: 26,4% dos alunos relataram tentar entrar 
+nestas disciplinas, entretanto somente 7,5% obtiveram êxito. Essa discrepância revela a 
+distância entre o interesse estudantil e a oferta institucional. 
+Além da limitação quantitativa, há também um problema qualitativo: as 
+disciplinas existentes são isoladas e carecem de progressão pedagógica. A ausência de um 
+trilho formativo dificulta o aprendizado progressivo e o desenvolvimento de competências. 
+Essa lacuna configura um paradoxo formativo, ao exigir conhecimentos que a própria 
+estrutura não oferece. Como expressa o Entrevistado1: “Como eles vão estar em uma cadeira 
+que eles sabem que não vão conseguir, porque não tiveram uma base antes?”. 
+Tal contradição gera insegurança e desmotivação, refletindo o que Tardif (2014) 
+aponta sobre a falta de continuidade curricular e sua relação com a perda de engajamento, 
+percepção reforçada pelos 52,8% dos estudantes que apontam a falta de disciplinas como fator 
+direto de desmotivação. 
+ 
+3.3 Miopia Institucional e Falta de apoio 
+ 
+​
+Adicionalmente, a miopia institucional e falta de apoio corroboram para a 
+desmotivação estudantil diante do desenvolvimento de jogos, fato este provado no 
+questionário quando 69,8% dos discentes alegaram que uma maior gama de disciplinas 
+aumentaria a motivação acadêmica destes. Essa conjuntura é constantemente exposta pelo 
+ 
+4 
+Entrevistado1, quando o mesmo pontua, por suas palavras, que “o campus é desfalcado de 
+visão de mercado”. Podemos analisar que essa falta de visão pode ser traduzida através do 
+pouco investimento da parte administrativa na área, fato este visto na pouca disponibilidade 
+de disciplinas. 
+​
+O entrevistado revela que as ações voluntárias dos discentes voltadas para o 
+desenvolvimento de jogos muitas vezes são desmotivadas pela própria instituição. Ele relata 
+que frequentemente se viu acuado entre ter que escolher entre o desenvolvimento de jogos e 
+sua vida acadêmica, mostrando assim que a instituição trata o desenvolvimento de jogos como 
+algo a parte da formação e não integrada a ela. 
+​
+Diante do exposto, a falta de incentivos estratégicos e a rigidez curricular, 
+apontadas na análise, atuam como um forte reforço à desmotivação acadêmica ao 
+desenvolvimento de jogos digitais. 
+ 
+3.4 Pedagogia da exclusão e trauma da programação 
+ 
+A análise da entrevista revela que a desmotivação discente não decorre somente 
+da falta de disciplinas voltadas ao desenvolvimento de jogos, mas de uma cultura pedagógica 
+excludente que gera o chamado “trauma da programação”.  
+Segundo o Entrevistado1, parte do corpo docente e da coordenação naturaliza a 
+ideia de que “só permanece quem já sabe”, transformando a universidade em um ambiente 
+hostil à dúvida e à experimentação. Tal postura inverte o papel formativo da instituição, que 
+deveria acolher e nivelar o aprendizado de forma progressiva. 
+A ausência de uma base sólida em lógica e programação agrava o problema. O 
+entrevistado descreve esse processo como uma sequência de “pequenas derrotas” que 
+culminam no rompimento do vínculo afetivo com a programação e, por consequência, com o 
+desenvolvimento de jogos. Segundo o mesmo “É uma sequência de pequenas derrotas que vai 
+desmotivar a gente. A gente chega num ponto que pensa assim: o que estou fazendo aqui?” 
+O “trauma da programação” expressa, portanto, um fenômeno coletivo e 
+recorrente, resultado de práticas pedagógicas inflexíveis e da falta de suporte didático. Essa 
+pedagogia da exclusão reproduz desigualdades na própria universidade, afastando 
+emocionalmente os alunos do curso e gerando o que Tardif (2014) chama de ausência de 
+aprendizagem significativa. Desta forma, percebe-se que o ambiente acadêmico acaba 
+produzindo 
+desistências 
+silenciosas 
+e 
+frustrações 
+duradouras, 
+comprometendo 
+o 
+desenvolvimento da área de jogos digitais e o propósito formativo da universidade pública. 
+ 
+4 CONCLUSÃO 
+ 
+A análise realizada evidencia que a desmotivação acadêmica em relação ao 
+desenvolvimento de jogos digitais não se origina de um desinteresse discente, mas sim de um 
+conjunto de barreiras estruturais, pedagógicas e institucionais. Conclui-se que os fatores 
+apresentados reforçam a desmotivação acadêmica ao desenvolvimento de jogos digitais no 
+Campus da UFC Quixadá.  
+A criação de disciplinas progressivas, o incentivo a projetos interdisciplinares e o 
+apoio institucional a iniciativas estudantis podem reverter esse quadro de desmotivação e 
+fortalecer o vínculo dos discentes com a área. Valorizar o desenvolvimento de jogos digitais é, 
+portanto, valorizar uma vertente estratégica da tecnologia e da cultura contemporânea. 
+ 
+ 
+REFERÊNCIAS 
+ 
+ 
+5 
+NEWZOO. Global Games Market Report 2024. Newzoo, 2024. Disponível em: 
+https://newzoo.com/resources/blog/global-games-market-revenue-estimates-and-forecasts-in-
+2024. Acesso em: 13 out. 2025. 
+ 
+RYAN, Richard M.; DECI, Edward L. Self-Determination Theory and the Facilitation of 
+Intrinsic Motivation, Social Development, and Well-Being. American Psychologist, v. 55, 
+n. 1, p. 68-78, 2000. Disponível em: 
+https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf. Acesso em: 13 
+out. 2025. 
+ 
+TARDIF, Maurice. Saberes docentes e formação profissional. 17. ed. Petrópolis, RJ: Vozes, 
+2014. Disponível em: 
+https://www.editoravozes.com.br/produto/saberes-docentes-e-formacao-profissional/. Acesso 
+em: 07 out. 2025. 
+ 
+UNIVERSIDADE FEDERAL DO CEARÁ. Campus Quixadá. Ciência da Computação: 
+fluxograma de disciplinas. Disponível em: 
+https://cc.quixada.ufc.br/estrutura-curricular/fluxograma-de-disciplinas. Acesso em: 24 set. 
+2025. 
+ 
+UNIVERSIDADE FEDERAL DO CEARÁ. Campus Quixadá. Design Digital: fluxograma. 
+Disponível em: https://dd.quixada.ufc.br/integralizacao-curricular/fluxograma. Acesso em: 24 
+set. 2025. 
+ 
+UNIVERSIDADE FEDERAL DO CEARÁ. Campus Quixadá. Engenharia de Computação: 
+documentos. Disponível em: https://ec.quixada.ufc.br/documentos. Acesso em: 24 set. 2025. 
+ 
+UNIVERSIDADE FEDERAL DO CEARÁ. Campus Quixadá. Engenharia de Software: 
+fluxograma de disciplinas. Disponível em: 
+https://es.quixada.ufc.br/integralizacao-curricular/fluxograma-de-disciplinas. Acesso em: 24 
+set. 2025. 
+ 
+UNIVERSIDADE FEDERAL DO CEARÁ. Campus Quixadá. Projeto Pedagógico Design 
+Digital. Quixadá, 2019. Disponível em: 
+https://www.quixada.ufc.br/wp-content/uploads/2019/05/Projeto-Pedagógico-Design-Digital.
+pdf. Acesso em: 24 set. 2025. 
+ 
+UNIVERSIDADE FEDERAL DO CEARÁ. Campus Quixadá. Projeto Pedagógico do 
+Curso de Engenharia de Software. Quixadá, 2023. Disponível em: 
+https://es.quixada.ufc.br/wp-content/uploads/2023/05/PPC-ES-2023.pdf. Acesso em: 24 set. 
+2025. 
+ 
+UNIVERSIDADE FEDERAL DO CEARÁ. Campus Quixadá. Redes de Computadores: 
+projeto do curso (PPC). Disponível em: https://rc.quixada.ufc.br/projeto-do-curso-ppc. 
+Acesso em: 24 set. 2025. 
+ 
+UNIVERSIDADE FEDERAL DO CEARÁ. Campus Quixadá. Sistemas de Informação: 
+estrutura do curso. Disponível em: https://si.quixada.ufc.br/estrutura-do-curso. Acesso em: 
+24 set. 2025. 
+ 
+ 

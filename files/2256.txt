@@ -1,0 +1,143 @@
+RELATO DE EXPERIÊNCIA DO PROGRAMA DE INICIAÇÃO A DOCÊNCIA EM
+INTERAÇÃO HUMANO-COMPUTADOR
+Francisco Moreira*
+Marcelo Martins**
+RESUMO
+A disciplina de Interação Humano-Computador (IHC) capacita estudantes a projetar sistemas
+centrados no usuário, enfatizando usabilidade, acessibilidade e experiência do usuário. Durante
+o semestre, a monitoria apoiou esse processo com atendimento, revisões, auxílio na formação
+de grupos e mediação de conflitos, colaborando com as professoras Ingrid Monteiro e Rainara
+Carvalho para integrar teoria e prática. O projeto final desafiou os alunos a identificar clientes
+reais e criar soluções interativas, aplicando métodos de design centrado no usuário e participativo
+por meio de prospecção, visitas e entrevistas presenciais. Essa abordagem exigiu adaptações
+no cronograma e desenvolveu habilidades socioemocionais, como empatia e negociação. A
+experiência de monitoria enriqueceu competências pedagógicas, metodológicas e éticas do
+monitor, evidenciando a importância da articulação entre ensino, pesquisa e extensão para
+engajar estudantes e tornar o aprendizado mais significativo.
+Palavras-chave: Interação Humano-Computador. Monitoria acadêmica. Extensão universitária
+ODS: Educação de qualidade
+ABSTRACT
+The discipline of Human-Computer Interaction enables students to design user-centered systems,
+emphasizing usability, accessibility, and user experience. During the semester, the monitoring
+supported this process with individual assistance, content reviews, support in forming groups,
+and conflict mediation, collaborating with professors Ingrid Monteiro and Rainara Carvalho to
+integrate theory and practice. The final project challenged students to identify real clients and
+create interactive solutions, applying user-centered and participatory design methods through
+prospecting, visits, and face-to-face interviews. This approach required schedule adjustments and
+developed socio-emotional skills such as empathy and negotiation. The monitoring experience
+enriched the monitor’s pedagogical, methodological, and ethical competencies, highlighting
+the importance of articulating teaching, research, and extension to engage students and make
+learning more meaningful.
+Keywords: Computer-Human Interaction. Academic Monitoring. Academic Extension
+SDG: Quality Education
+1 INTRODUÇÃO
+A Interação Humano-Computador é fundamental na formação em tecnologia, pois
+desenvolve a capacidade de projetar sistemas centrados no usuário, garantindo usabilidade,
+acessibilidade e eficácia na solução de problemas reais. Nesse contexto, a monitoria na cadeira
+*fcmcneto@gmail.com
+**martins2016eng@gmail.com
+2
+é importante para potencializar os ensinamentos, tirar dúvidas e reforçar a importância da
+participação do usuário na criação de produtos e softwares.
+Este relato descreve a atuação enquanto monitor da disciplina de IHC, conduzida
+sob a supervisão da Prof.ª Ingrid Monteiro, com contribuição pontual da Prof.ª Rainara Carvalho,
+e ilustra como o apoio direto e a mediação estruturada contribuíram para aprimorar o processo
+formativo.
+Durante o semestre, destacou-se a incorporação de atividades de extensão universitá-
+ria no escopo da própria disciplina. Em vez de recorrer exclusivamente a questionários online,
+os estudantes foram liberados do ambiente acadêmico para prospectar clientes, conduzir visitas
+e entrevistas, e co-criar soluções interativas voltadas a problemas reais. Essa prática exigiu
+adaptações no cronograma e a aplicação de conceitos de Design Participativo. Ao longo do
+processo, os estudantes aprimoraram habilidades técnicas e socioemocionais — como empatia,
+escuta ativa e negociação — e desenvolveram soluções funcionais, acessíveis e contextualizadas.
+Este relato de experiência enfatiza o impacto dessa abordagem integrada de ensino,
+pesquisa e extensão, destacando as contribuições da monitoria para consolidar competências
+essenciais em IHC e promover uma formação acadêmica mais significativa.
+2 DESENVOLVIMENTO
+Como monitor da cadeira de IHC, busquei potencializar a aprendizagem colaborativa
+e autorregulada dos estudantes. As principais atividades que desenvolvi incluíram: apoio
+individualizado durante os horários de atendimento, revisão de conteúdos para as avaliações,
+auxílio na formação de grupos de trabalho, orientação para o desenvolvimento do projeto final e
+auxílio em trabalhos em grupo.
+Durante o semestre, fiquei disponível como mediador de possíveis conflitos e facili-
+tador dos membros das equipes. Fiquei como monitor integral da Prof. Ingrid Monteiro e prestei
+auxílio a prof. Rainara Carvalho em dois momentos pontuais de realização de atividades com a
+turma inteira.
+As sessões de revisão de prova foram momentos bem importantes de consolidação
+dos conhecimentos teóricos de IHC. Durante a revisão, foi incentivado que os próprios alunos
+se respondessem em questão as suas dúvidas. O trabalho foi simples, pois, a professora Ingrid
+permite que os alunos levem uma folha a4 com anotações a mão para a prova, o que geralmente
+incentiva fortemente os alunos a estudarem, mesmo que as partes mais importantes, para poder
+preencher essa folha.
+O semestre apresentou uma diferença atípica de outros, que foi a necessidade de
+extensão dentro da própria cadeira de IHC. Por conta disso, a Prof. teve de alterar seu cronograma
+para inserir momentos onde os alunos fossem liberados para realizar suas atividades de extensão.
+Essas atividades envolviam prospecção, visitas, entrevistas, entre outros, onde os alunos, fora
+da universidade, buscaram pessoas, organizações e empresas para realizar a atividade final da
+cadeira.
+O trabalho final da disciplina de IHC consistiu em identificar um cliente real, entender
+os problemas e necessidades dele, e desenvolver uma solução onde houvesse interação Humano-
+computador. Diferente de semestres anteriores, onde os estudantes podiam fazer pesquisas com
+usuários basicamente através de questionários online, agora os alunos foram obrigados a ter
+contato direto e presencial com a população, buscando clientes reais e desenvolvendo soluções
+verdadeiramente contextualizadas.
+De início, a mudança pareceu bem desafiadora, porém, todas as equipes foram
+capazes de encontrar clientes e realizar seus trabalhos. Para facilitar esses momentos e ensinar
+3
+sobre a importância desses momentos de contato direto com o cliente, a Prof. Ingrid abordou
+sobre o Design Participativo, mostrando a importância da co-criação ao lado do usuário final
+para potencializar a solução proposta.
+A participação nesse tipo de projeto ofereceu oportunidades de aplicar os conheci-
+mentos sobre design centrado no usuário, prototipação e avaliação de usabilidade em situações
+reais, desenvolvendo habilidades interpessoais e cultivando uma consciência cidadã.
+A exigência de contato direto com a população forçou os estudantes a saírem das suas
+zonas de conforto. Não dava mais pra fazer uma pesquisa superficial mandando questionários
+online para conhecidos. Era preciso ir a campo, estabelecer relações de confiança com os
+potenciais usuários, entender os contextos de vida e trabalho deles, e co-criar soluções que
+fizessem sentido pra aquelas realidades específicas.
+Muitos estudantes relataram no início dificuldades em encontrar clientes dispostos
+a participar do projeto, em estabelecer uma comunicação efetiva, em conciliar os horários de
+encontros presenciais com as rotinas acadêmicas e profissionais deles.
+Como monitor, forneci orientações abordando também questões metodológicas,
+éticas e práticas relacionadas ao trabalho com comunidades.
+Os projetos apresentados demonstraram compreensão dos contextos de uso, das
+necessidades e limitações dos usuários, e das complexidades que envolvem o design de sistemas
+interativos. Os estudantes foram além de criar interfaces bonitas esteticamente - desenvolveram
+soluções funcionais, acessíveis e verdadeiramente úteis.
+Como destaque das apresentações, observa-se uma equipe que já havia desenvolvido,
+em partes, aparelho para auxiliar pessoas com deficiência auditiva em outro momento. Durante a
+cadeira, a equipe entrou em contato com uma associação de pessoas Doentes em Quixeramobim-
+CE, onde conduziram entrevistas e testes que resultaram na reformulação de algumas ideias do
+projeto a partir do contato real com possível usuários.
+Quanto ao desenvolvimento dos estudantes, foi possível observar que eles desen-
+volveram habilidades essenciais para IHC mas que vão para além, como empatia, capacidade
+de escuta ativa, habilidade de negociação, resiliência diante de obstáculos e consciência sobre
+o papel social deles como profissionais. Durante as apresentações, era nítido como o contato
+com os clientes havia transformado suas perspectivas sobre a atuação desenvolvendo produtos e
+sistemas.
+A experiência como monitor da disciplina de IHC foi bem enriquecedora tanto do
+ponto de vista profissional quanto pessoal. A monitoria proporcionou uma vivência única de
+docência, permitindo o desenvolvimento de competências pedagógicas essenciais.
+A experiência reforçou minha convicção sobre a importância da indissociabilidade
+entre ensino, pesquisa e extensão e meu interesse em atuar na área de docência acadêmica.
+3 CONSIDERAÇÕES FINAIS
+Este relato buscou documentar e refletir sobre as atividades desenvolvidas durante a
+monitoria da disciplina de Interação Humano-Computador, com ênfase especial na implementa-
+ção da extensão universitária como componente obrigatório dos projetos finais.
+A experiência de monitoria foi uma oportunidade de vivenciar de perto os desafios
+e possibilidades da prática docente, de entender como se constrói um ambiente propício ao
+aprendizado e de participar ativamente de uma transformação pedagógica significativa.
+A implementação da extensão universitária na disciplina representou uma mudança
+importante na forma como os estudantes se relacionaram com o conhecimento de IHC. O
+que inicialmente pareceu um desafio grande acabou se revelando uma experiência marcante
+4
+para os estudantes. Ver como eles superaram as dificuldades iniciais de prospecção, como
+desenvolveram habilidades de comunicação e negociação, e como suas soluções amadureceram
+a partir do contato direto com os usuários foi gratificante.
+Como monitor, poder acompanhar esse processo de perto, auxiliar nas dificuldades
+metodológicas e éticas, e ver os resultados finais foi realmente enriquecedor. A experiência me
+fez refletir bastante sobre o papel da universidade na sociedade e sobre como o ensino pode ser
+mais significativo quando conectado com a realidade das pessoas.
+Por fim, essa vivência como monitor solidificou meu interesse em atuar na área de
+docência acadêmica. A monitoria foi um primeiro passo importante nessa direção, e certamente
+levarei comigo os aprendizados desse semestre para futuras experiências na educação.

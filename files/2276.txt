@@ -1,0 +1,248 @@
+UM ESTUDO SOBRE A ADERÊNCIA A RECOMENDAÇÕES DE
+USABILIDADE EM INTERFACES DE LINHA DE COMANDO
+Pedro Henrique Pereira de Oliveira*
+Profª. Ma. Leonara de Medeiros Braz**
+RESUMO
+Apesar da predominância das interfaces gráficas (gui), interfaces de linha de comando
+(cli) continuam essenciais em diversas áreas do mercado e da academia, oferecendo
+flexibilidade e eficiência, mas apresentando desafios de aprendizagem e uso. Desafios
+estes que podem estar relacionados a características implícitas às clis que limitam a
+adoção de boas práticas de usabilidade por utilitários baseados nesse tipo de interface.
+Nesse contexto, este trabalho examina a aplicabilidade de princípios gerais de usabilidade
+a clis. Para tanto, foram comparadas as diretrizes do guia Command Line Interface
+Guidelines (clig) com as heurísticas de Jakob Nielsen. Esse mapeamento apontou possíveis
+lacunas de correspondência, cuja presença foi reforçada por um questionário eletrônico
+aplicado a usuários de cli. Os resultados indicam que algumas heurísticas são pouco
+abordadas nas diretrizes do guia clig, o que pode afetar a experiência de uso mesmo
+entre usuários experientes. Esses achados sugerem oportunidades para aprimorar as
+recomendações de usabilidade específicas para cli, com foco nas áreas menos contempladas
+pelas diretrizes atuais.
+Palavras-chave: usabilidade; interfaces de linha de comando.
+ODS: Industria, inovação e infraestrutura
+1 INTRODUÇÃO
+A despeito da ampla suplantação das clis em favor das guis pelo público geral
+(Preece; Rogers; Sharp, 2023), diversas variantes daquelas permanecem em uso extensivo
+em diferentes setores da academia e do mercado, bem como por usuários comuns com certa
+bagagem técnica. Usuários frequentes desse tipo de interface incluem administradores de
+sistema, programadores, pesquisadores e cientistas dados (Schröder; Cito, 2021); além
+desses, podem ser mencionados economistas, físicos, matemáticos, engenheiros e arquitetos
+(Hunt; Lipsman; Rosenberg, 2001) (Autodesk, 2010). Dentre as características das clis
+comumente apreciadas por esses profissionais estão a possibilidade de composição de
+funcionalidades por meio do uso de encadeamentos e composição de scripts (Cabot, 2017).
+Esses benefícios, porém, estão associados à relativa dificuldade de uso e apren-
+dizagem das clis, sendo estas, geralmente, não recomendadas para usuários iniciantes
+(Dix et al., 2004). Nas clis mais populares, comandos devem ser de fato lembrados, visto
+que não são fornecidas indicações de quais deles estão disponíveis (Ibid.). Isso tende a
+introduzir nesse tipo de interface um problema que torna necessário o reconhecimento ao
+*
+pedroholiveira@alu.ufc.br
+**
+leonara@ufc.br
+2
+invés da lembrança: o usuário deve memorizar as particularidades da sintaxe e combinações
+de argumentos, ao invés de receber pistas sobre o funcionamento do sistema por meio de
+algum símbolo reconhecível, como ocorre em guis (Schröder; Cito, 2021).
+Dito isso, presume-se que as limitações de usabilidade mencionadas sejam
+ocasionadas por características implícitas às clis. Mesmo que existam recomendações
+de usabilidade específicas que visam mitigar complicações provenientes dessas particu-
+laridades—sendo destas a mais compreensiva e, potencialmente, a mais conhecida, o
+guia Command Line Interface Guidelines (clig)1 —é possível que estas não cubram de
+forma balanceada princípios gerais de usabilidade, como os originalmente propostos por
+Nielsen (1990e)2. Dessa maneira, acredita-se que a análise dessas recomendações à luz de
+critérios de usabilidade mais amplos pode revelar aspectos subexplorados e contribuir para
+o aprimoramento da experiência de uso em clis.
+Tomou-se como objetivo principal deste trabalho examinar a aplicabilidade
+de princípios gerais de usabilidade a clis. A partir deste, derivaram-se três objetivos
+específicos: 1. identificar características das clis que podem compromenter a usabilidade
+nestas, 2. analisar diretrizes do guia clig à luz das heurísticas de Nielsen e 3. propor
+recomendações para mitigar possíveis lacunas de correspondência.
+2 METODOLOGIA
+Realizou-se uma comparação simples de teor exploratório entre as dez heurísticas
+de usabilidade propostas por Jakob Nielsen e o guia clig (Prasad et al., 2025). Nela
+foram distribídas as noventa e seis diretrizes do guia entre as dez heurísticas de forma
+aproximada, buscando relacionar o conceito abordado por determinada diretriz a alguma
+heurística. Baseando-se nos resultados dessa comparação, foi elaborado um questionário
+eletrônico composto por três seções, que tiveram como objetivo coletar 1. informações
+básicas sobre o respondente, 2. informações técnicas sobre o respondente e 3. informações
+sobre a experiência de uso do respondente com clis. Os quatorze itens que compuseram a
+terceira seção do questionário foram elaborados de maneira a abordar, aproximadamente,
+1. aspectos da usabilidade relacionados às heurísticas de Nielsen que, após a comparação
+supracitada, foram percebidas como as que possuem menos correspondência no guia clig
+e 2. aspectos de clis que foram percebidos como possíveis empecilhos à adoção de boas
+práticas de usabilidade nesse tipo de interface.
+Todos os itens da terceira seção tiveram apenas duas alternativas (sim/não)
+com excessão do último, no qual foram listadas diferentes formas de usar clis em nove
+alternativas, sendo possível a escolha de mais de uma delas. Os treze primeiros itens da
+terceira seção foi ordenada tematicamente em quatro subseções, que visaram investigar
+sobre 1. compreensão e interpretação mensagens (itens 1–3), 2. aprendizado e familiaridade
+com comandos (itens 4–10), 3. erros e segurança de uso (itens 11 e 12) e 4. uso, domínio
+de atalhos e personalização (item 13).
+1
+O guia Command Line Interface Guidelines visa auxiliar no desenvolvimento de programas para cli
+mais eficazes e amigáveis para usuários humanos, unindo convenções da filosofia unix com boas
+práticas modernas de usabilidade.
+2
+As dez heurísticas de Jakob Nielsen são princípios gerais de projeto de interação. Eles são chamados
+“heurísticas” por serem regras práticas e não diretrizes específicas de usabilidade.
+3
+3 RESULTADOS E DISCUSSÃO
+Através da comparação, foram identificadas no guia clig nove diretrizes
+possivelmente sem correspondente direto a alguma heurística3. Essa informação, conjunta
+à análise do gráfico obtido por meio da comparação, sugere que algumas heurísticas
+de Nielsen encontram cobertura desigual no guia. Isso pode apontar para aspectos da
+usabilidade recebem menos ênfase por essas diretrizes, bem como características de clis
+cujos efeitos negativos na usabilidade são menos contornáveis e, logo, não foram encontradas
+formas de mitigar eles. Na Figura 1 é ilustrada a distribuição da quantidade de diretrizes
+por heurísticas.
+Figura 1 — Distribuição aproximada das diretrizes clig por heurística.
+1
+2
+3
+4
+5
+6
+7
+8
+9 10
+0
+10
+20
+30
+18
+0
+1
+32
+17
+3
+0
+0
+16
+13
+N´umero da heur´ıstica
+Quantidade de diretrizes
+Fonte: Elaborado pelo autor (2025)
+Por meio da análise das respostas à subseção compreensão e interpretação de
+mensagens da terceira seção do questionário, foi possível observar que boa quantidade
+dos respondentes (76.9%) declarou ter dificuldades em decifrar mensagens aparentemente
+complicadas que, após consulta externa, se tratavam de algo simples. Isso sugere uma
+possível dificuldade na transferência de conhecimentos prévios no contexto da interação
+com programas de cli. Isto é, há chances de que o usuário consiga entender determinado
+conceito, mas não são dadas pistas pelo utilitário de como isso pode ocorrer. De acordo
+com as respostas à subseção aprendizado e familiaridade com comandos, apesar de cerca
+de metade (53.8%) dos respondentes acreditarem ser capazes de descobrir o que comandos
+fazem com base apenas em seu nome, uma quantidade expressiva deles (60.2%) declarou
+já ter tido alguma dificuldade ao tentar localizar programas básicos no terminal. Essa
+informação pode apontar uma disassociação entre a previsibilidade dos nomes de utilitários
+e a capacidade de encontrar ferramentas úteis.
+As respostas à subseção erros e segurança de uso indicaram que, apesar da
+aparente cautela dos respondentes ao realizar ações críticas, o que é sugerido pelos 69.2% de
+respostas negativas ao primeiro item desta seção4, pôde-se perceber uma possível falta de
+clareza por parte de programas de terminal ao especificar a ordem de argumentos, denotada
+3
+Diretrizes de número 6.1, 6.3, 6.4, 6.5, 9.3, 9.6, 14.4, 16.1 e 16.2, pertencentes às seções Arguments
+and flags, Robustness, Naming e Analytics, respectivamente.
+4
+“Já apaguei ou sobrescrevi arquivos por engano por não ter recebido uma confirmação antes da ação.”
+4
+pelos 69.2% de respostas afirmativas ao segundo item5 da terceira seção. Por fim, através
+da inspeção das respostas à subseção uso, domínio de atalhos e personalização, notou-se
+que, apesar de pouco mais da metade dos respondentes (53.8%) ter afirmado ter facilidade
+com a memorização de atalhos de teclado disponíveis por padrão no terminal/prompt
+de comando, apenas 30.8% da amostra considera fácil a criação de novos atalhos ou
+funcionalidades. Tal informação sugere que, mesmo que clis—em especial as utilizadas
+pela amostra consultada—sejam bastante flexíveis e eficientes, ainda há espaço para
+melhoras em relação a indicações de como personalizações podem ser realizadas pelo
+próprio usuário. São ilustradas na Figura 2 as porcentagens das respostas à terceira seção
+do questionário.
+Figura 2 — Respostas aos treze primeiros itens da terceira seção.
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10 11 12 13
+0
+20
+40
+60
+80
+100
+23.1
+61.5
+46.2 46.2
+30.8
+46.2
+53.8
+38.5
+30.8
+69.2
+30.8
+69.2
+46.2
+76.9
+38.5
+53.8 53.8
+69.2
+53.8
+46.2
+61.5
+69.2
+30.8
+69.2
+30.8
+53.8
+Item do questionário
+% Respostas
+Sim
+Não
+Fonte: Elaborado pelo autor (2025)
+4 CONSIDERAÇÕES FINAIS
+Adotou-se uma comparação em conjunto com um questionário sob a razão de
+que—assumindo-se a universalidade das heurísticas de Nielsen—é plausível conjecturar
+que se 1. há uma aparente lacuna de correspondência entre as diretrizes do guia clig
+e essas heurísticas, e que 2. usuários de clis mostram ter dificuldades relacionadas a
+conceitos abordados por heurísticas pouco correspondidas pelo guia, então, tendo em
+mente a já mencionada relevância deste, o planejamento e a avaliação da usabilidade de
+utilitários de linha de comando podem ser prejudicados.
+Tendo em vista o caráter exploratório dessas etapas, os resultados anteriormente
+descritos devem ser vistos como indicativos iniciais, sujeitos a vieses diversos. Alguns
+contrastes entre respostas e perfis declarados sugerem que mesmo usuários com certa fami-
+liaridade técnica enfrentam dificuldades que podem impactar diretamente na usabilidade
+percebida no contexto das clis, como dificuldades na interpretação de mensagens ou
+incertezas quanto à execução de tarefas básicas. Nesse sentido, o levantamento contribui
+ao tentar evidenciar áreas que carecem de suporte mais explícito por parte de sistemas
+interativos baseados em texto. Como etapa exploratória, o questionário funcionou como
+5
+“Já confundi ou esqueci a ordem correta dos argumentos de comando.”
+5
+ponto de partida para a identificação de práticas que possam ser reavaliadas, ajustadas ou
+incorporadas ao escopo de diretrizes específicas para clis, a serem testadas nas próximas
+fases do estudo.
+É importante ressaltar que no decorrer da elaboração deste projeto de pesquisa
+foram realizados apenas dois dos processos metodologicos propostos no cronograma do
+trabalho de conclusão de curso propriamente dito. Serão ainda realizados uma segunda
+comparação—esta mais rigorosa—entre as heurísticas de Jakob Nielsen e as diretrizes do
+guia clig e, para este, a elaboração de recomendações adicionais de usabilidade.
+REFERÊNCIAS
+AUTODESK. AutoCAD Architecture 2011 User’s Guide. [S. l.: s. n.], 2010.
+CABOT, Rachel B. Re-imagining the Command Line User Experience for
+Problem Solving. Maio 2017. Bacharel em Ciência da Computação – Universidade de
+Bath, Bath, Reino Unido.
+DIX, Alan et al. Human-Computer Interaction. 3. ed. Harlow, Essex, Inglaterra:
+Pearson Education Limited, 2004. ISBN 978-0-13-046109-4.
+HUNT, Brian R.; LIPSMAN, Ronald L.; ROSENBERG, Jonathan M. A Guide to
+MATLAB for Beginners and Experienced Users. Cambridge, Reino Unido:
+Cambridge University Press, 2001. ISBN 978-0-511-07792-0.
+NIELSEN, Jakob. Traditional Dialogue Design Applied to Modern User Interfaces.
+Communications of the ACM, v. 33, n. 10, p. 109–118, out. 1990.
+PRASAD, Aanand et al. Command Line Interface Guidelines CLIG. [S. l.: s. n.],
+2025. Disponível em https://clig.dev/.
+PREECE, Jennifer; ROGERS, Yvonne; SHARP, Helen. Interaction Design: Beyond
+Human-Computer Interaction. 6. ed. Hoboken, Nova Jersey, EUA: John Wiley & Sons,
+Inc., 2023. ISBN 978-1-119-90110-5.
+SCHRÖDER, Michael; CITO, Jürgen. An empirical investigation of command-line
+customization. Empirical Software Engineering, v. 27, n. 30, p. 338–348, dez. 2021.

@@ -1,0 +1,112 @@
+ANÁLISE DAS RECLAMAÇÕES DE AQUECIMENTO EM NOVA YORK
+Ryan Guilherme Morais Nascimento*
+Guilherme Araújo Floriano**
+Antônio Joel Ramiro de Castro***
+Thiago Werlley Bandeira da Silva†
+RESUMO
+Este trabalho apresenta uma análise detalhada das reclamações recebidas pelo sistema 311 da
+cidade de Nova York, com foco específico nas queixas relacionadas a aquecimento e água
+quente. O objetivo principal foi identificar os distritos com maior incidência de reclamações de
+aquecimento e os meses do ano em que essas ocorrências são mais recorrentes. A metodologia
+empregou a análise de dados públicos do NYC 311, utilizando ferramentas de visualização para
+explorar padrões geográficos e temporais. Os resultados indicam que o Bronx é o distrito com o
+maior número de reclamações de aquecimento, e que há um aumento significativo dessas queixas
+nos meses de setembro a dezembro. Esta análise ressalta a urgência e o impacto na saúde pública
+dos problemas de aquecimento, especialmente quando afetam edifícios inteiros.
+Palavras-chave:
+Nova York. Reclamações 311. Aquecimento. Análise de dados. Saúde
+pública.
+ODS: Tornar as cidades e os assentamentos humanos inclusivos, seguros, resilientes e sustentá-
+veis
+ABSTRACT
+This paper presents a detailed analysis of complaints received by New York City’s 311 system,
+with a specific focus on heating and hot water issues. The main objective was to identify the
+boroughs with the highest incidence of heating complaints and the months of the year when
+these occurrences are most frequent. The methodology involved analyzing public NYC 311 data,
+using visualization tools to explore geographical and temporal patterns. Results indicate that
+the Bronx has the highest number of heating complaints, with a significant increase in these
+complaints from September to December. This analysis highlights the urgency and public health
+impact of heating problems, especially when they affect entire buildings.
+Keywords: New York. 311 Complaints. Heating. Data analysis. Public health.
+SDG: Make cities and human settlements inclusive, safe, resilient and sustainable
+1 INTRODUÇÃO
+A cidade de Nova York, com sua vasta população e infraestrutura complexa, gera
+um volume significativo de solicitações e reclamações através do seu sistema de atendimento
+311. Este sistema serve como um canal vital para os cidadãos reportarem uma ampla gama de
+*ryannascimento@alu.ufc.br
+**guilhermearaujo.floriano@gmail.com
+***joelcastro@fisica.ufc.br
+†thiagowerlley@ufc.br
+2
+problemas, desde questões de infraestrutura até preocupações com a qualidade de vida urbana. A
+análise desses dados oferece insights valiosos sobre os desafios enfrentados pela cidade e seus
+habitantes (NYC 311, s.d.).
+O presente estudo foca na análise das reclamações relacionadas a aquecimento e
+água quente, que representam uma parcela considerável das chamadas ao 311. A motivação
+para esta investigação reside na criticidade desses problemas, que podem ter sérias implicações
+para a saúde e bem-estar dos cidadãos, especialmente durante os meses mais frios. O objetivo
+é identificar padrões geográficos e temporais que possam auxiliar as autoridades municipais
+na formulação de políticas públicas mais eficazes e na alocação de recursos para mitigar esses
+problemas.
+2 DESENVOLVIMENTO
+2.1 Análise Geral Das Reclamações
+Inicialmente, uma visão geral das reclamações mais frequentes no sistema 311
+de Nova York foi realizada. Observou-se que as categorias de reclamação mais recorrentes
+incluem estacionamento ilegal, barulho e, notavelmente, aquecimento/água quente. A Figura 1
+ilustra a distribuição geral dos tipos de reclamações, destacando a proeminência das questões de
+aquecimento.
+Figura 1 — Reclamações mais frequentes.
+Considerando a urgência e o impacto na saúde pública, as reclamações de aque-
+cimento/água quente foram selecionadas para uma análise mais aprofundada. A ausência de
+aquecimento adequado pode levar a condições de vida insalubres e, em casos extremos, represen-
+tar risco de vida, especialmente para populações vulneráveis (Department of Health and Mental
+Hygiene, s.d.).
+Para entender a distribuição espacial das reclamações de aquecimento, foi realizada
+uma análise por distrito (borough). A Figura 2 apresenta o número de reclamações de aqueci-
+mento por distrito, revelando que o Bronx, Brooklyn e Manhattan são os distritos com maior
+3
+incidência.
+Figura 2 — Reclamações de aquecimento por distrito.
+Para uma visualização mais clara da proporção de reclamações em cada distrito, a
+Figura 3 oferece uma representação gráfica alternativa. Esta visualização reforça que o Bronx se
+destaca significativamente em relação aos demais distritos.
+Figura 3 — Número de reclamações.
+Uma representação geográfica dessas reclamações, mostrada na Figura 4, permite
+identificar visualmente as áreas de maior concentração. Os pontos coloridos representam as
+reclamações, com cada cor correspondendo a um distrito específico, evidenciando a densidade
+das ocorrências.
+Para um detalhamento adicional, foi investigado se as reclamações de aquecimento
+se referiam a edifícios inteiros ou a apartamentos individuais. A Figura 5 ilustra essa distribuição,
+mostrando que a maioria das reclamações afeta edifícios inteiros.
+Este achado mostrado na Figura 5 é crucial, pois indica que os problemas de aque-
+4
+Figura 4 — Visualização geográfica das reclamações.
+Figura 5 — Tipo de reclamação.
+cimento frequentemente impactam um número consideravelmente maior de pessoas do que se
+poderia inferir apenas pela contagem de reclamações, uma vez que um único incidente pode
+afetar múltiplos moradores de um edifício.
+A análise temporal das reclamações de aquecimento revela um padrão sazonal claro.
+Observa-se um crescimento gradativo das reclamações a partir de setembro, atingindo picos nos
+meses de inverno. A interpretação dos dados indica que os meses mais frios são os de maior
+incidência, como esperado.
+5
+Figura 6 — Quantidade mensal de reclamações.
+3 CONSIDERAÇÕES FINAIS
+Este estudo confirmou que as reclamações de aquecimento e água quente são um
+problema persistente e significativo na cidade de Nova York. A análise revelou que o Bronx
+é o distrito com a maior incidência dessas reclamações, e que a maioria dos problemas afeta
+edifícios inteiros, amplificando o impacto social. Além disso, as reclamações seguem um padrão
+sazonal, com aumento notável nos meses mais frios do ano.
+As descobertas deste trabalho podem servir como base para que as autoridades
+municipais direcionem esforços e recursos de forma mais eficiente, focando em áreas e perío-
+dos críticos para garantir condições de vida adequadas para todos os cidadãos de Nova York.
+Recomenda-se a implementação de programas de manutenção preventiva e fiscalização mais
+rigorosa em edifícios nos distritos mais afetados, especialmente antes e durante o período de
+inverno.
+REFERÊNCIAS
+DEPARTMENT OF HEALTH AND MENTAL HYGIENE. Heat and Hot Water. [S. l.: s. n.].
+https://www1.nyc.gov/site/doh/health/health-topics/heat-and-
+hot-water.page. Acessado em: Outubro 2025.
+NYC 311. About 311. [S. l.: s. n.].
+https://www1.nyc.gov/nyc-resources/service/1126/about-311.
+Acessado em: Outubro 2025.

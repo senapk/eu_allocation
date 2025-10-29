@@ -1,0 +1,6 @@
+consts
+keywords
+parse_submissoes
+pdf2txt
+scrap_contest
+test_key

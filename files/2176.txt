@@ -1,0 +1,236 @@
+ANÁLISE DE DADOS NA MONITORIA: MAPEANDO OS DESAFIOS NO
+APRENDIZADO DE PROGRAMAÇÃO NO CAMPUS UFC QUIXADÁ.
+Marcos Vitor Souza Freire*
+David Sena Oliveira**
+RESUMO
+O ensino de programação apresenta desafios únicos, pois exige que os alunos desenvolvam
+uma nova forma de pensamento abstrato e lógico. Neste cenário, a identificação precoce das
+dificuldades dos alunos é essencial, algo que métodos de avaliação tradicionais nem sempre
+proporcionam em tempo hábil. É neste ponto que a monitoria acadêmica se destaca como um
+ambiente estratégico para essa intervenção. Assim, o objetivo deste trabalho é analisar dados
+coletados por monitores para mapear os principais desafios no aprendizado de programação.
+A metodologia consistiu na aplicação de um formulário digital (Diário de Turma), preenchido
+pelos monitores após cada sessão. A análise dos dados aponta que metodologias puramente
+expositivas estão associadas a um menor engajamento discente e a uma maior percepção de
+dificuldade, enquanto abordagens híbridas que integram a prática de exercícios demonstram
+resultados significativamente superiores. Conclui-se que a coleta de dados na monitoria é uma
+ferramenta poderosa para orientar o planejamento pedagógico e a criação de estratégias de ensino
+mais eficazes com base em evidências.
+Palavras-chave: metodologias. dados. monitoria. programação. estatística.
+ODS: Educação de Qualidade.
+ABSTRACT
+The teaching of programming presents unique challenges, as it requires students to develop a
+new way of abstract and logical thinking. In this scenario, the early identification of students’
+difficulties is essential, something that traditional assessment methods do not always provide in a
+timely manner. It is at this point that academic tutoring stands out as a strategic environment for
+this intervention. Thus, the objective of this work is to analyze data collected by tutors to map
+the main challenges in learning programming. The methodology consisted of the application
+of a digital form (Class Diary), filled out by the tutors after each session. The data analysis
+indicates that purely expository methodologies are associated with lower student engagement
+and a higher perception of difficulty, while hybrid approaches that integrate practical exercises
+demonstrate significantly superior results. It is concluded that data collection in tutoring is a
+powerful tool to guide pedagogical planning and the creation of more effective evidence-based
+teaching strategies.
+Keywords: methodologies. data. student tutoring. programming. statistics.
+SDG: Quality Education.
+*marcossouza@alu.ufc.br
+**sena@ufc.br
+2
+1 INTRODUÇÃO
+O ensino de disciplinas introdutórias de programação constitui um desafio pedagó-
+gico de notoriedade global, associado a elevadas taxas de reprovação e evasão. Este fenômeno é
+amplamente atribuído à barreira cognitiva imposta pela necessidade de desenvolver o pensamento
+computacional, uma forma de raciocínio lógico e abstrato que se mostra um obstáculo para a per-
+manência e sucesso dos estudantes na área de tecnologia. Este cenário igualmente se manifesta
+na Universidade Federal do Ceará - Campus Quixadá, onde, apesar da atuação estratégica do
+Programa de Iniciação à Docência (PID) como rede de apoio, as intervenções pedagógicas ainda
+se baseiam largamente em percepções subjetivas de docentes e monitores. Esta dependência
+da intuição, somada ao feedback tardio de avaliações formais, cria uma lacuna na obtenção de
+dados sistemáticos e em tempo real sobre os obstáculos de aprendizagem, impedindo ajustes
+ágeis no processo de ensino.
+Visando preencher essa lacuna e transitar de um modelo reativo para um proativo, este
+trabalho propõe e analisa os resultados da implementação de um formulário digital, o "Diário de
+Turma", concebido como um instrumento para que monitores registrem de forma estruturada suas
+observações após cada sessão. O objetivo central é, portanto, mapear os principais desafios no
+aprendizado de programação, investigando de forma específica as seguintes questões: (1) Quais
+metodologias de ensino se correlacionam com os maiores e menores índices de engajamento
+discente? (2) De que forma essas metodologias influenciam a percepção de dificuldade dos
+alunos? e (3) Qual o impacto do tempo de aula dedicado à prática no engajamento geral?
+Para responder a estas questões, foi conduzida uma análise quantitativa, descritiva e
+correlacional, sobre uma robusta base de dados composta por 247 registros coletados ao longo
+de um semestre letivo, cujos resultados e discussões são detalhados nas seções subsequentes.
+2 DESENVOLVIMENTO
+Nesta seção, são apresentados e discutidos os resultados da análise quantitativa dos
+registros coletados através do "Diário de Turma". A análise está estruturada para responder às
+questões de pesquisa, investigando as complexas relações entre as metodologias de ensino mais
+utilizadas no Campus UFC Quixadá, engajamento discente, percepção de dificuldade e outros
+fatores contextuais, como a disciplina e o tempo dedicado à prática.
+2.1 A Influência Da Metodologia De Ensino No Engajamento Dos Alunos
+A fim de responder à primeira questão de pesquisa — "Quais metodologias de
+ensino se correlacionam com os maiores e menores índices de engajamento discente?"—, foram
+analisadas as métricas de tendência central e de dispersão do engajamento (numa escala de 0 a
+10) para cada combinação de metodologias. Os resultados estão consolidados na Tabela 1.
+Os dados indicam uma clara distinção no desempenho das abordagens. A combinação
+de três fases "ver a teoria"(expositiva), "ver na prática"(resolução de exercícios pelo professor) e
+"fazer na prática"(resolução individual de exercícios) se destaca como a mais eficaz, possuindo a
+maior média de engajamento(7,69) e também o menor desvio padrão(1,46), sugerindo que ela
+eleva o engajamento e o faz de forma consistente para a maioria dos alunos. Em contrapartida, a
+aula puramente expositiva se correlaciona com o menor interesse discente, registrando a média
+de engajamento mais baixa (6,29), significativamente inferior às demais.
+É evidente que a adição de qualquer elemento prático na aula teórica melhora a
+percepção de engajamento, reforçando a superioridade de metodologias ativas e híbridas. Um
+ponto de análise interessante está na metodologia "Resolução pelo professor e resolução de
+3
+exercícios individuais", que apesar de uma média alta, possui o maior desvio padrão(2,23). Isso
+sugere que essa abordagem pode gerar uma experiência conflitante, enquanto alguns alunos se
+beneficiam, outros podem se sentir frustrados, resultando em uma percepção de engajamento
+inconsistente.
+Tabela 1 — Engajamento dos Alunos por Metodologia de Ensino.
+Metodologia de Ensino
+n
+Média de Engajamento
+Desvio
+Aula expositiva, res. pelo prof e res. individual
+36
+7,69
+1,46
+Aula expositiva e res. pelo prof
+21
+7,38
+1,50
+Res. pelo prof e res. individual
+26
+7,35
+2,23
+Resolução de exercícios individual
+53
+7,07
+1,91
+Aula expositiva (isolada)
+35
+6,29
+1,54
+Fonte: Diário de Turma
+2.2 Mapeando A Dificuldade Dos Alunos Por Metodologia
+A investigação prosseguiu buscando validar se o baixo engajamento se traduziria em
+níveis elevados de dificuldades de aprendizado. A Tabela 2 compara a percepção de defasagem
+dos alunos para as metodologias mais frequentemente usadas. Ao final da aula o bolsista
+marca o percentual de alunos que estão aparentemente com dificuldades para compreender e
+acompanhar o conteúdo. Os resultados estabelecem uma conexão inequívoca entre engajamento
+e aprendizado. A aula expositiva foi mais de duas vezes mais propensa a gerar a percepção de
+defasagem, com o indicador "a maioria dos alunos estava defasada"(40%) em comparação com
+as abordagens que possuem tempo de prática (média de 15,82%).
+Isso indica que a falta de aplicação prática durante a aula pode ser um fator direto
+para a não absorção do conteúdo. A passividade do modelo expositivo parece ser insuficiente
+para a construção de um raciocínio lógico-abstrato que é exigido pela programação, evidenciando
+que os alunos precisam "fazer"para consolidar o aprendizado.
+Tabela 2 — Percepção de Defasagem dos Alunos por Metodologia.
+Metodologia de Ensino
+n
+% de Aulas com alta defasagem"
+Aula expositiva (isolada)
+35
+40,00%
+Aula expositiva, res. pelo prof e res. individual
+36
+19,44%
+Resolução de exercícios individual
+53
+18,87%
+Aula expositiva e res. pelo prof
+21
+14,29%
+Res. pelo prof e res. individual
+26
+11,54%
+Fonte: Diário de Turma
+4
+2.3 O Papel Do Tempo De Prática No Sucesso Da Aula
+Com finalidade de isolar a variável "prática"como um fator fundamental, analisou-se
+a correlação direta entre o tempo de aula dedicado à programação e o engajamento. Os dados
+expostos na Tabela 3 revelam uma dinâmica de dose-resposta: quanto maior a "dose"de prática,
+maior a "resposta"de engajamento. A progressão linear das médias, de 6,52 a 7,65, oferece a
+evidência mais concreta do estudo de que a prática de programação não é um mero complemento,
+mas o componente central de uma aula bem-sucedida.
+A análise do desvio padrão acrescenta uma camada de nuance: os extremos ("Ne-
+nhum momento"e "praticaram muito") apresentam a maior variabilidade, sugerindo que podem
+ser polarizadores. Por outro lado, o equilíbrio entre exposição e prática(média 7,12) oferece
+a experiência mais consistente(desvio padrão 1,74), sendo potencialmente a abordagem mais
+segura para atingir a maioria dos alunos.
+Tabela 3 — Engajamento dos Alunos por Tempo de Aula Prática.
+Tempo Dedicado à Prática
+Média de Engajamento
+Desvio Padrão
+Os alunos praticaram muito
+7,65
+2,12
+Exposição e práticas equilibradas
+7,12
+1,74
+Os alunos praticaram um pouco
+6,84
+1,88
+Nenhum momento da aula
+6,52
+2,24
+Fonte: Diário de Turma
+2.4 Análise De Desempenho Por Disciplina
+Finalmente, a análise foi segmentada por disciplina para identificar os principais
+gargalos curriculares. A análise contextual expõe a disciplina de Estrutura de Dados como ponto
+de maior criticidade. Ela exibe a menor média de engajamento(6,63) e, de forma alarmante, o
+maior índice de dificuldade, com quase 36% de suas aulas resultando em uma maioria de alunos
+defasados, o dobro do índice de Fundamentos de Programação. Os resultados sugerem que
+Estrutura de Dados é a disciplina que mais se beneficiaria da aplicação intensiva das metodologias
+ativas e híbridas identificadas como mais eficazes neste estudo.
+Tabela 4 — Engajamento e Dificuldade por Disciplina.
+Disciplina
+Média de Engajamento
+% de Aulas com "Maioria defasados"
+Programação Orientada a Objetos
+7,53
+10,53%
+Fundamentos de Programação
+7,39
+17,31%
+Estrutura de Dados
+6,63
+35,90%
+Fonte: Diário de Turma
+5
+3 CONSIDERAÇÕES FINAIS
+Este estudo se propôs a superar a dependência de percepções subjetivas no acompa-
+nhamento de discentes, utilizando uma abordagem baseada em dados para mapear os desafios no
+aprendizado de programação no campus UFC Quixadá. A análise quantitativa de 247 registros
+do "diário de Turma"revelou conclusões inequívocas que respondem diretamente as questões de
+pesquisa propostas. A principal descoberta deste trabalho é a comprovação da superioridade de
+metodologias de ensino ativas e híbridas: foi mostrado que o engajamento discente é diretamente
+proporcional ao tempo de aula dedicada á prática. Mais criticamente, o estudo estabelece uma
+forte correlação entre o baixo engajamento, característico de aulas puramente expositivas, e
+uma maior percepção de dificuldade entre os alunos, validando que a passividade não apenas
+desmotiva, mas prejudica o processo de aprendizagem.
+As implicações práticas destes achados são significativas e oferecem um roteiro para
+ações pedagógicas. Para os docentes, os resultados mostram evidências concretas para justificar
+a redução do tempo de aula puramente expositivo em favor de atividades hands-on, como o live
+coding e a resolução de exercícios. Para a coordenação do curso, a identificação da disciplina de
+Estrutura de Dados como um gargalo curricular sugere a necessidade de uma atenção especial,
+seja através de mais suporte da monitoria ou da revisão de suas abordagens pedagógicas. Acima
+de tudo, este trabalho valida o "Diário de Turma"não apenas como um registro, mas como uma
+ferramenta de diagnóstico contínuo.
+Reconhece-se, todavia, as limitações deste estudo. A análise se baseia na percepção
+dos monitores, uma métrica subjetiva. Além disso, a pesquisa estabelece correlações fortes,
+mas não pode, por seu desenho, provar causalidade. Diante disso, delineiam-se claros caminhos
+para trabalhos futuros. O próximo passo seria cruzar os dados de percepção aqui coletados com
+métricas objetivas de desempenho, como taxas de aprovação e notas finais dos alunos, a fim
+de validar as conclusões. Adicionalmente, a análise qualitativa das observações textuais dos
+monitores poderia revelar nuances não capturadas pelos dados quantitativos. Por fim, a evolução
+deste projeto poderia culminar no desenvolvimento de um dashboard, oferecendo aos professores
+um feedback contínuo para fomentar um ensino mais adaptativo e centrado nas necessidades dos
+alunos.
+REFERÊNCIAS
+BORGES, R.P.; OLIVEIRA, P.R.F.; LIMA, R.G.R.; LIMA, R.W. A Systematic Review of
+Literature on Methodologies, Practices, and Tools for Programming Teaching. IEEE LATIN
+AMERICA TRANSACTIONS. v. 16. n. 5. p.1468-1475, 2018.
+DUARTE DE HOLANDA, Wallace; DE PAIVA FREIRE, Laís; CÁSSIA DA SILVA COU-
+TINHO, Jarbele. Estratégias de ensino-aprendizagem de programação introdutória no ensino
+superior: uma Revisão Sistemática da Literatura. RENOTE, Porto Alegre, v. 17, n. 1, p.
+527–536, 2019.

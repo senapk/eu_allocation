@@ -1,0 +1,52 @@
+DESENVOLVIMENTO DE UM SISTEMA PARA MEDIÇÃO DIGITAL DE
+POTÊNCIA EM CARGAS DE CORRENTE ALTERNADA
+Leandro Rodrigues da Silva Júnior, Fransciso Helder Candido dos Santos Filho, Elvis Miguel
+Galeas Stancanelli
+leandro.jr369@gmail.com, {helderhdw, elvis.stancanelli}@ufc.br
+RESUMO
+A medição precisa de potência em circuitos de corrente alternada requer a análise do com-
+portamento instantâneo dos sinais. Métodos que operam exclusivamente com os valores eficazes
+de tensão e corrente fornecem a potência aparente. Este método, no entanto, descarta inerente-
+mente a informação de fase e a forma de onda, elementos contidos na defasagem e nas distorções
+harmônicas entre os sinais elétricos. Consequentemente, a potência aparente não pode ser di-
+retamente correlacionada à energia efetivamente convertida em trabalho quando a carga não é
+puramente resistiva. Essa limitação fundamental impede a quantificação precisa da potência
+ativa e do fator de potência, tornando a análise do consumo e da eficiência do sistema incom-
+pleta. O objetivo é desenvolver um sistema para medição de grandezas elétricas em corrente
+alternada. O produto final deverá calcular a potência ativa, a potência aparente, os valores
+eficazes de tensão e corrente, o fator de potência e a frequência da rede. A funcionalidade
+principal do sistema é fornecer medições precisas a partir da análise das formas de onda, inde-
+pendentemente das características da carga conectada. A potência instantânea em um circuito
+é o produto dos valores instantâneos de tensão e corrente, p(t)=v(t)i(t). A potência ativa (P),
+em Watts, grandeza que representa a energia convertida em trabalho por unidade de tempo, é a
+média da potência instantânea ao longo de um ciclo completo do sinal. A potência aparente (S)
+é o produto dos valores eficazes de tensão e corrente. A relação entre essas duas potências é o
+fator de potência (FP = P/S), que quantifica a eficiência com que a energia é transferida para a
+carga, sendo impactado pela defasagem e distorções harmônicas entre os sinais. A energia con-
+sumida (kWh) é a integral da potência ativa ao longo do tempo. A determinação correta destas
+grandezas exige a aquisição e análise completa das formas de onda. O desenvolvimento será
+realizado em ambiente laboratorial. A arquitetura do sistema empregará um transformador de
+corrente de núcleo dividido, para a medição não invasiva, e um transformador de potencial para
+a tensão, garantindo isolação galvânica e adequação dos sinais para um conversor analógico-
+digital de alta resolução. Um sistema embarcado será responsável por executar os algoritmos
+de medição. O processo de aquisição de dados será sincronizado com a rede elétrica através da
+detecção de passagem por zero da forma de onda da tensão. Este evento servirá como gatilho
+para janela de amostragem a uma frequência superior a 3 kHz, garantindo a captura detalhada
+de um ciclo completo. A calibração do sistema será executada utilizando cargas de referência
+e instrumentação de bancada. Espera-se obter um sistema funcional que disponibilize, através
+de uma interface de dados, os valores calculados de potência ativa, aparente, fator de potência,
+tensão e corrente eficazes, e frequência da rede. A validação do protótipo será conduzida por
+meio de testes comparativos com um instrumento padrão, utilizando cargas de diferentes natu-
+rezas. O critério de sucesso para a validação é alcançar uma margem de erro inferior a 2% para
+as medições de potência ativa quando comparado ao instrumento de referência, demonstrando
+a acurácia do método de amostragem sincronizada. A implementação deste sistema demonstra
+uma abordagem robusta para a medição de energia. O protótipo servirá como uma ferramenta
+para a análise de consumo em pontos distribuídos de uma instalação, permitindo a identificação
+de perfis de carga e a otimização do uso de recursos. A capacidade de fornecer dados deta-
+lhados o torna aplicável ao monitoramento de sistemas elétricos em ambientes residenciais ou
+industriais. Como trabalhos futuros, contempla-se a integração de protocolos de comunicação
+de longo alcance, como LoRaWAN, para o monitoramento remoto, e a implementação de algo-
+ritmos para análise da distorção harmônica total, expandindo suas capacidades de diagnóstico
+da qualidade de energia.
+Palavras-chave: Medição de Potência. Fator de Potência. Wattímetro Digital.
+ODS: 7. Energia limpa e acessível.

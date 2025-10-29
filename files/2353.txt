@@ -1,0 +1,43 @@
+MONITORIA NA PRÁTICA: REFLEXÕES, APRIMORAMENTO TÉCNICO E O 
+PAPEL DO ALIADO NO APRENDIZADO. 
+ 
+Miquéias Bento da Silva, David Sena Oliveira 
+miqueiasbto32@alu.ufc.br, sena@ufc.br  
+ 
+RESUMO 
+A monitoria exerce um papel essencial no processo de ensino-aprendizagem, funcionando como elo 
+entre os estudantes, os docentes e os materiais didáticos utilizados nas disciplinas. Mais do que 
+auxiliar na resolução de dúvidas, o monitor atua como mediador ativo, capaz de identificar lacunas de 
+compreensão, observar dificuldades recorrentes e propor melhorias que beneficiem a coletividade. 
+Nesse sentido, a monitoria se consolida como um espaço de escuta e colaboração, aproximando as 
+experiências práticas dos alunos às estratégias pedagógicas adotadas em sala. Minha experiência 
+recente na monitoria das disciplinas de Fundamentos de Programação e Programação Orientada a 
+Objetos tem proporcionado reflexões sobre como os recursos de apoio podem ser aprimorados para 
+facilitar o aprendizado, mesmo que muita coisa evoluiu nos últimos anos, mas sempre há margem para 
+inovação. Uma das minhas contribuições mais práticas foi na manutenção do CLings, uma trilha de 
+exercícios introdutórios para a linguagem C. Essa trilha me serviu como um teste importante para 
+analisar a didática e criar templates para outras linguagens. O problema nesse sistema é que estava 
+com falhas na ferramenta de “corte de código”, que acabava entregando partes erradas dos exercícios 
+– e, às vezes, até a solução completa – o que, claro, prejudicava o aprendizado. Para piorar, os testes 
+de entrada de valores estavam inconsistentes. Corrigir essas funcionalidades tornou o CLings viável e 
+confiável novamente, restaurando seu papel como uma ferramenta pedagógica de apoio. Essa vivência 
+me mostrou a importância da elaboração de materiais didáticos voltado para dores dos alunos, com 
+práticas simples como padronizar enunciados, adotar modelos para novas contribuições e incluir 
+exemplos e explicações breves. Tais medidas tornam o conteúdo mais acessível e favorecem a 
+autonomia do estudante. Além das melhorias técnicas, a vivência na monitoria em sala me permitiu 
+perceber a importância da relação humana e pedagógica entre monitores e alunos. O contato direto me 
+permitiu compreender as dificuldades reais enfrentadas pelos estudantes e incentiva o 
+desenvolvimento do pensamento crítico — tanto do monitor, que precisa traduzir conceitos complexos 
+de forma acessível, quanto do aluno, que aprende a buscar o raciocínio por trás das soluções, e não 
+somente respostas prontas. Usando essa dinâmica, como monitor, o meu objetivo é deixar de ser 
+somente uma figura distante ou avaliadora e ser um aliado no processo de aprendizagem, alguém que 
+atua lado a lado com o estudante na superação de desafios conceituais e práticos. Em resumo, mesmo 
+em uma fase inicial, a monitoria tem se mostrado um espaço fértil para reflexão e melhoria contínua 
+do material didático. A continuidade desse trabalho pode ampliar seu impacto para as próximas 
+turmas, reforçando o papel do monitor como uma ponte entre os estudantes, os professores e os 
+recursos que sustentam o ensino. Nessa experiência tive como reflexão e pensamento de apoio o 
+seguinte questionamento: como os alunos percebem a presença do monitor? Como alguém que 
+somente observa, ou como um verdadeiro parceiro na jornada de aprendizado? 
+ 
+Palavras-chave: Monitoria. Ensino Colaborativo. Educação. Aprendizado Ativo. Programação. 
+ODS: 4 - Educação de Qualidade 

@@ -1,0 +1,36 @@
+MONITORIA INTEGRADA: IMPACTOS EM ALUNOS REPROVADOS
+Henrique Mendes da Silva, David Sena Oliveira
+{henriquemendes, sena}@alu.ufc.br, @ufc.br
+RESUMO
+Os relatos de estudantes que já reprovaram em disciplinas de programação evidenciam senti-
+mentos de frustração, insegurança e isolamento. Muitos descrevem a experiência de reprovação
+como um ponto marcante de suas trajetórias acadêmicas, associada não apenas à dificuldade
+técnica, mas também à falta de confiança e de suporte adequado no processo de aprendizagem.
+Ao relembrar seus primeiros contatos com a lógica e a sintaxe das linguagens, esses alunos
+relatam a sensação de não pertencer ao curso e de estarem constantemente atrás dos colegas
+que avançavam sem aparentes dificuldades. Além das barreiras cognitivas, surgem também
+fatores emocionais e sociais que dificultam o recomeço após uma reprovação. O objetivo deste
+trabalho é relatar, a partir de experiências compartilhadas por esses alunos, como a monitoria
+integrada tem contribuído para reconstruir a autoconfiança e melhorar o desempenho acadê-
+mico em disciplinas de programação, resultando na aprovação de estudantes que anteriormente
+haviam sido reprovados. A monitoria é vista pelos participantes como um espaço acolhedor,
+onde dúvidas podem ser expostas sem constrangimento e erros são tratados como parte natural
+do aprendizado. O contato constante com monitores e outros colegas em situação semelhante
+ajuda a reduzir a ansiedade e favorece o aprendizado gradativo, ao conectar teoria e prática de
+maneira colaborativa. A partir de relatos coletados em sessões de acompanhamento, e regis-
+tros reflexivos dos monitores, observou-se que os alunos reprovados valorizam principalmente o
+apoio emocional, a explicação de conceitos básicos ignorados nas aulas e o incentivo à prática
+constante. As reuniões individuais e em grupo permitiram adaptações nos métodos de estudo,
+reforçando o papel da monitoria como ferramenta de reintegração acadêmica e facilitando o al-
+cance da aprovação nas disciplinas. Os resultados mais mencionados nos relatos são o aumento
+da participação nas atividades, melhoria nas notas parciais e a ampliação do engajamento em
+práticas extracurriculares, como maratonas de programação e projetos de extensão. Muitos
+alunos afirmaram sentir-se mais confiantes, e boa parte deles obteve a aprovação nas discipli-
+nas após o período de acompanhamento. Esses indícios apontam que a monitoria integrada
+funciona como ponto de reconstrução tanto cognitiva quanto emocional. Conclui-se que a mo-
+nitoria integrada, além de atuar como instrumento pedagógico, representa um espaço de escuta
+e apoio mútuo para estudantes que já enfrentaram reprovação. Ao transformar dificuldades em
+aprendizado e contribuir diretamente para a aprovação dos alunos, esse modelo de monitoria
+reforça a importância do acompanhamento personalizado e favorece uma formação mais sólida
+e empática nos cursos de tecnologia.
+Palavras-chave: Monitoria Integrada. Superação Acadêmica. Apoio Estudantil.

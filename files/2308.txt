@@ -1,0 +1,35 @@
+IMPACTO DO EMPREGO DE LLMS NA DINÂMICA DA MONITORIA DE
+FUNDAMENTOS DE PROGRAMAÇÃO
+Pedro Erykles Silva Tavares, David Sena Oliveira
+pedroerykles@alu.ufc.br, sena.ufc@gmail.com
+RESUMO
+Ingressei na universidade no semestre 2024.1, vindo do ensino médio na modalidade profissio-
+nalizante. Devido à minha experiência prévia com programação, poucas vezes precisei da ajuda
+dos monitores na disciplina de Fundamentos de Programação, da qual viria a ser monitor mais
+tarde. Observei que minha turma de Fundamentos era bastante aplicada em relação ao apren-
+dizado do conteúdo, e vi poucos colegas usando LLMs para concluir as atividades. Além disso,
+notei que o contato com os monitores e com o professor era muito frequente, o que contribuiu
+de forma significativa para o desenvolvimento da turma. No semestre 2025.1, entrei para o
+projeto de monitoria em programação integrada, que abrange as disciplinas de Fundamentos de
+Programação, Programação Orientada a Objetos, Estruturas de Dados e Estrutura de Dados
+Avançada. Logo no meu primeiro contato com a nova turma, percebi uma mudança: embora eu
+fosse bastante requisitado, boa parte dos alunos preferia usar ferramentas de IA para resolver
+os exercícios, seja pedindo auxílio direto, seja solicitando explicações sobre partes do código.
+Tentei ao máximo incentivar que eles não usassem a IA, para que eu pudesse auxiliá-los dire-
+tamente no código. Minha intenção era que eles tivessem autonomia para desenvolver a lógica
+de programação, que é crucial para a continuidade dos cursos ofertados no campus e para suas
+futuras carreiras. Em alguns casos, consegui sucesso, mas na maioria das vezes, não conseguia
+explicar o exercício a tempo antes que os alunos o resolvessem com o auxílio das LLMs. Ao
+notar que não seria possível dar atenção a todos a todo momento, refleti que seria melhor
+traçar os perfis dos alunos e identificar quais precisavam de mais auxílio, mesmo usando a IA.
+Muitos relataram que, mesmo com o suporte das ferramentas, ainda era difícil absorver todo o
+conteúdo. Com base em formulários, identifiquei os tópicos com mais dúvidas e ofereci aulas
+de revisão para os interessados antes das avaliações. A partir dessa vivência, percebi o quanto
+a dinâmica da monitoria que eu havia testemunhado no primeiro semestre mudou, influenciada
+não apenas pelo uso da IA, mas também por fatores como a autossuficiência de alguns alunos.
+Acredito que, com a crescente onda dessas ferramentas, o trabalho do monitor vai além do au-
+xílio tradicional e exige uma diligência maior e um contato mais próximo com os alunos menos
+engajados, o que se torna possível graças à autonomia que a IA pode proporcionar a outros.
+Cabe agora observar o desempenho das próximas turmas, que se originarão dessa, para avaliar
+o quanto o auxílio da IA ajuda ou atrapalha o aprendizado dos alunos a longo prazo.
+Palavras-chave: Relato. Monitoria. LLM.

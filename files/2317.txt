@@ -1,0 +1,241 @@
+FERRAMENTAS DE CIBERSEGURANÇA PARA URLS MALICIOSAS: UMA
+ABORDAGEM COMPARATIVA
+João David Brandão de Araújo*
+Cauã Evangelista Pitta Lima**
+João Eduardo Rabelo de Medeiros***
+Antônia Diana Braga de Nogueira†
+RESUMO
+Entre janeiro e setembro de 2025, já foram registrados diversas organizações afetadas por
+phishing, exemplo de ataque que tem origem majoritária por meio de URLs. Este trabalho
+apresenta uma categorização de diversas ferramentas de detecção de URLs maliciosas, com o
+objetivo de avaliar a capacidade atual de internet de lidar com essas ameaças. Essa avaliação
+foi feita por meio da busca e categorização de aplicações populares de escaneamento de URLs.
+Assim, comparou-se suas características de maneira tabular para aferir a qualidade dessas.
+Concluindo que, apesar de públicos-alvo diversificados, tais ferramentas possuem objetivos
+comuns. Entretanto, muitas dessas soluções ainda não se demonstram focadas para um público
+leigo geral.
+Palavras-chave: URLs maliciosas. Cibersegurança. Phishing. Detecção de ameaças.
+ODS: Indústria, Inovação e Infraestrutura.
+ABSTRACT
+Between January and September 2025, several organizations were reported affected by phishing,
+an example of an attack that primarily originates through URLs. This paper presents a categori-
+zation of various malicious URL detection tools, aiming to assess the internet’s current capacity
+to deal with these threats. This assessment was conducted by searching for and categorizing
+popular URL scanning applications. Their characteristics were put in a tabular format to evaluate
+their quality. Concluding that, despite their diverse target audiences, these tools share common
+goals. However, many of these solutions are not yet targeted at a general lay audience.
+Keywords: Malicious URLs. Cybersecurity. Phishing. Threat detection.
+SDG: Industry, Innovation and Infrastructure.
+1 INTRODUÇÃO
+Os ataques por URLs maliciosas exploram vulnerabilidades como /textitPhishing.
+Somente neste ano, aproximadamente 4 mil organizações foram afetadas no Brasil por phishing
+(CERT.br/NIC.br, 2025) e 77% desses ataques são realizados por meio de URLs (Ayres; Brito;
+Souza, 2019). Ataques por URLs maliciosas (Uniform Resource Locators) focam em utilizar
+vulnerabilidades humanas, como engenharia social e pharming (Do Xuan; Nguyen; Tisenko,
+*davidbrannsigaa@gmail.com
+**cauaisworking@gmail.com
+***joaoeduardo@alu.ufc.br
+†diana@ufc.br
+2
+2020). Essas se demonstram efetivas para contornar proteções aplicadas em navegadores e
+provedores de correio eletrônico. Por consequência, um método de detecção de URLs maliciosas
+antes que o usuário acesse-as é de grande interesse atual (Shantanu; Janet; Joshua Arul Kumar,
+2021).
+Diante desse contexto, torna-se essencial compreender as soluções disponíveis e
+avaliar sua capacidade de mitigar essas ameaças. Este artigo tem como objetivo a avaliação da
+disponibilidade e a qualidade das ferramentas de proteção contra URLs maliciosas no mercado.
+Além disso, tem o objetivo de catalogar as aplicações e agrupá-las de acordo com suas caracte-
+rísticas, contribuindo para o aprimoramento de tecnologias de defesa e para conscientização de
+usuários quanto à segurança digital.
+Para tanto, o artigo está organizado da seguinte maneira: a seção 2 apresenta uma
+descrição sobre a metodologia aplicada na pesquisa; a seção 3 detalha os resultados e discute-os;
+por fim, a seção 4 conclui o trabalho com considerações finais sobre o projeto.
+2 METODOLOGIA
+Com o objetivo de compreender as necessidades, limitações e características das
+plataformas voltadas à segurança no ambiente virtual, foi conduzida uma investigação sobre
+ferramentas disponíveis na web que monitoram e analisam crimes cibernéticos. O propósito
+central consistiu em identificar soluções capazes de detectar, analisar e mitigar ameaças digitais,
+bem como promover um ambiente online mais seguro e confiável.
+A pesquisa metodológica foi dividida em três etapas principais: (i) busca e seleção
+das plataformas; (ii) filtragem e categorização das plataformas; (iii) avaliação técnica e funcional
+das ferramentas.
+2.1 Busca E Seleção Das Plataformas
+Inicialmente, foram identificadas plataformas cujo objetivo principal consiste em
+aumentar a segurança digital e a confiança dos usuários durante atividades de navegação, down-
+load e compartilhamento de dados. Essas ferramentas atuam por meio de análises automatizadas,
+reputacionais e colaborativas de arquivos, links, domínios, endereços IP e e-mails.
+A busca foi realizada no Google durante a segunda quinzena de junho de 2025,
+utilizando os termos “verificador de links” e “scanners de domínios perigosos”. A partir dessa
+pesquisa exploratória, foram selecionadas 14 plataformas e observadas suas características
+conforme a Tabela 2 .
+2.2 Filtragem E Categorização Das Plataformas
+Após a coleta inicial, as plataformas foram organizadas em quatro categorias prin-
+cipais de serviços de segurança cibernética, conforme a natureza de suas funcionalidades:
+Verificação de arquivos e links (multiscanners antivírus): análises automatizadas de arquivos
+e URLs suspeitas; Reputação de sites e domínios: classificação reputacional e detecção de
+páginas maliciosas; Análise de IPs e botnets: rastreamento de endereços IP, atividades auto-
+matizadas e fontes de spam; Anti-phishing e e-mails suspeitos: identificação de tentativas de
+fraude, vazamentos e comprometimento de credenciais. Foram excluídos sites que não realizam
+a verificação direta de ameaças, como fóruns, blogs ou portais apenas informativos. As plata-
+formas mantidas possuem interface pública online, acesso gratuito parcial e foco em análises
+automatizadas ou reputacionais.
+3
+2.3 Processo Avaliativo
+O processo avaliativo envolveu testes diretos e análise comparativa das plataformas
+selecionadas, com base em critérios técnicos e de usabilidade definidos a partir de estudos prévios
+sobre ferramentas de segurança digital. Os critérios incluíram: Interface e acessibilidade:
+clareza visual, facilidade de uso e necessidade de cadastro prévio; Funcionalidade: tipos
+de análise suportados (arquivo, URL, IP, e-mail), profundidade da verificação e presença de
+relatórios detalhados; Segurança e privacidade: uso de protocolo HTTPS, políticas de dados e
+confiabilidade das fontes; Diferenciais técnicos: presença de APIs, mecanismos de sandbox,
+integração corporativa e feedback em tempo real.
+Cada plataforma foi testada com entradas simuladas (links e arquivos neutros),
+observando-se o comportamento do sistema, a interface, os objetivos e outros aspectos relevantes.
+Esses dados subsidiaram a análise comparativa, cuja classificação de semelhanças é apresentada
+na Tabela 1.
+3 RESULTADOS E DISCUSSÕES
+A análise revelou que as plataformas de segurança digital compartilham o objetivo
+comum de aprimorar a proteção dos usuários por meio de verificações automatizadas, colaborati-
+vas e reputacionais. Observou-se uma diversificação significativa quanto ao público-alvo e ao
+nível técnico das análises: soluções como VirusTotal, MetaDefender Cloud e Hybrid Analysis
+priorizam a multidetecção técnica e são mais adequadas a analistas e pesquisadores; já Norton
+Safe Web e ScamDoc destinam-se ao público geral, com linguagem simplificada. Plataformas
+como PhishTank e EmailRep destacam-se pela colaboração comunitária, enquanto Joe Sandbox
+e ANY.RUN se voltam à análise comportamental em tempo real, sendo mais apropriadas a
+contextos laboratoriais.
+De modo geral, usabilidade e acessibilidade mostraram-se pontos fortes, enquanto
+a necessidade de cadastro e limites de uso foram limitações recorrentes. O uso universal de
+HTTPS e políticas de privacidade claras reforçam a confiabilidade das soluções.
+Todas as plataformas analisadas oferecem algum nível de gratuidade, permitindo
+acesso ou consulta a recursos de segurança digital sem custo. Além disso, todas utilizam
+segurança de conexão (HTTPS), garantindo comunicação segura entre o usuário e a plataforma.
+A maioria possui interface via navegador, dispensando a necessidade de instalação local, e foca
+em reputação e confiabilidade, avaliando a segurança de URLs, arquivos e endereços IP.
+Diversas ferramentas disponibilizam recursos de automação e integração, como APIs
+que permitem conexão com outros sistemas (ex.: VirusTotal, MetaDefender, EmailRep). As
+bases de dados são atualizadas constantemente, caracterizando a atualização contínua, enquanto
+algumas soluções, como PhishTank e AbuseIPDB, permitem participação colaborativa, com
+contribuições da comunidade de usuários.
+Em relação às características específicas, a profundidade técnica varia entre as
+plataformas, Hybrid Analysis, Joe Sandbox e ANY.RUN realizam análises comportamentais
+detalhadas em sandbox. Quanto ao público-alvo, Norton Safe Web e ScamDoc são voltadas a
+usuários leigos, oferecendo relatórios simplificados e linguagem acessível.
+A necessidade de cadastro é exigida por plataformas como Joe Sandbox, IBM X-
+Force e EmailRep, garantindo acesso completo aos recursos. O tipo de dado analisado difere
+entre as ferramentas: VirusTotal trabalha com arquivos, AbuseIPDB com IPs e EmailRep com
+e-mails, cada uma especializada em seu foco.
+Plataformas como PhishTank e AbuseIPDB adotam uma abordagem colaborativa,
+com bases alimentadas e validadas pelos usuários. Há também segmentação profissional ou
+4
+Tabela 1 — Semelhanças Comuns Entre as Plataformas
+Aspecto
+Descrição
+Gratuidade
+Todas oferecem algum nível gratuito de acesso
+ou consulta.
+HTTPS e segurança
+100% das plataformas utilizam HTTPS para co-
+municação segura.
+Interface web acessível
+Todas possuem interface via navegador, sem ne-
+cessidade de instalação local.
+Foco em reputação e segurança digital
+O objetivo central é avaliar a confiabilidade e os
+riscos de conteúdos digitais.
+Automação e integração
+Várias plataformas disponibilizam APIs (Virus-
+Total, MetaDefender, EmailRep).
+Atualização contínua
+Bases de dados atualizadas constantemente para
+refletir ameaças recentes.
+Uso colaborativo
+Algumas (PhishTank, AbuseIPDB) permitem
+contribuições da comunidade.
+educacional: Cisco Talos e IBM X-Force atendem usuários profissionais, enquanto ScamDoc e
+URLVoid são focadas em fins educacionais. Por fim, o nível de detalhamento técnico se destaca
+em ferramentas como Kaspersky TIP e MetaDefender, fornecendo contexto técnico aprofundado
+e classificações detalhadas dos resultados.
+A análise comparativa das plataformas evidenciou lacunas relevantes no atendimento
+ao público geral, especialmente quanto à simplicidade de uso, clareza das informações e acesso
+sem necessidade de cadastro. Apesar de apresentarem elevado desempenho técnico, muitas
+ferramentas não priorizam a experiência do usuário comum, que busca respostas objetivas e
+imediatas sobre a confiabilidade de links e conteúdos digitais.
+4 CONSIDERAÇÕES FINAIS
+O presente estudo analisou e comparou plataformas de segurança digital disponíveis
+na web, identificando suas funcionalidades, públicos-alvo, limitações e diferenciais técnicos.
+Constatou-se que, embora algumas soluções apresentem elevado desempenho e capacidade de
+detecção avançada, aspectos relacionados à usabilidade, clareza das informações e simplicidade
+de acesso ainda são pouco priorizados.
+A investigação evidenciou que, enquanto ferramentas mais técnicas oferecem aná-
+lises detalhadas e recursos avançados para profissionais e pesquisadores, muitas plataformas
+direcionadas ao público geral privilegiam relatórios simplificados, linguagem acessível e inter-
+faces intuitivas. No entanto, limitações como exigência de cadastro, restrições de uso diário e
+complexidade em determinadas funcionalidades permanecem comuns em soluções mais robustas.
+Além disso, verificou-se que a integração com APIs, a atualização constante das
+bases de dados e a adoção de mecanismos colaborativos ainda são características presentes
+apenas em algumas plataformas, o que reforça a necessidade de aperfeiçoamento contínuo no
+desenvolvimento de ferramentas de segurança digital.
+Portanto, os resultados desta análise indicam que, apesar do avanço técnico das
+soluções existentes, há espaço para melhorias em termos de acessibilidade, experiência do usuário
+e disseminação de recursos, principalmente para usuários leigos, garantindo um equilíbrio mais
+5
+Tabela 2 — Análise categórica
+Categoria / Aspecto
+Plataformas com esse foco
+Característica distinta
+Profundidade técnica
+Hybrid Analysis, Joe Sand-
+box, ANY.RUN
+Realizam análise comporta-
+mental detalhada (sandbox).
+Público-alvo
+Norton Safe Web, ScamDoc
+Voltadas a usuários leigos,
+com linguagem simplificada.
+Necessidade de cadastro
+Joe Sandbox, IBM X-Force,
+EmailRep
+Exigem criação de conta para
+uso completo.
+Tipo de dado analisado
+VirusTotal (arquivos), Abu-
+seIPDB (IPs), EmailRep (e-
+mails)
+Cada uma se especializa em
+tipos distintos de análise.
+Abordagem colaborativa
+PhishTank, AbuseIPDB
+Bases alimentadas por usuá-
+rios e comunidades.
+Profissional x Educacional
+Cisco Talos, IBM X-Force
+(profissional)
+/
+ScamDoc,
+URLVoid (educacional)
+Segmentação conforme pú-
+blico e propósito.
+Detalhamento técnico
+Kaspersky TIP, MetaDefender
+Oferecem contexto técnico e
+classificação aprofundada.
+efetivo entre desempenho técnico e facilidade de uso.
+Como perspectivas futuras, recomenda-se também o desenvolvimento de uma ferra-
+menta que integre as práticas observadas com interface acessível. Além disso, deve ser explorado
+o uso de técnicas de aprendizado de máquina e inteligência artificial para aprimorar a detecção
+automática de ameaças.
+REFERÊNCIAS
+AYRES, Lucas; BRITO, Italo Valcy S.; SOUZA, Rodrigo Gomes e. Utilizando Aprendizado de
+Máquina para Detecção Automática de URLs Maliciosas Brasileiras. In: ANAIS do XXXVII
+Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos. Gramado: SBC, 2019.
+p. 972–985. DOI: 10.5753/sbrc.2019.7416. Disponível em
+https://sol.sbc.org.br/index.php/sbrc/article/view/7416.
+CERT.BR/NIC.BR. Páginas Falsas Utilizadas em Tentativas de Phishing. [S. l.], 2025.
+Disponível em https://stats.cert.br/.
+DO XUAN, Cho; NGUYEN, Hoa Dinh; TISENKO, Victor Nikolaevich. Malicious URL
+detection based on machine learning. International Journal of Advanced Computer Science
+and Applications, Science e Information (SAI) Organization Limited, v. 11, n. 1, 2020.
+SHANTANU; JANET, B; JOSHUA ARUL KUMAR, R. Malicious URL Detection: A
+Comparative Study. In: 2021 International Conference on Artificial Intelligence and Smart
+Systems (ICAIS). [S. l.: s. n.], 2021. p. 1147–1151. DOI:
+10.1109/ICAIS50930.2021.9396014.

@@ -1,0 +1,188 @@
+REDE DE SENSORES SEM FIO (WSN) DE BAIXO CUSTO PARA
+MONITORAMENTO AMBIENTAL E EFICIÊNCIA ENERGÉTICA EM CAMPUS
+UNIVERSITÁRIO
+Arthur Roberto da Silva*
+Pedro Nobrega Damacena**
+William Marreiro Brito***
+Ana Lívia da Silveira Lopes†
+Luis Rodolfo Rebouças Coutinho‡
+RESUMO
+Este trabalho apresenta o desenvolvimento de uma Rede de Sensores Sem Fio (WSN) para
+monitoramento ambiental e eficiência energética em ambientes universitários. Motivado pelos
+elevados gastos com energia elétrica na Universidade Federal do Ceará (R$ 18,05 milhões/ano
+em 2022–2024), propomos uma arquitetura de baixo custo com nós sensores STM32 e gateway
+ESP32, comunicação nRF24L01+ e integração em nuvem via MQTT (AWS IoT Core). O
+sistema implementa seis nós para medição de temperatura, umidade e luminosidade e um
+atuador infravermelho para controle de ar-condicionado. Os resultados indicam a viabilidade da
+abordagem em termos de consumo, alcance e robustez de comunicação, destacando potencial
+para reduzir desperdícios energéticos e subsidiar decisões operacionais em campus. Discutem-se
+ainda aspectos de implantação, manutenção e integração com políticas de gestão energética.
+Palavras-chave: Rede de Sensores Sem Fio (WSN). Eficiência Energética. IoT
+ODS: 9 Indústria, inovação e infraestrutura
+ABSTRACT
+This work presents the development of a Wireless Sensor Network (WSN) for environmental
+monitoring and energy efficiency in university settings. Motivated by the high electricity
+expenditures at the Federal University of Ceará (BRL 18.05 million per year in 2022–2024),
+we propose a low-cost architecture with STM32-based sensor nodes and an ESP32 gateway,
+using nRF24L01+ for communication and MQTT for cloud integration via AWS IoT Core. The
+system deploys six nodes to measure temperature, humidity, and illuminance, and includes an
+infrared actuator for air-conditioner control. Results indicate the feasibility of the approach in
+terms of power consumption, range, and communication robustness, highlighting its potential
+to reduce energy waste and support operational decision-making on campus. We also discuss
+deployment, maintenance, and integration with institutional energy-management policies.
+Keywords: Wireless Sensor Networks (WSN). Energy Efficiency. IoT.
+SDG: 9 - Industry, Innovation and Infrastructure
+.
+*arthurroberto@alu.ufc.br
+**pedronobrega@alu.ufc.br
+***william04@alu.ufc.br
+†slopeslivia@alu.ufc.br
+‡rodolforbcoutinho@hotmail.com
+2
+1 INTRODUÇÃO
+A demanda global por energia tem crescido nas últimas décadas, impulsionada pelo
+aumento populacional e pelo desenvolvimento socioeconômico, resultando em custos elevados e
+impactos ambientais significativos (Lavrinovica et al., 2024). Entre 2022 e 2024, a Universidade
+Federal do Ceará (UFC) apresentou gasto anual médio de aproximadamente R$ 18,05 milhões
+com energia elétrica Diante desse cenário, é pertinente adotar monitoramento contínuo e em
+tempo real para identificar padrões de consumo ineficiente e otimizar a gestão energética. Nesse
+contexto, Redes de Sensores Sem Fio (WSNs), integradas à Internet das Coisas (IoT), constituem
+tecnologia-chave para o acompanhamento detalhado de ambientes e o gerenciamento inteligente
+de dispositivos. O objetivo deste trabalho é descrever o desenvolvimento de uma WSN voltada
+ao monitoramento eficiente de espaços, abrangendo a construção de nós sensores de baixo
+consumo e de gateways de coleta, bem como a especificação do protocolo de comunicação para
+garantir a confiabilidade na transmissão. Para maximizar a vida útil da rede, o projeto prioriza a
+minimização do consumo energético—uma restrição central em WSNs (Behera et al., 2022).
+Por fim, o sistema possibilitará a análise de parâmetros ambientais e fornecerá subsídios para
+futuras estratégias de eficiência energética na UFC.
+2 TRABALHOS RELACIONADOS
+(Amurim et al., 2021) propõe uma solução IoT baseada em FIWARE para gerencia-
+mento de campus, integrando controle de energia e automação acadêmica (sensores de tempera-
+tura/corrente, câmeras e atuadores IR/relés). Já (Rocha et al., 2019) apresenta o Smart Place,
+voltado ao controle automático de ar-condicionado com Raspberry Pi, sensores PIR/DHT11 e
+comunicação via MQTT. Em contraste, este trabalho adota nós STM32 de baixo consumo em
+topologia estrela com nRF24L01 e um gateway ESP32 que publica diretamente no AWS IoT
+Core (MQTT), evitando middlewares pesados e reduzindo custo, consumo e complexidade para
+coleta ambiental robusta e controle básico de atuadores.
+3 METODOLOGIA
+Nesta seção, descrevemos a metodologia do projeto Rede de Coleta de Dados baseada
+em uma Rede de Sensores Sem Fio (WSN) que é dividida nos seguintes tópicos: Desenvolvimento
+do Hardware, Implementação do firmware Software e Configuração da Comunicação de Rede.
+3.1 Hardware
+A construção do hardware é composto por componentes de baixo custo e alta
+capacidade. O nó sensor utiliza o microcontrolador STM32 - Blue Pill (ARM Cortex-M3).
+As medições ambientais são realizadas pelos sensores AHT20+BMP280, coleta temperatura
+e umidade via protocolo de comunicação serial I2C (Yahya; Homam, 2025), e LDR, tipo de
+sensor capaz de alterar sua resistência em função da intensidade luminosa via sinal analogico
+(Assis et al., 2024). A comunicação sem fio é estabelecida pelo módulo transceptor nRF24L01
+operando na frequência de 2.4 GHz, o módulo de rádio possui eficiência, robustez e baixo
+consumo energético (Cruz; Ferreira, 2025). Para garantir a mobilidade e permitir o estudo de
+gerenciamento de energia, cada nó será alimentado por uma Bateria 18650 de 3.7V usando
+módulo regulador de tensão AMS1117 STM32 e ESP32 operando com uma tensão acima de
+3,3V que garante segurança e estabilidade (Buchebuam, s.d.).
+3
+Já o Gateway, módulo central que receberá os dados dos nós e encaminhará para
+uma aplicação em nuvem, é implementado utilizando o microcontrolador ESP32 DEV KIT
+V1, selecionado pela conectividade Wi-Fi integrada (Brito et al., 2025). no gateway contém
+um um módulo nRF24L01 configurado para operar no modo receptor, encarregado de capturar
+os pacotes de dados transmitidos por todos os nós sensores. A alimentação do gateway será
+fornecida por uma bateria 18650, gerenciada pelo o regulador de tensão AMS1117. No gateway
+também é implementado o atuador, Infravermelho emissor para controle de ar condicionado.
+Abaixo na 1 contém o esquemático do gateway e na 2 o esquemático da infraestrutura do nó.
+Figura 1 — Esquemático do Ga-
+teway
+Figura 2 — Esquemático do Nó
+3.2 Firmware E Software
+O firmware dos Nós Sensores, baseados em STM32, foi implementado em Lin-
+guagem C utilizando o ambiente STM32CubeIDE. Esta abordagem de programação de baixo
+nível foi escolhida especificamente para otimizar o consumo de energia, controlando direta-
+mente os periféricos para os ciclos de aquisição e transmissão de dados. Para o Nó Central
+(Gateway), baseado no ESP32, foi adotado o framework ESP-IDF com a implementação de
+tarefas gerenciadas pelo sistema operacional de tempo real FreeRTOS. Essa escolha também visa
+garantir o baixo consumo de energia enquanto gerencia a recepção dos dados da WSN. Uma vez
+recebidos, os dados passam para a etapa subsequente de comunicação com a nuvem utilizando o
+protocolo MQTT, assegurando a transferência segura dos dados processados para o AWS IoT
+Core, empregando certificados digitais para autenticação e criptografia.
+Em termos de Requisitos de Software, o desenvolvimento utilizou as linguagens
+C/C++ com STM32CubeIDE para os nós e ESP-IDF/FreeRTOS para o gateway. As bibliotecas
+essenciais incluem drivers específicos para a interface com o nRF24L01 em ambas as plataformas
+e as bibliotecas do AWS SDK for Embedded C, que são arquivos distribuídos sob licença open-
+source, que permite que dispositivos embarcados se conectem de forma segura ao AWS IoT Core
+(Amazon Web Services (AWS), 2025) para a comunicação MQTT com a nuvem.
+3.3 Configuração Da Comunicação De Rede (WSN)
+A rede é estruturada em uma Topologia em Estrela, centralizada no Gateway, que
+serve como único ponto de comunicação com a infraestrutura externa. Os seis Nós Sensores são
+fisicamente espalhados pela sala para garantir uma cobertura de medição ambiental representativa
+do ambiente. A comunicação entre os seis nós e o Gateway é estabelecida de forma wireless
+na frequência de 2.4 GHz através dos módulos nRF24L01. Cada um dos seis nós possuem
+4
+uma Identificação Única (Nó 00 a Nó 05) embarcada no payload de transmissão, permitindo ao
+Gateway distinguir e rastrear a origem de cada conjunto de dados recebido. Abaixo na 3 temos o
+diagrama da Arquitetura de Rede.
+Figura 3 — Diagrama da Arquitetura de Rede
+Fluxo de Comunicação e Conectividade:
+• Aquisição e Transmissão: Os nós coletam dados (Temperatura, Umidade, Luminosidade)
+e os transmitem periodicamente ao Gateway usando o nRF24L01.
+• Recepção e verificação (Gateway): O Gateway deve estar permanentemente conectado à
+rede Wi-Fi local para cumprir seu papel de ponte. Ele recebe os pacotes de todos os seis
+nós, valida a integridade e repassa para a aplicação.
+• Comunicação com a Nuvem: Os dados agregados e pré-processados no Gateway são
+então enviados, via protocolo MQTT, para a Aplicação em Nuvem.
+• Tratamento de Dados: Os dados brutos só são tratados, modelados e armazenados
+de forma definitiva na Aplicação em Nuvem. O tratamento realizado no Gateway é
+estritamente de transporte e verificação do pacote.
+O atuador, emissor de infravermelho para controle de ar-condicionado, é integrado
+diretamente ao Gateway. Esta funcionalidade permite que o Gateway execute ações de controle
+ambiental como ligar/desligar um ar condicionado com base em regras definidas localmente ou
+em comandos recebidos da Aplicação em Nuvem via MQTT.
+4 RESULTADOS E CONSIDERAÇÕES FINAIS
+O presente trabalho desenvolveu e implementou a arquitetura de uma Rede de
+Sensores Sem Fio (WSN) de baixo consumo para monitoramento de espaços. A implementação
+inclui um Nó Sensor de teste (microcontrolador STM32 com sensores AHT20+BMP280 e LDR)
+e um Gateway central (microcontrolador ESP32 DEV KIT V1) , ambos utilizando o módulo
+nRF24L01 para comunicação sem fio em Topologia em Estrela. A otimização energética foi
+priorizada com firmware em C/STM32CubeIDE e ESP-IDF/FreeRTOS. Os dados são enviados
+do Gateway para a Nuvem (AWS IoT Core) via MQTT , e o Gateway ainda integra um atuador
+infravermelho para controle ambiental.
+A prova de conceito demonstra uma solução robusta e energeticamente eficiente para
+o gerenciamento inteligente de ambientes, com potencial para mitigar os altos custos anuais
+com energia elétrica da UFC. Trabalhos futuros incluem a ampliação da rede para os seis nós
+5
+planejados, testes de validação de longa duração e o desenvolvimento de algoritmos de controle
+avançados.
+REFERÊNCIAS
+AMAZON WEB SERVICES (AWS). AWS IoT Device SDK for Embedded C. [S. l.: s. n.],
+2025. https://github.com/aws/aws-iot-device-sdk-embedded-C. Acesso
+em: 20 de Outubro de 2025.
+AMURIM, Antonio DT et al. Uma solução de IoT baseada no FIWARE para gerenciamento de
+recursos energéticos e serviços acadêmicos em um campus universitário. In: SBC.
+WORKSHOP de Computação Urbana (CoUrb). [S. l.: s. n.], 2021. p. 265–278.
+ASSIS, Dionízio Porfírio de et al. SISTEMA DE MONITORAMENTO IOT DA
+IRRADIÂNCIA SOLAR COM LDR APLICANDO APRENDIZAGEM DE MÁQUINA. Anais
+Congresso Brasileiro de Energia Solar - CBENS, set. 2024. DOI:
+10.59627/cbens.2024.2389. Disponível em
+https://anaiscbens.emnuvens.com.br/cbens/article/view/2389.
+BEHERA, Trupti Mayee et al. Energy-efficient routing protocols for wireless sensor networks:
+Architectures, strategies, and performance. Electronics, MDPI, v. 11, n. 15, p. 2282, 2022.
+BRITO, William et al. Sistema em Tempo Real de Monitoramento da Qualidade de Água e
+Prevenção de Mosquitos. In: ANAIS do LII Seminário Integrado de Software e Hardware.
+Maceió/AL: SBC, 2025. p. 537–548. DOI: 10.5753/semish.2025.9243. Disponível em
+https://sol.sbc.org.br/index.php/semish/article/view/36838.
+BUCHEBUAM, Jônathan Antônio. Desenvolvimento de um sistema embarcado para
+monitoramento de criptomoedas.
+CRUZ, Pedro Leonardo Silva da; FERREIRA, Alex Franco. MONITORAMENTO E
+CONTROLE DE SISTEMAS HIDRÁULICOS UTILIZANDO SENSORES DE VAZÃO,
+COMUNICAÇÃO RF E INTERFACE WEB. Revista Ibero-Americana de Humanidades,
+Ciências e Educação, v. 11, n. 7, p. 2433–2455, jul. 2025. DOI:
+10.51891/rease.v11i7.20433. Disponível em
+https://periodicorease.pro.br/rease/article/view/20433.
+LAVRINOVICA, Ingrida et al. A Comprehensive Review of Sensor-Based Smart Building
+Monitoring and Data Gathering Techniques. Applied Sciences, MDPI, v. 14, n. 21, p. 10057,
+2024.
+ROCHA, Felipe et al. Energy efficiency in smart buildings: An IoT-based air conditioning
+control system. In: SPRINGER. IFIP International Internet of Things Conference. [S. l.: s. n.],
+2019. p. 21–35.
+YAHYA, Nurliyana Latifah; HOMAM, Mariyam Jamilah. Real-time Flood Monitoring Alert
+System with Lora and IoT. Evolution in Electrical and Electronic Engineering, v. 6, n. 1,
+p. 92–102, maio 2025. Disponível em https://penerbit.uthm.edu.my/
+periodicals/index.php/eeee/article/view/19663.

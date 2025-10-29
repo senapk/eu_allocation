@@ -1,0 +1,205 @@
+CRIAÇÃO DE UMA TAXONOMIA PARA A CLASSIFICAÇÃO DE JOGOS HÍBRIDOS
+Antonia Erlene dos Santos*
+Paulyne Matthews Jucá**
+RESUMO
+Este trabalho tem como objetivo desenvolver uma taxonomia para classificar jogos híbridos,
+identificando dimensões conceituais, funcionais e experienciais que descrevem a integração entre
+componentes físicos e digitais. O estudo encontra-se na etapa de revisão bibliográfica direcionada,
+que consolida fundamentos sobre hibridez, papéis do componente digital na jogabilidade e boas
+práticas para construção de taxonomias. Essa base sustentará a elaboração futura da estrutura
+classificatória, bem como seu planejamento de validação com especialistas da área e aplicação
+em estudos de caso. Espera-se oferecer um referencial claro e útil para o cenário de pesquisa
+acadêmica e para o desenvolvimento prático e inovador no design de jogos híbridos.
+Palavras-chave: Jogos híbridos. Taxonomia. Hibridez. Design de jogos.
+ODS: Indústria, Inovação e Infraestrutura.
+ABSTRACT
+This work aims to develop a taxonomy for classifying hybrid games, identifying conceptual,
+functional, and experiential dimensions that describe the integration between physical and digital
+components. The study is currently in the targeted literature review stage, which consolidates
+fundamentals on hybridity, the roles of the digital component in gameplay, and best practices for
+constructing taxonomies. This foundation will support the future elaboration of the classification
+structure, as well as its validation planning with experts in the field and application in case
+studies. It is expected to offer a clear and useful framework for the academic research landscape
+and for practical and innovative development in hybrid game design.
+Keywords: Hybrid games. Taxonomy. Hybridity. Game design.
+SDG: Industry, Innovation and Infrastructure.
+1 INTRODUÇÃO
+A integração entre o físico e o digital tem transformado a maneira como as pessoas
+interagem com jogos e tecnologias de entretenimento, ampliando possibilidades de interação e
+redefinindo a experiência de jogo (Silva; Glover-Rijkse, 2020). Nesse contexto, os jogos híbridos
+surgem como uma categoria inovadora, unindo elementos analógicos, como tabuleiros e cartas, a
+recursos digitais, como aplicativos e sensores, para criar experiências de jogo mais imersivas
+e dinâmicas (Kankainen; Arjoranta; Nummenmaa, 2017; J. Rogerson; A. Sparrow; R. Gibbs,
+2021). Esse tipo de jogo representa um campo em expansão que combina design, interação
+humano-computador e experiência do usuário, abrindo novas possibilidades tanto para pesquisa
+quanto para o desenvolvimento de produtos lúdicos contemporâneos (Jucá; Souza Filho; Silva,
+2023).
+*erlenesantos@alu.ufc.br
+**paulyne@ufc.br
+2
+Mesmo com o avanço das produções híbridas, ainda não há uma estrutura consoli-
+dada que permita compreender e classificar adequadamente os diferentes formatos e níveis de
+integração entre os componentes físicos e digitais (Arjoranta, 2019; Bjork; Holopainen, 2005).
+Pesquisas anteriores apresentam contribuições relevantes, como os modelos funcionais propostos
+por Rogerson et al. (J. Rogerson; A. Sparrow; R. Gibbs, 2021) e a abordagem conceitual de
+Kankainen et al. (Kankainen; Arjoranta; Nummenmaa, 2017), mas o campo carece de uma
+taxonomia capaz de reunir essas perspectivas em uma visão unificada e aplicável ao design de
+jogos.
+Este trabalho tem como propósito estruturar bases teóricas e analíticas para a criação
+de uma taxonomia de jogos híbridos, identificando dimensões conceituais, funcionais e expe-
+rienciais que permitam organizar e compreender essa categoria de forma mais abrangente. A
+pesquisa combina análise bibliográfica e estudo de exemplos de jogos híbridos contemporâneos,
+buscando observar como os conceitos presentes na literatura se materializam na prática. Essa
+abordagem visa contribuir para a consolidação de um referencial teórico que apoie futuras
+iniciativas de design e pesquisa sobre o tema.
+2 TRABALHOS RELACIONADOS
+Pesquisas recentes têm buscado caracterizar a hibridez em jogos por meio de aborda-
+gens conceituais e funcionais.
+O trabalho de Kankainen, Arjoranta e Nummenmaa (Kankainen; Arjoranta; Num-
+menmaa, 2017) constitui uma das principais bases conceituais sobre jogos híbridos. Os autores
+propõem compreender a hibridez como um processo de integração entre domínios cognitivos
+distintos, em que o físico e o digital se combinam para formar novas experiências de jogo. Essa
+perspectiva teórica aproxima-se do presente estudo ao considerar que a essência do jogo híbrido
+vai além do uso de tecnologias, envolvendo também aspectos experienciais e simbólicos. No
+entanto, o trabalho de Kankainen foca na explicação conceitual do fenômeno e não avança
+para uma estrutura sistemática de classificação, o que limita sua aplicação direta em propostas
+taxonômicas como a desenvolvida neste projeto.
+Rogerson, Sparrow e Gibbs (J. Rogerson; A. Sparrow; R. Gibbs, 2021) apresentam
+uma contribuição importante ao analisar o papel dos componentes digitais em jogos híbridos,
+com foco em jogos de tabuleiro que utilizam aplicativos. O modelo proposto identifica 8
+domínios funcionais e 41 funções desempenhadas pelos elementos digitais, oferecendo uma
+estrutura concreta de análise. Essa abordagem aproxima-se do presente trabalho por também
+buscar categorizar elementos híbridos de forma organizada e funcional. Entretanto, o estudo de
+Rogerson, Sparrow e Gibbs (J. Rogerson; A. Sparrow; R. Gibbs, 2021) é restrito ao contexto
+de jogos de tabuleiro, o que torna necessária sua adaptação para abranger outros tipos de jogos
+híbridos, como aqueles que integram realidade aumentada, sensores ou outras tecnologias
+emergentes.
+Já o trabalho de Toda et al. (Toda et al., 2019) apresenta uma proposta metodológica
+voltada à criação e validação de uma taxonomia de elementos de jogo aplicados à gamifica-
+ção em contextos educacionais. A pesquisa destaca etapas sistemáticas de desenvolvimento,
+desde a revisão de literatura até a avaliação da estrutura proposta por especialistas, o que se
+alinha diretamente ao objetivo deste projeto. Embora o foco de Toda e colaboradores não seja
+especificamente os jogos híbridos, sua abordagem metodológica de construção e validação de
+taxonomias serve de inspiração para o delineamento e a consolidação do modelo de classificação
+proposto neste estudo.
+Em conjunto, esses trabalhos compartilham o objetivo de estruturar e compreender
+3
+fenômenos relacionados aos jogos, mas diferem do presente projeto em seu escopo e propósito.
+Enquanto Kankainen et al. (Kankainen; Arjoranta; Nummenmaa, 2017) enfatizam a dimensão
+conceitual da hibridez, e Rogerson et al. (J. Rogerson; A. Sparrow; R. Gibbs, 2021) abordam
+aspectos funcionais restritos a um tipo específico de jogo, Toda et al. (Toda et al., 2019)
+concentram-se no processo metodológico de criação de taxonomias. O presente trabalho, por
+sua vez, propõe integrar essas três perspectivas(conceitual, funcional e metodológica) em uma
+única estrutura taxonômica voltada especificamente à classificação de jogos híbridos em suas
+múltiplas formas.
+3 METODOLOGIA
+O presente projeto adota uma abordagem qualitativa e exploratória, voltada à identi-
+ficação e organização de elementos conceituais, funcionais e experienciais que caracterizam os
+jogos híbridos. A metodologia foi estruturada em etapas planejadas que orientam o processo de
+criação da taxonomia proposta.
+Inicialmente, está sendo realizada uma revisão bibliográfica, com foco em estudos
+que abordam o conceito de hibridez, os papéis dos componentes digitais nos jogos e o desenvolvi-
+mento de taxonomias aplicadas ao design de jogos. Essa revisão fundamenta-se em autores como
+Kankainen et al. (Kankainen; Arjoranta; Nummenmaa, 2017), Rogerson et al. (J. Rogerson;
+A. Sparrow; R. Gibbs, 2021) e Toda et al. (Toda et al., 2019), que orientam, respectivamente, as
+dimensões conceitual, funcional e metodológica da pesquisa.
+A partir dessa base teórica, será elaborada uma proposta inicial de estrutura taxo-
+nômica, contemplando categorias que representem diferentes níveis e formas de integração
+entre o físico e o digital. Em etapas futuras, pretende-se validar e refinar essa estrutura com
+apoio de especialistas da área de jogos e interação humano-computador, de modo a garantir sua
+consistência teórica e aplicabilidade prática.
+4 JOGOS HÍBRIDOS E TAXONOMIAS
+Jogos híbridos são experiências em que componentes analógicos e digitais atuam de
+forma integrada para produzir interações que atravessam objetos, espaços e práticas sociais, de
+modo que a tecnologia é parte da experiência, mas não a sua totalidade (Silva; Glover-Rijkse,
+2020). Essa integração pode ser compreendida conceitualmente como um blending entre domí-
+nios cognitivos distintos (físico e digital), em que novas significações e formas de jogar emergem
+da combinação, deslocando o foco do aparato técnico para a experiência resultante (Kankai-
+nen; Arjoranta; Nummenmaa, 2017). Do ponto de vista funcional, o digital tende a assumir
+papéis recorrentes que reconfiguram a dinâmica de jogo, como controle de tempo, geração de
+aleatoriedade, manutenção de memória e estado, mediação narrativa, cálculo de regras e apoio
+instrucional; ainda que muitos estudos partam de casos em jogos de tabuleiro com aplicativos, es-
+ses papéis são úteis para descrever outras formas de hibridez (J. Rogerson; A. Sparrow; R. Gibbs,
+2021). Em paralelo, princípios de projeto como integração coerente entre mídias, respeito à
+materialidade dos componentes físicos e atenção a privacidade e rastreabilidade ajudam a orientar
+decisões de design para que o digital complemente, e não substitua, a experiência tátil e social
+própria dos jogos (Rogerson; Sparrow; Gibbs, 2021; Rogerson; Gibbs; Smith, 2016).
+Para organizar esse conhecimento de maneira utilizável, empregam-se taxonomias,
+entendidas como estruturas de classificação que agrupam elementos por características comparti-
+lhadas para apoiar descrição, comparação e comunicação entre designers e pesquisadores (Toda
+et al., 2019). Em domínios multidimensionais como a hibridez, taxonomias facetadas costumam
+4
+ser mais adequadas do que hierarquias rígidas, pois permitem combinar eixos distintos (por
+exemplo, um eixo conceitual para a natureza da integração físico-digital, um eixo funcional para
+os papéis do digital e um eixo experiencial para efeitos sobre usabilidade, materialidade e percep-
+ção do jogador) sem impor uma única árvore classificatória (Bjork; Holopainen, 2005). Nessa
+direção, propostas setoriais mostram como transformar teoria em classes operacionais: no design
+de personagens, um modelo taxonômico explicita níveis, rótulos e critérios de granularidade,
+vinculando a classificação a artefatos de documentação do projeto (Dias, 2022); na narrativa,
+uma taxonomia distingue variações de experiência por eixos como agência e interatividade,
+ilustrando como rótulos claros e dimensões bem definidas tornam a classificação aplicável no
+ciclo de design (Aguiar; Sarinho, 2020). Esses precedentes, embora não tratem diretamente
+de hibridez, oferecem lições práticas sobre rotulagem consistente, governança terminológica e
+escolha de facetas.
+A construção de taxonomias em jogos enfrenta ainda o desafio do consenso entre
+avaliadores. Evidências recentes indicam acordos apenas parciais na validação de estruturas
+classificatórias, o que torna essenciais processos iterativos de refinamento, critérios explícitos
+de aceitação e a participação de especialistas do domínio (Cardouzo; Classe; Siqueira, 2025).
+No caso dos jogos híbridos, instrumentos e perspectivas de avaliação da experiência do jogador
+fornecem lentes para observar empiricamente como os eixos conceitual, funcional e experiencial
+se manifestam durante o uso, apoiando tanto a formulação de rótulos quanto a verificação de
+sua utilidade descritiva (Jucá; Souza Filho; Silva, 2023). Assim, ao tratar de jogos híbridos
+e taxonomias, este trabalho adota uma base conceitual centrada na experiência e no blending
+(Silva; Glover-Rijkse, 2020; Kankainen; Arjoranta; Nummenmaa, 2017), reconhece descritores
+funcionais recorrentes do papel do digital (J. Rogerson; A. Sparrow; R. Gibbs, 2021; Rogerson;
+Sparrow; Gibbs, 2021), e segue boas práticas de classificação facetada com rótulos claros, granu-
+laridade adequada e validação iterativa com especialistas (Toda et al., 2019; Bjork; Holopainen,
+2005; Dias, 2022; Aguiar; Sarinho, 2020; Cardouzo; Classe; Siqueira, 2025), sem assumir, neste
+estágio, a existência de uma estrutura final consolidada.
+5 CONCLUSÃO
+O objetivo deste trabalho, portanto, é mapear fundamentos e elementos essenciais
+para a criação de uma taxonomia de jogos híbridos. A partir de contribuições conceituais sobre
+hibridez, modelos funcionais do papel do digital e boas práticas de construção de taxonomias,
+foram consolidados referenciais que orientam a organização de eixos conceituais, funcionais e
+experienciais. Além disso, estudos setoriais em design e narrativa e evidências sobre o desafio de
+consenso entre especialistas reforçam a necessidade de rotulagem clara, granularidade adequada
+e validação iterativa. Assim, prevê-se que o projeto avance para a elaboração da estrutura
+classificatória, sua avaliação com especialistas e aplicação em estudos de caso, de modo a
+oferecer um referencial útil para a pesquisa e para o design de jogos híbridos.
+REFERÊNCIAS
+AGUIAR, Ellen; SARINHO, Victor. Uma Proposta de Taxonomia para Storytelling em
+Jogos Digitais. UEFS-Universidade Estadual de Feira de Santana, Laboratório de
+Entretenimento Digital Aplicado (LEnDA). SBC-Proceedings of SBGames, 2020.
+ARJORANTA, Jonne. How to define games and why we need to. The Computer Games
+Journal, Springer, v. 8, n. 3, p. 109–120, 2019.
+5
+BJORK, Staffan; HOLOPAINEN, Jussi. Patterns in game design. [S. l.]: Charles River Media
+Hingham, 2005. v. 11.
+CARDOUZO, Herick Henrique; CLASSE, Tadeu Moreira de;
+SIQUEIRA, Sean Wolfgand Matsui. Há Consenso Cultural? Descrição e Avaliação
+Qualitativa de Uma Taxonomia de Gênero de Jogos Digitais. In: SBC. SIMPÓSIO
+Brasileiro de Jogos e Entretenimento Digital (SBGames). [S. l.: s. n.], 2025. p. 837–847.
+DIAS, Danilo. Uma proposta de Modelo Taxonômico de Elaboração de Conceitos para o
+Design de Personagens. In: SBC. SIMPÓSIO Brasileiro de Jogos e Entretenimento Digital
+(SBGames). [S. l.: s. n.], 2022. p. 21–30.
+J. ROGERSON, Melissa; A. SPARROW, Lucy; R. GIBBS, Martin. Unpacking “boardgames
+with apps”: The hybrid digital boardgame model. In: PROCEEDINGS of the 2021 CHI
+Conference on Human Factors in Computing Systems. [S. l.: s. n.], 2021. p. 1–17.
+JUCÁ, Paulyne Matthews; SOUZA FILHO, José Cezar de; SILVA, José Olinda da.
+HybridGamePX: Uma Proposta de Modelo para a Avaliação da Experiência do Jogador
+no Uso de Jogos Híbridos. In: SBC. SIMPÓSIO Brasileiro de Jogos e Entretenimento Digital
+(SBGames). [S. l.: s. n.], 2023. p. 213–223.
+KANKAINEN, Ville; ARJORANTA, Jonne; NUMMENMAA, Timo. Games as blends:
+Understanding hybrid games. Journal of Virtual Reality and Broadcasting, DiPP-NRW,
+n. 4, 2017.
+ROGERSON, Melissa J; GIBBS, Martin; SMITH, Wally. "I Love All the Bits"The
+Materiality of Boardgames. In: PROCEEDINGS of the 2016 CHI conference on human
+factors in computing systems. [S. l.: s. n.], 2016. p. 3956–3969.
+ROGERSON, Melissa J; SPARROW, Lucy A; GIBBS, Martin R. More than a
+gimmick-Digital tools for boardgame play. Proceedings of the ACM on Human-Computer
+Interaction, ACM New York, NY, USA, v. 5, CHI PLAY, p. 1–23, 2021.
+SILVA, Adriana de Souza e; GLOVER-RIJKSE, Ragan. Hybrid play: Crossing boundaries in
+game design, players identities and play spaces. [S. l.]: Routledge, 2020.
+TODA, Armando M et al. A taxonomy of game elements for gamification in educational
+contexts: Proposal and evaluation. In: IEEE. 2019 IEEE 19th international conference on
+advanced learning technologies (ICALT). [S. l.: s. n.], 2019. v. 2161, p. 84–88.

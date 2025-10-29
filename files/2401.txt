@@ -1,0 +1,216 @@
+ 
+ 
+ 
+UMA ABORDAGEM PARA SISTEMATIZAR A MODELAGEM DE 
+ECOSSISTEMAS DE SOFTWARE UTILIZANDO A NOTAÇÃO SSN 
+ 
+Erick Gabriel Ferreira Gaspar1 
+Francisco Victor da Silva Pinheiro2 
+ 
+RESUMO 
+ 
+Ecossistemas de Software (ECOS) podem ser definidos como um conjunto de atores que 
+trabalham e possuem relacionamentos entre si. Esses relacionamentos atuam de forma 
+simbiótica, onde ambos participantes tomam vantagens dos mesmos. A notação Supply 
+Software Network(SSN) é uma maneira de visualizar e modelar um Ecossistema, por meio de 
+componentes e fluxos, representando clientes, empresas, fornecedores, intermediários e 
+agregadores, ou seja, todos aqueles interessados no produto central de um ECOS. Diversos 
+pesquisadores propuseram formas de padronizar a concepção de tal diagrama, porém, sem 
+obter algum sucesso significativo, dado a natureza volátil de tudo que envolve a criação de 
+um produto de software. Além disso, há lacunas na literatura dos ECOS, devido a sua pouca 
+disseminação nos meios acadêmicos. Entretanto, a fim de mitigar tal problema, nasce a 
+ferramenta de modelagem e repositório ECOS modeling, oferecendo um espaço para o 
+crescimento da comunidade e o compartilhamento de conhecimentos. Assim, este estudo tem 
+como o objetivo propor uma abordagem de processo que permite padronizar a modelagem de 
+um ECOS. Além disso, objetiva-se implementar essa abordagem proposta na ferramenta 
+ECOS modeling, para em seguida realizar uma avaliação da mesma. Por fim, ao concluir 
+todas as atividades propostas, visa-se alcançar uma maior divulgação dessa área de estudo; 
+ 
+Palavras-chave: Ecossistema de software; modelagem; abordagem; SSN. 
+ODS: Indústria, inovação e infraestrutura 
+ 
+ABSTRACT 
+ 
+Software Ecosystems (SECO) can be defined as a set of actors who work and maintain 
+relationships among themselves. These relationships operate symbiotically, where both 
+participants benefit from the interaction. The Software Supply Network (SSN) notation is a 
+way to visualize and model an ecosystem through components and flows, representing clients, 
+companies, suppliers, intermediaries, and aggregators, that is, all stakeholders involved in the 
+central product of an SECO. Several researchers have proposed ways to standardized the 
+design of such diagrams, however, none have achieved significant success, due to the volatile 
+nature of everything involved in the creation of a software product. Furthermore, there are 
+gaps in the SECO literature, given their limited dissemination in academic environments. To 
+mitigate this issue, the ECOS Modeling tool was created, providing a space for community 
+growth and knowledge sharing. Thus, this study aims to propose a process-based approach to 
+standardize the SECO modeling. In addition, the goal is to implement the proposed approach 
+in the ECOS modeling tool and subsequently evaluate it. Finally, upon completing all 
+proposed activities, this work seeks to promote broader dissemination of this field of study. 
+2 victorpinheiro@ufc.br 
+1 erickgabrielferreira@alu.ufc.br 
+ 
+2 
+ 
+Keywords: Software ecossystems.; modeling; approach; SSN. 
+SDG: Industry, innovation and infrastructure 
+ 
+1 INTRODUÇÃO 
+ 
+Ecossistemas de Software (ECOS) são definidos como sendo a interação dinâmica 
+de um conjunto de atores (e.g., empresas, desenvolvedores, fornecedores de serviços) que 
+compartilham da mesma plataforma tecnológica e que produzem diversas soluções e serviços 
+de software, por meio de ações colaborativas entre si (Christensen, 2014).  
+Segundo Silva (2014) para apoiar o processo da concepção de um software, 
+deve-se, primeiramente, desenvolver um modelo que explicite como cada atividade deve ser 
+realizada, apresentando recursos, comunicações e funções necessárias para a realização de 
+cada tarefa. Assim, no contexto do ECOS, surge a notação mais utilizada para a sua 
+modelagem, a Software Supply Network (SSN), caracterizada como um conjunto de 
+organizações de software, hardware e serviços que cooperam para atender as demandas do 
+mercado, destacando o contexto em que o serviço de software opera e os produtos necessários 
+para fornecê-lo (Jansen, 2007). 
+De acordo com Boucharas (2009), vários métodos foram desenvolvidos para 
+apoiar a modelagem, porém, devido a sua natureza versátil e o contexto específico aos quais 
+eram aplicados, acabaram sendo considerados bastante informais, em sua maioria. 
+Nesse sentido, este trabalho surge com o intuito de propor uma abordagem para 
+sistematizar a modelagem de um ECOS utilizando a notação SSN. Outrossim, a metodologia 
+aplicada se dispõe a definir um conjunto de etapas para a criação de modelos, demonstrar a 
+sua viabilidade com a representação de um ou mais ECOSs e avaliar a sua aplicabilidade no 
+contexto educacional. No fim, objetiva-se guiar de forma clara a atividade de modelagem, 
+além mitigar a carência de tais abordagens na literatura. 
+ 
+2 DESENVOLVIMENTO 
+ 
+2.1 Ecossistemas de Software 
+ 
+​
+Segundo Kilamo (2012), um ECOS como sendo um conjunto de empresas que 
+trabalham em unidade, trabalhando juntas de modo a conseguir interesses mútuos, evitando 
+individualismos. Outrossim, o ecossistema depende, muitas vezes, de uma plataforma 
+compartilhada para a sua sobrevivência, onde diferentes partes contribuem com suas próprias 
+invenções e inovações e, consequentemente, também devem arcar com os custos de 
+desenvolvimento e manutenção da mesma, adquirindo os benefícios desses investimentos 
+posteriormente. 
+​
+Conforme Manikas e Hansen (2013) o ECOS oferece possibilidades para que os atores 
+se beneficiam de sua participação no ecossistema por meio de relações, na maioria das vezes, 
+de interesse mútuo, onde os benefícios dos colaboradores aumentam conforme o ecossistema 
+prospera e o ecossistema se beneficia do aumento do número de atividades dos atores. Assim, 
+dependendo de suas funções, dois atores podem compor os seguintes tipos de relações: 
+mutualismo, quando alcançam benefícios mútuos; antagonismo, quando ambos estão em 
+competição direta; neutralismo, quando nenhuma das partes é afetada; amensalismo, quando 
+um ser é afetado e outro se beneficia; e parasitismo, quando um ser é prejudicado nesse 
+relacionamento. 
+​
+ 
+ 
+ 
+3 
+2.2 Software Supply Network 
+ 
+Conforme Boucharas et al. (2009), a notação SSN tem o objetivo de representar fluxos 
+de valor, conhecimento e software entre diferentes atores de um ECOS. No nível de rede de 
+fornecimento de software, o modelo exige que as empresas de software considerem como 
+lidar com compradores e fornecedores de primeiro nível. A SSN possibilita o raciocínio sobre 
+o modelo de negócio de uma empresa, pois torna explícita as dependências e fluxos 
+interempresariais, garantido uma visão geral sobre as relações organizacionais que estruturam 
+o ECOS. Desse modo, Boucharas et al. (2009) formaliza a modelagem da notação SSN, 
+definindo todos os seus componentes como ilustrado na Figura  1. 
+ 
+Figura 1 – Componentes da notação SSN 
+ 
+Fonte: Boucharas et al. (2009). 
+ 
+2.3 Modelagem de ECOS 
+ 
+​
+Conforme Jansen et al. (2007), a atividade de modelagem pode ser realizada por meio 
+da união de duas partes: caracterização do contexto do produto e de uma rede de 
+fornecimento. O contexto do produto retrata a circunstância em que um serviço de software 
+opera e os produtos de software, hardware e outros serviços necessários para fornecê-lo. Em 
+seguida, uma rede de fornecimento exibe todos os participantes, as conexões entre os mesmos 
+e os fluxos que descrevem o tipo de produto comercializado entre tais conexões. Os 
+participantes, por sua vez, são quaisquer partes que forneçam ou exigem fluxo de outros 
+participantes. Dessa forma, o contexto do produto explicita todos os produtos de software 
+comercializados em uma rede de fornecimento, tornando-os complementares nesse quesito. 
+​
+Nesse contexto, surge a ferramenta ECOS Modeling (Pinheiro, 2025), apresentando 
+um meio para modelar, manter, compartilhar e analisar a evolução de ecossistemas. O sistema 
+viabiliza as representações de tais diagramas no campo da Engenharia de Software, além do 
+fato de mitigar a carência desse tipo de ferramentaa na literatura. A Figura  2 apresenta a tela 
+principal da ferramenta, garantindo um ambiente acessível e intuitivo para a manipulação dos 
+componentes da notação SSN. 
+ 
+ 
+ 
+ 
+ 
+ 
+4 
+ 
+ 
+ 
+ 
+ 
+Figura 2 – Tela de modelagem da ferramenta ECOS Modeling 
+ 
+Fonte: Ferramenta de modelagem ECOS Modeling. 
+ 
+ 
+3 RESULTADOS 
+ 
+A fim de sistematizar o processo de modelagem de um ECOS utilizando a notação 
+SSN, propõe-se uma abordagem composta por etapas sequenciais e bem definidas. O objetivo 
+central é tornar o processo mais estruturado, reprodutível e acessível, promovendo maior 
+clareza e rigor na representação dos elementos e relacionamentos que caracterizam um ECOS. 
+A Figura  3 apresenta a primeira versão dessa abordagem criada. 
+ 
+ 
+Figura 3 – Abordagem para a formalizar a modelagem de ECOS 
+ 
+Fonte: Elaborado pelo autor. 
+ 
+ 
+4 CONSIDERAÇÕES FINAIS 
+ 
+O trabalho apresentado tem por finalidade propor uma abordagem para 
+sistematizar a modelagem de ECOS. Outrossim, o trabalho faz parte de uma monografia e, 
+por isso, ainda está em desenvolvimento. Assim, os próximos passos são: revisar e melhorar a 
+abordagem proposta; Implementá-la na ferramenta ECOS Modeling; e avaliar a o seu impacto 
+no ensino de modelagem com outros alunos. 
+ 
+5 
+ 
+ 
+REFERÊNCIAS 
+ 
+BOUCHARAS, V.; JANSEN, S.; BRINKKEMPER, S. Formalizing software ecosystem 
+modeling. In: Proceedings of the 1st international workshop on Open component 
+ecosystems. [S.l.: s.n.], 2009. p. 41–50. 
+ 
+CHRISTENSEN, H. B.; HANSEN, K. M.; KYNG, M.; MANIKAS, K. Analysis and design 
+of software ecosystem architectures – towards the 4s telemedicine ecosystem. Information 
+and Software Technology, v. 56, n. 11, p. 1476–1492, 2014. ISSN 0950-5849. Special issue 
+on Software Ecosystems. Disponível em: https://www.sciencedirect.com/science/article/pii/ 
+S0950584914001050. 
+ 
+JANSEN, S.; BRINKKEMPER, S.; FINKELSTEIN, A. Providing transparency in the 
+business of software: a modeling technique for software supply networks. In: SPRINGER. 
+Working Conference on Virtual Enterprises. [S.l.], 2007. p. 677–686. 
+ 
+MANIKAS, K.; HANSEN, K. M. Software ecosystems – a systematic literature review. 
+Journal of Systems and Software, v. 86, n. 5, p. 1294–1306, 2013. ISSN 0164-1212. 
+Disponível em: https://www.sciencedirect.com/science/article/pii/S016412121200338X. 
+ 
+KILAMO, T.; HAMMOUDA, I.; MIKKONEN, T.; AALTONEN, T. From proprietary 
+to open source—growing an open source ecosystem. Journal of Systems and Software, 
+v. 85, n. 7, p. 1467–1478, 2012. ISSN 0164-1212. Software Ecosystems. Disponível em: 
+https://www.sciencedirect.com/science/article/pii/S0164121211001683. 
+ 
+PINHEIRO, F. V. d. S.; COUTINHO, E. F.; LIMA, R. d. S.; SILVA, M. E. L. da; BEZERRA, 
+C. I.; ANDRADE, R. M. Ecos modeling: A modeling tool, repository for models and 
+evolution analysis of software ecosystems. In: SBC. Simpósio Brasileiro de Sistemas de 
+Informação (SBSI). [S.l.], 2025. p. 369–378. 
+ 
+SILVA, R. M. da. Qualidade na Modelagem de Processos de Software. 2014. 
+https://bdm.unb.br/bitstream/10483/9278/1/2014_RamaianeMedeirosDaSilva.pdf. Trabalho 
+de Conclusão de Curso (Graduação). 
+ 

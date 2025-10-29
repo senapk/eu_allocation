@@ -1,0 +1,172 @@
+ 
+ 
+ 
+SISTEMATIZAÇÃO DE PROCEDIMENTOS DE PESQUISA NO PROJETO 
+“BIBLIODIVERSIDADE GRÁFICA EM DADOS” (2025-2026) 
+ 
+Mariana de Freitas Alves1 
+Tarcísio Bezerra Martins Filho2 
+ 
+RESUMO 
+ 
+Este resumo tem como objetivo apresentar de forma sistemática os procedimentos de pesquisa 
+que serão realizados durante o período do projeto PIBIC “Bibliodiversidade Gráfica em 
+Dados: Análise da produção editorial independente a partir da Coleção Feira Miolo(s) da 
+Biblioteca Mário de Andrade” (2025-2026), coordenado pelo professor Tarcísio Bezerra. 
+Atualmente, a pesquisa está estruturada em três vertentes: a primeira, que trata da revisão e 
+ampliação das análises de dados realizadas; a segunda, sobre o desenvolvimento de artigos 
+científicos; e a terceira, que aborda sobre a organização de materiais de apoio e 
+sistematizações voltadas à divulgação científica e acadêmica. Durante a pesquisa, será 
+utilizado o formato MARC21, para a organização e análise dos registros, o que possibilitará 
+maior precisão na coleta de dados. Essa sistematização proposta, objetiva assegurar a 
+qualidade e o rigor metodológico da pesquisa, contribuindo com seus futuros resultados para 
+o aprofundamento das produções editoriais independentes e bibliodiversidade gráfica no 
+Brasil. 
+ 
+Palavras-chave: Bibliodiversidade. Sistematização. Dados. MARC21. 
+ODS: 4: Educação de qualidade. 
+ 
+ABSTRACT​
+ 
+This abstract aims to systematically present the research procedures that will be carried out 
+during the PIBIC project “Graphic Bibliodiversity in Data: Analysis of independent editorial 
+production based on the Feira Miolo(s) Collection of the Mário de Andrade Library” 
+(2025–2026), coordinated by Professor Tarcísio de Oliveira. Currently, the research is 
+structured into three aspects: the first, which deals with the review and expansion of the data 
+analyses carried out; the second, focused on the development of scientific articles; and the 
+third, which addresses the organization of support materials and systematizations aimed at 
+scientific and academic dissemination. During the research, the MARC21 format will be used 
+for the organization and analysis of records, which will allow for greater accuracy in data 
+collection. This proposed systematization aims to ensure the quality and methodological rigor 
+of the research, contributing with its future results to the deepening of independent editorial 
+productions and graphic bibliodiversity in Brazil. 
+ 
+Keywords: Bibliodiversity. Systematization. Values. MARC21. 
+SDG: 4: Quality education. 
+ 
+ 
+2 tarcisiobmf@ufc.br 
+1 alvesmariana.fff@gmail.com 
+ 
+2 
+​
+O projeto PIBIC (Programa Institucional de Bolsas de Iniciação Científica): 
+Bibliodiversidade Gráfica em Dados: Análise da produção editorial independente a partir da 
+Coleção Feira Miolo(s) da Biblioteca Mário de Andrade,  coordenado pelo professor Tarcísio 
+de Oliveira, visa investigar a produção editorial independente brasileira a partir do estudo e 
+análise da materialidade de produções gráficas que transitam entre as feiras, com ênfase aos 
+dados bibliométricos e metadados da coleção da Feira Miolo(s) registrados na Biblioteca 
+Mário de Andrade. O projeto propõe três ações principais: 1) revisão e ampliação das análises 
+realizadas, adicionando novas coletas e organização do dados cartográficos; 2) 
+desenvolvimento de artigos científicos para submissão em periódicos acadêmicos da área de 
+design e cultura gráfica; e 3) organização de materiais de apoio e sistematizações voltadas à 
+divulgação científica e acadêmica. Neste contexto, a sistematização dos processos deste 
+estudo, se faz necessário como um meio para alcançar os resultados esperados da pesquisa.  
+O projeto teve início recentemente (setembro 2025) e deve ser desenvolvido até agosto 
+de 2026, quando apresentaremos os resultados finais do projeto. 
+​
+Para Gill (2019), toda pesquisa científica é dividida em etapas sistematizadas, 
+enquanto para Severino (2007), a sistematização de uma produção científica auxilia na 
+realização de práticas investigativas e no alcance de resultados. Nesse sentido, a organização 
+dos procedimentos da pesquisa é fundamental para garantir a eficácia e veracidade do estudo. 
+Portanto, este trabalho, tem como objetivo apresentar de modo sistemático, os procedimentos 
+da pesquisa que serão realizados durante o período ativo do projeto (2025-2026). 
+​
+A pesquisa fará a utilização da análise documental para inspecionar os dados 
+bibliométrico e catalográficos da produção editorial independente existentes na Coleção Feira 
+Miolo(s). A maioria desses documentos já se encontram disponíveis na plataforma digital da 
+Biblioteca Mário de Andrade, organizados no modelo MARC213, o qual permite e facilita o 
+acesso a essas informações. De modo que, a plataforma da biblioteca será usada para realizar 
+a coleta das informações, visando os dados relevantes para a pesquisa como informações 
+sobre tiragem, presença de ilustrações, dimensões e acabamentos gráficos, garantindo a 
+análise dos aspectos materiais e formais dos designs dos livros, assim como foi proposto no 
+projeto de pesquisa. 
+​
+Ainda no período de exploração do estudo, em junho de 2023, 1.219 títulos foram 
+registrados no setor de Obras Raras e Periódicas da Biblioteca Mário de Andrade. Todavia, 
+3 O modelo MARC21 trata-se de um conjunto de códigos e designações sobre conteúdos, que tem como objetivo 
+codificar os registros que serão interpretados por máquina. Seu principal foco, é simplificar o fluxo de dados 
+entre diferentes instituições. 
+ 
+3 
+deve ser frisada a possibilidade de que o número de títulos possa aumentar futuramente, pois a 
+coleção passa por atualizações constantes. 
+​
+Em consequência ao grande volume de registros, se faz necessária a colaboração com 
+um profissional especializado em mineração de dados, o qual deverá extrair todos os 
+documentos de interesse da pesquisa. Os dados coletados serão armazenados e organizados 
+em planilhas, o qual cada linha deve coincidir com uma obra e cada coluna irá representar um 
+prefixo do MARC21. Dessa forma, a organização da estrutura facilitará a futura análise dos 
+dados.  
+Durante o processo, será realizado um tratamento manual dos dados coletados com o 
+intuito de revisar inconsistências ou falhas na análise das informações, como a falta de 
+padronização ou incoerência entre os registros. No final, a sistematização dos dados será 
+realizada em uma planilha padronizada, baseada nos moldes de organização do modelo 
+MARC21, o que futuramente possibilitará novos estudos sobre os dados, além de diversas 
+interpretações e análises do material coletado. 
+Assim, como apresentado na tabela 1, o projeto irá passar pelas seguintes etapas:  
+ 
+Tabela 1 – Procedimentos que serão seguidos durante a pesquisa. 
+ 
+Processo 
+Objetivo 
+1.​ Consulta Inicial 
+e 
+Identificação 
+dos registros: 
+Realização de busca na plataforma da Biblioteca Mário de 
+Andrade para localizar registros da Coleção Feira Miolo(s). 
+2.​ Exploração de 
+Metadados e 
+Catalogação: 
+Utilização do padrão MARC21 para recuperar e analisar os 
+dados, com foco nos metadados. Identificação de dados 
+relevantes para a pesquisa. 
+3.​ Mineração de 
+Dados: 
+Colaboração com um especialista para extrair dados e converter 
+os dados da plataforma em uma planilha estruturada. 
+4.​ Tratamento e 
+Revisão Manual 
+dos Dados: 
+Correção de inconsistências e falta de padronização nos registros 
+catalográficos. Identificação de padrões e acréscimo de 
+observações adicionais que completam as fichas catalográficas  
+5.​ Organização dos 
+Dados e 
+Estruturação da 
+Planilha: 
+Criação de uma base de dados organizada, com dados 
+normalizados, assim permitindo análises futuras e a construção de 
+uma estrutura coerente. 
+6.​ Validação e 
+Preparação para 
+Análise Futura: 
+Preparação dos dados para análise aprofundada, com foco na 
+produção editorial independente da Feira Miolo(s). 
+ 
+4 
+ 
+Fonte: elaborada pela autora. 
+​
+ 
+A sistematização dos processos da pesquisa PIBIC descrita neste texto, objetiva não 
+apenas apresentar de forma estruturada as etapas metodológicas que serão realizadas no 
+decorrer do projeto, mas também, busca assegurar uma maior precisão na coleta de dados e 
+garantir a eficácia do estudo. De modo que, este projeto, por meio de seu rigor científico, 
+futuramente possibilite uma base de dados sólida para futuras investigações sobre produções 
+editoriais independentes e bibliodiversidade gráfica no Brasil. 
+​
+ 
+REFERÊNCIAS 
+ 
+MARTINS FILHO, Tarcísio Bezerra. Livro, o fruto da feira: materialidade e cultura da 
+impressão entre publicadores independentes. 2024. 253 f. Tese (Doutorado em Design) - 
+Escola Superior de Desenho Industrial, Universidade do Estado do Rio de Janeiro, Rio de 
+janeiro, 2024. 
+SEVERINO, Antônio Joaquim. Metodologia do trabalho científico. Cortez editora, 2017. 
+GIL, Antonio Carlos et al. Como elaborar projetos de pesquisa. São Paulo: Atlas, 2002. 
+MARC21. MARC 21: formato de intercâmbio e de exibição de dados bibliográficos. Rio 
+de Janeiro: PUC‑Rio. Disponível em: https://www.dbd.puc-rio.br/MARC21/conteudo.html. 
+Acesso em: 16 out. 2025. 
+ 

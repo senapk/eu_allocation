@@ -1,0 +1,34 @@
+Análise e Modelagem das Emissões de CO₂ por Desmatamento no Brasil 
+(2003–2028) 
+ 
+      Autor: Kénnia Taisa Silva Santos¹ 
+ Orientador: Paulo Armando Cavalcante Aguilar² 
+ 
+{ taisakennia}@alu.ufc.br 
+{ pauloaguilar}@ufc.br 
+ 
+RESUMO 
+O desmatamento é um dos principais responsáveis pelas emissões de dióxido de carbono (CO₂) no 
+Brasil, representando um desafio para o cumprimento das metas de mitigação climática previstas no 
+Acordo de Paris. Este trabalho tem como objetivo analisar a evolução das emissões brutas de CO₂ 
+por desmatamento no Brasil entre 2003 e 2023 e projetar tendências para o período de 2024 a 2028, 
+utilizando dados abertos da plataforma Trase Earth. A pesquisa fundamenta-se em conceitos de 
+mudança no uso da terra (LULUCF) e dinâmica de emissões por conversão florestal, com base em 
+literatura recente sobre os impactos da fragmentação florestal e políticas públicas de controle 
+ambiental. A metodologia adotada combina análise quantitativa e descritiva, com tratamento e 
+visualização dos dados em Python, por meio das bibliotecas Pandas e Matplotlib. As etapas 
+envolveram a limpeza do dataset, a consolidação das emissões anuais por estado e a construção de 
+gráficos temporais e comparativos. Em seguida, serão aplicados os modelos ARIMA e Prophet para 
+realizar previsões de curto prazo e identificar possíveis cenários de estabilização ou retomada das 
+emissões até 2028. Os resultados preliminares indicam comportamento cíclico das emissões, com 
+forte redução após 2009, seguida de retomada entre 2015 e 2019 e tendência recente de 
+estabilização. Os estados do Pará, Mato Grosso e Rondônia aparecem como principais emissores, 
+enquanto o Cerrado mostra aumento relativo, evidenciando o deslocamento das pressões 
+ambientais. Espera-se que os modelos de previsão confirmem essa tendência e permitam estimar o 
+impacto potencial das políticas ambientais recentes. Conclui-se que o uso de dados abertos e 
+ferramentas de ciência de dados pode ampliar a capacidade de monitoramento e apoiar decisões 
+estratégicas voltadas à mitigação climática. O estudo contribui para a compreensão das emissões 
+por desmatamento e reforça a importância de integrar ciência e gestão pública na busca pela 
+neutralidade climática até 2050. 
+Palavras-chave: desmatamento; emissões de CO₂; séries temporais; ARIMA; Prophet.​
+ ODS: 13 – Ação contra a Mudança Global do Clima; 15 – Vida Terrestre. 

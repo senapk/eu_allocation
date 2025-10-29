@@ -1,0 +1,262 @@
+ 
+ 
+ 
+Sistemas Multiagentes: Agentes baseados em LLMs na Transformação do 
+Desenvolvimento de Software 
+ 
+Emanuel Araújo Brasileiro Dias1 
+Pedro Henrique Macedo de Araújo2 
+David Sena de Oliveira3 
+ 
+ 
+RESUMO 
+ 
+Este artigo tem como objetivo apresentar o conceito de agentes inteligentes, em especial, os 
+baseados em LLMs, conseguindo fazer processamento de linguagem natural. Em seguida, 
+introduz-se o tema de sistemas multiagentes, nos quais diversos agentes colaboram em prol de 
+um objetivo bem definido. Discute-se a arquitetura contemporânea de sistemas multiagentes 
+baseados em LLMs (Large Language Models) e são analisados casos de uso que contrastam 
+processos realizados sem agentes e com agentes, evidenciando o potencial de automação, 
+colaboração e eficiência trazido por essas tecnologias. Além disso, é documentado o processo 
+de desenvolvimento de um sistema multiagente capaz de auxiliar no processo de 
+desenvolvimento de software. 
+ 
+ 
+Palavras-chave: Inteligência Artificial. Sistemas Multiagentes. Large Language Models. 
+ 
+ABSTRACT 
+ 
+This article aims to introduce the concept of intelligent agents, particularly those based on 
+LLMs, capable of natural language processing. We then introduce the topic of multi-agent 
+systems, in which multiple agents collaborate toward a well-defined goal. We discuss the 
+contemporary architecture of multi-agent systems based on LLMs (Large Language Models), 
+and analyze use cases that contrast agentless and agent-based processes, highlighting the 
+potential for automation, collaboration, and efficiency brought by these technologies. 
+Furthermore, we document the development process of a multi-agent system capable of 
+assisting in the software development process. 
+ 
+Keywords: Artificial Intelligence. Multiagent Systems. Large Language Models (LLMs). 
+ 
+1 INTRODUÇÃO 
+ 
+Com o crescimento da Inteligência Artificial (IA) fora do meio acadêmico e sua crescente 
+inserção na vida cotidiana, torna-se fundamental compreender como utilizar essas tecnologias 
+3sena@ufc.br 
+2phmacedoaraujo@ufc.br 
+1emanueldias@alu.ufc.br 
+ 
+2 
+de forma produtiva para automatizar tarefas manuais e delegar etapas de processos à 
+ferramenta. 
+Nesse contexto, surgem os sistemas multiagentes. Esses sistemas possibilitam que grandes 
+organizações otimizem fluxos de trabalho, reduzam a carga de tarefas repetitivas e aumentem 
+a eficiência operacional. Além disso, a integração de LLMs nos sistemas multiagentes 
+potencializa a capacidade desses agentes de entender, interpretar e responder a demandas 
+complexas, abrindo novas oportunidades para inovação em processos internos e na tomada de 
+decisão estratégica. 
+2 METODOLOGIA 
+Nesta seção, será abordado o conceito de Agente Inteligente, o conceito de Sistemas 
+Multiagentes e o método de criação de ambos com base em LLM. 
+2.1 Agente Inteligente 
+Um agente é simplesmente algo que age, um agente inteligente(ou racional) é aquele 
+que age de maneira a maximizar o sucesso esperado diante do cenário apresentado, 
+comportando-se tão bem quanto possível de maneira autônoma (Russell; Norvig, 2016). Para 
+construir esses agentes. 
+2.2 Sistema Multiagente  
+Um sistema multiagentes consiste em um grupo de agentes inteligentes que possuem 
+um contexto individual e metas bem definidas e que trabalham em conjunto com a finalidade 
+de alcançar um objetivo maior (Gutowska, 2024).Neste artigo, tais grupos serão denominados 
+“equipes”. 
+2.3 LLM(Large Language Model) 
+Large Language Model(LLM) é uma categoria de modelos de Inteligência artificial 
+baseados em Deep Learning(Aprendizado Profundo). Treinados com uma grande quantidade 
+de dados são capazes de fazer o processamento de linguagem natural, interpretando texto e 
+gerando texto a partir do texto de entrada (Stryker, 2025). Esses modelos serão a base para 
+criar os agentes citados, devido a capacidade de interpretar texto, torna-se mais fácil ditar suas 
+metas e tarefas. 
+2.4 Framework 
+Para a implementação prática deste trabalho, foi adotado o framework CrewAI, que 
+permite a definição de metas e contextos de agentes de uma maneira clara e consegue agrupar 
+de forma intuitiva um conjunto de agentes em uma equipe, além de oferecer mecanismos para 
+organizar fluxos de trabalho coletivos, estabelecendo a ordem de execução de tarefas de 
+acordo com o papel e o contexto de cada agente. 
+2.5 Projeto 
+ 
+3 
+O projeto desenvolvido consiste em um sistema multiagentes projetado para analisar, 
+documentar e testar automaticamente projetos de software. Cada agente foi configurado para 
+desempenhar um papel distinto — um responsável pela documentação, outro pela elaboração 
+de testes unitários, e um terceiro pela revisão e análise de qualidade do código. A Figura 1 
+apresenta a arquitetura do sistema, destacando a divisão dos agentes e suas respectivas tarefas, 
+também como o fluxo de trabalho. 
+​
+   Figura 1 - Diagrama de agentes 
+   Fonte: elaborado pelo autor. 
+ 
+O usuário informa o diretório do projeto, e cada agente executa sua respectiva tarefa 
+de forma independente. 
+As ferramentas DirectorySearchTool e FileReaderTool permitem que os agentes 
+naveguem pelos diretórios e leiam arquivos livremente, obtendo o contexto necessário para 
+cumprir suas metas. 
+ 
+4 
+ Como todos os agentes possuem acesso às mesmas ferramentas, eles podem gerar 
+suas próprias conclusões de acordo com seu papel, sem viés do resultado do outro agente, o 
+que melhora a eficiência dos resultados. Cada agente produz um documento específico 
+conforme sua função no sistema. 
+ 
+3 RESULTADOS 
+Nesta seção será apresentado os resultados obtidos ao longo do trabalho. Os arquivos 
+gerados e logs estão todos disponíveis neste repositório: 
+https://github.com/emanueldias01/Resultados-SMA-CrewDev. 
+3.1 Visão Geral da Execução 
+Foi utilizado um projeto de uma API Web simples como base para a execução do 
+sistema. O projeto analisado é denominado de CarsAPI e está disponível publicamente neste 
+repositório: https://github.com/emanueldias01/CarsAPI. 
+ 
+Figura 2 - Execução do sistema 
+ 
+Fonte: elaborada pelo autor. 
+O projeto foi armazenado dentro do diretório do sistema para facilitar os testes. 
+ 
+3.2 Desempenho e Observações​
+ 
+​
+Em todos os resultados mostrados durante o artigo foi utilizado o modelo 
+GPT-4o-mini, tanto para processamento de texto quanto para chamada de função. O custo de 
+utilização desse modelo, vigente durante a execução dos testes, era de US$ 0,15 por 1 milhão 
+de tokens de entrada e US$ 0,60 por 1 milhão de tokens de saída. 
+Durante a execução das tarefas, os agentes emitiam logs em tempo real das suas 
+operações com base nos códigos que eles estavam analisando, mostrando o que eles estavam 
+analisando. 
+​
+          
+                     Figura 3 - Logs do Agente Analista de qualidade 
+ 
+ 
+ 
+ 
+ 
+5 
+ 
+ 
+​
+         Fonte: elaborada pelo autor 
+Durante o processo, os agentes executam suas tarefas de forma sequencial, seguindo a 
+seguinte ordem: documentação da aplicação, escrita de testes e revisão de código. 
+ 
+O tempo médio nos testes para a execução completa das tarefas da equipe foi de 2:08 
+segundos. É importante enfatizar que o tempo de conclusão pode ser afetado por 
+disponibilidade da api, conexão à internet e principalmente o tamanho do projeto analisado. 
+ 
+3.3 Custos 
+ 
+Durante a execução do sistema, foram necessárias 28 requisições ao modelo 
+GPT-4o-mini. O total de tokens processados foi de 104.617, sendo 100.760 tokens de entrada 
+(prompt) e 3.857 tokens de saída (completion). Tais dados foram emitidos pelo CrewAI como 
+ilustrado na Figura 4. 
+ 
+ 
+        Figura 4 - Resultado da execução do processo 
+ 
+ 
+ 
+ 
+​
+        Fonte: elaborada pelo autor 
+​
+         
+Observa-se também o uso de 86.016 tokens em cache, o que indica uma reutilização 
+eficiente de contexto durante as interações dos agentes, reduzindo o custo total e o tempo de 
+inferência. 
+Considerando o preço do modelo utilizado é de US$ 0,15 por milhão de tokens de 
+entrada e US$ 0,60 por milhão de tokens de saída, o custo aproximado da execução foi de 
+cerca de US$ 0,0174. 
+Esse resultado demonstra que o uso de modelos menores, como o GPT-4o-mini, é 
+suficiente para lidar com tarefas de análise e documentação de código, mantendo um bom 
+equilíbrio entre custo e desempenho. 
+ 
+3.4 Execução Assíncrona 
+ 
+​
+Foi examinado o caso de execução assíncrona das tarefas dos agentes, já que nenhum 
+dos resultados dependem de um resultado anterior de outro agente.  Infelizmente o CrewAI 
+não permite executar mais de uma tarefa assíncrona em uma equipe, portanto, foi necessário 
+segregar os agentes em equipes separadas para o caso. Na Figura 5 está o diagrama da 
+arquitetura do ambiente. 
+ 
+                     Figura 5 - Diagrama de agentes que operam de forma assíncrona 
+ 
+6 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fonte: elaborada pelo autor 
+ 
+3.4.1 Desempenho e observações da execução assíncrona  
+​
+ 
+​
+O resultado da execução assíncrona se encontra na Figura 6. 
+ 
+Figura 6 - Resultados da execução assíncrona 
+ 
+Fonte: elaborada pelo autor 
+ 
+​
+Em comparação ao processamento sequencial, a execução assíncrona das equipes 
+resultou em uma média de 46 segundos, tempo significativamente menor que o observado na 
+execução síncrona. Além da redução no tempo, houve também uma diminuição expressiva no 
+número total de tokens processados. 
+Observou-se que, nas equipes de testes e revisão de código, o uso de tokens em cache 
+permaneceu em zero, indicando que essas tarefas exigiram prompts totalmente novos, 
+enquanto a equipe de documentação aproveitou parcialmente o contexto previamente 
+processado. 
+ 
+7 
+Esses resultados demonstram que a execução paralela não apenas acelera o pipeline, 
+como também otimiza o uso de recursos do modelo, especialmente em tarefas mais repetitivas 
+ou estruturadas. 
+ 
+ 
+4 CONCLUSÃO 
+​
+Este trabalho apresentou um sistema multiagentes baseado em LLMs capaz de 
+analisar, documentar e escrever testes de projetos de software de forma autônoma. Cada 
+agente tinha sua descrição e metas bem estabelecidas e executavam suas tarefas com a ajuda 
+de chamadas de função, permitindo que explorassem diretórios e arquivos de forma a 
+conquistar seus objetivos. 
+A execução assíncrona dos agentes mostrou-se altamente eficiente em questão de 
+custo de tempo e consumo total de tokens, embora apenas a equipe de documentação tenha 
+aproveitado parcialmente o cache de prompts, enquanto os agentes de teste e revisão 
+processaram prompts totalmente novos. Esses resultados evidenciam que tarefas mais 
+estruturadas se beneficiam de cache, enquanto tarefas analíticas exigem maior volume de 
+tokens, impactando custo e eficiência. 
+Os resultados demonstram que pipelines multiagentes podem automatizar etapas 
+importantes do desenvolvimento de software, reduzindo esforço manual e tempo de entrega. 
+O código do sistema está disponível neste repositório: 
+https://github.com/emanueldias01/CrewDev 
+ 
+ 
+REFERÊNCIAS 
+ 
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. ABNT NBR 6022: informação e 
+documentação: artigo em publicação periódica técnica e/ou científica: apresentação. 2. ed. Rio 
+de Janeiro, 2018. 
+ 
+RUSSELL, Stuart; NORVIG, Peter. Inteligência Artificial - Uma Abordagem Moderna. Capa 
+comum, 11 agosto 2022. 
+IBM. Sistemas Multiagentes. Disponível em: 
+https://www.ibm.com/br-pt/think/topics/multiagent-system 
+IBM. Large Language Models (LLMs). Disponível em: 
+https://www-ibm-com.translate.goog/think/topics/large-language-models?_x_tr_sl=en&_x_tr
+_tl=pt&_x_tr_hl=pt&_x_tr_pto=tc 
+ 
+ 
+UNIVERSIDADE FEDERAL DO CEARÁ. Biblioteca Universitária. Guia de normalização 
+de trabalhos acadêmicos da Universidade Federal do Ceará. Fortaleza, 2013. 
+ 

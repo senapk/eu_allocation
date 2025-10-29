@@ -1,0 +1,234 @@
+PLANTA CHECK
+Ana Luiza Silva Rodrigues*
+Antonio Marcelo de Menezes Silva**
+Rainara Maia Carvalho***
+RESUMO
+O projeto Planta Check foi desenvolvido como uma atividade de extensão vinculada à disci-
+plina de Interação Humano-Computador (IHC), ofertada pela Universidade Federal do Ceará –
+Campus Quixadá. Seu objetivo é criar uma solução tecnológica voltada aos agricultores locais,
+promovendo a inclusão digital e o acesso facilitado a informações agrícolas confiáveis. A meto-
+dologia foi dividida em três fases: análise, intervenção e avaliação. Na fase de análise, foram
+aplicados questionários e entrevistas para identificar o perfil, as demandas e os principais desafios
+enfrentados pelos agricultores. A fase de intervenção consistiu na criação de um protótipo
+funcional de aplicativo, projetado com base em princípios de IHC como simplicidade, eficiência
+e prevenção de erros. O protótipo integra funcionalidades como previsão do tempo, fórum
+comunitário e uma inteligência artificial para identificação de pragas. A fase final, de avaliação,
+contempla a aplicação de testes de usabilidade com o público-alvo para validar a eficácia da
+interface e das funcionalidades propostas. O Planta Check representa um passo importante
+na aproximação entre tecnologia e agricultura, fortalecendo a inclusão digital e a inovação no
+campo. (ABNT, 2018) e (Bastos; Keller, 2006).
+Palavras-chave:
+interação humano-computador; agricultura; inclusão; tecnologia; design
+centrado no usuário.
+ODS: 9 - Indústria, Inovação e Infraestrutura
+ABSTRACT
+The Planta Check project was developed as an academic extension activity within the Human-
+Computer Interaction (HCI) course at the Federal University of Ceará – Quixadá Campus. Its
+main goal is to create a technological solution for local farmers, promoting digital inclusion and
+easy access to reliable agricultural information. The methodology was structured in three stages:
+analysis, intervention, and evaluation. In the analysis phase, questionnaires and interviews were
+conducted to understand the farmers’ profiles, demands, and challenges. The intervention phase
+focused on developing a functional prototype designed according to HCI principles such as
+simplicity, efficiency, and error prevention. The prototype integrates features such as weather
+forecasting, a community forum, and an artificial intelligence tool for pest identification. The
+final evaluation phase involves usability testing with the target audience to validate the interface
+and features. Planta Check represents an important step toward connecting technology and
+agriculture, strengthening innovation and digital inclusion in rural contexts. (ABNT, 2018) e
+(Bastos; Keller, 2006).
+Keywords:
+human-computer interaction; agriculture; inclusion; technology; user-centered
+design.
+SDG: 9 - Industry, innovation, and infrastructure.
+*silvaanaluiza120@email.com
+**mnzes.marcelo@email.com
+***rainara@ufc.br
+2
+1 INTRODUÇÃO
+O presente projeto de extensão, concebido no âmbito da disciplina de Interação
+Humano-Computador (IHC), ofertada pelo curso de Engenharia de Softwares da Universidade
+Federal do Ceará – Campus Quixadá, fundamenta-se no desenvolvimento de soluções tecnológi-
+cas centradas no usuário (User-Centered Design). A metodologia aplicada incorpora princípios
+de usabilidade e design participativo, visando o alinhamento da tecnologia às necessidades reais
+e contextuais de grupos de usuários específicos.
+Neste escopo, a investigação se concentrou na análise do cenário sociotécnico dos
+agricultores locais, onde foi notado que este grupo enfrenta desafios críticos que impactam
+diretamente a produtividade, a gestão de recursos e a sustentabilidade de suas atividades. As
+barreiras identificadas incluem a limitação no acesso a informações fidedignas, a dificuldade
+na comunicação interprodutores e a baixa familiaridade digital, resultando em um déficit de
+recursos técnicos no ambiente rural.
+Diante dessa problemática, o projeto Planta Check propõe o desenvolvimento de um
+aplicativo móvel com o objetivo estratégico de promover a inclusão digital e a otimização da
+atividade agrícola. A solução visa fornecer suporte à organização de tarefas, facilitar a troca
+de conhecimento entre os produtores e incorporar um mecanismo de detecção de pragas. Este
+artefato tecnológico se propõe a ser acessível e intuitivo, representando uma intervenção relevante
+na área de IHC com foco em extensão universitária e impacto social.(Administração Nacional do
+Espaço e Aeronáutica, 2016)
+2 METODOLOGIA
+A metodologia adotada no projeto foi estruturada em três fases distintas: análise,
+intervenção e avaliação. Todo o desenvolvimento do projeto, ao longo de suas etapas, ocorreu
+sob o acompanhamento e a orientação da Profa. Raynara Maia Carvalho, docente responsável
+pela disciplina.
+2.1 Fase De Análise
+Na fase de Análise, o objetivo central foi realizar uma imersão no contexto do
+público-alvo para compreender em profundidade suas necessidades, rotinas e dificuldades. Este
+levantamento foi fundamental para a construção de perfis e personas, artefatos que nortearam o
+desenvolvimento de soluções mais assertivas. Para a coleta de dados, foram empregadas duas
+técnicas complementares: questionários e entrevistas. O questionário, composto por perguntas
+objetivas, foi estruturado em cinco eixos temáticos:
+• Perfil do Agricultor: Caracterização do produtor e seu cultivo.
+• Acesso à Tecnologia: Investigação sobre a familiaridade e os recursos tecnológicos
+disponíveis.
+• Uso de Tecnologia na Agricultura: Mapeamento da aplicação de ferramentas tecnológi-
+cas nas atividades agrícolas.
+• Atividades e Desafios no Campo: Compreensão da rotina e dos principais obstáculos
+enfrentados.
+• Preferências de Meios de Informação: Identificação das melhores formas de comunica-
+ção para o público alvo.
+3
+A entrevista, por sua vez, seguiu um formato semiestruturado. Embora baseada
+nos mesmos eixos do questionário, ela proporcionou aos agricultores maior liberdade para
+detalhar suas respostas, aprofundar perspectivas e introduzir novos temas relevantes não previstos
+inicialmente.
+2.2 Fase De Intervenção
+A fase de Intervenção consistiu na idealização e prototipagem da solução, materiali-
+zada em um protótipo de aplicativo interativo denominado Planta Check que servirá de base para
+um futuro desenvolvimento de um aplicativo. A ferramenta selecionada para a construção do
+protótipo foi o Canva, cuja escolha se justifica pelo domínio técnico e pela familiaridade prévia
+da equipe com o software, garantindo agilidade no processo de design. Orientado pelos dados
+coletados na fase de Análise, o design do protótipo foi fundamentado em diretrizes cruciais de
+Interação Humano-Computador (IHC), com foco em:
+• Prevenção e tratamento de erros: Minimizar a ocorrência de falhas e oferecer saídas
+claras quando elas ocorrerem.
+• Correspondência com as expectativas do usuário: Garantir que a interface se comporte
+de maneira previsível e intuitiva para o público-alvo.
+• Simplicidade e clareza estrutural: Manter um design minimalista, com informações e
+ações organizadas de forma lógica.
+• Eficiência de uso: Promover a realização de tarefas com o mínimo de esforço e tempo.
+A partir dessas diretrizes de design e dos requisitos levantados na fase de análise,
+passou-se à etapa de consolidação do protótipo funcional. Nesta fase, as decisões de interface e
+navegação foram orientadas pelos princípios de usabilidade definidos anteriormente, buscando
+garantir que cada funcionalidade respondesse diretamente às necessidades identificadas junto
+aos agricultores. O resultado desse processo é apresentado a seguir, com a descrição detalhada
+do aplicativo Planta Check e suas principais ferramentas.
+2.3 Fase De Avaliação
+A fase de Avaliação foi um processo iterativo conduzido para validar o design e a
+proposta de valor do protótipo junto a usuários reais. O objetivo principal foi investigar se a
+solução era compreensível, eficiente, eficaz e satisfatória, além de identificar possíveis barreiras
+de usabilidade. A avaliação buscou responder a questões centrais, como a facilidade na execução
+de tarefas-chave e a percepção geral da experiência de uso.
+O processo metodológico foi estruturado em três etapas:
+1. Planejamento: Nesta etapa, foram definidos os objetivos específicos do teste, como validar
+a intuitividade do fluxo de identificação de pragas e a clareza na busca por informações
+do calendário de plantio. A metodologia escolhida foi o teste de usabilidade moderado
+presencial, realizado com uma amostra de seis participantes, composta por agricultores de
+Quixadá e estudantes universitários com vínculo na área. Em sequência foi elaborado um
+roteiro para guiar as sessões, contendo tarefas representativas, tais como:
+Tarefa 1 (Identificação de Praga): "Imagine que você encontrou uma lagarta em sua
+plantação de milho. Usando o aplicativo, tente descobrir qual praga é essa e como combatê-
+la."
+4
+Tarefa 2 (Consulta de Cultivo): "Você quer saber qual é a melhor época para plantar
+feijão. Use o aplicativo para encontrar essa informação."
+Um teste piloto foi realizado para refinar o roteiro e garantir a fluidez da avaliação.
+2. Execução e coleta de dados: As sessões foram conduzidas em um ambiente controlado,
+onde os participantes foram incentivados a expressar suas opinições honestamente, com a
+garantia de que o protótipo, e não eles, estava sendo avaliado. Enquanto um moderador
+guiava o participante pelas tarefas, outros membros da equipe atuaram como observadores,
+registrando dados qualitativos como interações, hesitações, expressões faciais e comen-
+tários. Para capturar o processo cognitivo do usuário em tempo real, foi empregado o
+protocolo Think Aloud, solicitando que os participantes verbalizassem seus pensamentos
+durante a interação.
+3. Análise dos Resultados:
+Após a conclusão das sessões, os dados coletados foram
+consolidados e analisados sistematicamente. A equipe buscou identificar padrões de
+comportamento, dificuldades recorrentes e insights que pudessem nortear o aprimoramento
+do protótipo e a validação do design.
+3 O APLICATIVO PLANTA CHECK
+O aplicativo Planta Check é o principal produto do projeto e representa a materi-
+alização prática dos princípios de Interação Humano-Computador aplicados à realidade rural
+(Bastos; Keller, 2006). A solução foi concebida para atuar como uma plataforma digital de
+apoio aos agricultores, especialmente os pequenos produtores e agricultores familiares da região
+de Quixadá, que enfrentam desafios relacionados à desinformação, à falta de suporte técnico
+e à dificuldade de acesso a recursos tecnológicos. Assim, o Planta Check tem como objetivo
+principal promover a inclusão digital e o fortalecimento da autonomia do agricultor, oferecendo
+um ambiente intuitivo e acessível para consulta, troca de experiências e gestão de atividades no
+campo.
+O desenvolvimento do aplicativo foi orientado pelos resultados obtidos na fase de
+análise do projeto, que identificou a carência de informações confiáveis sobre o clima, o manejo
+de pragas e as práticas de cultivo. A partir dessas constatações, o Planta Check foi projetado como
+um espaço centralizado de informações e ferramentas úteis, integrando múltiplas funcionalidades
+em uma interface simples, adaptada às limitações de conectividade e de letramento digital do
+público-alvo.
+A jornada do usuário no aplicativo inicia-se com um cadastro (Figura 1), no qual
+são coletados dados sobre o perfil do agricultor, as culturas cultivadas e a região de atuação.
+Essas informações permitem que o sistema personalize as recomendações e exiba conteúdos
+mais relevantes para cada usuário. A partir desse ponto, o agricultor tem acesso à tela inicial, que
+funciona como um painel de controle. Nela, encontram-se atalhos para as principais ferramentas
+do aplicativo, como previsão do tempo, identificador de pragas, agenda e fórum comunitário. A
+navegação foi desenhada para ser fluida e previsível, com menus fixos e ícones ilustrativos que
+facilitam o uso mesmo para quem não tem familiaridade com tecnologias digitais (Figura 2).
+5
+Figura 1 — Tela de cadastro
+Figura 2 — Tela inicial do aplicativo
+Entre as funcionalidades do Planta Check, destaca-se o Identificador de Pragas e
+Doenças, que utiliza um sistema de inteligência artificial capaz de analisar imagens enviadas
+pelo usuário e sugerir diagnósticos sobre possíveis pragas na lavoura. Além da identificação, a
+ferramenta apresenta recomendações de manejo, oferecendo alternativas tanto orgânicas quanto
+convencionais (Figura 3).
+6
+Figura 3 — Tela de Identificação de Pragas
+Figura 4 — Tela de Diagnóstico
+Outra ferramenta essencial é o módulo de Previsão e Análise do Tempo, que dispo-
+nibiliza informações meteorológicas atualizadas, comparativos com dados históricos e alertas
+sobre mudanças climáticas (Figura 5). Esse recurso foi pensado para auxiliar o agricultor no
+planejamento de suas atividades, evitando prejuízos decorrentes de chuvas inesperadas ou perío-
+dos de estiagem. O acesso a previsões mais precisas contribui para o uso eficiente dos recursos
+naturais e para o aumento da produtividade.
+7
+Figura 5 — Tela de Previsão do Tempo
+Figura 6 — Tela de Notícias do Clima
+O aplicativo também conta com uma Comunidade Virtual, um espaço colaborativo
+em formato de fórum, onde os usuários podem trocar informações, experiências e dúvidas. Essa
+funcionalidade foi inspirada nas entrevistas realizadas na fase de análise, nas quais os agricultores
+ressaltaram que o aprendizado coletivo e a troca de saberes são fundamentais no trabalho rural.
+O fórum busca recriar esse ambiente de cooperação, agora em formato digital, promovendo a
+integração entre os produtores e o fortalecimento das redes locais de conhecimento (Figura 7 e
+Figura 8).
+8
+Figura 7 — Tela do Fórum Comunitário
+Figura 8 — Tela de Postagem no Fórum
+Outra ferramenta de destaque é o Guia de Cultivo, um banco de dados que reúne
+informações detalhadas sobre diversas culturas, abrangendo desde as etapas de plantio até o
+manejo e a colheita. Complementando as demais funções, o Gerenciador de Tarefas e Agenda
+permite que o agricultor planeje suas atividades diárias, defina prazos e monitore o andamento
+de tarefas.
+O design do Planta Check foi orientado pelos princípios de acessibilidade e simplici-
+dade visual, priorizando uma interface limpa, com ícones grandes, cores contrastantes e textos
+curtos. O aplicativo representa uma iniciativa de inovação inclusiva, conectando tecnologia,
+usabilidade e impacto social, fortalecendo a comunidade rural e promovendo práticas agrícolas
+mais sustentáveis.
+9
+4 CONCLUSÃO
+O projeto Planta Check alcançou seus objetivos ao desenvolver uma solução tecno-
+lógica centrada nas necessidades dos agricultores da região de Quixadá, promovendo inclusão
+digital e acesso facilitado a informações agrícolas confiáveis. Por meio da aplicação dos prin-
+cípios de Interação Humano-Computador (IHC), foi possível criar um protótipo funcional que
+integra funcionalidades essenciais, como identificação de pragas com inteligência artificial,
+previsão do tempo, agenda de tarefas, guia de cultivo e fórum comunitário. Esses recursos
+demonstraram potencial para apoiar o cotidiano do agricultor, aumentar a eficiência das práticas
+agrícolas e fortalecer a troca de conhecimentos entre produtores.
+Além disso, o projeto evidenciou a importância de alinhar tecnologia a contextos
+sociais específicos, mostrando que o design centrado no usuário pode resultar em soluções
+acessíveis, intuitivas e de impacto real. O Planta Check consolidou-se como uma iniciativa
+de inovação inclusiva, conectando universidade e comunidade rural e contribuindo para a
+disseminação de práticas agrícolas mais informadas e sustentáveis.
+5 CONSIDERAÇÕES FINAIS
+Para o futuro, o Planta Check prevê a ampliação de suas funcionalidades, incluindo
+a integração com sensores de umidade do solo e sistemas de monitoramento por geolocalização,
+permitindo uma análise mais precisa das condições do cultivo. Também estão planejados recursos
+de uso offline, visando atender comunidades com conectividade limitada, além da expansão
+do banco de dados de pragas, doenças e culturas regionais. Essas melhorias visam tornar o
+aplicativo ainda mais completo e adaptado à realidade do campo. Assim, o projeto reforça seu
+compromisso com a inovação inclusiva e com os princípios da ODS 9 – Indústria, Inovação e
+Infraestrutura, consolidando-se como uma iniciativa que conecta tecnologia, sustentabilidade e
+desenvolvimento social.

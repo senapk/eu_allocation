@@ -1,0 +1,49 @@
++AUTONOMIA: UMA ABORDAGEM MULTIDISCIPLINAR DO PET-TI CONEXÃO DE SABERES 
+NO DESENVOLVIMENTO DE UM ECOSSISTEMA IOT PARA ADESÃO MEDICAMENTOSA 
+ 
+Ana Beatriz Cláudio Machado, Marcus Vinicius Alves Nogueira, Maurício Miranda Carneiro, Ana Lívia 
+da Silveira Lopes, Prof. Ma. Lana Beatriz Medeiros de Mesquita, Prof. Dra. Maria Viviane de 
+Menezes 
+ 
+{anabclaum, marcusnogueira, mauriciomiranda, slopeslivia}@alu.ufc.br, {lana.mesquita, 
+vivianemenezes}@ufc.br 
+ 
+RESUMO 
+ 
+O envelhecimento populacional e a prevalência de doenças crônicas aumentaram o desafio da 
+polifarmácia, o uso de múltiplos medicamentos que frequentemente leva à baixa adesão ao 
+tratamento. Esta baixa adesão é causada principalmente pelo esquecimento e pela complexidade do 
+gerenciamento, um problema agravado pela falta de soluções tecnológicas que sejam 
+simultaneamente físicas, digitais e acessíveis para públicos vulneráveis, como idosos ou pessoas 
+com baixa literacia digital. Diante deste cenário, o projeto +Autonomia, originado em um Trabalho de 
+Conclusão de Curso (TCC) e incubado no Programa de Educação Tutorial - Tecnologia da 
+Informação (PET-TI), tem como objetivo desenvolver um ecossistema de Internet das Coisas (IoT) 
+para apoio à adesão medicamentosa. A solução visa promover maior autonomia, segurança e 
+cuidado contínuo para pacientes em polifarmácia, com foco especial em acessibilidade cognitiva e 
+inclusão. O projeto fundamenta-se nos princípios do Design Centrado no Usuário (DCU) e da 
+acessibilidade, utilizando conceitos de affordances e significantes para reduzir a carga cognitiva. A 
+solução é composta por três componentes integrados: uma caixa de medicamentos inteligente com 
+sensores e LEDs, um aplicativo móvel para gerenciamento e um aplicativo para smartwatch para 
+notificações. Um sistema visual coeso, associando cores e ícones aos turnos do dia, é aplicado em 
+todas as interfaces para garantir um uso intuitivo e independente de texto. O desenvolvimento do 
+projeto no PET-TI fortalece a multidisciplinaridade e a "conexão de saberes" do programa, unindo 
+uma Product Owner (P.O.) do curso de Design Digital a integrantes dos cursos de Engenharia da 
+Computação e Engenharia de Software. A equipe está atualmente na fase de desenvolvimento de 
+hardware e software, empregando metodologias ágeis e ferramentas de gerenciamento para 
+orquestrar o trabalho do time multidisciplinar. O processo iniciou com uma investigação contextual 
+etnográfica e análise de entrevistas com profissionais da saúde para definir os requisitos, que 
+evoluíram para protótipos de alta fidelidade e agora para a implementação do MVP (Produto Mínimo 
+Viável). Como resultados esperados, além do aprendizado conjunto proporcionado pelo ambiente do 
+PET, almejamos entregar o TCC 2 (que incluirá a avaliação de usabilidade da solução) e o MVP 
+funcional do projeto, com o aplicativo móvel e o hardware (baseado em ESP32) se comunicando, até 
+dezembro. Após a entrega do MVP, o próximo passo será realizar avaliações formais de usabilidade 
+com o público-alvo para coletar feedback e orientar melhorias. Este projeto servirá como uma 
+contribuição prática para um problema real de saúde pública, oferecendo uma solução acessível que 
+preenche a lacuna entre o físico e o digital. Além disso, o +Autonomia funcionará como um projeto 
+"guarda-chuva" dentro do campus, servindo de base para a submissão de artigos em diversas áreas 
+(como Saúde Digital, IoT e Interação Humano-Computador) que pretendemos submeter nos 
+congressos de 2026, fortalecendo a pesquisa interdisciplinar e demonstrando o impacto positivo da 
+integração entre ensino, pesquisa e extensão. 
+  
+Palavras-chave: polifarmácia; design centrado no usuário; internet das coisas aplicada à saúde; 
+ODS: 3. Saúde e Bem-Estar. 

@@ -1,0 +1,318 @@
+IMPACTO DO PRÉ-TREINAMENTO VIA MLM NA CLASSIFICAÇÃO DE NOTÍCIAS
+FALSAS COM BERTIMBAU
+Victor Emanuel de Sousa Costa*
+Lívia Almada Cruz**
+Décio Gonçalves de Aguiar Neto ***
+RESUMO
+A disseminação de notícias falsas exige métodos eficazes de classificação. Modelos como o
+BERTimbau, embora robustos, podem sofrer com a lacuna de domínio ao serem aplicados a
+corpora específicos como o jornalístico. Este trabalho investiga se o pré-treino via Masked
+Language Modeling (MLM), aplicado ao BERTimbau utilizando o corpus FakeRecogna 2.0,
+melhora a performance na classificação binária de notícias (falsas/verdadeiras). Foi realizada
+uma comparação experimental usando validação cruzada de 10 folds (StratifiedGroupKFold)
+entre o modelo BERTimbau base e o modelo pré-treinado com notícias jornalísticas reais e
+falsas, ambos utilizados como extratores de características. Os resultados demonstraram um
+ganho substancial com o pré-treinamento: o F1-Score médio aumentou de 0.8441 para 0.9575,
+impulsionado principalmente por um salto na Revocação de 0.7494 para 0.9250, enquanto a
+Precisão também melhorou ligeiramente de 0.9695 para 0.9929. Conclui-se que o pré-treino
+via MLM para um domínio específico é uma etapa metodológica essencial para especializar o
+modelo e alcançar alta performance na detecção de desinformação neste contexto.
+Palavras-chave: notícias falsas. pré-treinamento via MLM. BERTimbau.
+ODS: Indústria, Inovação e Infraestrutura.
+ABSTRACT
+The spread of fake news requires effective classification methods. Models like BERTimbau,
+although robust, may suffer from a domain gap when applied to specific corpora such as
+journalistic ones. This work investigates whether pre-training via Masked Language Modeling,
+applied to BERTimbau using the FakeRecogna 2.0 corpus, improves performance in the binary
+classification of news (fake/true). An experimental comparison was performed using 10-fold
+cross-validation (StratifiedGroupKFold) between the baseline BERTimbau model and the model
+pre-trained with real and fake journalistic news, both used as feature extractors. The results
+demonstrated a substantial gain with the pre-training: the average F1-Score increased from
+0.8441 to 0.9575, mainly driven by a leap in Recall from 0.7494 to 0.9250, while Precision
+also slightly improved from 0.9695 to 0.9929. It is concluded that pre-training via MLM for a
+specific domain is an essential methodological step to specialize the model and achieve high
+performance in disinformation detection in this context.
+Keywords: fake news. MLM pre-training. BERTimbau.
+SDG: Industry, Innovation and Infrastructure.
+*victorwmanuel.costa@alu.ufc.br
+**livia.almada@ufc.br
+***decioneto@unicatolicaquixada.edu.br
+2
+1 INTRODUÇÃO
+A disseminação massiva de notícias falsas tornou-se um desafio global, exigindo
+soluções tecnológicas eficazes para sua contenção (Vosoughi; Roy; Aral, 2018). Modelos de
+linguagem baseados em transformers, como o BERT (Devlin et al., 2019), representam o estado
+da arte em Processamento de Linguagem Natural (PLN). No entanto, modelos pré-treinados em
+corpora genéricos, mesmo os adaptados ao português como o BERTimbau (Souza; Nogueira;
+Lotufo, 2020), podem não capturar totalmente as particularidades do domínio de notícias falsas,
+resultando em uma lacuna de domínio.
+Embora estudos anteriores tenham explorado o fine-tuning de modelos para a classi-
+ficação de notícias falsas usando técnicas como Reinforcement Learning (Tong et al., 2024) ou
+abordagens multimodais (Zhang et al., 2020), permanece a necessidade de investigar o impacto
+específico do pré-treinamento continuado via MLM para o BERTimbau no domínio de notícias
+falsas em português. A questão de pesquisa que norteia este trabalho é: o MLM, assim como
+apresentado em outros trabalhos, também é uma alternativa de pré-treino que pode tornar um
+modelo pré-treinado de forma genérica um melhor classificador para a tarefa de classificação de
+notícias falsas?
+Portanto, este trabalho parte da hipótese de que o pré-treinamento via MLM, eficaz
+em outros contextos (Gururangan et al., 2020), tornará o BERTimbau um classificador mais
+robusto e preciso para a tarefa específica de classificação de notícias falsas em português.
+Para testar essa hipótese, o objetivo é investigar a aplicação do pré-treinamento
+via MLM no BERTimbau, utilizando o corpus FakeRecogna 2.0 4 (Garcia et al., 2024). O
+método consiste em comparar o desempenho de um modelo baseline, o BERTimbau, com o
+modelo resultante do pré-treinamento, utilizando métricas como Acurácia, Precisão, Revocação
+e F1-Score para determinar se a abordagem oferece ganhos de performance mensuráveis.
+2 DESENVOLVIMENTO
+Para validar a hipótese levantada, foi conduzido um estudo experimental quantitativo.
+A metodologia foi estruturada em três etapas principais, detalhadas a seguir.
+2.1 Conjunto De Dados
+Foi utilizado o corpus FakeRecogna 2.0, um dataset massivo e balanceado de notícias
+em português brasileiro. O corpus é composto por 52.800 artigos, divididos igualmente em
+26.400 notícias reais e 26.400 notícias falsas. As notícias falsas foram coletadas de 9 agências
+de checagem de fatos ativas no Brasil, enquanto as notícias reais foram extraídas das principais
+plataformas de mídia brasileiras (Garcia et al., 2024).
+O protocolo experimental, mencionado na introdução, consistiu em uma validação
+cruzada de 10 folds baseada em grupos (StratifiedGroupKFold). A escolha deste método é uma
+decisão metodológica para garantir a robustez da avaliação em um corpus de notícias. Em
+conjuntos de dados desta natureza, existe um risco de vazamento de dados, onde um modelo de
+classificação poderia aprender a identificar uma notícia não pelo seu conteúdo, mas sim pelo
+estilo de escrita ou viés de uma fonte/autor específico. Um modelo treinado em 10 notícias
+da “Fonte A” e validado em outras 5 notícias da mesma “Fonte A” poderia, por exemplo,
+simplesmente memorizar o padrão estilístico da fonte, inflando artificialmente suas métricas de
+desempenho.
+4https://huggingface.co/datasets/recogna-nlp/fakerecogna2-extrativa
+3
+Para mitigar esse risco de overfitting, o StratifiedGroupKFold funciona da seguinte
+maneira: primeiramente, ele agrupa todas as notícias do corpus pela sua fonte/autor. Em seguida,
+ao criar os 10 folds, ele garante que todas as notícias de um mesmo grupo permaneçam juntas,
+ou no conjunto de treino ou no conjunto de validação, mas nunca em ambos simultaneamente.
+Como resultado, o modelo é sempre treinado em um conjunto de fontes e validado em um
+conjunto de fontes completamente distintas. Isso força o modelo a aprender a generalizar o
+que define uma notícia falsa, independentemente de quem a escreveu, tornando as métricas de
+desempenho obtidas uma estimativa mais realista e confiável da sua capacidade de generalização.
+2.2 Pré-Treino Do Modelo De Linguagem
+O modelo BERTimbau utilizado foi pré-treinado em um vasto corpus genérico de
+português brasileiro. Contudo, o domínio linguístico de notícias, e em particular o de notícias
+falsas, possui um estilo de escrita próprio que pode não estar adequadamente representado nesse
+corpus genérico. Esta lacuna de domínio pode limitar a capacidade do modelo de capturar as
+nuances sutis que diferenciam textos verdadeiros de falsos.
+Para mitigar essa lacuna, o modelo BERTimbau foi submetido a uma etapa de pré-
+treinamento via MLM. Nesta etapa, o modelo foi alimentado com o corpus textual completo do
+FakeRecogna 2.0. O algoritmo de MLM mascara aleatoriamente uma porcentagem das palavras
+em cada sentença e força o modelo a prever a palavra original com base no contexto bidirecional.
+Ao forçar o modelo a realizar essa tarefa exclusivamente em textos de notícias, ele
+aprende as relações semânticas e o vocabulário específico do domínio jornalístico. O objetivo
+foi especializar o entendimento contextual do modelo, transformando-o em um modelo com
+conhecimento em termos jornalísticos, criando assim um ponto de partida mais robusto e
+informado para a tarefa de classificação subsequente.
+2.3 Avaliação Comparativa
+Para mensurar objetivamente o impacto do pré-treinamento, foi adotada uma aborda-
+gem de extração de características. Esta etapa utilizou o protocolo de validação cruzada de 10
+folds detalhado anteriormente para treinar e avaliar os dois modelos: o baseline e o pré-treinado
+com notícias reais e falsas.
+Em vez de realizar um fine-tuning completo, que atualizaria todos os parâmetros do
+Transformer, optou-se por congelar todas as camadas do BERTimbau em ambos os modelos.
+Desta forma, treinou-se apenas a camada final de classificação. Esta técnica permite utilizar
+o modelo Transformer puramente como um extrator de características, convertendo o texto de
+entrada em um vetor de alta dimensão, e então treinando um classificador linear simples sobre
+essas características.
+Foram executados dois experimentos paralelos sob este regime: o Experimento A
+(Baseline) utilizou o modelo BERTimbau Base com camadas congeladas, enquanto o Expe-
+rimento B (Pré-treinado) empregou o modelo com pré-treinamento via MLM, também com
+camadas congeladas. Ambos foram submetidos ao mesmo processo de treino e avaliação,
+utilizando os mesmos 10 folds.
+A validação da comparação foi assegurada pela manutenção de hiperparâmetros
+iguais para ambos os experimentos. O classificador de cada fold foi treinado por um número
+fixo de 4 épocas e a mesma semente de aleatoriedade. Esta última garante que a divisão dos
+folds e a inicialização da camada de classificação fossem idênticas, isolando a qualidade das
+características geradas pela adaptação de domínio como a única variável significativa.
+4
+O desempenho final de cada abordagem foi determinado pela média e pelo desvio
+padrão das métricas de Acurácia, Precisão, Revocação e F1-Score, calculadas exclusivamente
+sobre os conjuntos de teste de cada fold.
+3 RESULTADOS E DISCUSSÃO
+Os resultados obtidos nos 10 folds de teste revelaram uma diferença de desempenho
+massiva e estatisticamente significativa entre as duas abordagens. A Tabela 1 apresenta um
+resumo comparativo das médias e desvios padrão das métricas de avaliação.
+Tabela 1 — Comparativo detalhado das métricas de teste entre o Modelo Base e o Modelo Pré-Treinado.
+Acurácia
+Precisão
+Revocação
+F1-Score
+fold
+Base
+Pré-treinado
+Base
+Pré-treinado
+Base
+Pré-treinado
+Base
+Pré-treinado
+1
+0.7802
+0.9426
+0.9774
+0.9958
+0.7379
+0.9310
+0.8409
+0.9623
+2
+0.7951
+0.9353
+0.9735
+0.9940
+0.7604
+0.9234
+0.8538
+0.9574
+3
+0.7660
+0.9407
+0.9787
+0.9964
+0.7184
+0.9281
+0.8286
+0.9610
+4
+0.7624
+0.9389
+0.9799
+0.9958
+0.7128
+0.9263
+0.8253
+0.9598
+5
+0.7711
+0.9319
+0.9750
+0.9957
+0.7279
+0.9174
+0.8335
+0.9550
+6
+0.7947
+0.9401
+0.9728
+0.9947
+0.7605
+0.9289
+0.8537
+0.9607
+7
+0.7692
+0.9163
+0.9792
+0.9964
+0.7222
+0.8968
+0.8313
+0.9440
+8
+0.7869
+0.9143
+0.9731
+0.9963
+0.7500
+0.8945
+0.8471
+0.9426
+9
+0.7810
+0.9352
+0.9782
+0.9965
+0.7384
+0.9209
+0.8415
+0.9572
+10
+0.8242
+0.9603
+0.9070
+0.9670
+0.8655
+0.9831
+0.8858
+0.9750
+Média
+0.7831
+0.9356
+0.9695
+0.9929
+0.7494
+0.9250
+0.8441
+0.9575
+Desvio
+(± 0.0175)
+(± 0.0125)
+(± 0.0210)
+(± 0.0087)
+(± 0.0418)
+(± 0.0229)
+(± 0.0168)
+(± 0.0087)
+A análise do Modelo Base identificou um desempenho desequilibrado: sua alta
+Precisão (0.9695) mostra que ele raramente errava ao classificar uma notícia como Falsa, mas
+a baixa Revocação (0.7494) indica que ele deixou passar 25% de todas as notícias realmente
+Falsas, classificando-as como Verdadeiras.
+O Modelo pré-treinado não apenas corrigiu essa deficiência, mas superou o baseline
+em todas as métricas. O ganho mais expressivo ocorreu na Revocação, que saltou de 0.7494
+para 0.9250. Isso demonstra que a especialização no domínio permitiu ao modelo predizer
+corretamente a vasta maioria das notícias falsas que o modelo base deixava passar.
+Notavelmente, este ganho de Revocação não resultou em um trade-off de perda de
+Precisão. Pelo contrário, a Precisão também aumentou, atingindo um valor de 0.9929. O modelo
+pré-treinado se tornou não apenas mais sensível, mas também mais específico, cometendo menos
+erros de “falsos positivos”.
+Como consequência direta dessa melhoria, o F1-Score disparou de 0.8441 para
+0.9575. Além disso, o desvio padrão de todas as métricas no modelo pré-treinado foi signifi-
+cativamente menor, indicando um desempenho não apenas superior, mas também muito mais
+estável e confiável entre os diferentes grupos de fontes de notícias.
+4 CONCLUSÃO
+Este trabalho investigou se o pré-treinamento via MLM no modelo BERTimbau
+resultaria em um classificador de notícias falsas mais robusto para o corpus FakeRecogna 2.0. A
+5
+questão de pesquisa foi respondida afirmativamente, com o modelo pré-treinado demonstrando
+ganhos de performance.
+Os resultados confirmaram que a principal limitação do modelo baseline (Revocação
+de 0.7494) foi superada pelo modelo pré-treinado, que alcançou uma Revocação de 0.9250, sem
+comprometer e, de fato, melhorando a Precisão (0.9929). Isso culminou em um F1-Score médio
+de 0.9575, representando um avanço significativo em relação ao baseline (0.8441).
+Conclui-se que a especialização do modelo no “domínio” das notícias falsas, através
+do pré-treinamento via MLM, foi crucial para discernir eficazmente as nuances entre textos
+verdadeiros e falsos. A experimentação demonstrou que o desempenho obtido ao usar um
+modelo genérico como extrator de características é inferior para esta tarefa. A especialização via
+pré-treinamento no domínio específico mostrou-se, portanto, uma etapa metodológica importante
+para obter resultados superiores na detecção de notícias falsas.
+Como trabalhos futuros, sugere-se a investigação de um fine-tuning completo, descon-
+gelando todas as camadas, do modelo pré-treinado. Uma comparação direta com a abordagem de
+extração de características aqui utilizada poderia determinar se é possível obter ganhos adicionais
+de performance.
+REFERÊNCIAS
+DEVLIN, Jacob et al. Bert: Pre-training of deep bidirectional transformers for language
+understanding. In: PROCEEDINGS of the 2019 conference of the North American chapter of
+the association for computational linguistics: human language technologies, volume 1 (long and
+short papers). [S. l.: s. n.], 2019. p. 4171–4186.
+GARCIA, Gabriel Lino et al. Text summarization and temporal learning models applied to
+portuguese fake news detection in a novel Brazilian corpus dataset. In: PROCEEDINGS of the
+16th International Conference on Computational Processing of Portuguese-Vol. 1. [S. l.: s. n.],
+2024. p. 86–96.
+GURURANGAN, Suchin et al. Don’t Stop Pretraining: Adapt Language Models to
+Domains and Tasks. [S. l.: s. n.], 2020. arXiv: 2004.10964 [cs.CL]. Disponível em
+https://arxiv.org/abs/2004.10964.
+SOUZA, Fábio; NOGUEIRA, Rodrigo; LOTUFO, Roberto. BERTimbau: pretrained BERT
+models for Brazilian Portuguese. In: SPRINGER. BRAZILIAN conference on intelligent
+systems. [S. l.: s. n.], 2020. p. 403–417.
+TONG, Yu et al. MMDFND: Multi-modal multi-domain fake news detection. In:
+PROCEEDINGS of the 32nd ACM International Conference on Multimedia. [S. l.: s. n.], 2024.
+p. 1178–1186.
+VOSOUGHI, Soroush; ROY, Deb; ARAL, Sinan. The spread of true and false news online.
+science, American Association for the Advancement of Science, v. 359, n. 6380, p. 1146–1151,
+2018.
+ZHANG, Tong et al. BDANN: BERT-based domain adaptation neural network for multi-modal
+fake news detection. In: IEEE. 2020 international joint conference on neural networks (IJCNN).
+[S. l.: s. n.], 2020. p. 1–8.

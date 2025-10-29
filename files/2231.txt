@@ -1,0 +1,153 @@
+APLICAÇÃO DE RFID E ELETROMAGNETISMO EM UM SISTEMA
+AUTOMATIZADO DE REGISTRO DE PONTO
+Nathalia de Oliveira Lima*
+Maria Eduarda Almeida Rodrigues**
+Thiago Werlley B. da Silva ***
+Antonio Joel R. de Castro (Orientador)†
+RESUMO
+Este artigo apresenta o desenvolvimento de um sistema automatizado de registro de ponto
+utilizando tecnologia RFID, integrando os princípios do eletromagnetismo para demonstrar
+a aplicação prática da Lei de Faraday. O sistema utiliza o microcontrolador ESP32, o leitor
+MFRC522 e armazenamento em nuvem por meio do Google Sheets. Os testes mostraram
+operação estável, baixa latência e reconhecimento consistente das tags. O projeto demonstra
+a relação entre teoria física e sistemas embarcados, oferecendo uma solução educacional e de
+baixo custo, adaptável a diferentes aplicações.
+Palavras-chave: RFID. Eletromagnetismo. ESP32. Automação.
+ODS: Educação de Qualidade
+ABSTRACT
+This article presents the development of an automated attendance registration system using
+RFID technology, integrating the principles of electromagnetism to demonstrate the practical
+application of Faraday’s Law. The system uses the ESP32 microcontroller, the MFRC522
+reader, and cloud storage via Google Sheets. Tests showed stable operation, low latency, and
+consistent tag recognition. The project demonstrates the relationship between physical theory and
+embedded systems, offering an educational and low-cost solution that is adaptable to different
+applications.
+Keywords: RFID. Electromagnetism. ESP32. Automation.
+SDG: Quality Education
+1 INTRODUÇÃO
+Com o avanço da tecnologia e a crescente demanda por automação, sistemas de
+controle de acesso e registro de ponto eficientes tornaram-se essenciais. A Identificação por
+Rádio Frequência (RFID) destaca-se como uma alternativa promissora, oferecendo agilidade,
+precisão e segurança (Finkenzeller, 2010).
+Este trabalho propõe o desenvolvimento de um sistema automatizado de registro de
+ponto baseado em RFID, explorando os princípios físicos do eletromagnetismo que possibilitam
+*nathalialima09@alu.ufc.br
+**mariaeduardarodrigues23@alu.ufc.br
+***thiagowerlley@ufc.br
+†joelcastro@fisica.ufc.br
+2
+seu funcionamento. O sistema opera pelo acoplamento indutivo entre leitor e tag, gerando um
+fluxo magnético, conforme a Lei de Faraday na equação (1) (Griffiths, 2017).
+ε = −dΦB
+dt
+(1)
+sendo ε é a Força Eletromotriz induzida no cartão (tag); ΦB é o fluxo magnético gerado pelo
+leitor que atravessa a área da tag; o termo dΦB
+dt representa a taxa de variação desse fluxo no tempo
+(t), sendo o elemento que induz a FEM; e o sinal negativo reflete a Lei de Lenz, indicando que a
+FEM induzida se opõe à variação do fluxo. Esta indução permite tanto a alimentação do cartão
+quanto a comunicação digital.
+A proposta integra três componentes principais: o subsistema físico de acoplamento
+magnético, a plataforma de processamento baseada na ESP32 e a interface de comunicação com
+a nuvem. O objetivo é demonstrar a aplicação prática dos conceitos físicos na construção de um
+sistema funcional, avaliando sua confiabilidade, tempo de resposta e eficiência energética.
+2 DESENVOLVIMENTO
+2.1 Princípios De Funcionamento Do RFID
+A tecnologia RFID baseia-se na comunicação por ondas de rádio entre um leitor e um
+transponder (tag). O leitor emite um campo eletromagnético alternado, que induz uma corrente
+elétrica na antena do transponder, ativando-o. A energia recebida permite que o transponder
+envie um código identificador (UID) de volta ao leitor (Finkenzeller, 2010).
+2.2 Eletromagnetismo No RFID
+A interação entre o leitor e o transponder RFID é explicada pela Lei de Faraday da
+Indução Eletromagnética, conforme a equação 2 (Nikitin; Rao, 2006; Griffiths, 2017).
+ε = −N dΦB
+dt
+(2)
+onde N é o número de espiras da bobina. A antena do leitor gera um campo magnético alternado
+de 13,56 MHz, e a aproximação da tag permite o acoplamento indutivo, transferindo energia e
+possibilitando a comunicação.
+3 METODOLOGIA
+O sistema foi implementado utilizando um ESP32, leitor MFRC522, LCD 16x2 e
+integração com Google Sheets via API. O funcionamento envolve conexão Wi-Fi, leitura de tags
+RFID, comunicação HTTPS e atualização automática dos registros (Buschken, 2021).
+3
+Figura 1 — Funcionamento do sistema de registro de ponto.
+A Figura 1 ilustra o fluxo de trabalho automatizado do sistema de registro de
+ponto. O processo inicia-se com a tentativa de conexão Wi-Fi. Se a conexão for estabelecida
+(Connecting), o sistema inicializa o módulo MFRC522. O ciclo de operação é contínuo e o
+módulo tenta realizar a leitura do cartão (Read Card). Caso a leitura seja bem-sucedida (Yes),
+o sistema prossegue para Perform Card Lookup, que executa a requisição HTTPS à API
+do Google Sheets. A etapa de Success? verifica a resposta do servidor: se o registro for confir-
+mado (Yes), o status é definido como PONTO REGISTRADO. Em qualquer outro caso (leitura
+falha, conexão à API falha ou erro de processamento), o fluxo segue para Erro. Ambos os
+caminhos (Ponto Registrado ou Erro) conduzem ao estado Ponto Eletrônico,
+que representa a exibição da informação no display LCD e o retorno ao ciclo de monitoramento
+do MFRC522, garantindo a continuidade do serviço.
+4 DESENVOLVIMENTO E TESTES
+O código foi escrito em linguagem C, utilizando o framework ESP-IDF. A fun-
+ção principal, process_card_lookup(), gerencia a leitura da tag, a comunicação com o
+servidor e a exibição no display LCD.
+Código-fonte 1 — leitura da tag e a comunicação com o servidor
+1 // Trecho simplificado
+2 void process_card_lookup(const char *card_id) {
+3
+char url_buffer[256];
+4
+snprintf(url_buffer, sizeof(url_buffer), "%s?uid=%s", scriptURL,
+4
+card_id);
+5
+esp_http_client_config_t config = { .url = url_buffer };
+6
+esp_http_client_handle_t client = esp_http_client_init(&config);
+7
+if (esp_http_client_perform(client) == ESP_OK) {
+8
+// Parse JSON e atualiza display
+9
+} else {
+10
+// Trata erro de conexao
+11
+}
+12
+esp_http_client_cleanup(client);
+13 }
+O Código-fonte 1 descreve a função process_card_lookup(), que gerencia a
+comunicação com a nuvem (Google Sheets) via protocolo HTTP. A função inicia a construção
+da URL de requisição ao anexar o identificador da tag (card_id) como parâmetro de consulta
+ao endereço base (scriptURL) através da função snprintf(). Em seguida, a stack HTTP do
+ESP-IDF é configurada e inicializada, e o comando esp_http_client_perform(client)
+executa a requisição GET, enviando os dados do ponto. O microcontrolador verifica o retorno:
+se a requisição for bem-sucedida (ESP_OK), o payload (resposta do servidor) é processado
+para atualizar o display; caso contrário, um erro de conexão é tratado. Ao final, a chamada
+a esp_http_client_cleanup(client) é crucial para liberar os recursos de memória
+alocados pela requisição.
+Os testes mostraram uma distância de leitura entre 3 e 4 cm e taxa de reconhecimento
+de 95% (Box; Hunter; Hunter, 2005). O tempo de resposta foi de 3 a 5 segundos, com boa
+estabilidade e reconexão automática à rede.
+5 CONSIDERAÇÕES FINAIS
+Portanto, o sistema permitiu observar experimentalmente o acoplamento indutivo e a
+relação entre potência e distância. A presença de metais próximos reduziu o alcance, confirmando
+conceitos de blindagem eletromagnética.
+Conclui-se que o projeto apresentou uma síntese eficaz entre teoria e prática, demons-
+trando a aplicação da Lei de Faraday em sistemas embarcados. O sistema se mostrou estável,
+acessível e educacional, podendo ser expandido para controle de acesso multimodal.
+REFERÊNCIAS
+BOX, George E. P.; HUNTER, J. Stuart; HUNTER, William G. Statistics for Experimenters. 2.
+ed. New Jersey: Wiley, 2005.
+BUSCHKEN, Gregor. Embedded Systems Design. New York: Springer, 2021.
+FINKENZELLER, Klaus. Fundamentos de RFID. 3. ed. São Paulo: Ed. Érica, 2010.
+GRIFFITHS, David J. Introduction to Electrodynamics. 4. ed. Cambridge: Cambridge
+University Press, 2017.
+NIKITIN, Pavel V.; RAO, K. V. S. Theory and measurement of backscattering from RFID tags.
+IEEE Antennas and Propagation Magazine, v. 48, n. 6, 2006.
+5
+AGRADECIMENTOS
+O presente trabalho foi realizado com o apoio do Programa Institucional de Bolsas de
+Iniciação Científica (PIBIC Mulher) da Universidade Federal do Ceará (UFC), o que foi essencial
+para o desenvolvimento desta pesquisa. Agradecemos à instituição, especialmente à UFC Campus
+Quixadá, pelo incentivo à pesquisa científica e pela disponibilização da infraestrutura necessária
+para o estudo. Também é prestada a gratidão aos docentes, Professor Dr. Thiago Werlley B. da
+Silva e Professor Dr. Antonio Joel R. de Castro, pelo inestimável suporte técnico, científico e
+pela dedicação durante todas as etapas da pesquisa.

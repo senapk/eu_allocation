@@ -1,0 +1,41 @@
+STORYTELLING DE DADOS: UMA EXPERIÊNCIA DE INICIAÇÃO
+ACADÊMICA NA UFC
+Emanuel Álvaro Moreira Mendes, Carlos Igor Ramos Bandeira
+alvaromendes@alu.ufc.br, carlosigor@ufc.br
+RESUMO
+Este relato tem como objetivo apresentar o desenvolvimento de um projeto realizado
+durante a Bolsa de Iniciação Acadêmica (BIA), vinculado à Universidade Federal do Ceará,
+que teve como foco o storytelling de dados, área de grande relevância para nossa formação
+acadêmica e que contribui diretamente para a capacitação na área de Ciência de Dados, na qual
+pretendo atuar profissionalmente. O objetivo do projeto consistiu em compreender e aplicar
+técnicas de comunicação visual capazes de transformar dados em informações acessíveis e de
+fácil interpretação, buscando não apenas representar os dados de forma visualmente atrativa,
+mas também promover maior compreensão, apoiar a análise crítica e contribuir para uma
+tomada de decisão mais assertiva por parte dos usuários.
+Além disso, o trabalho procura
+evidenciar a importância da comunicação visual como ferramenta estratégica para tornar
+conteúdos complexos mais intuitivos e significativos, adequando-os ao perfil e às necessidades
+do público-alvo.
+Como fundamentação teórica, utilizou-se o livro Storytelling com Dados,
+que forneceu embasamento conceitual sobre boas práticas de apresentação e visualização de
+informações. Em seguida, a equipe realizou um curso básico do software Tableau disponível
+online, o que possibilitou aprofundar o conhecimento adquirido e aplicar, na prática, os conceitos
+estudados. A partir desse preparo, estruturamos e desenvolvemos um minicurso sobre o uso
+do software Tableau voltado à capacitação de outros bolsistas da universidade, priorizando
+a disseminação de habilidades em análise e visualização de dados.
+O processo envolveu
+planejamento das aulas, elaboração de materiais de apoio, garantindo que os participantes
+pudessem aplicar os conteúdos em seus contextos acadêmicos e de pesquisa. Como resultados
+esperados, buscamos fortalecer as competências técnicas e analíticas dos bolsistas e, ao mesmo
+tempo, aprimorar a capacidade de comunicar informações complexas de maneira clara e
+acessível. O projeto também possibilitou o desenvolvimento de habilidades como organização,
+planejamento e trabalho em equipe, que são essenciais tanto na vida acadêmica quanto
+profissional.
+De forma geral, a experiência mostrou a importância de unir teoria e prática
+para compreender melhor o storytelling de dados. Com base nos conceitos do livro Storytelling
+com Dados e utilizando o software Tableau como ferramenta de apoio, conseguimos elaborar
+um minicurso que não só capacitou outros bolsistas a transformar dados em narrativas visuais
+mais simples e objetivas, como também ajudou a fortalecer competências interpessoais, como
+comunicação e trabalho em equipe.
+Palavras-chave: Storytelling. Tableau. Ciência de Dados.
+ODS: Educação de qualidade.

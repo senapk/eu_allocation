@@ -1,0 +1,281 @@
+ 
+ 
+ 
+Ferramenta de Apoio ao Ensino de Portas Lógicas: Um Estudo com o Jogo Minecraft 
+ 
+Ana Cecília Souza Barbosa1 
+Juliana Souza Barbosa2 
+Kayky Martins de Lima3 
+Moacir Silva Abreu4 
+Wellington do Nascimento lima5 
+Antonia Diana Braga Nogueira6 
+ 
+RESUMO 
+ 
+O presente trabalho tem como objetivo apresentar uma proposta de ensino que utiliza o jogo 
+Minecraft como ferramenta de apoio pedagógico para os conceitos introdutórios de portas 
+lógicas. O projeto teve como objetivo despertar o interesse dos estudantes pela área 
+tecnológica promovendo um aprendizado mais engajado, dinâmico e significativo. A 
+metodologia adotada foi desenvolvida em três etapas: exposição teórica, desafios interativos 
+no ambiente do jogo e discussão coletiva dos resultados. A aplicação ocorreu em três turmas 
+de escolas públicas do Ceará, totalizando 39 estudantes, com idades entre 15 e 19 anos. Foram 
+utilizados recursos complementares, como apresentações em slides e questionários de 
+avaliação, a fim de verificar a efetividade da proposta. Os resultados obtidos demonstraram 
+que o uso do Minecraft contribuiu de forma expressiva para a compreensão dos conceitos 
+abordados, mantendo o interesse e a participação dos alunos durante toda a atividade. Os 
+dados coletados evidenciaram que a abordagem lúdica favoreceu a fixação do conteúdo e 
+estimulou o raciocínio lógico, comprovando o potencial dos jogos digitais como instrumentos 
+pedagógicos no ensino de Tecnologia da Informação. Conclui-se que metodologias baseadas 
+em ambientes interativos, além de reforçarem o aprendizado teórico, tornam o processo 
+educacional mais atrativo e acessível, promovendo a integração entre educação, inovação e 
+tecnologia. 
+ 
+Palavras-chave: Jogos na Educação. Portas Lógicas. Tecnologia da Informação. 
+ODS: Educação de Qualidade 
+ 
+ABSTRACT 
+ 
+This paper aims to present a teaching proposal that uses the game Minecraft as a pedagogical 
+support tool for introducing the basic concepts of logic gates. The project sought to stimulate 
+students’ interest in the technological field by promoting a more engaging, dynamic, and 
+meaningful learning experience. The adopted methodology was developed in three stages: 
+theoretical exposition, interactive challenges within the game environment, and collective 
+discussion of the results. The activity was carried out in three classes from public schools in 
+6 diana@ufc.br. 
+5 wl3968968@gmail.com 
+4 moacir.abreu@alu.ufc.br 
+3 kaykymdlima@alu.ufc.br 
+2 jubarbosa@alu.ufc.br 
+1 aceciliasb06@alu.ufc.br 
+ 
+ 
+2 
+Ceará, Brazil, totaling 39 students aged between 15 and 19 years. Complementary resources, 
+such as slide presentations and evaluation questionnaires, were used to verify the 
+effectiveness of the proposal. The results showed that the use of Minecraft significantly 
+contributed to understanding the proposed concepts, maintaining students’ interest and 
+participation throughout the activity. The collected data revealed that the playful approach 
+enhanced content retention and stimulated logical reasoning, confirming the potential of 
+digital games as pedagogical tools in Information Technology education. It is concluded that 
+methodologies based on interactive environments, in addition to reinforcing theoretical 
+learning, make the educational process more attractive and accessible, promoting integration 
+between education, innovation, and technology. 
+ 
+Keywords: Educational Games. Logic Gates. Information Technology. 
+SDG: Quality Education 
+ 
+1 INTRODUÇÃO 
+ 
+Nos dias atuais, é inegável dizer que a tecnologia da informação está presente em 
+nosso modo de viver em sociedade. Nesse viés, com base em Veen e Vrakking (2009), é de 
+suma relevância que durante a formação de novos indivíduos, a partir do século XXI, tais 
+ferramentas tecnológicas estejam ligadas a essas novas formas de ensino para esse público. 
+Nesse contexto, a reinvenção de novas práticas de ensino é fundamental para aproximar tal 
+público a descobrir o mundo ao seu redor. Isso fica evidente no constante avanço de técnicas 
+digitais de ensino envolvendo mídias audiovisuais, como vídeos em plataformas digitais, ou 
+mesmo em jogos digitais comumente utilizados para o entretenimento, assim coincidindo com 
+a capacidade psicomotora de sua aprendizagem.  
+A proposta de integrar jogos ao ensino está ancorada nas teorias de Vygotsky 
+(1984), que enfatiza o papel da mediação social e cultural na aprendizagem. O espaço lúdico 
+do jogo se apresenta como um território de experimentação, onde o aluno pode desenvolver 
+competências cognitivas e sociais por meio da interação com os colegas e com o ambiente 
+virtual. 
+Desse modo, este trabalho tem como objetivo analisar o uso do jogo do Minecraft 
+sendo ferramenta de apoio ao ensino sobre portas lógicas aplicados a estudantes sem 
+conhecimento prévio na área da tecnologia, cujo objetivo é promover um aprendizado mais 
+engajado e significativo por meio de experiências lúdicas e colaborativas. 
+ 
+2 TRABALHOS RELACIONADOS 
+ 
+Para entender o potencial dos jogos interativos na introdução aos conceitos da 
+Tecnologia da Informação, é fundamental analisar exemplos que já demonstraram eficácia. Os 
+exemplos de sucesso citados por artigos científicos geralmente se enquadram em categorias 
+que traduzem conceitos teóricos em ação prática, aproveitando a natureza digital da TI. Um 
+exemplo disso pode ser visto nos efeitos da Gamificação no processo de ensino na 
+aprendizagem (Pereira, David, 2022), estudo que investigou os efeitos da gamificação no 
+processo de ensino-aprendizagem com alunos do ensino fundamental. Os autores observaram 
+que o uso de plataformas gamificadas contribuiu significativamente para o engajamento dos 
+estudantes, favorecendo a compreensão de conteúdos e o desempenho acadêmico.  
+ 
+Um exemplo da integração lúdica na T.I. é o uso do Minecraft para simular Portas 
+Lógicas e Circuitos Digitais (Moreno, Fagundes & Silva, 2025). A pesquisa, de abordagem 
+científica e aplicada a estudantes de Ciência da Computação, demonstrou que o ambiente 
+ 
+ 
+3 
+interativo do jogo é altamente funcional para o aprendizado ativo e colaborativo, culminando 
+na consolidação e aprofundamento dos conceitos de portas lógicas. Os autores sublinham a 
+eficácia de metodologias que aplicam conteúdos complexos em cenários lúdicos e interativos. 
+ 
+3 METODOLOGIA 
+ 
+Com o objetivo de introduzir um conteúdo essencial na área de tecnologia da 
+informação de forma mais interativa e engajadora para os estudantes, foi elaborado um 
+planejamento estratégico para o desenvolvimento do cenário. A metodologia adotada utilizou 
+o jogo Minecraft, jogo eletrônico desenvolvido pela Mojang Studios, como recurso 
+pedagógico a fim de despertar o interesse dos alunos por meio de elementos visuais, 
+competição saudável e recompensas imediatas. 
+Construa tudo que você puder imaginar, desvende mistérios assustadores e sobreviva 
+à noite no melhor jogo sandbox de aventura. No Minecraft, cada jogada é diferente e 
+cada canto revela aventuras inesquecíveis. Explore e crie seu caminho em um 
+mundo infinito, que pode ser construído com um bloco de cada vez. (Mojang 
+Studios, 2025) 
+ 
+3.1. Escolha da plataforma 
+ 
+A escolha do Minecraft como ferramenta central para a realização da atividade foi 
+definida pelos seguintes critérios: 
+I.​
+Facilidade de manipulação, devido à uma mecânica do jogo que permite a simulação 
+em tempo real de operações com circuitos; 
+II.​
+Proximidade com o público-alvo: por ser uma plataforma já amplamente conhecida e 
+utilizada por adolescentes; 
+ 
+3.2. Criação do cenário no Minecraft 
+ 
+O cenário no Minecraft foi desenvolvido previamente pelos autores do projeto, 
+seguindo as etapas: 
+I.​
+Configuração inicial do mundo: a criação de um mundo totalmente plano para abrigar 
+as construções com a dificuldade pacífica (sem criaturas hostis), o uso do modo 
+criativo com a utilização de comandos ativada (cheats), e a adição de um pacote de 
+modificação do jogo para recursos visuais Dynamic Paintings; 
+II.​
+Preparação da área de ensino: foram delimitadas três áreas principais, uma área de 
+recepção do jogador e de seleção de questões, uma zona de aplicação que listaria as 
+questões e desafios escolhidos, e uma área principal dividida em quatro setores, um 
+para cada tipo de porta lógica (AND, OR, NOT e XOR); 
+III.​
+Construção dos circuitos lógicos: os circuitos foram separados em células individuais, 
+com todos seguindo o mesmo padrão de montagem. Blocos verdes representam a 
+entrada dos sinais, linhas de blocos brancos indicam as correntes de energia, linhas de 
+blocos azuis representam saltos entre correntes, blocos laranjas significam o uso de 
+portas lógicas e blocos de lâmpada para a saída do sinal; 
+IV.​
+Inserção de desafios: foram utilizadas pequenas e simples teorias lógicas para a 
+criação das questões, a dificuldade e complexidade dos circuitos crescia conforme o 
+avanço da apresentação. A visualização por circuitos de redstone cativou a atenção 
+dos participantes e possibilitou rápida compreensão; 
+ 
+ 
+3.3. Contexto e Participantes 
+ 
+ 
+4 
+ 
+A atividade foi aplicada em três turmas, duas turmas do 1°e 2° ano do ensino 
+médio da Escola Estadual de Educação Profissional (EEEP) José Vidal Alves, e uma turma do 
+3° ano do ensino médio do Instituto Federal de Educação, Ciência e Tecnologia do Ceará 
+(IFCE) Campus Quixadá. Ao todo, 39 estudantes participaram da atividade, com idades entre 
+15 e 19 anos, de forma voluntária. Cada atividade teve duração de aproximadamente duas 
+horas e meia, realizadas em uma sala equipada com projetor multimídia e acesso à internet. 
+Além do jogo Minecraft, outros recursos didáticos foram utilizados para 
+complementar a apresentação, como apresentação em slides, para servir de apoio a 
+contextualização teórica das portas lógicas e a visualização dos circuitos.  
+ 
+3.4. Planejamento Didático 
+ 
+O 
+planejamento 
+da 
+apresentação 
+foi 
+estruturado 
+em 
+três 
+momentos 
+complementares7: 
+I.​
+Apresentação Teórica: o momento inicial de introdução aos conceitos de portas lógicas 
+ocorreu junto da demonstração do mundo no Minecraft. Diferentes símbolos, 
+complementos e a introdução ao sistema binário foram apresentados por meio de 
+slides junto de anotações no quadro da sala. 
+II.​
+Atividade Prática: em seguida ocorreu a apresentação dos desafios de circuitos, e os 
+alunos eram convidados pelos facilitadores da dinâmica a oferecer as propostas de 
+solução, das quais quando corretas faziam o estudante ser recompensado com 
+guloseimas. 
+III.​
+Discussão e Avaliação: ao final da atividade, ocorreram debates coletivos acerca da 
+qualidade da apresentação, da perspectiva sobre o material utilizado e sobre os 
+desafios resolvidos. Por último, foi realizada a aplicação de um questionário 
+pós-atividade para obter informações básicas sobre os alunos, qualidade dos 
+conhecimentos prévios, níveis de compreensão e principais fontes de interesse sobre a 
+estratégia abordada. 
+ 
+3.5. Coleta de Dados 
+ 
+A realização da coleta de dados da aplicação do projeto foi feita em duas etapas: 
+I.​
+Observação Direta: por meio de fotos e vídeos, registrando os momentos de 
+participação e colaboração dos estudantes durante a apresentação. 
+II.​
+Questionário: através de questionários digitais e físicos, foram coletados dados dos 
+estudantes acerca dos seguintes tópicos: avaliação da explicação somente quando 
+utilizada de slides, a utilização do Minecraft como ferramenta de representação dos 
+conceitos, momentos de maior interesse da atividade, autoavaliação de entendimento 
+do conteúdo, e as considerações finais do uso de jogos como método de aprendizado. 
+ 
+4 RESULTADOS 
+ 
+Após o encontro para o ensino do conceito sobre portas lógicas, os resultados 
+obtidos da proposta de ensino foram positivos (35 respondentes disseram que o uso do jogo 
+do Minecraft ajudou muito, enquanto 4 disseram que ajudou razoavelmente). O formulário 
+apresentou respostas satisfatórias dos estudantes, que afirmaram ter compreendido tais 
+conceitos com o auxílio dos desafios feitos no ambiente do jogo. 
+7 Arquivos do projeto: 
+https://drive.google.com/drive/folders/1CL4mHm3ySTzz_TduOXJVt6dnu0KsymKl?usp=sharing 
+ 
+ 
+5 
+O projeto demonstrou de forma direta o impacto positivo da metodologia 
+abordada, pois além de ser uma alternativa para o ensino tradicional, também tornou o 
+aprendizado um momento de descontração, permitindo os alunos se divertirem enquanto 
+aprendiam. Além disso, o efeito visual do jogo, assim como a abordagem teórica, 
+contribuíram para o entendimento do conceito, pois manteve o interesse dos alunos ao utilizar 
+ferramentas do jogo para fazerem os desafios e o entendimento formal do conteúdo.  
+ 
+5 DISCUSSÃO 
+ 
+Os resultados obtidos demonstram que o uso do Minecraft como ferramenta 
+didática ajudou significativamente a introduzir os conceitos da lógica booleana (XOR, AND, 
+OR, NOT). Durante as análises, os participantes viam tal lógica de forma prática com o 
+circuitos de redstone, contribuído para o desenvolvimento, envolvimento e visualização 
+concreta do conteúdo abordado, evidenciando que o uso de ambientes virtuais pode favorecer 
+o aprendizado ativo e significativo em disciplinas tradicionalmente teóricas. 
+ 
+6 CONSIDERAÇÕES FINAIS 
+ 
+Neste trabalho, conclui-se que o uso do Minecraft como ferramenta pedagógica 
+contribuiu significativamente para a compreensão dos conceitos introdutórios de computação. 
+A partir da apresentação do cenário desenvolvido utilizando o jogo Minecraft e a interação 
+dos estudantes, foi percebido um estímulo ao aprendizado ativo e o interesse dos estudantes 
+pela área de Tecnologia da Informação. Como trabalhos futuros, propõe-se a aplicação da 
+metodologia em outras disciplinas da área de computação e a integração de métricas de 
+avaliação mais abrangentes, como testes de desempenho, indicadores de motivação e análise 
+de engajamento dos alunos. 
+ 
+REFERÊNCIAS 
+ 
+VEEN, W.; VRAKKING, B. Homo Zappiens: educando na era digital. Porto Alegre: 
+Artmed, 2009. Disponível em: 
+https://dinterrondonia2010.pbworks.com/f/Livro_Homo_Zappiens_completo.pdf. Acesso em: 
+2 out. 2025. 
+ 
+MORENO, D. A.; FAGUNDES, F.; SILVA, A. A. M. Minecraft como ferramenta 
+educacional: simulação de portas lógicas e circuitos digitais. In: Anais do Workshop sobre 
+Educação em Computação (WEI), 2025. 
+ 
+VYGOTSKY, Lev Semenovich. A formação social da mente: o desenvolvimento dos 
+processos psicológicos superiores. 6. ed. São Paulo: Martins Fontes, 1984. 
+ 
+SOUZA NETO, J. S. Jogos digitais e educação: a utilização do jogo Minecraft para o 
+aprendizado de lógica matemática. 2023. 55 f. Artigo (Graduação em Física) – 
+Universidade Católica de Brasília, Brasília, 2023. 
+ 
+PEREIRA, Daniel Gonçalves; DAVID, José Maria N. Os efeitos da gamificação no processo 
+de ensino-aprendizagem. Lynx – Revista de Educação e Direitos Humanos, Juiz de Fora, v. 
+6, n. 10, p. 01–20, 2022. Disponível em: 
+https://periodicos.ufjf.br/index.php/lynx/article/view/39201. Acesso em: 19 out. 2025. 
+ 

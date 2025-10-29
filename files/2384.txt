@@ -1,0 +1,51 @@
+MFUP COMO ESTRATÉGIA DE ENSINO PARA INGRESSANTES NO
+CURSO DE SISTEMAS DE INFORMAÇÃO
+Daniel Jacó dos Santos Pereira, Priscila da Silva Holanda, Iara da Silva Lima, Elysson Alves
+de Lacerda, Mariana Oliveira Felipe, e Rainara Maia Carvalho
+{djacobs, priscila.holanda, iaraslima, elyssonalvs, marianaoliveirafelipe}@alu.ufc.br,
+rainara@ufc.br
+RESUMO
+O Programa de Educação Tutorial de Sistemas de Informação (PET-SI) foi idealizado para
+integrar eixos como ensino, pesquisa e extensão no campus Quixadá da Universidade Federal
+do Ceará (UFC), promovendo uma formação de excelência através de atividades complemen-
+tares que contribuam na formação acadêmica e profissional dos discentes. Em especial, para os
+alunos da disciplina Fundamentos de Programação (FUP), lecionada no primeiro semestre do
+curso de Sistemas de Informação, o PET-SI realiza desde 2024 a Maratona de Fundamentos
+da Programação (MFUP), uma ação que visa fortalecer o aprendizado e o engajamento dos
+ingressantes na área de lógica e programação. O projeto foi desenvolvido a partir de dois pro-
+blemas identificados na universidade: a dificuldade institucional em suprir lacunas de formação
+básica (ensino médio/técnico) e o desafio de acompanhar alunos que se sentem distantes ou
+desengajados da realidade universitária. Assim, a MFUP surgiu como uma oportunidade de
+promover uma complementação de conteúdos e criar um ambiente colaborativo de aprendiza-
+gem, contribuindo para a equidade entre os discentes e para o desenvolvimento das competências
+essenciais à disciplina de FUP. Para o planejamento das atividades, aplicou-se um questionário
+que identificou o interesse dos alunos das turmas 01A e 02A de FUP e a disponibilidade de
+horários, resultando em 39 inscrições. As atividades foram realizadas às terças e quartas-feiras
+do primeiro semestre letivo de 2025, no horário de 13:30 às 15:30. Decidiu-se manter turmas
+separadas por questões de equipamentos e número de monitores, garantindo melhor acompa-
+nhamento. Como estratégia, a MFUP foi inspirada nas competições da Sociedade Brasileira
+de Computação (SBC), mas adaptada para um formato educativo, permitindo consultas pon-
+tuais aos monitores e momentos de aprendizado ativo. Foram montadas 12 equipes de 3 a
+4 participantes, e os encontros semanais foram organizados com repasse de questões e “mini-
+maratonas” para avaliar o progresso e as diferenças de aprendizado entre os grupos. Na etapa
+seguinte, foi aplicada uma dinâmica de ensino ativo baseada no formato Coding Dojo Randori
+(Piloto/Copiloto). Nela, um aluno assumia o papel de “Piloto”, sendo responsável por digitar
+o código, enquanto o restante da turma atuava como um “Copiloto” coletivo, debatendo a es-
+tratégia e guiando o desenvolvimento. A cada cinco minutos, os papéis eram trocados até que
+todos tivessem participado. Essa metodologia favoreceu o raciocínio lógico, a comunicação e o
+trabalho em equipe. Após cada encontro, um questionário anônimo permitia aos alunos relata-
+rem dificuldades, incertezas e aprendizados obtidos, garantindo um feedback contínuo sobre o
+processo. No último encontro, ocorreu a maratona final, com duração de duas horas, utilizando
+a plataforma Beecrowd. A competição contou com 10 questões divididas entre os níveis fácil,
+médio e difícil, sem consulta a materiais externos. Para estimular a disputa saudável, balões
+foram entregues a cada problema resolvido. Em uma das turmas houve uma equipe vencedora,
+e na outra ocorreu um empate entre duas equipes, que dividiram o prêmio — uma caixa de
+chocolates e um bônus na AP3 de Fundamentos de Programação. A análise dos dados coleta-
+dos demonstrou que 75% dos respondentes apresentaram alto grau de satisfação com o projeto.
+Quanto ao aprendizado da linguagem C, 92% relataram alto impacto na aprendizagem, 58%
+consideraram a resolução de questões com ensino ativo o principal método de aprendizado e
+75% destacaram que a experiência foi motivadora para o engajamento na disciplina. Esses re-
+sultados evidenciam a importância da MFUP como ação complementar no processo de ensino,
+contribuindo para uma formação mais sólida, participativa e alinhada aos objetivos do PET-SI.
+Palavras-chave: Maratona. Programação. Ensino. Sistemas de Informação.
+ODS: Educação de Qualidade.

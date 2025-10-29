@@ -1,0 +1,39 @@
+PROJETO DE APADRINHAMENTO DE CALOUROS EM ENGENHARIA DE
+SOFTWARE
+Lizandra Mara de Souza Pinheiro, Davi Sousa Facundo, Maria Beatriz Ribeiro de Castro,
+Pâmella Kyrla de Sousa Neco, Jeferson Kenedy Morais Vieira
+lizandra.pinheiro@alu.ufc.br, davifacundo@alu.ufc.br, becastroribeirode@gmail.com,
+pamellakyrlatech@gmail.com, jefersonkenedy@ufc.br
+RESUMO
+O ingresso no ensino superior representa uma fase de adaptação que pode gerar insegurança
+acadêmica, social e emocional nos estudantes. No curso de Engenharia de Software da UFC,
+identificou-se a necessidade de fortalecer o acolhimento e a integração dos calouros, de modo
+a reduzir a evasão e apoiar a adaptação ao novo ambiente. O objetivo deste projeto é imple-
+mentar um programa de apadrinhamento em que veteranos do terceiro semestre assumam o
+papel de padrinhos, orientando duplas ou trios de calouros ao longo de quatro meses, de modo a
+promover apoio acadêmico, integração comunitária e fortalecimento da permanência no curso.
+O projeto fundamenta-se na perspectiva de aprendizagem colaborativa e no conceito de aco-
+lhimento acadêmico, em que a troca de experiências entre pares favorece tanto o aprendizado
+prático quanto a adaptação social. Nesse sentido, o apadrinhamento atua como um mecanismo
+de mentoria horizontal, aproximando os estudantes em diferentes estágios do curso e criando
+uma rede de apoio. O programa foi estruturado em etapas: (1) seleção dos padrinhos vetera-
+nos, realizada com base em inscrição voluntária; (2) organização de perfis descritivos, nos quais
+os padrinhos apresentaram habilidades, interesses e hobbies; (3) escolha dos padrinhos pelos
+calouros, realizada de forma anônima e equilibrada, garantindo que cada veterano recebesse
+um ou dois apadrinhados; (4) realização de encontros mensais com temas como rotina de estu-
+dos, organização, vida universitária e bem-estar; (5) acompanhamento contínuo pelos bolsistas
+do projeto e pelo coordenador responsável. Espera-se que o apadrinhamento proporcione aco-
+lhimento efetivo aos calouros, fortaleça os vínculos entre diferentes turmas, contribua para a
+troca de conhecimentos práticos sobre a vida acadêmica e reduza os índices de evasão. Para os
+padrinhos, prevê-se o desenvolvimento de habilidades de liderança, empatia e comunicação. Os
+resultados serão obtidos por meio do acompanhamento da participação nos encontros, relatos
+de experiência realizados mensalmente através de um formulário e avaliação final do projeto.
+O projeto de apadrinhamento cumpre papel estratégico no apoio à permanência e ao desenvol-
+vimento acadêmico, uma vez que promove integração, senso de pertencimento e solidariedade
+entre os estudantes. Além disso, contribui para a formação integral dos envolvidos, ao estimu-
+lar competências interpessoais que se somam à formação técnica. Como incentivo adicional, a
+atividade assegura 24 horas complementares aos veteranos participantes, reconhecendo o valor
+formativo da experiência.
+Palavras-chave: Apadrinhamento. Acolhimento. Engenharia de Software. Integração Aca-
+dêmica. Permanência Estudantil.
+ODS: ODS 4 — Educação de Qualidade.

@@ -1,0 +1,231 @@
+ 
+ 
+ 
+CONFECÇÃO DE MATERIAIS EDUCATIVOS DE COMBATE A VIOLÊNCIA 
+DOMÉSTICA PARA CASA DA MULHER CEARENSE 
+ 
+Carla Evelyn Colares Inacio1 
+Valdemir Pereira de Queiroz Neto2 
+ 
+RESUMO 
+ 
+Este artigo apresenta a motivação e o processo de produção dos materiais educativos voltados 
+ao enfrentamento da violência doméstica e de gênero, com ênfase na violência psicológica 
+contra a mulher. As produções foram desenvolvidas no âmbito do Programa de Iniciação 
+Acadêmica do Campus da Universidade Federal do Ceará, em Quixadá, e resultaram em 
+diferentes tipos de materiais, incluindo trifolds, elaborados com linguagem acessível e 
+direcionados principalmente à conscientização e ao fortalecimento da autoestima feminina. O 
+processo contou com o uso de tecnologias digitais, especialmente ferramentas de design 
+gráfico como o Canva, que possibilitaram a criação de materiais visuais criativos e adequados 
+ao público-alvo. Os materiais foram destinados à Casa da Mulher Cearense de Quixadá, com 
+o objetivo de fornecer apoio informativo e incentivar a reflexão das mulheres atendidas. A 
+produção desses materiais educativos digitais amplia o acesso à informação, promove 
+segurança e fortalece o apoio às pessoas em situação de violência doméstica ou de gênero, 
+evidenciando a relevância da integração entre universidade e sociedade no enfrentamento da 
+violência de gênero. 
+ 
+Palavras-chave: Violência doméstica. Materiais educativos. Casa da Mulher Cearense. 
+Autocuidado. Tecnologia. 
+ODS: 5.2 Eliminar todas as formas de violência contra todas as mulheres e meninas nas 
+esferas públicas e privadas, incluindo o tráfico e exploração sexual e de outros tipos. 
+ 
+ 
+ABSTRACT 
+ 
+This article presents the motivation and production process of educational materials aimed at 
+addressing domestic and gender-based violence, with an emphasis on psychological violence 
+against women. The materials were developed within the Academic Initiation Program at the 
+Federal University of Ceará, Quixadá campus, resulting in various types of outputs, including 
+trifold brochures, designed with accessible language and primarily aimed at raising awareness 
+and strengthening women’s self-esteem. The process involved the use of digital technologies, 
+especially graphic design tools such as Canva, which enabled the creation of visually 
+appealing and audience-appropriate materials. The materials were intended for the Casa da 
+Mulher Cearense in Quixadá, aiming to provide informative support and encourage reflection 
+among the women served. The production of these digital educational materials expands 
+access to information, promotes safety, and strengthens support for individuals experiencing 
+domestic or gender-based violence, highlighting the relevance of university-society 
+integration in addressing gender violence. 
+2 valdemirpsiqueiroz@gmail.com 
+1 carlaevelyn@alu.ufc.br 
+ 
+2 
+ 
+Keywords: Domestic violence. Educational materials. Ceará Women's House. Self-care. 
+Technology. 
+SDG: 5.2 Eliminate all forms of violence against all women and girls in the public and 
+private spheres, including trafficking and sexual and other types of exploitation. 
+ 
+1 INTRODUÇÃO 
+ 
+A violência doméstica,  na categoria de violência contra a mulher, é uma questão 
+social complexa e persistente que afeta mulheres de diferentes idades, classes sociais e 
+contextos culturais. Suas consequências levaram especialmente à criação, no âmbito nacional, 
+da Casa da Mulher Brasileira e, em âmbito estadual, da Casa da Mulher Cearense. No Ceará, 
+existem três unidades da Casa da Mulher Cearense, localizadas nos municípios de Juazeiro do 
+Norte, Quixadá e Sobral, que atuam em rede de proteção e atendimento às mulheres em 
+situação de violência. 
+O Programa de Iniciação Acadêmica do Campus da UFC (Universidade Federal 
+do Ceará) em Quixadá desenvolve, há cerca de dois anos, o projeto de extensão: Produção de 
+Materiais Educativos de Combate à Violência Doméstica. Visto que houve um aumento no 
+número de casos de assédio no campus, em 2025 o projeto ampliou seu escopo, passando a 
+abordar também a violência de gênero em seus materiais e ações. 
+Produzimos os materiais a partir das demandas da Casa da Mulher Cearense de 
+Quixadá, especialmente da equipe do serviço psicossocial. O objetivo é disponibilizar os 
+materiais tanto na Casa da Mulher quanto em ambiente universitário, com diversas 
+finalidades, entre elas: conscientização e prevenção, divulgação de redes de apoio, orientação 
+sobre direitos e serviços disponíveis, fomento à denúncia e à proteção das vítimas, além da 
+promoção de um ambiente acadêmico mais seguro e livre de assédio. A difusão desses 
+conteúdos é de suma importância para a sociedade como um todo, pois contribui para a 
+formação de uma cultura de respeito e empatia, fortalecendo os pilares sociais de igualdade e 
+segurança. 
+Fiquei responsável por algumas temáticas, entre as quais a violência psicológica. 
+Outras temáticas desenvolvidas pela equipe incluem alcoolismo, autoestima, autonomia, 
+ciúme, músicas e relações familiares. Também estamos desenvolvendo a ideia de 
+disponibilizar um totem em ambientes completamente diferentes dos citados acima, como 
+supermercados e praças, contudo, isso ainda está sendo projetado e analisado a fundo. O 
+projeto conta com a orientação do professor Valdemir Pereira de Queiroz Neto, e a 
+participação de alunos bolsistas e voluntários, tanto novos quanto veteranos. Realizamos 
+pesquisas, estudamos abordagens de linguagem simples, participamos de reuniões quinzenais 
+e revisamos continuamente os materiais, em suas versões físicas e digitais atuais e de 2024 
+também. Utilizamos ferramentas como Canva e Notion, para criação e organização dos 
+materiais, respectivamente. 
+Este artigo tem como objetivo apresentar o processo de produção e os materiais 
+gráficos educativos desenvolvidos no contexto desse projeto, em especial os trifolds voltados 
+à conscientização sobre a violência doméstica e de gênero. 
+ 
+ 
+2 METODOLOGIA 
+ 
+A produção dos materiais educativos seguiu uma abordagem qualitativa, dividida 
+em três etapas principais: pesquisa, produção e validação. 
+ 
+ 
+3 
+ 
+2.1 Pesquisa 
+ 
+Realizei algumas pesquisas bibliográficas sobre violência doméstica e de gênero, 
+também sobre seus impactos e estratégias de enfrentamento, sempre com foco em estudos 
+acadêmicos e documentos oficiais, como a Lei nº 11.340/2006 (Lei Maria da Penha) e alguns 
+artigos produzidos dentro do mesmo contexto. Essa etapa me permitiu delimitar os conteúdos 
+centrais a serem abordados nos materiais que fui conceber. 
+ 
+2.2 Produção 
+ 
+Para produção digital dos folders em formato trifold utilizamos ferramentas de 
+design gráfico, como o Canva. A plataforma possibilitou a criação de peças acessíveis, visuais 
+e de fácil reprodução, integrando textos acessíveis e reflexivos, ilustrações e ícones, tudo 
+monocromático. A opção pelo uso de linguagem simples e ilustrações acessíveis se deve ao 
+perfil do público atendido, composto, em muitos casos, por mulheres com baixo nível de 
+escolaridade. Assim, priorizamos a acessibilidade comunicacional para garantir compreensão 
+ampla e eficaz das mensagens. 
+Um dos materiais que desenvolvi abordou como tema central a violência 
+psicológica. Para ele, decimos que o texto, além de simples e acessível, deveria ser o mais 
+próximo possível de um diálogo interno. Então, no título coloquei algumas palavras que 
+representam tipos de violência, desde as que começam como “comportamentos comuns” em 
+relacionamentos até os obviamente prejudiciais que são: ciúmes, chantagens, humilhação, 
+privação e tudo relacionado ao que faz alguém duvidar da própria sanidade. Por conseguinte, 
+para introduzir o conteúdo da primeira página, logo abaixo do título, há uma pergunta: mas o 
+que essas coisas têm em comum? Inicialmente, a ideia é despertar curiosidade e fazer o 
+usuário abrir o material. 
+Na primeira parte interna, é informado ao leitor, com dados verídicos, uma das 
+possíveis consequências dos comportamentos citados no título, o fim da vida de alguém. 
+Além disso, passamos a mensagem de que ir além e, de alguma maneira, romper o silẽncio e 
+denunciar os casos de abuso e/ou violência às autoridades competentes é fundamental para 
+diminuir o número de casos de assassinatos, ou seja, salvar vidas. 
+O modelo que segue nas duas partes internas seguintes contém algumas perguntas 
+e explicações, onde há um incentivo à introspecção e melhoria de alguma condição negativa 
+do leitor. Os títulos em negrito e explicações logo abaixo deles fomentam o pensamento 
+crítico sobre algo que pode ser benéfico ou não à pessoa naquele momento ou em outro 
+posterior, segue algumas frases tiradas do próprio material: “Comece a se escutar. Que 
+pensamentos estão ocupando sua mente? Eles vêm de você ou foram colocados aí por alguém 
+que te fez duvidar de si? Escrever sobre seus sentimentos pode ajudar a se ouvir novamente.” 
+“O que te faz bem importa. Reserve pequenos momentos para coisas que te trazem alívio ou 
+alegria, mesmo que pareçam simples: ouvir uma música, tomar um banho demorado, 
+caminhar, olhar para o céu.” 
+Procuramos sempre deixar explícito que a comunicação é a ferramenta mais 
+importante e deixamos os canais de atendimento bem visíveis na parte posterior dos 
+documentos. Acima das informações de contato para a central de atendimento à mulher, há 
+uma frase motivacional para que essas mulheres reconheçam que podem ser ajudadas, além 
+disso também coloquei um dado, informando que quase metade das mulheres que são vítimas 
+de violência não denunciam seus agressores e por fim a informação que consideramos mais 
+importante juntamente com o contato: a ligação é sigilosa! 
+ 
+4 
+Esse foi um dos materiais mais profundos que produzi, tendo em vista que o 
+cenário de violência contra a mulher, em suas diversas formas, nos últimos anos tem se 
+intensificado. Os números variam ano a ano dependendo da modalidade, novas formas de 
+abuso são criadas, mas as consequências são as mesmas: famílias prejudicadas/destruídas, 
+mais mulheres perdendo a vida ou sendo maltratadas. Uma sociedade doente e insegura. 
+O objetivo central é a distribuição em larga escala desses materiais, de modo que 
+não faltem formas de saber para onde ir nem para quem ligar antes ou quando precisarem.​
+​
+ 
+Link para visualização do material referenciado: 
+ 
+https://www.canva.com/design/DAGqMZIzAt4/NL95rDNYe40mNKCtl2C4Xg/e
+dit?utm_content=DAGqMZIzAt4&utm_campaign=designshare&utm_medium=link2&utm_s
+ource=sharebutton 
+ 
+ 
+2.3 Validação 
+ 
+Os materiais foram frequentemente submetidos a reuniões periódicas para 
+avaliação da clareza, relevância e adequação ao público alvo. Após os ajustes de texto e 
+design, os materiais foram aplicados no nosso ambiente virtual no Notion, para enfim serem 
+impressos e distribuídos oferecendo o máximo de suporte informativo e estímulo à reflexão 
+crítica, não só das mulheres atendidas na Casa da Mulher Cearense, mas também de todos que 
+tivessem acesso.​
+ 
+3 CONSIDERAÇÕES FINAIS 
+ 
+A confecção dos materiais educativos físicos e digitais ampliam o acesso à 
+informação, promovem segurança e fortalecem o apoio não só às mulheres em situação de 
+violência doméstica, mas também a todas as pessoas que carecem de apoio nesse sentido. 
+Essa ação evidencia a relevância da integração entre universidade e comunidade no 
+enfrentamento da violência de doméstica e de gênero. 
+Embora, a longo prazo, os materiais se mostrem eficazes na promoção de 
+conscientização e autonomia humana como um todo, insumos para manutenção de projetos 
+como esse e para novas iniciativas e pesquisas são necessários para ampliar e aprofundar as 
+estratégias de prevenção e educação. Ações futuras podem incluir o desenvolvimento de 
+materiais digitais melhorados, oficinas e redes de apoio para fortalecer ainda mais a 
+autonomia e a proteção dessas vítimas. 
+ 
+ 
+ 
+ 
+ 
+REFERÊNCIAS 
+ 
+BANDEIRA, Lourdes Maria. Violência de gênero: a construção de um campo teórico e de 
+investigação. Revista Sociedade e Estado, v. 29, n. 2, maio/ago. 2014. 
+ 
+MOTTA-ROTH, Désirée; HENDGES, Graciela Rabuske. Produção textual na 
+universidade. São Paulo: Parábola Editorial. 2010. 
+ 
+5 
+ 
+ONU MULHERES. Vamos conversar? Cartilha para o Enfrentamento à Violência contra 
+as Mulheres. Brasília: ONU Mulheres, 2016. 
+ 
+BRASIL. Ministério das Mulheres. Portaria GM/MMulheres nº 394, de 28 de agosto de 
+2025. Institui as Diretrizes Nacionais de Enfrentamento à Violência contra a Mulher. Diário 
+Oficial da União, Brasília, DF, 05 set. 2025. Edição 169. Seção 1, p. 145. Disponível em: 
+https://www.in.gov.br/en/web/dou/-/portaria-gm/mmulheres-n-394-de-28-de-agosto-de-2025-
+653278969 
+ 
+MARTINS, Jayne Cecília; TEIXEIRA, Evandro Camargos. Determinantes da violência 
+doméstica contra a mulher no Brasil. Pesquisa e Planejamento Econômico, Brasília, v. 50, 
+n. 2, p. 145-170, ago. 2020. Disponível em: 
+https://repositorio.ipea.gov.br/entities/publication/8621712a-ee96-4437-9a33-92f3717dcef5 
+ 
+MARTINS, Jayne Cecília; TEIXEIRA, Evandro Camargos. Determinantes da violência 
+doméstica contra a mulher no Brasil. Pesquisa e Planejamento Econômico, Brasília, v. 50, 
+n. 2, p. 138-168, set. 2020. Disponível em: 
+https://repositorio.ipea.gov.br/server/api/core/bitstreams/35f6624e-2e11-4821-9527-9cefdd19
+2d12/content 
+ 
+INSTITUTO MARIA DA PENHA. O que é violência doméstica. Disponível em: 
+https://www.institutomariadapenha.org.br/violencia-domestica/o-que-e-violencia-domestica.h
+tml 
+ 

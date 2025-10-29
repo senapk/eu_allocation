@@ -1,0 +1,184 @@
+ 
+ 
+ 
+O Uso do Modelo de Arquitetura C4 para Documentação de Software Full-Stack: um 
+Estudo de Caso 
+ 
+João Lucas de Oliveira1 
+João Paulo Almeida Miranda2 
+Jefferson de Carvalho Silva3 
+ 
+RESUMO 
+ 
+Este artigo tem como finalidade apresentar um estudo de caso sobre o uso do modelo 
+arquitetural conhecido como Modelo C4 (Diagrama de Contexto, Diagrama de Container, 
+Diagrama de Componentes e Diagrama de Código, C4 Model). O estudo de caso é a 
+implementação de um software Full-Stack, onde o Front-End foi implementado usando a 
+tecnologia de frameworks Angular e o Back-End fez uso do Java Spring Boot. Além disso, 
+um terceiro componente, implementado em Python, é responsável por fazer análises de 
+documentos com o uso de Inteligência Artificial, automatizando assim um processo que antes 
+era manual. Este artigo mostra as vantagens e desvantagens do uso do Modelo C4 como 
+forma de apresentar o sistema aos mais diversos tipos de stakeholders, desde o cliente final 
+até o desenvolvedor de código. 
+ 
+Palavras-chave: Arquitetura de Software. Desenvolvimento Full-Stack. Modelo C4. 
+ODS: Indústria, Inovação e Infraestrutura 
+ 
+ABSTRACT 
+ 
+This article presents a case study on the use of the architectural model known as the C4 
+Model (Context Diagram, Container Diagram, Component Diagram, and Code Diagram, C4 
+Model). The case study involves the implementation of a full-stack software application, 
+where the front-end was implemented using Angular framework technology and the back-end 
+using Java Spring Boot. Additionally, a third component, implemented in Python, is 
+responsible for document analysis using Artificial Intelligence, thus automating a previously 
+manual process. This article demonstrates the advantages and disadvantages of using the C4 
+Model as a way to present the system to a wide range of stakeholders, from end customers to 
+code developers. 
+ 
+Keywords: Software Architecture. Full-Stack Development. C4 Model. 
+SDG: Industry, Innovation and Infrastructure 
+ 
+1 INTRODUÇÃO 
+ 
+O desenvolvimento de software para a Web aumentou de forma exponencial nos 
+últimos anos. Esse crescimento foi impulsionado sobretudo pela alta demanda de aplicações 
+acessíveis, escaláveis, as quais possam executar nos mais diversos sistemas operacionais e 
+3 jeffersoncarvalaho@ufc.br 
+2 contato.joaopaulodeveloper@gmail.com 
+1 joaolucasdeoliveiralima2@gmail.com 
+ 
+2 
+tipos de hardware como, por exemplo, os smartphones. A Web então tornou-se a principal 
+base de serviços de grandes corporações, universidades, instituições públicas e aplicações de 
+consumo (SADRIDDINOVICH, 2024). A evolução das linguagens de programação, 
+bibliotecas e, consequentemente, frameworks, facilitou o desenvolvimento de software para a 
+Internet, permitindo assim que soluções complexas fossem desenvolvidas e disponibilizadas 
+globalmente com extrema rapidez e qualidade (VAYADANDE, 2024). 
+Nesse contexto, o uso de soluções para desenvolvimento Full-Stack é algo 
+fundamental, pois permite a união do domínio de programação Front-End o Back-End, 
+tornando possível a integração e compreensão do ciclo de funcionamento do software como 
+um todo. Desta forma, é possível separar as equipes em times especializados em tecnologias 
+que dizem respeito apenas à apresentação do software, como por exemplo HTML (Hyper Text 
+Markup Language), CSS (Cascade Style Sheet) e JavaScript, como também times que devem 
+trabalhar com as bases de dados do sistema, segurança e sua otimização (RASHID, 2024). As 
+aplicações se tornam mais robustas, mas também complexas. 
+O crescimento da complexidade das aplicações voltadas para Web alavancou o 
+desenvolvimento de estratégias que permitissem a descrição de suas arquiteturas de uma 
+forma que a manutenção do software fosse organizada e simplificada (BARRETO, 2024). 
+Entretanto, nem sempre essa documentação atende aos mais diversos níveis de stakeholders. 
+A descrição da arquitetura deve ser compreensível tanto ao cliente final, líderes técnicos e 
+também desenvolvedores Front-End e Back-End. O Modelo C4 de desenvolvimento 
+(BROWN, 2025), implementado por Simon Brown tem como finalidade separar a arquitetura 
+em quatro camadas: A Camada de Contexto, a Camada de Container, A Camada de 
+Componentes e a Camada de Código (daí, C4). Cada camada vai desde um nível de 
+apresentação do software mais alto, passando por níveis intermediários até o nível mais baixo 
+que seria a apresentação do código em si. 
+Este trabalho apresenta o uso do modelo arquitetural C4 no desenvolvimento de 
+um software Full-Stack cujo cliente é uma entidade pública. O trabalho foca apenas nos dois 
+primeiros níveis de camadas: a de Contexto e a de Container pois os times envolvidos 
+decidiram que essas representações já seriam suficientes para mostrar o “todo” do sistema 
+(Contexto) e descer em apenas um nível para apresentar mais detalhes de comunicação entre 
+Front-End, Back-End e a terceira camada de Inteligência Artificial (Container).  
+ 
+2 O SISTEMA FULL-STACK DE ESTUDO 
+ 
+Esta Seção apresenta em mais detalhes os três principais módulos que fazem parte 
+do sistema Full-Stack. São eles: o módulo Front-End, implementado fazendo uso da 
+tecnologia Angular; o módulo Back-End, implementado fazendo uso da tecnologia Java 
+Spring Boot e, finalmente, o módulo de análise de documentos, o qual faz uso da linguagem 
+Python e modelos de inteligência artificial como o LLaMA4 e o Gemma5. 
+ 
+2.1 O Desenvolvimento do Front-End 
+ 
+O desenvolvimento do Front-End levou em consideração tecnologias como o 
+Angular em sua última versão e também soluções de bibliotecas CSS, como Tailwind. O 
+Front-End é acessado por três tipos distintos de usuários, servidores da entidade pública 
+cliente. São eles: o usuário A, que inicia o processo, anexando documentos comprobatórios de 
+sua formação; o usuário B, que recebe o processo do usuário A e analisa os documentos. Uma 
+vez analisados, os documentos são enviados para um outro sistema externo, que foge do 
+5 https://deepmind.google/models/gemma/ 
+4 https://www.llama.com/ 
+ 
+3 
+escopo deste trabalho. Para este artigo, basta dizer que o sistema externo acrescenta mais 
+arquivos ao processo iniciado pelo usuário A. O sistema externo então devolve os arquivos ao 
+sistema implementado por esse trabalho que é imediatamente enviado para o módulo de 
+análise de documentos. A análise é feita por um sistema de Inteligência Artificial e o 
+resultado é devolvido ao Back-End. Esse resultado é então deferido ou indeferido por um 
+usuário C. 
+ 
+2.2 O Desenvolvimento do Back-End 
+ 
+O desenvolvimento do Back-End conta com a tecnologia Java Spring Boot e a 
+base de dados PostgreSQL. O Back-End é responsável pela comunicação entre o Front-End e 
+o sistema de análise de dados, além da comunicação com o sistema externo. Ele também trata 
+questões de segurança dos arquivos, executando softwares de antivírus além de enviar e-mails 
+aos usuários A, B e C.  
+ 
+2.3 O Desenvolvimento do Módulo de Inteligência Artificial 
+ 
+O desenvolvimento do Módulo de Inteligência Artificial (ou sistema de análise de 
+dados), contou com a tecnologia Python, e sua capacidade de manipular LLMs, o LLama e o 
+Gemma. Este módulo é muito importante pois é responsável pela análise dos documentos 
+enviados pelo usuário, gerando documentos de saída que, se fossem analisados por seres 
+humanos, demorariam muito mais tempo. O módulo analisa documentos em menos de três 
+minutos enquanto humanos experientes (usuário B e C) levariam até três horas. 
+ 
+3 O Uso da Arquitetura C4 
+ 
+Visto a complexidade do sistema, a equipe escolheu como forma de representar a 
+arquitetura através de diagramas C4, mas especificamente os diagramas de Contexto e de 
+Container. 
+ 
+3.1 O Diagrama de Contexto 
+ 
+Figura 1 – O diagrama de Contexto do Sistema. 
+ 
+Fonte: próprio autor 
+ 
+ 
+4 
+A Figura 1 apresenta o diagrama de mais alto nível, o diagrama de contexto. Nele 
+podemos perceber quais são os três usuários envolvidos e as mensagens trocadas entre os 
+diversos módulos do sistema. 
+ 
+3.2 O Diagrama de Container 
+ 
+Figura 2 – O diagrama de Container 
+ 
+ 
+Fonte: próprio autor 
+  
+A Figura 2 apresenta o diagrama de container. Nele os módulos são “quebrados” 
+em subsistemas. Esse tipo de apresentação detalha em mais alto nível como os diversos 
+subsistemas trocam mensagens entre si.  
+ 
+4 CONCLUSÃO OU CONSIDERAÇÕES FINAIS 
+ 
+Este trabalho apresentou dois tipos de diagramas úteis na representação de 
+arquiteturas de software. O modelo C4 mostrou-se simples de implementar, fazendo uso da 
+linguagem PlantUML. A equipe, em reuniões com o cliente, conseguiu mostrar em mais alto 
+nível o que deve ser implementado e quais são as demandas tecnológicas. Essa apresentação 
+tornou clara aos stakeholders que determinadas tarefas demandam mais tempo devido à 
+complexidade de sua arquitetura. Trabalhos futuros englobam construir os diagramas 
+restantes, de mais baixo nível, que serão úteis para a manutenção do sistema por futuros 
+desenvolvedores. 
+ 
+REFERÊNCIAS 
+ 
+VAYADANDE, Kuldeep, et al. "Web Development and Performance Comparison of Web 
+Development Frameworks: A Review Paper." Grenze International Journal of Engineering & 
+Technology (GIJET) 10 (2024). 
+ 
+SADRIDDINOVICH, Jalolov Tursunbek, and Mahdiyeva Manzura Muhiddinovna. "Web 
+programming information." Sustainability of Education, Socio-Economic Science Theory 
+2.19 (2024). 
+ 
+RASHID, Hamza. Front end development and UX design. Diss. Politecnico di Torino, 2024. 
+ 
+BARRETO, Leonardo Augusto Picanço. "Documentação de arquitetura de software em 
+contextos ágeis de desenvolvimento." (2024) 
+ 
+BROWN, Simon. The C4 Model - Visualizing Software Architecture. O’Reilly, 2025. 
+ 

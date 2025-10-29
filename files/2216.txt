@@ -1,0 +1,34 @@
+DIAGNÓSTICO DE DÍVIDA TÉCNICA EM SOFTWARE: UM RELATO DE
+EXPERIÊNCIA NO NÚCLEO DE PRÁTICAS EM INFORMÁTICA
+Felipe de Sousa Rodrigues, Iara da Silva Lima, José Fernandes Almeida Junior
+{deosousafelipe50, iaraslima}@alu.ufc.br, junior.fernandes@ufc.br
+RESUMO
+Este trabalho relata a experiência de um núcleo de práticas universitário no processo de diag-
+nóstico de dívidas técnicas em um software de prontuário eletrônico odontológico. O projeto,
+em desenvolvimento contínuo desde 2016 e com um histórico de dezenas de desenvolvedores,
+apresenta historicamente sintomas críticos de degradação, como a introdução de novos erros em
+cascata ao se tentar corrigir um bug existente, afetando tanto o frontend quanto o backend do
+sistema. O objetivo deste resumo é apresentar o processo metodológico utilizado para identifi-
+car, categorizar e mensurar a extensão da dívida técnica acumulada, como etapa fundamental
+para a futura elaboração de uma estratégia de pagamento. A Dívida Técnica é um conceito
+da engenharia de software que utiliza uma metáfora para descrever as consequências futuras de
+se adotar soluções de curto prazo em vez de abordagens mais robustas, gerando um “juro” em
+forma de retrabalho e dificuldade de manutenção. A abordagem diagnóstica adotada consistiu
+nas seguintes etapas: revisões de código no início de cada sprint para descoberta e registro de
+novas pendências; análise de código por um supervisor experiente; e utilização da ferramenta
+SonarQube para análise estática. As dívidas identificadas foram sistematicamente catalogadas
+em uma planilha, contendo sua localização, tipo e nível de gravidade. Como principais resulta-
+dos, a análise revelou uma dívida técnica multifacetada, cujos tipos mais críticos são: o uso de
+bibliotecas desatualizadas, ausência de testes unitários e de integração, a falta de padronização
+do código e uma arquitetura fracamente definida. Módulos específicos de regras de negócio,
+como “Planos de Tratamento” e seus “Planos de Procedimento”, foram identificados como os
+pontos de maior criticidade, e o processo de diagnóstico já se mostrou eficaz para focar os
+esforços da equipe, aumentar a compreensão sobre as regras de negócio e fortalecer a confiança
+no planejamento de prazos. As principais conclusões apontam que um diagnóstico estruturado
+é um pré-requisito indispensável para a sustentabilidade de projetos de software de longa dura-
+ção em ambientes de alta rotatividade, servindo para direcionar os esforços de manutenção de
+forma mais eficiente. As lições aprendidas indicam a necessidade de definir e padronizar uma
+arquitetura desde o início, além de capacitar continuamente os novos participantes, e o próximo
+passo deste trabalho consiste na elaboração de um plano de pagamento de dívidas.
+Palavras-chave: Dívida Técnica. Engenharia de Software. Manutenção de Software. Relato
+de Experiência. Núcleo de Práticas em Informática.

@@ -1,0 +1,33 @@
+ANÁLISE DE JOGOS EMPÁTICOS E LEGADO DIGITAL: UM ESTUDO DE CASO COM SILENT 
+HILL 2 E DON’T STARVE TOGETHER 
+Levy Cauê Rodrigues Nascimento, Marcelo Martins da Silva. 
+ 
+{levycaue, levycauerodrigues}@alu.ufc.br, @gmail.com, [martins2016eng]@gmail.com 
+ 
+RESUMO 
+ 
+Este trabalho, desenvolvido no âmbito da iniciação científica, investiga o fenômeno dos jogos 
+empáticos, ou seja, jogos que promovem uma forte conexão emocional e identificação do jogador 
+com o personagem e sua relação com o conceito de legado digital, que aborda a permanência e o 
+significado das experiências humanas no ambiente virtual. O objetivo do projeto é analisar as 
+manifestações de empatia em jogos eletrônicos e desenvolver uma base metodológica para seu 
+estudo. A fundamentação conceitual parte da definição de jogos empáticos como mídias interativas 
+capazes de provocar sentimentos nos usuários, utilizando como exemplos principais os jogos Silent 
+Hill 2, Don’t Starve Together e Papers, Please, e conecta-se à discussão sobre legado digital no 
+contexto de softwares, conforme abordado pelo projeto Dados Além da Vida (DAVI).  A metodologia 
+foi dividida em três etapas centrais: primeiro, uma revisão de literatura a partir da análise de um 
+trabalho de conclusão de curso sobre o tema; segundo, um aprofundamento teórico em boas práticas 
+de playtests e métodos de análise qualitativa e quantitativa por meio de artigos e livros relacionados, 
+que resultou na elaboração de um cenário de teste para o jogo Silent Hill 2; e terceiro, a coleta de 
+300 comentários de usuários do jogo Don't Starve Together na plataforma Steam. Como resultados, 
+espera-se que a análise dos comentários coletados, a ser realizada com o método MALTU, permita a 
+síntese e a identificação de padrões sobre a experiência dos jogadores. Além disso, o cenário de 
+teste desenvolvido constitui um resultado metodológico aplicável a futuras pesquisas relacionadas ao 
+tema. Conclui-se que esta pesquisa contribui para o campo dos estudos de jogos ao fornecer um 
+panorama sobre como a empatia é construída e percebida pelos jogadores e também pela forma que 
+os jogadores expressam suas emoções, além de avançar na discussão sobre o legado digital em 
+mídias interativas, oferecendo um importante material para o desenvolvimento de jogos 
+significativamente mais impactantes. 
+ 
+Palavras-chave: Jogos Empáticos. Legado Digital. Análise de Sentimentos. Playtest. 
+ODS: 4 - Educação de Qualidade 

@@ -1,0 +1,69 @@
+Estruturação das entregas da unidade de saúde do TRE-CE: da referência do TSE ao 
+sistema vivo de modelagem para o dimensionamento futuro da força de trabalho 
+Maurício Miranda Carneiro1, Iasmyn Ingrid Angelino1, Marcus Vinicius Alves Nogueira1, 
+Pamela Pereira do Nascimento1, Ingrid Eduardo Macedo Barboza2, Gervina Brady 
+Moreira Holanda1,2 
+¹Universidade Federal do Ceara (UFC) 
+2 Tribunal Regional Eleitoral do Ceará (TRE-CE) 
+{ mauriciomiranda@alu.ufc.br, iasmynangelino@alu.ufc.br, 
+marcusnogueira@alu.ufc.br, pamelapereira@design.ufc.br, ingrid@tre-ce.jus.br, 
+gervina@tre-ce.jus.br } 
+ 
+RESUMO 
+O trabalho apresenta o processo de ideação, planejamento e execução desenvolvido 
+por estudantes da Universidade Federal do Ceará (UFC), atualmente estagiários no 
+Tribunal Regional Eleitoral do Ceará (TRE-CE), selecionados no I Hackathon TRE-
+UFC. A iniciativa teve como foco estruturar as entregas da Assessoria de Saúde e 
+Qualidade de Vida (ASAUD), com o objetivo de consolidar seus processos internos 
+em um modelo único, padronizado e versionável, alinhado à referência do Tribunal 
+Superior Eleitoral (TSE), como etapa estratégica para a implementação do 
+Dimensionamento da Força de Trabalho (DFT) na unidade. A metodologia adotou 
+abordagem qualitativa e caráter exploratório, com base em pesquisa aplicada. As 
+etapas envolveram imersões presenciais, entrevistas com o gestor e a equipe da 
+unidade, além de validações sucessivas do desenho do fluxo de processos e da 
+construção da plataforma digital. Também foram realizadas consultas à literatura 
+nacional e a documentos oficiais disponíveis nos portais da administração pública 
+federal. A solução desenvolvida consiste em uma plataforma web, hospedada na 
+intranet do TRE-CE, que oferece um catálogo navegável, pesquisável e atualizável 
+de processos de trabalho, com descrições padronizadas de início, fim, papéis, 
+insumos, saídas, prazos e evidências. Essa estrutura viabiliza o registro de entregas, 
+a rastreabilidade das atividades, a criação de indicadores e a auditoria do ciclo, 
+fomentando uma cultura de dados e transparência organizacional. Entre os resultados 
+alcançados estão a diagramação integral dos processos da ASAUD, a construção do 
+dicionário de entregas e a prototipação da ferramenta digital integrada ao ecossistema 
+do Microsoft 365, garantindo usabilidade e aderência às rotinas dos servidores. A 
+aplicação prática do modelo promove eficiência na padronização de entregas, 
+fortalece a governança de dados e amplia a clareza na definição de responsabilidades 
+e fluxos. Conclui-se que a modelagem dos processos de trabalho, quando integrada 
+ao DFT, permite identificar gargalos, mensurar esforços e subsidiar decisões 
+estratégicas de alocação de pessoal, representando um avanço na gestão pública 
+orientada a resultados. Os próximos passos incluem a ampliação do modelo para 
+outras unidades da Secretaria de Gestão de Pessoas (SGP) e a disponibilização de 
+dashboards analíticos, consolidando o DFT como instrumento de planejamento 
+institucional em todo o Tribunal.  
+Palavras-chave: Gestão de processos - Transformação digital - Governança de 
+dados - Eficiência pública.  
+ODS relacionado: ODS 16 – Paz, Justiça e Instituições Eficazes 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

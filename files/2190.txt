@@ -1,0 +1,251 @@
+ 
+ 
+ 
+ANÁLISE COMPARATIVA DE FERRAMENTAS GRÁFICAS EM RESULTADOS DE 
+SIMULAÇÃO DE REDE LORAWAN 
+ 
+Ryan R. M. Barbosa1 
+David G. A. Alves2 
+Elvis M. G. Stancanelli3 
+Francisco H. C. dos Santos Filho4 
+ 
+RESUMO 
+ 
+Este artigo apresenta um estudo de caso analítico sobre o uso de ferramentas de visualização 
+estatística aplicadas à avaliação da idade da informação em redes LoRaWAN. O objetivo é 
+comparar a eficácia  das representações dos gráficos de caixa e bigodes com o de violino na 
+interpretação de dados de idade da informação obtidos através de simulações. A análise 
+considera especificamente o impacto da variação dos fatores de espalhamento e do número de 
+dispositivos conectados. A metodologia adotada baseia-se na análise gráfica dos dados 
+previamente simulados, nos quais o gráfico de caixa e bigodes é empregado para descrever 
+medidas de tendência central e dispersão, enquanto o de violino revela a densidade de 
+probabilidade das distribuições. Os resultados evidenciam que o aumento do fator de 
+espalhamento eleva a idade da informação e amplia a dispersão dos dados, enquanto o 
+aumento do número de dispositivos tende a intensificar a variabilidade. O gráfico de caixa e 
+bigodes mostrou-se eficaz na comparação direta entre cenários, ao passo em que o de violino 
+revelou características de assimetria e multimodalidade não visíveis anteriormente. Conclui-se 
+que o uso combinado dessas ferramentas proporciona uma análise mais completa do 
+comportamento da idade da informação em redes LoRaWAN, contribuindo para uma 
+compreensão mais profunda do impacto dos parâmetros de modulação e densidade de 
+dispositivos sobre a idade da informação. 
+ 
+Palavras-chave: Gráfico de caixa e bigodes. Gráfico de violino. Idade da informação. 
+ODS: Indústria, Inovação e Infraestrutura. 
+ 
+ABSTRACT 
+ 
+This paper presents an analytical case study on the use of statistical visualization tools for 
+evaluating the Age of Information in LoRaWAN networks. The objective is to compare the 
+effectiveness of boxplot and violin plot representations in interpreting the age of information 
+data obtained through simulations. The analysis specifically considers  the impact of varying 
+spreading factors and the number of connected devices. The adopted methodology is based on 
+the graphical analysis of previously simulated data, in which the boxplot is employed to 
+describe measures of central tendency and dispersion, while the violin plot reveals the 
+underlying probability density of the distributions. The results show that increasing the  
+spreading factor raises the AoI and widens data dispersion, whereas increasing the number of 
+4 helderhdw@ufc.br 
+3 elvis.stancanelli@ufc.br 
+2 davidgabriel2102@alu.ufc.br 
+1 ryrichard@alu.ufc.br 
+ 
+2 
+devices tends to intensify variability. Crucially, the boxplot proved effective for 
+straightforward comparison between scenarios, while the violin plot revealed asymmetry and 
+multimodality features that were not observable otherwise. The main conclusion is that the 
+combined application of these two visualization techniques provides a more comprehensive 
+analysis of age of information behavior in LoRaWAN networks, contributing to a deeper 
+understanding of the impact of modulation parameters and device density on information 
+freshness.  
+ 
+Keywords: Boxplot. Violin plot. Age of Information. 
+SDG: Industry, Innovation and Infrastructure 
+ 
+1 INTRODUÇÃO 
+ 
+O avanço da Internet das Coisas (IoT) tem impulsionado tecnologias de comunicação 
+de longo alcance e baixo consumo energético, destacando-se o LoRaWAN (Long Range Wide 
+Area Network﻿) como solução eficiente para aplicações que exigem operação autônoma 
+prolongada (Adelantado et al., 2017). A avaliação de desempenho dessas redes envolve 
+métricas como a idade da informação e fatores de espalhamento, frequentemente obtidas por 
+meio de simulações que geram grandes volumes de dados. 
+Nesse contexto, ferramentas de visualização estatística como os gráficos de caixa e 
+bigodes e de violino, são fundamentais para interpretar distribuições, identificar padrões e 
+revelar características como assimetria e valores atípicos. Embora ambos sintetizem 
+informações semelhantes, diferem na representação de densidade e dispersão, influenciando a 
+interpretação dos resultados. 
+Dessa forma, o presente trabalho tem como objetivo realizar uma análise comparativa 
+entre os dois tipos de gráficos aplicados a dados de simulação LoRaWAN no ambiente NS-3, 
+considerando diferentes fatores de espalhamento e suas respectivas variações na idade da 
+informação. Busca-se identificar vantagens, limitações e implicações interpretativas de cada 
+ferramenta, oferecendo subsídios para a escolha de visualizações adequadas à análise de 
+desempenho em redes IoT. 
+ 
+2 FUNDAMENTAÇÃO TEÓRICA 
+ 
+2.1 Fatores de Espalhamento (Spreading Factors - SFs) 
+ 
+O fator de espalhamento (SF) é um parâmetro fundamental da modulação LoRa que 
+determina a relação entre tempo de transmissão e robustez do sinal. Valores de SF variam de 7 
+a 12: quanto maior o SF, maior o tempo de transmissão e o alcance, mas menor a taxa de 
+dados; SFs menores proporcionam transmissão mais rápida, porém com menor alcance e 
+maior suscetibilidade a ruídos (Adelantado et al., 2017). 
+ 
+2.2 Idade da Informação (Age of Information - AoI) 
+ 
+​
+A Idade da Informação (AoI), é uma métrica proposta para avaliar o grau de 
+atualidade dos dados em sistemas de comunicação. Diferentemente do atraso de transmissão 
+(delay), que mede o tempo necessário para que um pacote chegue ao destino, o AoI quantifica 
+o intervalo de tempo entre a geração de uma informação na origem e a sua utilização no 
+destino. Em outras palavras, o AoI representa o quanto a informação disponível em um 
+receptor está desatualizada em relação à realidade (Yates et al., 2020). 
+ 
+ 
+3 
+2.3 Boxplot (Gráfico de caixa e bigodes) 
+ 
+O gráfico de caixa e bigodes é uma ferramenta de visualização estatística desenvolvida 
+por John Tukey em 1977, com o objetivo de representar a distribuição de um conjunto de 
+dados de forma sintética e clara. Essa técnica se baseia em cinco medidas principais: valor 
+mínimo, primeiro quartil (Q1), mediana, terceiro quartil (Q3) e valor máximo (McGill et al., 
+1978). 
+ 
+2.4 Violin Plot (Gráfico de violino) 
+ 
+​
+O gráfico de violino é uma ferramenta de visualização estatística que combina 
+elementos do gráfico de caixa e bigodes com uma estimativa de densidade de probabilidade, 
+possibilitando uma análise mais detalhada da distribuição dos dados. Proposto por Hintze e 
+Nelson em 1998, esse tipo de gráfico utiliza uma forma simétrica semelhante a de um violino, 
+onde a largura em cada ponto representa a densidade de observações nessa faixa de valores. 
+(Hintze et al., 1998). 
+ 
+3 METODOLOGIA 
+ 
+3.1 Estudo de caso 
+ 
+A análise foi conduzida a partir de dados da idade da informação (do inglês, Age of 
+Information) (AoI) obtidos em simulações no ambiente NS-3, considerando cenários com 
+diferentes fatores de espalhamento (SF) (do inglês, spreading factors) e variações no número 
+de dispositivos conectados. 
+A metodologia baseou-se na aplicação dos gráficos de caixa e bigodes e de violino aos 
+mesmos conjuntos de dados. O primeiro foi utilizado para identificar tendência central, 
+dispersão e outliers, enquanto o segundo incorporou a densidade de probabilidade das 
+distribuições, revelando padrões de assimetria e multimodalidade. 
+Por fim, realizou-se uma avaliação qualitativa comparativa entre as duas 
+representações, destacando vantagens, limitações e complementaridades de cada ferramenta 
+na análise da AoI em redes LoRaWAN. 
+ 
+3.2 Obtenção dos dados 
+ 
+​
+A campanha de simulação adotou um delineamento fatorial, no qual, para cada 
+densidade de rede entre 100 e 1500 nós (incrementos de 100), foram realizadas cinco 
+repetições independentes, combinando-se sistematicamente três fatores experimentais: (i) 
+limite de retransmissões, (ii) uso do Chase Combining  e (iii) política de retransmissão (geral, 
+envolvendo todos os SFs, versus seletiva, restrita a SF7, SF9 e SF12). Cada combinação 
+densidade×fatores definiu um cenário, assegurando robustez estatística e comparabilidade 
+entre condições. A coleta de dados foi conduzida de forma padronizada e reprodutível: os 
+resultados de cada execução foram organizados em uma hierarquia de pastas por cenário e 
+densidade, contendo cinco arquivos (um por repetição), com resumos exportados em CSV 
+segmentados por tipo de nó (regular, alarme e todos) e por fator de espalhamento (SF7–SF12). 
+As métricas extraídas incluíram taxa de entrega (PDR), throughput, atraso médio e Age of 
+Information (AoI), permitindo posterior pós-processamento para compor curvas de 
+PDR/throughput em função da densidade e boxplots de AoI por SF e visão sistêmica. Esse 
+arranjo metodológico favorece a rastreabilidade dos parâmetros, análise de sensibilidade e 
+síntese dos trade-offs entre confiabilidade, latência e a atualidade da informação. 
+ 
+4 
+  
+4 RESULTADOS E DISCUSSÃO 
+ 
+​
+As figuras 1 e 2 apresentam, respectivamente, os gráficos de caixa e bigodes e de 
+violino, construídos a partir da métrica AoI com 4 retransmissão por pacotes. 
+​
+Na figura 1, observa-se que o aumento do SF está diretamente ligado à elevação dos 
+valores de mediana da AoI. O SF7 mantém menores idade médias da informação e uma 
+menor dispersão, enquanto o SF12 apresenta maiores medianas, maior variabilidade e 
+presença de diversos valores atípicos. Nota-se ainda que o aumento do número de dispositivos 
+amplia a dispersão e a ocorrência de outliers, refletindo o impacto da densidade dos nós e da 
+competição pelo canal. 
+​
+ 
+Figura 1 - Gráfico de caixa e bigodes 
+ 
+Fonte: elaborado pelos autores 
+​
+ 
+​
+Na figura 2, o gráfico de violino complementa a interpretação observada no de caixa e 
+bigodes incrementando a densidade de probabilidade das distribuições. Observa-se que os 
+SF7 e SF9 apresentam distribuições mais concentradas, enquanto o SF12 exibe 
+comportamento assimétrico e caudas mais longas, indicando a ocorrência de valores extremos 
+de AoI. Além disso, o gráfico revela diferenças sutis na forma da distribuição, sugerindo a 
+existência de múltiplos modos para determinados cenários. 
+ 
+Figura 2 - Gráfico de violino 
+ 
+Fonte: elaborado pelos autores 
+ 
+ 
+5 
+​
+A análise comparativa demonstra que ambas as ferramentas são úteis e 
+complementares, o gráfico de caixa e bigodes fornece uma visão clara da tendência central e 
+da dispersão, sendo adequado para comparações diretas em grupo, enquanto o de violino 
+permite uma interpretação mais rica sobre a variabilidade interna e a forma das distribuições. 
+Dessa forma, o uso combinado das duas abordagens contribui para uma avaliação mais 
+completa sobre o comportamento da AoI em redes LoRaWAN, especialmente em cenários 
+com diferentes configurações de SFs e densidades de dispositivos. 
+ 
+5 CONCLUSÃO 
+ 
+​
+Este estudo apresentou uma análise comparativa entre duas ferramentas de 
+visualização estatística: gráfico de caixa e bigodes e o de violino. Os resultados demonstraram 
+que o de caixa e bigodes é eficaz para identificar medidas de tendência central, dispersão e 
+presença de valores atípicos, permitindo uma comparação direta entre diferentes cenários. Por 
+outro lado, o de violino oferece uma visão mais detalhada da distribuição dos dados, 
+evidenciando características como assimetria e multimodalidade. A análise conjunta dessas 
+ferramentas proporcionou uma compreensão mais completa sobre a relação entre os fatores de 
+espalhamento e a idade da informação, destacando que maiores valores de SFs resultam em 
+maior AoI e variabilidade. 
+Conclui-se, 
+portanto, 
+que 
+o 
+uso 
+combinado 
+de 
+ferramentas 
+estatísticas 
+complementares, como caixa e bigodes e violino, é uma abordagem relevante para a análise 
+de desempenho em redes LoRaWAN. Essa metodologia permite interpretar com maior 
+profundidade o impacto de parâmetros de modulação e densidade sobre a AoI, podendo ser 
+estendida a outras métricas de desempenho em sistemas de comunicação de dados e IoT.  
+ 
+REFERÊNCIAS 
+ 
+ADELANTADO, Feran; VILAJOSANA, Xavier; TUSET-PEIRO, Pere; MARTINEZ, Borja; 
+MELIA-SEGUI, Joan; WATTENEY, Thomas. Understanding the Limits of LoRaWAN. IEEE 
+Communications Magazine, [S. I.], v. 55, n. 9, p. 34-40, set. 2017. 
+DOI 10.1109/MCOM.2017.1600613. Disponível em: 
+https://ieeexplore.ieee.org/document/8030482. Acesso em: 10 out. 2025. 
+ 
+HINTZE, J.; NELSON, R. D. Violin Plots: A Box Plot-Density Trace Synergism. The 
+American Statistician, [S. I.], v. 52, n. 2, p. 181-184, 1998. DOI 
+10.1080/00031305.1998.10480559. Disponível em: 
+https://doi.org/10.1080/00031305.1998.10480559. Acesso em: 10 out. 2025. 
+ 
+MCGILL, R.; TUKEY, J. W.; LARSEN, W. A. Variations of Box Plots. The American 
+Statistician, [S. I.], v. 32, n. 1, p. 12-16, fev. 1978. DOI 10.2307/2683468. Disponível em: 
+https://www.jstor.org/stable/2683468. Acesso em: 10 out. 2025. 
+ 
+YATES, R. D.; SUN, Y.; BROWN III, D. R.; KAUL, S. K.; MODIANO, E.; ULUKUS, S. 
+Age of information: an introduction and survey. IEEE Journal on Selected Areas in 
+Communications, [S. I.], v. 39, n. 5, p. 1183-1210, maio 2021. DOI 
+10.1109/JSAC.2021.3065072. Disponível em: https://ieeexplore.ieee.org/document/9380899. 
+Acesso em: 14 out. 2025.  
+ 
+ 

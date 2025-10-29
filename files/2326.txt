@@ -1,0 +1,263 @@
+ 
+ 
+ 
+MENTORIA EM MODELAGEM 3D: DESENVOLVIMENTO DO MODELO 
+ARQUITETÔNICO DO MUSEU HISTÓRICO JACINTO DE SOUSA COMO 
+RECURSO DIDÁTICO 
+ 
+Caio Barros Nogueira1 
+Tarcísio Bezerra Martins Filho2 
+João Vilnei de Oliveira Filho3 
+ 
+RESUMO 
+ 
+Este trabalho relata a experiência de mentoria associada à disciplina de Modelagem 
+Tridimensional, com foco no desenvolvimento de um modelo 3D fiel do espaço arquitetônico 
+do Museu Histórico Jacinto de Sousa (MHJS). O projeto foi inspirado pelos trabalhos 
+realizados pelos alunos na monitoria e pelas propostas da própria disciplina. O 
+desenvolvimento foi estruturado a partir do levantamento e coleta de dados, por meio do 
+contato direto com o espaço e representantes do museu, seguido pelo planejamento e 
+pré-produção no software e a etapa de produção. Desenvolver esse modelo foi uma iniciativa 
+para alinhar os objetivos da iniciação acadêmica com a docência, propondo o material como 
+recurso didático para a disciplina de Modelagem Tridimensional. Dessa forma, o modelo 3D 
+do museu permite aos alunos visualizar, interagir e aplicar conceitos, e para a disciplina 
+agrega novas possibilidades de desenvolvimento de trabalhos e atividades, podendo perdurar 
+ao longo dos semestres. Além disso, o projeto tem potencial para futuras modificações ou 
+expansões dentro da monitoria, em projetos acadêmicos utilizando Realidade Virtual (RV), 
+Realidade Aumentada (RA) ou outras experiências digitais para o MHJS.  
+ 
+Palavras-chave: Monitoria Acadêmica. Modelagem 3D. Museu Digital. 
+ODS: 4. Educação de qualidade. 
+ 
+ABSTRACT 
+ 
+This work reports on the mentorship experience associated with the discipline of 3D 
+Modeling, focusing on the development of a faithful 3D model of the architectural space of 
+the Jacinto de Sousa Historical Museum. The project was inspired by the work carried out by 
+students in the academic tutoring program (monitoria) and by the proposals of the discipline 
+itself. The development was structured based on data survey and collection, through direct 
+contact with the space and museum representatives, followed by the planning and 
+pre-production in the software, and the production stage. Developing this model was an 
+initiative to align the goals of academic initiation with teaching, proposing the material as a 
+didactic resource for the Three-Dimensional Modeling discipline. Thus, the museum's 3D 
+model allows students to visualize, interact, and apply concepts, and adds new possibilities for 
+the development of assignments and activities within the discipline, potentially lasting 
+throughout the semesters. Furthermore, the project has the potential for future modifications 
+or expansions within the tutoring program, in academic projects such as Virtual Reality (VR) 
+3 joaovilnei@gmail.com 
+2 tarcisiobmf@ufc.br 
+1 caiobarros2501@alu.ufc.br 
+ 
+2 
+and Augmented Reality (AR), or other digital experiences for the Jacinto de Sousa Historical 
+Museum. 
+ 
+Keywords: Academic Tutoring. 3D Modeling. Digital Museum. 
+SDG: 4. Quality Education. 
+ 
+ 
+ 
+1 INTRODUÇÃO 
+ 
+1.1 Contextualização 
+ 
+A formação acadêmica no curso de Design Digital da Universidade Federal do 
+Ceará (UFC), Campus Quixadá, estimula o engajamento estudantil em atividades que vão 
+além do cumprimento da grade curricular, favorecendo o desenvolvimento de habilidades 
+técnicas, criativas e interpessoais. Nesse contexto, a monitoria acadêmica assume um papel 
+muito importante ao proporcionar aos estudantes uma experiência prática e colaborativa que 
+complementa os conteúdos teóricos abordados em sala de aula. 
+Os projetos de monitoria, ao promoverem um ambiente de aprendizado mais 
+dinâmico e acessível, possibilitam que os alunos apliquem conceitos, desenvolvam projetos e 
+solucionem dúvidas de maneira direcionada. Essa troca entre monitores e discentes contribui 
+significativamente para o aprimoramento técnico e o crescimento mútuo dos envolvidos. A 
+experiência da monitoria, portanto, vai além do auxílio pedagógico: representa também um 
+processo de formação e de amadurecimento profissional. 
+Este artigo insere-se nesse contexto apresentando um relato de experiência sobre a 
+atuação como monitor, com foco no projeto de desenvolvimento de um modelo tridimensional 
+do espaço arquitetônico do Museu Histórico Jacinto de Sousa (MHJS), realizado no âmbito da 
+monitoria da disciplina de Modelagem Tridimensional. 
+ 
+ 
+1.2 A disciplina de Modelagem 3D e os objetivos do projeto 
+ 
+A disciplina de Modelagem Tridimensional, em especial, representa para muitos 
+estudantes uma porta de entrada para novas possibilidades de atuação dentro do campo do 
+Design Digital. Entretanto, o domínio das ferramentas e dos conceitos técnicos necessários 
+pode se mostrar desafiador, exigindo acompanhamento e suporte constantes. Nesse sentido, a 
+monitoria estava comprometida em oferecer um espaço de diálogo e prática, no qual foi 
+possível auxiliar os alunos na superação de dificuldades, no desenvolvimento de soluções 
+criativas e na observação do progresso de cada um.  
+Entre as atividades desenvolvidas na disciplina, destacou-se o projeto final que 
+propunha a integração dos estudantes com o MHJS, por meio da criação de releituras 
+tridimensionais de obras pertencentes ao acervo da instituição. Essa colaboração entre a 
+disciplina e o museu inspirou o desenvolvimento deste projeto de reprodução arquitetônica 
+em 3D do espaço museológico. A proposta para esse modelo é que seja adotado como um 
+recurso didático na disciplina, sendo um material que acrescenta ao professor possibilidades 
+de desenvolver novas propostas de trabalho e, aos alunos, um material complementar para 
+aplicar conceitos de modelagem, testar ideias e explorar diferentes abordagens de criação. 
+ 
+ 
+ 
+ 
+3 
+2 METODOLOGIA 
+ 
+A metodologia adotada neste trabalho foi estruturada de modo a refletir as etapas 
+necessárias para o desenvolvimento do modelo arquitetônico tridimensional do MHJS. O 
+processo foi dividido em três fases principais e encontra-se em andamento, com previsão de 
+conclusão até o encerramento do semestre vigente, coincidindo com o término das atividades 
+da monitoria. 
+O desenvolvimento técnico do modelo foi realizado no Blender, software livre e 
+de código aberto amplamente utilizado para modelagem, animação e renderização 
+tridimensional. Esse também é o software apresentado na disciplina de Modelagem 
+Tridimensional que se justifica por sua acessibilidade, robustez e, para o projeto, potencial de 
+continuidade sem custos adicionais, permitindo que os resultados possam ser explorados e até 
+mesmo incorporados futuramente pelo museu. As etapas do processo de desenvolvimento 
+estão descritas a seguir: 
+ 
+Fase 1 - Levantamento e coleta de dados 
+ 
+A fase inicial concentrou-se na obtenção de informações essenciais para garantir a 
+fidelidade e a precisão da reprodução arquitetônica. As atividades incluíram visitas 
+presenciais ao MHJS, análise de plantas baixas existentes, medições e registros fotográficos 
+de diferentes elementos arquitetônicos relevantes. Os recursos utilizados envolveram câmera 
+fotográfica do celular para o registro visual e contato direto com a equipe do museu, a fim de 
+validar as informações coletadas e assegurar a veracidade dos dados. 
+ 
+Fase 2 - Pré-produção e planejamento no software Blender 
+ 
+Nesta etapa, foi realizada a preparação do ambiente digital no Blender, visando à 
+organização e o planejamento do processo de modelagem. As ações compreenderam a 
+importação das plantas baixas e fotografias de referência, a definição de medidas e escalas do 
+projeto e a estruturação inicial da cena 3D, por meio da criação de coleções e camadas para 
+gerenciamento das diferentes partes do modelo. Essa fase foi fundamental para garantir a 
+coerência técnica e a eficiência do fluxo de trabalho. 
+ 
+Fase 3 - Modelagem poligonal do espaço arquitetônico 
+ 
+A fase atual corresponde à execução da modelagem tridimensional propriamente 
+dita. O trabalho iniciou-se pela estrutura principal representada na planta baixa, incluindo 
+paredes, pisos e pilares e prossegue com o detalhamento dos elementos arquitetônicos 
+específicos, como portas, janelas e ornamentos. Como destaque está a busca por consistência 
+técnica por meio da criação de malhas otimizadas, com boa topologia e uso de modificadores, 
+de modo a garantir a qualidade visual e a viabilidade de uso interdisciplinar do modelo, bem 
+como a possibilidade de futuras expansões. 
+ 
+ 
+3 RESULTADOS E DISCUSSÃO 
+ 
+Considerando que o modelo proposto ainda está em desenvolvimento, os 
+resultados parciais obtidos até o momento incluem a finalização da estrutura arquitetônica 
+principal, compreendendo paredes, divisórias internas e piso, além do início da modelagem 
+dos elementos externos e decorativos. As figuras 1 e 2 ilustram diferentes etapas do 
+ 
+4 
+desenvolvimento do modelo, evidenciando o progresso da modelagem e o detalhamento 
+arquitetônico alcançado até o momento. 
+ 
+Figura 
+1 
+– 
+Organização 
+em 
+etapas 
+do 
+processo 
+de 
+desenvolvimento. 
+ 
+              
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                   Fonte: elaborado pelo autor. 
+ 
+Figura 2 – Desenvolvimento das estruturas internas. 
+ 
+              
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                   Fonte: elaborado pelo autor. 
+ 
+A proposta de construção de malhas limpas e topologia otimizada, apresentada na 
+metodologia, é base para que o projeto possa realmente ser adotado, assegurando sua 
+funcionalidade e adaptabilidade. Essa base técnica permite que o modelo seja manipulado e 
+renderizado em diferentes máquinas, inclusive aquelas com limitações de hardware, 
+garantindo seu uso contínuo como recurso didático. Esse uso foi especialmente pensado para 
+o trabalho final da disciplina de Modelagem Tridimensional, em que, de forma coletiva, com 
+a integração dos trabalhos dos alunos, poderá, futuramente, ser exposto como uma versão 
+completa do museu baseado em releituras.  
+Em uma perspectiva mais ampla, o modelo arquitetônico também pode servir 
+como base para experiências interdisciplinares futuras, envolvendo tecnologias como 
+ 
+5 
+realidade virtual (RV), realidade aumentada (RA), visualização interativa e museologia 
+digital. Essas expansões ampliam o potencial de difusão cultural e demonstram a importância 
+do desenvolvimento de projetos educacionais assim, conectando a produção acadêmica à 
+valorização da cultura local. 
+ 
+ 
+4 CONSIDERAÇÕES FINAIS 
+ 
+O desenvolvimento do modelo tridimensional do MHJS tem sido uma experiência 
+enriquecedora, tanto pelo aprimoramento técnico quanto pela vivência prática em sala de aula. 
+A atuação como monitor permitiu apoiar o aprendizado dos alunos, processo que foi bastante 
+gratificante, e fortalecer habilidades de comunicação, planejamento e acompanhamento, que 
+contribuíram para o próprio amadurecimento profissional. 
+Essa vivência também proporcionou uma compreensão mais ampla sobre o papel 
+do monitor: além de já ter vivenciado muitas das dúvidas apresentadas e conhecer possíveis 
+soluções, podendo apresentá-las diretamente, buscou-se incentivar a criatividade em encontrar 
+caminhos para a resolução dos problemas. Essa perspectiva contribuiu para desenvolver nos 
+alunos uma postura mais crítica e para que percebessem a monitoria como um espaço mais 
+colaborativo. 
+A construção do modelo 3D representa um exercício de aplicação dos conceitos 
+abordados na disciplina, mas também uma oportunidade de contribuir com um material 
+didático de uso contínuo, que poderá auxiliar futuras turmas na compreensão da modelagem 
+arquitetônica e na experimentação de novas abordagens de aprendizagem. 
+Espera-se que o projeto seja de fato incorporado à disciplina de Modelagem 
+Tridimensional, ampliando as possibilidades de ensino-aprendizagem e estimulando novas 
+iniciativas de integração entre o curso de Design Digital e as instituições culturais locais. 
+ 
+ 
+ 
+REFERÊNCIAS 
+ 
+BLENDER FOUNDATION. Blender 4.1 Manual. Versão 4.1. [S.l.]: Blender Foundation, 
+2024. 
+ 
+BRITO, Allan. Blender 3D: Architecture, Buildings, and Scenery. Birmingham: Packt 
+Publishing, 2008. 316 p. 
+ 
+PADILHA, Renata Cardozo. A representação do objeto museológico na época de sua 
+reprodutibilidade digital. 2018. 256 f. Tese (Doutorado em Ciência da Informação) - 
+Programa de Pós-Graduação em Ciência da Informação, Universidade Federal de Santa 
+Catarina, Florianópolis, 2018. 
+ 

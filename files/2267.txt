@@ -1,0 +1,39 @@
+SISTEMA DE GESTÃO E ACOMPANHAMENTO DE BOLSAS: INTEGRANDO PROCESSOS E 
+FACILITANDO À PERMANÊNCIA ESTUDANTIL 
+ 
+Janaina Macário de Sousa, Thalita Maria Firmino de Moura, 
+José Fernandes Almeida Junior,  Ruben Blenicio Tavares Silva 
+janainapcj44@gmail.com, thalita.moura@ufc.br, 
+junior.fernandes@ufc.br, rubensilva@ufc.br 
+ 
+RESUMO 
+O Programa de Acolhimento e Incentivo à Permanência (PAIP) surge da necessidade de integrar 
+ações de apoio estudantil, evitando a fragmentação de informações sobre bolsas, editais, projetos 
+acadêmicos e outras iniciativas voltadas à permanência dos estudantes na universidade. Com base 
+nisso, o objetivo deste trabalho é desenvolver o Sistema de Gestão e Acompanhamento de Bolsas 
+(SGAB), uma ferramenta digital que reúne sete plataformas distintas em um único ambiente, 
+facilitando o gerenciamento das bolsas estudantis, a visualização consolidada de dados e a 
+comunicação entre todos os envolvidos. O projeto se apoia em conceitos de experiência do usuário, 
+gestão administrativa e inovação tecnológica, buscando simplificar o acesso às funcionalidades, 
+automatizar tarefas repetitivas, garantir a segurança das informações e oferecer suporte eficiente à 
+tomada de decisão por gestores, coordenadores e comitês avaliadores. Para alcançar esses 
+objetivos, aplicamos uma metodologia baseada em levantamento de requisitos por meio de 
+entrevistas com stakeholders, observações das práticas institucionais, definição detalhada de perfis 
+de usuários, elaboração de histórias de usuário, criação de protótipos de interface de alta fidelidade e 
+validação contínua junto aos stakeholders, garantindo que o sistema atendesse às demandas reais 
+da instituição. Esperamos que o SGAB torne os processos de submissão, avaliação e 
+acompanhamento de projetos mais ágeis, reduza o retrabalho administrativo, aumente a 
+transparência na gestão de bolsas e facilite o acesso às informações consolidadas, oferecendo uma 
+visão completa das ações do programa. Mesmo em fase de desenvolvimento, já é possível observar 
+impactos positivos na organização acadêmica, contribuindo para a permanência estudantil, o 
+fortalecimento de políticas de inclusão e o incentivo à continuidade da formação dos alunos. Assim, o 
+sistema não apenas integra informações sobre bolsas, mas também se apresenta como um 
+instrumento estratégico para apoiar o acompanhamento da trajetória acadêmica dos estudantes, 
+promovendo inclusão, transparência, organização e uso eficiente de recursos, reforçando o papel do 
+PAIP como política de incentivo à permanência estudantil. 
+ 
+Palavras-chave: Sistema de Bolsas. Permanência Estudantil. Gestão Universitária. Inclusão.  
+Tecnologia Educacional. 
+ 
+ODS: Educação de Qualidade (ODS 4). 
+ 

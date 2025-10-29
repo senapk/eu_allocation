@@ -1,0 +1,302 @@
+ANÁLISE DE DESEMPENHO DE SOLUÇÕES PARA O PROBLEMA DE MÁXIMA
+INTERSEÇÃO DE K-SUBCONJUNTOS EM REDES SOCIAIS
+Gustavo Henrique Freitas de Sousa *
+Claro Henrique Silva Sales **
+RESUMO
+Máxima Interseção de k Subconjuntos (kMIS) é um problema de otimização combi-
+natória que trata de selecionar um grupo de k subconjuntos de forma a maximizar o tamanho
+da interseção entre esses escolhidos. Esse problema surge em diversos contextos do mundo
+real, sendo aplicado, por exemplo, para ocultar informações sensíveis de pacientes ao publicar
+pesquisas científicas, em pesquisas genéticas para encontrar padrões em conjuntos de dados
+genéticos ou no contexto de redes sociais para classificar grupos de usuários com características
+semelhantes. O kMIS é um problema classificado como NP-difícil, ou seja, até o momento
+não há algoritmo eficiente para encontrar soluções para instâncias grandes. Isso torna necessária
+a utilização de heurísticas para encontrar soluções em um tempo viável. Este trabalho realiza
+uma análise comparativa entre as principais soluções desse problema, explorando as melhores
+estratégias heurísticas, especificamente usando Ant Colony Optimization (ACO), GRASP (Gre-
+edy Randomized Adaptive Search Procedure) e VNS (Variable Neighborhood Search). Para
+observar as soluções em um ambiente real, os testes foram realizados com conjunto de dados de
+avaliações de filmes da Amazon.
+Palavras-chave: Otimização combinatória. Metaheurísticas. kMIS. Redes sociais.
+ODS: Indústria, inovação e infraestrutura
+ABSTRACT
+The Maximum Intersection of k Subsets problem involves finding the maximum number of
+elements present in the intersection of k subsets, where k is a positive integer. In this sense,
+this problem is applied as a way to abstract real-world issues, such as hiding sensitive patient
+information when publishing scientific research, finding patterns in genetic data sets within
+genetic research, or classifying groups of users with similar characteristics in the context of
+social networks.
+In this work, the objective is to perform a comparative analysis of the main solutions
+to this problem, exploring the best heuristic strategies, specifically using Ant Colony Optimi-
+zation (ACO), GRASP (Greedy Randomized Adaptive Search Procedure), and VNS (Variable
+Neighborhood Search). Tests are instantiated from a real data set of Amazon movie reviews,
+seeking to find the best solutions for the context of social networks.
+Keywords: Combinatorial optimization. Metaheuristic algorithms. kMIS. GRASP. ACO. VNS.
+Social networks.
+SDG: Industry, innovation and infrastructure
+*gustavohenriquefs@alu.ufc.br
+**clarosales@ufc.br
+2
+1 INTRODUÇÃO
+O problema de Máxima Interseção de k-Subconjuntos(kMIS) pode ser definido como:
+Dado um conjunto L que é contido por n subconjuntos (S1, S2, S3, ..., Sn) de R e um inteiro
+k, devemos encontrar k subconjuntos, tal que a intersecção entre os conjuntos selecionados
+(|Sa1 ∩Sa2 ∩. . . ∩Sak |) seja máxima.
+O problema de kMIS foi primeiramente apresentado no artigo de (Vinterbo, 2002),
+em que o autor investiga o desafio da privacidade quando dados estatísticos ou análises são
+divulgados publicamente. Um exemplo seria o caso (BBC News, 2018), em que, com o app
+de monitoramento de atividades físicas, Strava, publicou um mapa de calor (heatmap) que
+tornou possível identificar uma base militar secreta, por meio de uma área destacada no mapa
+gerada pelos militares que usavam o app. Tal cenário reforça a preocupação apresentada em
+(Vinterbo, 2002), que também apresenta como resultado, ao analisar a garantia de um indivíduo
+ser distinguido de outros k −1, verificou-se que o problema kMIS tem complexidade NP-difícil.
+Apesar de existirem soluções e aplicações para o kMIS, é notória a pequena quan-
+tidade de pesquisas que utilizam conjuntos de dados realistas, principalmente no contexto de
+redes sociais. Dessa forma, a análise a ser apresentada terá instâncias de testes criadas a partir do
+conjunto de dados (Sarkar, 2020). Para atingir este objetivo, serão aplicadas diferentes técnicas
+para o problema de kMIS, incluindo Ant Colony Optimization (ACO), o Variable Neighborhood
+Search (VNS) Reativo e uma combinação entre Greedy Randomized Adaptive Search Procedure
+(GRASP) e Tabu Search, no mesmo hardware, sob as mesmas condições. Em seguida, será feita
+uma comparação do desempenho e qualidade de cada abordagem.
+2 DESENVOLVIMENTO
+2.1 GRASP Reativo
+GRASP Reativo é uma heurística utilizada em (Bogue et al., 2014) para a resolução
+do kMIS. Em sua base utiliza a meta-heurística GRASP, caracterizada pela sua fase de construção
+aleatória e a fase de busca local. Ademais, é aplicada a técnica de path-relink após a busca
+local para a intensificação do resultado e se distingui do GRASP tradicional pela sua fase de
+construção, em que apresenta um conjunto de valores α (α controla o nível de ganânia do
+algoritmo), o qual serão selecionados em cada iteração de acordo com a probabilidade Pi, tal
+que a probabilidade da escolha de ai será maior conforme gere, em média, as melhores soluções.
+2.2 VNS Para KMIS
+O VNS tradicional é uma técnica que busca em diferentes vizinhanças para tentar
+encontrar a solução ótima global. Para que o VNS resolva o kMIS, a pesquisa de (Robertty;
+Dias; Tavares, 2018) propõe uma adaptação em que temos as seguintes fases:
+• Inicialização: Recebe-se uma solução inicial (Linitial), atribui na solução atual L′ e na
+melhor solução Lbest o valor de Linitial;
+• Iteração: São iterados seqs vezes, dentro desse laço o parâmetro de agitação (q) e
+inicializado com 1 e inicia-se o laço, enquanto q ≤amax, com as etapas:
+– Fase de agitação: A fase de agitação é quando são removidos q subconjuntos de
+L′ e aleatoriamente adicionados de LŁ′ (em que L são todos os valores que podem
+constituir a solução) gerando a solução L′
+3
+– Busca local: Temos t = 0.3k (sendo k uma das entradas do kMIS). Essa etapa, que
+é repetida 3 vezes, são removidos t subconjuntos de L′ e é usada a heurística kInter
+para gerar uma nova solução completa que foi refinada e novamente atribuída para
+L′.
+– Alteração de vizinho: É verificado se a solução L′ é melhor que a Lbest, caso seja a
+Lbest e L′ recebem L′ e q volta a ser 1, caso contrário é verificado se L′ é melhor que
+L′, caso seja L′ recebe L′, caso contrário q é incrementado com qstep (parâmetro que
+define o aumento do q);
+2.3 VNS Reativo Para KMIS
+O VNS Reativo, também apresentado em (Robertty; Dias; Tavares, 2018), tem
+algumas modificações:
+• q_step: q_step é inicializado com o valor 1 e quando a variável qtd_sem_melhora (conta
+a quantidade de iterações sem melhoria na solução) β ∗qmax tem seu valor incrementado
+por 1, tal que 0 < β < 1 (representa a proporção que deseja deixar a solução inalterada) e,
+após testes, o autor selecionou o valor β = 0.4.
+• Algoritmo de Segunda Ordem: Após a remoção dos q elementos da solução, durante a
+agitação do VNS, é usada a estrategia da fase de construção do Algoritmo GRASP Reativo.
+• Critério de Aceitação: Para o VNS Reativo, o critério de aceitação será, dado L∗= melhor
+solução encontrada no VNS, L′ = solução aplicada na busca local e L
+′ = solução retornada
+pela busca local após a agitação: caso L
+′ seja melhor que L∗, atualizamos L∗e L′ para L
+′;
+caso L
+′ seja melhor que L′, mas não melhor que L∗, então atualizamos L′ e, caso a solução
+L
+′ seja equivalente a L′, então verifica-se a quantidade de conjuntos diferentes entre L
+′
+e L′ (diferença simétrica), se a diferença simétrica for maior que ϵ (variável baseada em
+q_max, qek), então L′ = L
+′ .
+2.4 GRASP + Busca Tabu
+GRASP + Tabu Search foi proposto no trabalho (Casado et al., 2022) e visa usar a
+fase de construção do GRASP e substituir a fase de busca local, por uma Busca Tabu.
+Devido ao código inicialmente ter sido implementado em Java, para realizar uma
+comparação mais justa, fiz a conversão para C++, usando o bitmap otimizado da biblioteca
+discutida no artigo (Lemire et al., 2018).
+3 METODOLOGIA
+Para a implementação dos algoritmos ACO e VNS Reativo, foram utilizadas as
+implementações já existentes no trabalho de (Dias; Tavares; Freitas, 2020). Já para o GRASP
+com Busca Tabu, nossa implementação será baseada na versão em Java disponibilizada pelos
+autores de (Casado et al., 2022) mas implementada em C++.
+Os algoritmos serão implementados em C++14 e compilados utilizando o g++ versão
+13.1.0 com o padrão -std=c++14 e flag -static para geração de executáveis independentes.
+Os testes serão executados em linha de comando, e os tempos computacionais serão medidos
+utilizando a função clock() da biblioteca <time.h>, calculando a diferença entre os tempos
+inicial e final dividida por CLOCKS_PER_SEC para obter o tempo em segundos.
+4
+Todos os experimentos foram realizados em um computador pessoal equipado com o
+sistema operacional Windows 11 Home Single Language, versão 24H2. O equipamento possui
+um processador Intel Core i7-12700H de 12ª geração, com frequência base de 2,30 GHz,
+16 GB de memória RAM (15,7 GB utilizáveis), unidade de armazenamento SSD de 447 GB
+e uma placa de vídeo NVIDIA GeForce RTX 3060 Laptop GPU.
+3.1 Resultados
+Ademais, foi utilizado o mesmo conjunto de dados disponibilizado em (Dias; Tavares;
+Freitas, 2020), entretanto a Classe 10 equivale as instâncias geradas a partir do conjunto de dados
+(Sarkar, 2020), para a realização dos testes e os algoritmos foram implementados usando C++.
+Tabela 1 —
+Desempenho médio do algoritmo
+GRASP+Busca Tabu por classe
+Classe
+Tmédio (s)
+S
+Smelhor
+Classe 1
+0.771953
+3.9933
+7
+Classe 2
+1.544472
+1.1000
+2
+Classe 4
+0.870418
+24.4022
+46
+Classe 5
+1.937292
+7.1299
+14
+Classe 6
+2.115294
+2.2755
+7
+Classe 7
+0.940876
+97.3406
+232
+Classe 8
+2.047067
+74.7557
+152
+Classe 9
+2.575407
+49.9333
+108
+Classe 10
+1.201522
+2
+4
+Tabela 2 — Desempenho médio do algoritmo VNS
+Reativo por classe
+Classe
+Tmédio (s)
+S
+Smelhor
+Classe 1
+0.924450
+4.0083
+7
+Classe 2
+3.258543
+1.0733
+2
+Classe 4
+1.828670
+24.9900
+46
+Classe 5
+3.697483
+7.1133
+14
+Classe 6
+1.058382
+2.2857
+7
+Classe 7
+1.744110
+97.8267
+233
+Classe 8
+6.164903
+75.4000
+156
+Classe 9
+5.219820
+50.0733
+108
+Classe 10
+0.185960
+3.4000
+4
+Tabela 3 — Desempenho médio do algoritmo GRASP Reativo por classe
+Classe
+Tmédio (s)
+S
+Smelhor
+Classe 1
+1.184913
+3.7967
+7
+Classe 2
+6.288587
+1.0667
+2
+Classe 4
+0.681623
+24.3333
+46
+Classe 5
+3.754233
+7.0200
+14
+Classe 6
+2.978925
+2.2750
+7
+Classe 7
+0.846867
+97.5000
+233
+Classe 8
+2.938647
+75.2667
+156
+Classe 9
+2.134070
+50.0233
+108
+Classe 10
+0.126445
+3.2727
+4
+Ao analisar os resultados, é perceptível que o GRASP + Busca Tabu e o GRASP
+Reativo apresentaram o melhor tempo na mesma quantidade de classes; contudo, o GRASP
++ Busca Tabu demonstrou obter resultados de melhor qualidade em uma maior quantidade de
+classes em relação ao GRASP Reativo. Por sua vez, o VNS Reativo teve melhor qualidade de
+resultados no geral, porém o melhor tempo em apenas uma classe.
+5
+REFERÊNCIAS
+BBC NEWS. Fitness app Strava lights up staff at military bases. en-GB. [S. l.: s. n.], jan.
+2018. Accessed on 2025-07-09. Disponível em
+https://www.bbc.com/news/technology-42853072. Acesso em: 9 jul. 2025.
+BOGUE, Eduardo T. et al. An Integer Programming Formulation for the Maximum k-Subset
+Intersection Problem. In: FOUILHOUX, Pierre et al. (ed.). Combinatorial Optimization.
+Cham: Springer International Publishing, 2014. p. 87–99. ISBN 978-3-319-09174-7.
+CASADO, Alejandra et al. A GRASP algorithm with Tabu Search improvement for solving the
+maximum intersection of k-subsets problem. Journal of Heuristics, Kluwer Academic
+Publishers, USA, v. 28, n. 1, p. 121–146, fev. 2022. ISSN 1381-1231. DOI:
+10.1007/s10732-022-09490-8. Disponível em
+https://doi.org/10.1007/s10732-022-09490-8.
+DIAS, Fabio; TAVARES, Wladimir; FREITAS, Robertty. Reactive VNS algorithm for the
+maximum k-subset intersection problem. Journal of Heuristics, v. 26, p. 1–29, dez. 2020. DOI:
+10.1007/s10732-020-09452-y.
+LEMIRE, Daniel et al. Roaring bitmaps: Implementation of an optimized software library.
+Software: Practice and Experience, Wiley, v. 48, n. 4, p. 867–895, jan. 2018. ISSN
+1097-024X. DOI: 10.1002/spe.2560. Disponível em
+http://dx.doi.org/10.1002/spe.2560.
+ROBERTTY, Jose; DIAS, Fabio C. S.; TAVARES, Wladimir Araújo. Um Algoritmo VNS para o
+Problema da Máxima Interseção de k Subconjuntos. In: ANAIS do 50° Simpósio Brasileiro de
+Pesquisa Operacional (SBPO 2018). Rio de Janeiro: Galoá, 2018. Acesso em: 14 Maio 2025.
+Disponível em https://proceedings.science/sbpo/sbpo-
+2018/trabalhos/um-algoritmo-vns-para-o-problema-da-maxima-
+intersecao-de-k-subconjuntos?lang=pt-br.
+SARKAR, Atiquer Rahman. Amazon movie reviews. [S. l.: s. n.], 2020. Mendeley Data, V1.
+DOI: 10.17632/kb5nv7dbtm.1. Disponível em
+https://doi.org/10.17632/kb5nv7dbtm.1.
+VINTERBO, Staal A. A Note on the Hardness of the k-Ambiguity Problem. [S. l.], 2002.
+Disponível em: https://www.researchgate.net/publication/244409043_
+A_Note_on_the_Hardness_of_the_k-Ambiguity_Problem. Acesso em: 14 maio
+2025.

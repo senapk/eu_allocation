@@ -1,0 +1,38 @@
+A RELEVÂNCIA DO APRENDIZADO ENTRE PARES NA VIDA ACADÊMICA 
+ 
+Maria Alice Angelim Facundo, David Sena Oliveira 
+{alice.facundo@alu.ufc.br, sena@ufc.br} 
+ 
+RESUMO 
+ 
+A monitoria acadêmica no ensino superior representa uma ferramenta estratégica de apoio 
+pedagógico, especialmente em disciplinas de base que apresentam altos índices de dificuldade e 
+evasão. No contexto da disciplina de Fundamentos da Programação dos cursos de TI na 
+Universidade Federal do Ceará (UFC) campus Quixadá, observou-se uma lacuna recorrente entre o 
+conteúdo teórico exposto em sala de aula e a capacidade dos alunos ingressantes em aplicá-lo na 
+resolução de problemas práticos. O objetivo deste trabalho é relatar as experiências vivenciadas 
+durante o programa de monitoria em 2025, analisando as estratégias didáticas empregadas, os 
+desafios encontrados e o impacto percebido no processo de ensino-aprendizagem dos discentes, 
+bem como no desenvolvimento acadêmico e pessoal do próprio monitor. As atividades desenvolvidas 
+foram norteadas por princípios da aprendizagem colaborativa, buscando criar um ambiente de 
+confiança e troca mútua, onde o monitor atua como mediador do conhecimento. O esforço para criar 
+um ambiente de empatia entre o monitor e os discentes também foi essencial, ao favorecer a busca, 
+o acesso e consequentemente a extensão do conhecimento. Este relato de experiência, de natureza 
+qualitativa, foi construído a partir das vivências na monitoria, cujas ações metodológicas incluíram 
+encontros semanais, comunicação assíncrona via grupo de mensagens e auxílio individual fora dos 
+horários de aula conforme necessário. Como principais resultados, observou-se um aumento 
+significativo no engajamento dos alunos que se mostraram abertos a interagir com o projeto da 
+monitoria, o que refletiu em uma melhora no desempenho em avaliações e na diminuição de dúvidas 
+conceituais. Para o monitor, a experiência proporcionou o aprofundamento do conhecimento na área 
+e o desenvolvimento de habilidades de didática e principalmente de comunicação, as soft skills 
+desenvolvidas a partir da interação com a turma é algo que não se pode aprender com teoria, apenas 
+na prática. Conclui-se que a monitoria é uma atividade de via de mão dupla, que não somente 
+fortalece a formação dos alunos assistidos, contribuindo para sua permanência e sucesso, mas 
+também qualifica de maneira ímpar a trajetória do monitor. Ela evidencia o potencial da 
+aprendizagem entre pares como um complemento indispensável ao ensino tradicional, além de 
+fortalecer o vínculo entre os alunos no ambiente acadêmico, tornando o convívio mais acolhedor e 
+diminuindo a evasão. 
+ 
+Palavras-chave: Monitoria Acadêmica. Ensino-Aprendizagem. Relato de Experiência. Aprendizagem 
+Colaborativa. Fundamentos da Programação. 
+ODS: 4 – Educação de Qualidade. 

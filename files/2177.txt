@@ -1,0 +1,33 @@
+Ponto eletrônico para a Casa do Ancião de Quixeramobim 
+ 
+José Vitor de Oliveira Nobre, Ruben Blenicio Tavares Silva, José Fernandes Almeida Junior, Thalita 
+Maria Firmino de Moura 
+josevitortinf@alu.ufc.br, {rubensilva, junior.fernandes, thalita.moura}@ufc.br 
+ 
+RESUMO 
+[Contexto e Problema] Fundada em 19 de março de 1972, a Casa do Ancião é uma instituição de 
+longa permanência para idosos, sob a responsabilidade da Pia União de Santo Antonio e dirigida 
+pelas Irmãs da Misericórdia de Verona. A instituição tem desempenhado um papel fundamental no 
+município de Quixeramobim, oferecendo acolhimento a idosos em situação de vulnerabilidade social, 
+desprovidos de ambiente familiar e necessitados de cuidados materiais, espirituais e emocionais. 
+Atualmente, para a execução de suas tarefas diárias a casa conta com funcionários remunerados 
+que tem suas horas de trabalho contabilizadas mediante um sistema, que tem uma mensalidade fixa, 
+o que acaba dificultando o seu propósito devido ao orçamento da instituição. [Objetivo] (1) Sendo 
+assim, surgiu a oportunidade de desenvolver um sistema que atenda as necessidades da instituição, 
+(2) precisando ter uma boa usabilidade para que os funcionários não tenham dificuldade em se 
+adaptar com novo sistema. [Metodologia] Para a execução dessa tarefa foi realizado um treinamento 
+para situar os programadores nas tecnologias que seriam usadas para o desenvolvimento do 
+sistema, que já estava em desenvolvimento há 2 anos, após esse treinamento começou o processo 
+de desenvolvimento, onde foram realizadas atividades que buscavam adicionar funcionalidades 
+novas para o sistema, bem como correção de falhas no sistema. Além disso, para auxiliar no 
+desenvolvimento do sistema, foram desenvolvidas atividades que envolviam automatizar os testes de 
+funcionalidade, isso permitiu uma maior facilidade em identificar problemas de comportamento no 
+sistema. [Resultados] Apesar dos atrasos ocasionados por mudanças nos requisitos e resolução de 
+dívidas técnicas, houve avanços significativos e todas as funcionalidades esperadas foram 
+desenvolvidas com sucesso, faltando atualmente apenas testes finais no sistema, a fim de encontrar 
+falhas, sejam elas de funcionalidade ou de usabilidade [Considerações Finais] É esperado que com 
+esse sistema além de sanar a necessidade de controle dos horários dos funcionários remunerados 
+que trabalham na Casa do Ancião, também auxilie na redução de gastos. 
+ 
+Palavras-chave: Desenvolvimento de Software. Redução de custos. Responsabilidade social. 
+ODS: Paz, Justiça e Instituições Eficazes. 

@@ -1,0 +1,47 @@
+RELATO DE EXPERI ˆENCIA NA MONITORIA DE
+T ´ECNICAS DE PROGRAMAC¸ ˜AO PARA SISTEMAS
+EMBARCADOS
+Jos Adrian Nascimento Silva1, Francisco Helder Candido dos Santos Filho1
+1Universidade Federal do Cear´a (UFC) - Campus Quixad´a
+Av. Jos´e de Freitas Queiroz, 5003 – Cedro – Quixad´a – Cear´a 63902-580
+jadriannassilva@alu.ufc.br, helderhdw@ufc.br
+RESUMO
+Este resumo visa descrever as interac¸˜oes, desafios e a importˆancia da monitoria na dis-
+ciplina de T´ecnicas de Programac¸˜ao para Sistemas Embarcados (TPSE), tanto para o
+monitor quanto para alunos e professores. O texto tamb´em trar´a os aprendizados pro-
+porcionados pela monitoria, que impactam o monitor no ˆambito pessoal e profissional.
+A experiˆencia de monitoria em TPSE deixa claro que ensinar ´e um dos m´etodos mais
+eficazes de aprendizado, como expressa Paulo Freire: ”quem ensina aprende ao ensinar e
+quem aprende ensina ao aprender”. Desde o in´ıcio da monitoria, tornou-se evidente a im-
+portˆancia de um apoio adicional, dada a natureza t´ecnica e pr´atica da disciplina. A mat´eria
+aborda programac¸˜ao aplicada a sistemas com restric¸˜oes de hardware, como microcontro-
+ladores e microprocessadores, exigindo conhecimentos espec´ıficos que outras disciplinas
+n˜ao cobrem, como programac¸˜ao bare-metal, ambientes de cross-compilac¸˜ao e at´e o uso
+do Linux. Em alguns casos, o sistema operacional Linux apresentou-se como um desafio
+para alunos sem experiˆencia pr´evia, reforc¸ando a necessidade da monitoria para dar su-
+porte a esses estudantes. Os impactos dessa assistˆencia no aprendizado dos alunos foram
+not´aveis, tanto no desempenho acadˆemico ao longo do semestre quanto na autoconfianc¸a
+ao apresentar as pr´aticas. Com o tempo, observei que os alunos substitu´ıam o ”eu acho
+que isso n˜ao ´e poss´ıvel”por um ”n˜ao ´e poss´ıvel fazer isso”, demonstrando maior dom´ınio
+e seguranc¸a ao apresentar suas soluc¸˜oes ao professor. Al´em disso, ao orientar a resoluc¸˜ao
+das pr´aticas, incentivei o uso de boas pr´aticas de programac¸˜ao, fundamentais na disciplina.
+Al´em do suporte t´ecnico, a monitoria desempenha um papel essencial na comunicac¸˜ao
+entre alunos e professor. Muitas vezes, os estudantes se sentem intimidados para expor
+dificuldades diretamente ao professor, seja por vergonha ou receio de que a d´uvida seja
+”simples demais”. Nesse contexto, atuei como intermedi´ario, onde os alunos se sentiam
+mais `a vontade para compartilhar suas dificuldades e questionamentos. Em resumo, a
+monitoria de TPSE impacta positivamente a qualidade do ensino e o aprendizado dos alu-
+nos. O suporte oferecido aumenta a seguranc¸a e a motivac¸˜ao dos estudantes, refletindo-se
+em um melhor desempenho e uma experiˆencia de aprendizado mais significativa. Para o
+professor, o aux´ılio do monitor permite adaptar o ensino `as necessidades reais da turma,
+enquanto o monitor, ao exercer essa func¸˜ao, desenvolve habilidades importantes tanto
+para a graduac¸˜ao quanto para o mercado de trabalho. Em suma, a monitoria de TPSE se
+consolida como uma ferramenta essencial e enriquecedora no aprendizado, contribuindo
+para a formac¸˜ao de profissionais mais capacitados, para a consistˆencia das disciplinas e
+para a preparac¸˜ao dos alunos frente aos desafios da ´area de sistemas embarcados.
+Palavras-chave:
+Monitoria.
+Aprendizado.
+Sistemas Embarcados.
+T´ecnicas de
+Programac¸˜ao. Desenvolvimento Profissional.

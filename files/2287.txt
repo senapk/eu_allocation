@@ -1,0 +1,207 @@
+ 
+ 
+ 
+Atualizações de atividades de comunicação do Journal on Interactive Systems (JIS) 
+ 
+João Victor Bezerra dos Santos1 
+Ingrid Teixeira Monteiro2 
+ 
+ 
+RESUMO 
+O artigo relata as atividades desenvolvidas no projeto de extensão, vinculado à Universidade 
+Federal do Ceará, responsável pela comunicação do periódico Journal on Interactive Systems 
+(JIS), da Sociedade Brasileira de Computação (SBC). Durante o ano de 2025, foram 
+implementadas ações para fortalecer a identidade visual da revista, com destaque para o 
+redesign dos modelos de posts utilizados no Instagram e para a produção de materiais gráficos 
+distribuídos em eventos acadêmicos estratégicos. A proposta buscou alinhar tradição editorial 
+e estética contemporânea, promovendo maior engajamento do público e consolidando a 
+presença institucional da JIS nos espaços científicos. O estudo evidencia o papel estratégico 
+da comunicação visual na divulgação científica e no reconhecimento de periódicos 
+acadêmicos. 
+ 
+Palavras-chave: comunicação científica. identidade visual. design gráfico. 
+ODS: 4 - Educação de qualidade. 
+ 
+ABSTRACT 
+ 
+This article describes the activities developed in the outreach project, linked to the Federal 
+University of Ceará, responsible for communication for the Journal on Interactive Systems 
+(JIS), a journal published by the Brazilian Computer Society (SBC). During 2025, initiatives 
+were implemented to strengthen the journal's visual identity, notably the redesign of 
+Instagram post templates and the production of graphic materials distributed at strategic 
+academic events. The proposal sought to align editorial tradition and contemporary aesthetics, 
+fostering greater public engagement and consolidating JIS's institutional presence in scientific 
+spaces. The study highlights the strategic role of visual communication in scientific 
+dissemination and the recognition of academic journals. 
+ 
+Keywords: scientific communication, visual identity, graphic design. 
+SDG: 4 – Quality Education. 
+ 
+ 
+1 INTRODUÇÃO 
+ 
+Este artigo apresenta as atividades desenvolvidas durante o período de vigência da 
+bolsa de extensão vinculada ao projeto de comunicação do periódico Journal on Interactive 
+Systems (JIS). Ao longo do último ano, foram realizadas diversas ações voltadas à melhoria 
+2 ingrid@ufc.br 
+1 jvictorips@alu.ufc.br 
+ 
+2 
+da presença digital e institucional do periódico, com destaque para o redesign dos modelos de 
+posts utilizados no Instagram e Facebook e para a produção de materiais gráficos destinados à 
+divulgação do JIS em eventos acadêmicos. 
+A proposta do trabalho consistiu em fortalecer a identidade visual do JIS por meio de 
+soluções gráficas que dialogassem com a tradição editorial científica e, ao mesmo tempo, 
+explorassem referências visuais contemporâneas e acessíveis. A atuação envolveu desde a 
+concepção estética dos posts até a elaboração de peças impressas, sempre alinhadas à 
+identidade institucional do periódico. Este relato busca compartilhar os processos criativos e 
+as decisões de design, contribuindo para a valorização da comunicação visual como 
+ferramenta estratégica na divulgação científica 
+ 
+2. JOURNAL ON INTERACTIVE SYSTEMS 
+ 
+O Journal on Interactive Systems (JIS) é um periódico de publicação científica 
+mantido pela Sociedade Brasileira de Computação (SBC) que, desde 2010, vem trabalhando 
+na publicação de pesquisas originais na área da computação e informática. Com acesso aberto 
+e sem taxas, tanto para autores quanto para leitores, o JIS promove a ciência democrática 
+valorizando a disseminação de conhecimento para um público amplo.  
+No final de 2019, os editores da JIS procuraram o apoio da coordenação do curso de 
+Design Digital da UFC para colaborar na definição das estratégias de comunicação e 
+marketing do periódico. Inicialmente, o projeto foi conduzido pela coordenadora e 
+por três bolsistas do programa Bolsa de Iniciação Acadêmica (BIA) da UFC.[...] 
+(PEREIRA, MONTEIRO,, 2024, p. 5). 
+Desde 2022, a comunicação do JIS passou a ser fortalecida por meio de um projeto de 
+extensão universitária coordenado pela professora Ingrid Teixeira Monteiro, da Universidade 
+Federal do Ceará. Ao longo desse período, diversas ações foram implementadas com o 
+objetivo de aprimorar a comunicação do periódico, como a criação e estruturação de uma 
+identidade visual sólida, consolidada por meio de um manual de marca — conforme 
+detalhado no artigo Desenvolvimento de Manual de Marca e Newsletter do periódico Journal 
+on Interactive Systems (JIS) (SANTOS et al., 2024), apresentado nos Encontros 
+Universitários de 2024. Além disso, nestes três anos de projeto, foram desenvolvidos 
+templates específicos para os posts nas redes sociais da revista, como Instagram e Facebook, e 
+iniciadas séries de publicações como “New Paper”, “#TBTJIS” e “Most Read Papers”, que 
+contribuem para a divulgação dos artigos publicados.  
+3. ATUAÇÃO NA COMUNICAÇÃO VISUAL 
+3.1 Redesign da Identidade Visual dos Posts para Instagram 
+        
+Em 2025, fizemos um redesign do modelo padronizado para a série de posts “New 
+paper” no Instagram e Facebook. Para isso, nos inspiramos na estética dos “lambe-lambes” 
+urbanos e nas mídias jornalísticas impressas. O objetivo foi criar uma linguagem visual que 
+ 
+3 
+transmitisse seriedade acadêmica, ao mesmo tempo em que fosse acessível, visualmente 
+marcante e atraente para os usuários das redes sociais, além de que deveria ser simples e 
+facilmente replicável. 
+         Para compor a estrutura visual dos posts, tivemos que trabalhar com cinco sessões por 
+padrão: 1) a capa, 2) uma página listando os autores do artigo, 3) uma para as palavras chaves, 
+4) uma ou mais para o resumo e 5) uma para as referências. Tendo isso como base, decidimos 
+usar formas simples e elementos visuais essencialmente  tipográficos. Usamos nos títulos e 
+elementos gráficos tipográficos a fonte Abril Fatface, que é uma fonte serifada, 
+tradicionalmente associada à imprensa escrita como jornais e revistas. Essa escolha busca 
+reforçar a credibilidade e a seriedade do conteúdo científico divulgado no JIS. Para os textos, 
+decidimos apostar em uma fonte sem serifa, a fonte Muli, para se igualar às fontes mais 
+usadas nas mídias digitais, uma vez que a ideia da fonte serifada já seria bem explorada nos 
+elementos tipográficos que compõem o conteúdo dos posts. Além disso, as páginas contam 
+com as cores institucionais do JIS e algum elemento da logomarca do periódico, como o 
+triângulo disposto em algum ponto em todas as páginas. O resultado pode ser visto na Figura 
+1. 
+Estrutura dos posts 
+Sessão 
+Descrição 
+Capa 
+Marca d’água com a logo tipográfica do JIS no canto superior esquerdo, o 
+triângulo da logo no canto superior direito, abaixo o tipo do post - New Paper 
+- com a fonte serifada. Em seguida, o título do artigo com a fonte sem serifa. 
+Todos alinhados à direita. Abaixo, um retângulo que serve de moldura para 
+uma imagem que ilustra/remete ao artigo, normalmente extraída do próprio 
+artigo. Por fim, três triângulos apontando para a direita indicando a 
+continuidade do carrossel. 
+Authors 
+Caixa retangular amarela contendo a lista de autores do artigo, a logo 
+triangular do JIS ao canto superior direito e as setas no canto inferior direito. 
+Fundo com elemento gráfico formado pela repetição da palavra “AUTHORS” 
+em amarelo e uma transparência aplicada. 
+Keywords 
+Caixa retangular contendo as palavras chaves do artigo e o triângulo da logo 
+no canto inferior direito. Fundo com elemento gráfico formado pela repetição 
+da palavra “KEYWORDS” em vermelho e uma transparência aplicada em 
+degradê e grid de bolinhas. 
+Abstract 
+Resumo do artigo em caixa retangular, fundo com elemento gráfico formado 
+pela repetição da palavra “ABSTRACT” em verde e uma transparência 
+aplicada. Sempre que necessário, pode haver mais de uma página de abstract. 
+Reference 
+Caixa retangular com informações bibliográficas (DOI, volume, número).  
+Fundo com elemento gráfico formado pela repetição da palavra 
+ 
+4 
+“REFERENCE” em vermelho e uma transparência aplicada em degradê  e 
+grid de bolinhas. 
+                        
+ 
+Figura 1: Novos modelos para os posts “New Paper”. 
+ 
+3.2 Conceito e impacto 
+          A repetição tipográfica como elemento de fundo remete à linguagem dos lambe-lambes, 
+criando textura visual e ritmo. A padronização das sessões facilita a leitura e a navegação 
+pelos posts, além de reforçar a identidade do JIS nas redes sociais. Esse sistema gráfico 
+contribuiu para a profissionalização da comunicação do periódico e para o aumento da sua 
+presença digital. 
+3.3 Materiais Gráficos 
+          Como parte das ações de valorização do JIS e para fortalecer a presença institucional do 
+periódico, o projeto de extensão também investiu na produção de materiais gráficos 
+promocionais. Em 2025, foram desenvolvidos itens como canetas, adesivos, chaveiros, blocos 
+de notas e ecobags com a identidade visual do periódico. Depois foram montados alguns kits, 
+como mostra a Figura 2, que foram distribuídos em eventos científicos estratégicos, como o 
+Simpósio Brasileiro sobre Fatores Humanos em Sistemas Computacionais (IHC), onde foram 
+entregues aos autores com artigos publicados no JIS que estavam presentes no evento. Já nos 
+eventos Simpósio Brasileiro de Jogos e Entretenimento Digital (SBGames) e Symposium on 
+Virtual and Augmented Reality (SVR), os kits foram oferecidos aos autores dos artigos 
+premiados (que terão versões estendidas convidadas para o JIS). Ainda em 2025, outros kits 
+serão distribuídos no Simpósio Brasileiro de Sistemas Multimídia e Web (WebMedia). Estes 
+quatro eventos representam as quatro comissões especiais da SBC que atualmente mantém o 
+JIS (CE-IHC, CE-JOGOS, CE-RV, CE-WEBMEDIA). Essas ações contribuíram para ampliar 
+a visibilidade do JIS e promover o engajamento com seus autores e consolidar sua imagem 
+como periódico ativo e presente nos principais espaços da área. 
+ 
+5 
+  
+                                                 
+Figura 2: Fotos dos kits entregues em eventos. 
+4 CONCLUSÃO OU CONSIDERAÇÕES FINAIS 
+ 
+O projeto de extensão focado na comunicação do Journal on Interactive Systems (JIS) 
+evidenciou a importância do design gráfico como ferramenta estratégica para divulgar ciência 
+e fortalecer a identidade de periódicos acadêmicos. As atividades realizadas — como a 
+reformulação dos modelos de posts, a criação de materiais promocionais e a adoção de uma 
+identidade visual unificada — ajudaram a ampliar o alcance do periódico, aumentar a 
+interação com o público e consolidar sua presença nas redes sociais e eventos científicos. 
+ 
+Os resultados alcançados destacam o valor da integração entre design, tecnologia e 
+comunicação científica para promover a visibilidade de publicações acadêmicas de acesso 
+aberto. Recomenda-se continuar as ações de comunicação visual e expandir para novas 
+plataformas digitais, buscando aumentar o impacto do JIS e reforçar a cultura de divulgação 
+científica no ambiente universitário. 
+ 
+ 
+REFERÊNCIAS 
+ 
+FREITAS, Cássio Lucas Barbosa de; PEREIRA, Vívian Pedrosa Moreira; Monteiro, Ingrid 
+Teixeira. Análise do impacto da conta do journal on interactive Systems (JIS) no 
+Instagram. In: Encontros Universitários da UFC 2024. Universidade do Ceará, Quixadá, 
+2024. Disponível em: https://journals-sol.sbc.org.br/index.php/jis/about. Acesso em: 15 out. 
+2025. 
+ 
+PEREIRA, Vívian P. M.; MONTEIRO, Ingrid T.. University extension for the benefit of 
+scientific dissemination: Experience report with a Brazilian journal. In: SIMPÓSIO 
+BRASILEIRO SOBRE FATORES HUMANOS EM SISTEMAS COMPUTACIONAIS 
+(IHC), 23. , 2024, Brasília/DF. Anais [...]. Porto Alegre: Sociedade Brasileira de Computação, 
+2024 . p. 181-200. DOI: https://doi.org/10.1145/3702038.3702052 
+ 
+SANTOS, João Victor Bezerra dos; PACHECO, Sávio Teixeira; PEREIRA, Vívian Pedrosa 
+Moreira; MONTEIRO, Ingrid Teixeira. Desenvolvimento de Manual de Marca e 
+Newsletter do periódico Journal on Interactive Systems (JIS). Encontros Universitários da 
+UFC 2024. Universidade Federal do Ceará, Quixadá, 2024.  Disponível em: 
+https://drive.google.com/file/d/139NQ64hBONoyEsbZB5kbAR_r-awaOdN8/view. Acesso 
+em: 15 out. 2025. 
+ 

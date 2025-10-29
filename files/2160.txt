@@ -1,0 +1,44 @@
+INTEGRAÇÃO ACADÊMICA E COMUNITÁRIA EM ENGENHARIA DE
+SOFTWARE: EXPERIÊNCIAS NO DES E NA FEIRA DAS PROFISSÕES
+Davi Sousa Facundo, Pâmella Kyrla de Sousa Neco, Maria Beatriz Ribeiro de Castro,
+Lizandra Mara de Souza Pinheiro, Jeferson Kenedy Morais Vieira
+davifacundo@alu.ufc.br, pamellakyrlatech@gmail.com, becastroribeirode@gmail.com,
+lizandra.pinheiro@alu.ufc.br, jefersonkenedy@ufc.br
+RESUMO
+O projeto de extensão desenvolvido pela equipe de bolsistas do curso de Engenharia de
+Software da Universidade Federal do Ceará (UFC), Campus Quixadá, tem buscado fortalecer
+a integração entre a comunidade acadêmica e a comunidade externa por meio da organiza-
+ção e participação em eventos formativos, com destaque para o dES – Dias de Engenharia de
+Software e a participação na Feira das Profissões realizada no Campus do Pici. A fundamen-
+tação teórica que embasa estas ações reside na concepção da extensão universitária como um
+processo educativo, cultural e científico que articula o ensino e a pesquisa com as demandas
+da sociedade, configurando-se como via de mão dupla entre universidade e comunidade. Nesse
+sentido, os eventos relatados não apenas possibilitaram a divulgação do curso e o fortalecimento
+do diálogo interno, mas também contribuíram para aproximar a UFC da comunidade escolar,
+democratizando o acesso à informação e estimulando a participação social. O primeiro dES,
+realizado em 11 de julho de 2025, teve como objetivo principal apresentar os resultados da
+Avaliação Institucional de 2024.2 e promover o diálogo entre a coordenação e os discentes. A
+atividade contou com a presença de estudantes de diferentes semestres, que puderam discutir
+diretamente com a coordenação aspectos relacionados à qualidade do curso, levantar críticas e
+propor sugestões, fortalecendo a cultura de participação estudantil nos processos de autoava-
+liação e melhoria contínua da universidade. Já na Feira das Profissões, realizada nos dias 03
+a 06 de junho e promovida pela UFC, a equipe de bolsistas atuou de forma rotativa, com um
+representante em cada dia do evento, no estande institucional de Engenharia de Software. Ao
+longo dos quatro dias, o evento reuniu mais de 30 mil estudantes do ensino médio, que visitaram
+os cursos oferecidos pela universidade. Nessa ocasião, os bolsistas apresentaram informações
+sobre a estrutura curricular, esclareceram dúvidas sobre a graduação, o mercado de trabalho e
+as oportunidades de formação na universidade, além de compartilhar experiências em projetos
+acadêmicos, contribuindo para aproximar os escolares ao ambiente universitário e despertando
+o interesse de jovens pela área da tecnologia. Atualmente, encontra-se em fase de organização
+a próxima edição do dES, que contará com a palestra de um egresso do curso de Engenharia
+de Software, com o intuito de compartilhar experiências acadêmicas e profissionais, motivando
+os estudantes e ampliando sua visão de futuro. Os resultados dessas iniciativas demonstram a
+relevância da extensão como espaço de interação recíproca entre universidade e sociedade, ao
+mesmo tempo em que a relação entre a coordenação e os alunos é fortalecida. Conclui-se que
+a articulação de ações como o dES e a Feira das Profissões contribui para a democratização
+do acesso à informação sobre o ensino superior, para a valorização da trajetória acadêmica
+dos estudantes e para a consolidação da universidade como agente transformador na realidade
+social e educacional da região.
+Palavras-chave: Extensão universitária. Dias de Engenharia de Software. Feira das Profis-
+sões. Integração acadêmica. Comunidade.
+ODS: Educação de Qualidade.

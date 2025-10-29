@@ -1,0 +1,52 @@
+PRODUTOR+: ELICITAÇÃO DE REQUISITOS PARA UM SISTEMA DE CONEXÃO ENTRE 
+PEQUENOS PRODUTORES E CONSUMIDORES FINAIS. 
+ 
+Cícero Higor de Medeiros Carnaúba, Lucca Alves Santos de Barros Pena, Kawan Torres Lopes, 
+Guilherme Cardoso Pessoa Luna, Antônio Diana Braga Nogueira. 
+{higormcarnauba, luccadebarros, kawantorres, guilhermeluna}@alu.ufc.br, diana@ufc.br 
+ 
+RESUMO 
+ 
+O setor de agricultura familiar possui importância econômica e social, sendo responsável por grande 
+parcela da produção de alimentos consumidos no Brasil. Apesar de sua relevância, ainda perde parte 
+de seu mercado para grandes empresas, devido à falta de acesso prático aos seus produtos. Nesse 
+contexto, o uso de soluções tecnológicas pode ser uma alternativa para criar uma conexão entre 
+pequenos produtores e consumidores finais. Mas, para que essas soluções funcionem propriamente, 
+é necessário entender as reais necessidades de seus usuários e, para isso, a engenharia de 
+requisitos se torna fundamental, permitindo definir as funcionalidades que melhor atendem os 
+usuários. O objetivo deste resumo é compartilhar o processo utilizado para a elicitação de requisitos 
+do sistema Produtor+, que conecta pequenos produtores e consumidores finais e promove uma 
+facilidade de acesso aos produtos. A engenharia de requisitos é a disciplina da engenharia de 
+software que estabelece o escopo do produto de software, através de processos como elicitação, 
+análise, especificação, validação e gerenciamento de requisitos. A metodologia adotada para 
+coordenar a elicitação de requisitos do sistema Produtor+ envolveu a elaboração de um diagrama 
+BPMN que representa visualmente o fluxo das etapas seguidas na elicitação, desde a coleta de 
+dados até a consolidação dos requisitos. Nesse processo foram aplicadas três técnicas, um 
+questionário para os consumidores finais, com a finalidade de elencar dados quantitativos sobre as 
+compras de produtos da agricultura familiar e validação das necessidades, uma entrevista com os 
+pequenos produtores para compreender a organização e os desafios que eles enfrentam com suas 
+vendas, e uma análise de sistemas com foco na identificação de telas e funcionalidades que auxiliem 
+os pequenos produtores a se conectarem com os consumidores finais. A aplicação das técnicas de 
+elicitação resultou na definição de um conjunto de requisitos funcionais e não funcionais essenciais 
+para a construção do sistema Produtor+, voltado à conexão direta entre pequenos produtores e 
+consumidores finais. A partir do questionário aplicado aos consumidores, são identificadas 
+necessidades relacionadas ao uso do aplicativo, métodos de entrega (e.g.: delivery) e filtros (e.g.: 
+localização), o que contribuiu para a formulação dos requisitos de usabilidade e das principais 
+funcionalidades pela perspectiva do usuário. As entrevistas com pequenos produtores possibilitam 
+compreender as principais dificuldades logísticas, a gestão de estoque e de pedidos e a importância 
+de visibilidade dos produtos na plataforma, resultando em requisitos voltados à organização do fluxo 
+de vendas. Já a análise de sistemas similares favorece a identificação de boas práticas de design e 
+usabilidade, além de atributos de qualidade considerados necessários. As atividades de elicitação de 
+requisitos realizadas no âmbito do projeto Produtor+ permitiram compreender as necessidades dos 
+pequenos produtores e dos consumidores finais. As técnicas aplicadas, entrevistas, questionários e 
+análise de sistemas, mostraram-se complementares e eficazes para a criação de um sistema que 
+atenda às necessidades da realidade do público alvo. Como continuidade deste trabalho, 
+pretende-se evoluir para a prototipagem do sistema Produtor+, validação junto aos usuários finais, 
+avaliando também a usabilidade e o impacto social da aplicação. Estudos futuros também podem 
+explorar a implementação do aplicativo, integrações com meios de pagamento digital, módulos 
+logísticos de entrega e análise de indicadores de sustentabilidade (como quantidade de transações 
+realizadas, aumento da renda média dos produtores, satisfação do usuário), fortalecendo a economia 
+local e contribuindo para a valorização da agricultura familiar. 
+ 
+Palavras-chave: Agricultura. Elicitação de Requisitos. Entrevista. Questionário. Análise de Sistemas. 
+ODS: Fome Zero e Agricultura Sustentável 

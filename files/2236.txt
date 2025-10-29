@@ -1,0 +1,162 @@
+WALK-E: DO PROTÓTIPO À VALIDAÇÃO EM EVENTOS DE INOVAÇÃO
+Felipe Feitosa Teixeira*
+Paulo Armando Cavalcante Aguilar**
+Francisco Helder Candido dos Santos Filho***
+RESUMO
+O presente trabalho detalha a evolução e o impacto do projeto "Walk-E", uma iniciativa que
+integra a geração de energia limpa e a educação ambiental no Sertão Central através do desen-
+volvimento de um piso que converte a energia cinética do passo humano em eletricidade. O
+objetivo é apresentar o ciclo de aprimoramento de uma solução tecnológica sustentável, desde
+sua concepção até sua validação em eventos de inovação. A metodologia envolveu a otimização
+de um protótipo inicial (2024) por meio da incorporação de peças impressas em 3D, que au-
+mentaram o rendimento, e da implementação de um sistema de monitoramento IoT com ESP32
+e sensor INA219, permitindo a visualização de dados de geração em uma dashboard online.
+Como resultados, o projeto permitiu ser exposto em dois importantes eventos do SEBRAE em
+2025: o Monólitos Tech Summit em Quixadá-CE e o Siará Tech Summit em Fortaleza-CE.
+A participação nestes eventos validou a relevância e o potencial de aplicação da tecnologia,
+servindo como uma importante ferramenta de divulgação científica. Conclui-se que o Walk-E
+superando a fase de prototipagem, torna-se uma plataforma funcional e de impacto. As futuras
+etapas visam aprimorar ainda mais a estrutura para apresentação na Feira do Conhecimento,
+consolidando o projeto como uma referência em tecnologia educacional e sustentável no estado
+do Ceará.
+Palavras-chave:
+Energia cinética. Geração de energia. Educação ambiental. Internet das
+Coisas. Inovação Tecnológica.
+ODS: Energia Limpa e Acessível
+ABSTRACT
+This paper details the evolution and impact of the "Walk-E"project, an initiative that integrates
+clean energy generation and environmental education in the Sertão Central region by developing
+a floor that converts kinetic energy from human footsteps into electricity. The objective is to
+present the improvement cycle of a sustainable technological solution, from its conception to
+its validation in innovation events. The methodology involved optimizing an initial prototype
+(2024) by incorporating 3D-printed parts, which increased efficiency, and implementing an
+IoT monitoring system with an ESP32 and an INA219 sensor, allowing the visualization of
+generation data on an online dashboard. As a result, the project reached a stage of maturity
+that allowed its exhibition at two major SEBRAE events in 2025: the Monólitos Tech Summit
+in Quixadá-CE, and the Siará Tech Summit in Fortaleza-CE. Participation in these events
+validated the relevance and application potential of the technology, serving as an important
+tool for scientific dissemination. In conclusion, Walk-E has transcended the prototyping phase,
+becoming a functional and impactful platform. Future steps aim to further enhance the structure
+*felipeflw11@alu.ufc.br
+**pauloaguilar@ufc.br
+***helderhdw@ufc.br
+2
+for presentation at the Feira do Conhecimento, consolidating the project as a benchmark in
+educational and sustainable technology in the state of Ceará.
+Keywords: Kinetic energy. Energy generation. Environmental education. Internet of Things.
+Technological innovation.
+SDG: Clean and Sustainable Energy
+1 INTRODUÇÃO
+A crescente demanda por fontes de energia sustentáveis, impulsionada pelos desafios
+das mudanças climáticas e pela necessidade de reduzir a dependência de combustíveis fósseis,
+tem estimulado a pesquisa e o desenvolvimento de tecnologias inovadoras para a geração de
+energia limpa (Shahzad, 2012). Nesse contexto, a captação de energia a partir de fontes dispersas
+no ambiente, conhecida como Energy Harvesting, surge como uma alternativa promissora. Uma
+de suas vertentes mais interessantes é a geração de eletricidade a partir da energia cinética
+(Orbray Co., 2022) proveniente do movimento humano, como o caminhar, especialmente em
+locais de grande circulação de pessoas (Priya; Inman, 2009).
+Este projeto consiste no desenvolvimento de uma célula cinética capaz de gerar
+energia apartir de passos humanos batizado de Walk-E. A proposta disso consiste em um piso
+modular que converte a energia mecânica do passo humano em energia elétrica e, simultane-
+amente, exibe os dados de geração em tempo real (Lowattanamart et al., 2020). O projeto
+não apenas propõe uma solução de microgeração de energia, mas também serve como uma
+plataforma interativa de educação ambiental para a comunidade do Sertão Central cearense e
+além.
+O objetivo principal deste artigo é apresentar o processo de aprimoramento do
+protótipo do Walk-E ao longo dos anos, detalhando a evolução de sua estrutura mecânica com o
+uso de impressão 3D e a implementação de um sistema de monitoramento de dados baseado em
+Internet das Coisas (IoT). Além disso, contém o relato e a validação do projeto em importantes
+eventos de tecnologia e inovação, como o Monólitos Tech Summit e o Siará Tech Summit, que
+comprovaram sua relevância e potencial no ambiente de negócios. A metodologia adotada foi a
+de pesquisa aplicada e desenvolvimento experimental, seguindo um ciclo iterativo de projeto,
+construção, teste e aprimoramento.
+2 DESENVOLVIMENTO
+Esse projeto já vem em fase de pesquisa, desenvolvimento, construção e validação
+desde alguns anos atrás, e no último ano de 2024 concentrou-se na criação de um protótipo para
+validar o conceito de geração de energia. Já em 2025, focou no aprimoramento da eficiência
+mecânica e na agregação de inteligência ao sistema por meio de tecnologias de Internet das
+Coisas (IoT).
+2.1 Concepção E Protótipo Inicial (Versão 2024)
+A fase inicial do projeto visava construir uma prova de conceito que demonstrasse
+a conversão de energia cinética em energia elétrica. Para isso, foi desenvolvida uma estrutura
+rudimentar, porém eficaz, composta pelos alguns elementos:
+• Base de sustentação: Uma placa de vidro serviu como base inferior, oferecendo estabili-
+dade à estrutura.
+3
+• Sistema de amortecimento: Quatro molas foram posicionadas nas extremidades, entre a
+base de vidro e a plataforma superior, permitindo o movimento vertical do piso.
+• Plataforma de pressão: Uma placa de madeira simulava a superfície do piso sobre a qual
+o usuário pisaria.
+• Mecanismo de conversão: No centro da estrutura, um sistema de engrenagens foi aco-
+plado a um motor de corrente contínua (DC).
+Figura 1 — Design conceitual do modelo em 3D
+Esse protótipo em si tem um funcionamento bem simples que ao ser pressionada
+pelo passo de uma pessoa, a placa de madeira descia suavemente, comprimindo as molas.
+Esse movimento vertical era convertido em um movimento rotacional por meio do sistema de
+engrenagens, que fazia girar o eixo do motor DC (Liu et al., 2018). Ao funcionar como um
+gerador, o motor produzia uma diferença de potencial (DDP) em seus terminais, validando assim
+o conceito central do projeto. Apesar de funcional, este protótipo apresentava limitações claras,
+como baixa eficiência na conversão de energia e ausência de qualquer método para quantificar a
+eletricidade gerada.
+Figura 2 — Diagrama do sistema completo
+2.2 Aprimoramento E Monitoramento
+Com o conceito validado, em 2025, o protótipo foi sendo transformado em um
+produto mais robusto. a ideia foi melhorar em otimização mecânica e implementação de um
+sistema de monitoramento em tempo real.
+4
+2.2.1 Otimização Mecânica Com Impressão 3D
+Para tentar evitar a baixa eficiência do modelo inicial, novas peças mecânicas foram
+projetadas em software CAD (Computer-Aided Design) e fabricadas com o uso de uma impres-
+sora 3D. A impressão 3D permitiu a criação de um sistema de transmissão com engrenagens
+de maior precisão e uma relação de transmissão otimizada, garantindo que uma pequena com-
+pressão vertical do piso resultasse em uma rotação significativamente maior no eixo do gerador
+e garantisse maiores numeros de geração de energia. Durante os eventos e testes o projeto foi
+capaz de atingir valores superiores a 5V por passo.
+Figura 3 — Prototipagem com Impressão 3D
+2.2.2 Sistema De Monitoramento E Visualização De Dados
+Para quantificar a energia gerada e tornar a interação com o piso uma experiência
+mensurável, foi implementado um sistema de monitoramento de dados baseado em Internet das
+Coisas (IoT) (Zhou; Fu; Yang, 2016). O núcleo do sistema é o microcontrolador ESP32, que,
+conectado a um sensor de precisão INA219, afere em tempo real a tensão (V) e a corrente (A)
+produzidas a cada passo. A partir desses dados, a potência (W) é calculada e as informações
+são transmitidas via Wi-Fi para uma plataforma online. Os resultados são exibidos em uma
+dashboard (Figura 4), que oferece uma interface gráfica e intuitiva, permitindo ao público
+visualizar o impacto energético imediato de sua ação e transformando o conceito abstrato de
+geração de energia em um dado concreto e visual.
+2.3 Validação Em Eventos De Inovação
+Durante o ano, o projeto teve a oportunidade de ser exposto em dois importantes
+eventos de tecnologia e inovação fomentados pelo Sebrae: o Monólitos Tech Summit (Quixadá-
+CE) e o Siará Tech Summit (Fortaleza-CE). Nestas ocasiões, o projeto foi exposto ao público, que
+pôde interagir com a tecnologia e visualizar a geração de energia em tempo real na dashboard. A
+recepção positiva e o engajamento do público serviram como uma validação prática da proposta
+de valor do projeto, tanto em seu aspecto tecnológico quanto em seu potencial educacional.
+3 CONSIDERAÇÕES FINAIS
+O projeto Walk-E demonstrou com sucesso a viabilidade de se desenvolver um piso
+gerador de energia cinética que cumpre o duplo papel de solução tecnológica e ferramenta de
+educação ambiental. A evolução do protótipo, marcada pela otimização mecânica com impressão
+5
+Figura 4 — Dashboard da aplicação
+3D e pela implementação de um sistema de monitoramento de dados em tempo real com IoT,
+não apenas elevou sua eficiência de geração em alguns valores, mas também transformou
+o conceito em uma experiência interativa. A validação da proposta em eventos de grande
+visibilidade, como o Monólitos Tech Summit e o Siará Tech Summit, mostra a relevância e o
+potencial de engajamento do projeto junto à comunidade. Portanto, o trabalho apresentado não se
+limita à construção de um dispositivo, mas consolida uma plataforma robusta para a divulgação
+científica, com planos de aprimoramento contínuo para futuras apresentações, como na Feira do
+Conhecimento, visando ampliar ainda mais seu impacto na promoção da sustentabilidade e da
+inovação no estado do Ceará.
+REFERÊNCIAS
+LIU, Mingyi et al. Design, simulation and experiment of a novel high efficiency energy
+harvesting paver. Applied energy, Elsevier, v. 212, p. 966–975, 2018.
+LOWATTANAMART, W et al. Feasibility on development of kinetic-energy harvesting floors.
+In: IOP PUBLISHING, 1. IOP Conference Series: Earth and Environmental Science.
+[S. l.: s. n.], 2020. v. 463, p. 012107.
+ORBRAY CO., Ltd. Generating electricity from mechanical vibrations - How it works and
+what it is used for. 2022. Disponível em
+https://orbray.com/magazine_en/archives/1261.
+PRIYA, Shashank; INMAN, Daniel J. Energy harvesting technologies. [S. l.]: Springer, 2009.
+v. 21.
+SHAHZAD, Umair. The need for renewable energy sources. energy, v. 2, n. 1, p. 16–18, 2012.
+ZHOU, Kaile; FU, Chao; YANG, Shanlin. Big data driven smart energy management: From big
+data to big insights. Renewable and sustainable energy reviews, Elsevier, v. 56, p. 215–225,
+2016.

@@ -1,0 +1,57 @@
+QUFC - UM AMBIENTE DE APRENDIZADO COLABORATIVO
+Renan Victor de Almeida Silva, Marcelo Mikael, Luis Felippe, Paulo Vitor, Guilherme
+Pinheiro, Francisco Victor da Silva Pinheiro
+renan.almeida@alu.ufc.br, marcelo.mplp@hotmail.com, luisfelippem@gmail.com,
+guipinheiro17@alu.ufc.br, paulov14@alu.ufc.br, victorpinheiro@ufc.br
+RESUMO
+O uso de redes sociais se tornou um dos principais meios de comunicação e compartilhamento
+de materiais de estudos entre alunos de todo país. Apesar dos ganhos efetivos na troca de
+informações, algumas barreiras surgem com a adoção desse método como ferramenta principal
+de aprendizado. O fato das redes sociais não serem ambientes centralizados e voltados à educa-
+ção pode acabar desviando o foco do discente de seus verdadeiros objetivos, prejudicando seu
+desempenho e atrasando processo de absorção do conteúdo. Alinhado a esse contexto, mui-
+tos estudantes ainda enfrentam dificuldades para aprender novos assuntos por meio de livros
+didáticos, cuja linguagem técnica e estrutura densa dificultam a compreensão. Assim, torna-
+se essencial a criação de um ambiente educacional digital acessível, intuitivo e direcionado ao
+aprendizado colaborativo. Visando solucionar essa problemática, o projeto QUFC tem como
+objetivo o desenvolvimento de um aplicativo mobile gratuito que centralize materiais de es-
+tudo e resoluções de atividades, promovendo um espaço voltado à troca de conhecimento entre
+alunos e professores. A proposta busca democratizar o acesso à educação, reduzir desigual-
+dades no aprendizado e contribuir para a formação colaborativa dentro e fora das instituições
+de ensino. O projeto fundamenta-se em conceitos de aprendizagem colaborativa, tecnologia
+educacional e acessibilidade digital. A aprendizagem colaborativa potencializa o engajamento
+e o senso de pertencimento dos alunos. Já as tecnologias educacionais promovem autonomia e
+personalização do aprendizado, permitindo que cada estudante acesse conteúdos no seu próprio
+ritmo. Por fim, a acessibilidade digital garante que o conhecimento seja distribuído de maneira
+inclusiva, superando barreiras geográficas, econômicas e cognitivas.
+O projeto surgiu como
+proposta interdisciplinar das disciplinas Projeto Integrado III e Desenvolvimento de Software
+para Dispositivos Móveis, e foi desenvolvido de forma colaborativa pelos autores deste trabalho.
+As etapas incluíram: concepção da ideia, levantamento de requisitos, definição do público-alvo,
+prototipagem, implementação do aplicativo e testes iniciais. As tecnologias empregadas fo-
+ram a linguagem Kotlin para o desenvolvimento mobile e o Node.js para a construção da API
+REST que gerencia os dados. O banco de dados utilizado foi Firabase Firestore, escolhido
+por sua escalabilidade e integração nativa com o ecossistema mobile. Para o armazenamento e
+reprodução das mídias de vídeo, foi utilizada a API da Dailymotion, garantindo performance e
+economia de recursos. A metodologia de desenvolvimento adotou princípios ágeis, com ênfase
+nos frameworks Scrum e Kanban permitindo entregas contínuas e eficiência entre os membros
+da equipe. Atualmente, o projeto encontra-se em fase de testes internos e ajustes de usabilidade,
+visando lançar uma versão mínima viável (MVP) para as turmas da Universidade Federal do
+Ceará. Essa etapa tem como proposito avaliar o engajamento, a facilidade de uso e aceitação
+da proposta pelos discentes. Espera-se que o aplicativo contribua significativamente para o
+aprendizado colaborativo, facilitando o compartilhamento de resoluções, vídeos explicativos e
+materiais complementares, além de reduzir a dependência das redes sociais não educacionais.
+Como resultados esperados, prevê-se a validação da proposta de valor junto aos estudantes, a
+formação de uma comunidade acadêmica ativa, dentro do aplicativo e a melhoria na compre-
+ensão dos conteúdos a partir de materiais didáticos produzidos pelos próprios alunos. A médio
+prazo, o QUFC pretende expandir suas funcionalidades, incorporando gamificação, fóruns te-
+máticos e integração com ambientes virtuais de ensino.Concluímos que o projeto possui grande
+potencial de impacto social e educacional ao tornar o aprendizado mais acessível, inclusivo e
+colaborativo consolidando-se como uma solução tecnológica inovadora e socialmente relevante
+no contexto do ensino superior e técnico.
+Palavras-chave: Educação.
+Aplicativo Mobile.
+Aprendizagem Colaborativa.
+Tecnologia
+Educacional. .
+ODS: ODS 4 - Educação de Qualidade.

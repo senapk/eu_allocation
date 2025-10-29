@@ -1,0 +1,146 @@
+APLICAÇÃO DE APRENDIZADO DE MÁQUINA NA CLASSIFICAÇÃO DE
+ENDEREÇOS DOS CONTRIBUINTES DA SECRETARIA DA FAZENDA DO ESTADO
+DO CEARÁ
+Jorge Eduardo Silva Sousa*
+Prof. Me. Francisco Victor da Silva Pinheiro**
+Me. Maria Inês Vale Silva***
+RESUMO
+A qualidade dos dados cadastrais é fundamental para a eficiência da administração tributária. A
+Secretaria da Fazenda do Ceará (SEFAZ-CE) enfrenta desafios com a inconsistência e despa-
+dronização nos endereços de contribuintes, resultando em retrabalho e perdas de receita. Este
+trabalho propõe a aplicação de técnicas de Aprendizado de Máquina (AM) para classificar e
+validar esses endereços, visando aprimorar a qualidade dos dados. A metodologia partiu de um
+dataset com 2.848.070 registros da SEFAZ-CE. A análise exploratória revelou a dimensão do
+problema, com altos percentuais de ausência em campos críticos como ’número’ (43,51%) e
+’CEP’ (18,98%). Para a modelagem, serão implementados algoritmos supervisionados como
+Naive Bayes, Support Vector Machines (SVM) e métodos Ensemble. A avaliação dos modelos
+será realizada por métricas como acurácia, precisão, revocação e F1-Score. O estudo busca não
+apenas corrigir, mas classificar os tipos de erro para orientar melhorias nos processos de cadastro,
+contribuindo para a modernização da gestão fiscal.
+Palavras-chave: Aprendizado de Máquina. Qualidade de Dados. Classificação de Endereços.
+Gestão Tributária.
+ODS: ODS 16: Paz, Justiça e Instituições Eficazes.
+ABSTRACT
+The quality of cadastral data is fundamental for the efficiency of public administration, enabling
+governmental bodies like the Secretaria da Fazenda (SEFAZ-CE) to optimize their collection,
+inspection, and communication processes. However, SEFAZ-CE faces significant challenges
+with inconsistent, unstandardized, incomplete, or incorrect taxpayer addresses, leading to rework,
+misdirected notifications, and revenue losses. In this context, this thesis proposes the appli-
+cation of Machine Learning (ML) techniques to classify and assist in the validation of these
+addresses, aiming to improve cadastral data quality and optimize tax management in Ceará state.
+For model development, supervised learning algorithms such as Naive Bayes, Support Vector
+Machines (SVM), and Ensemble methods (Random Forest or XGBoost) will be implemented
+and trained. Model performance will be evaluated using relevant classification metrics including
+accuracy, precision, recall, and F1-Score, alongside Confusion Matrix analysis, to quantify their
+effectiveness and generalization capability.
+Keywords: Machine Learning. Data Quality. Address Classification. Tax Management.
+SDG: SDG 16: Peace, Justice and Strong Institutions.
+*jorge.eduardo@alu.ufc.br
+**victorpinheiro@ufc.br
+***ines.vale@sefaz.ce.gov.br
+2
+1 INTRODUÇÃO
+A qualidade dos dados cadastrais representa um pilar fundamental para a eficiência
+da administração pública. Informações precisas sobre contribuintes permitem que órgãos como a
+Secretaria da Fazenda (SEFAZ) otimizem seus processos de arrecadação, fiscalização e comuni-
+cação. A gestão de dados no setor público é, portanto, crucial para garantir a conformidade e
+a tomada de decisões embasadas, sendo um tema extensamente discutido na literatura (Rocha
+et al., 2018).
+Contudo, a SEFAZ-CE, à semelhança de outras instituições, enfrenta desafios sig-
+nificativos com endereços de contribuintes, que frequentemente se apresentam inconsistentes,
+despadronizados ou incompletos (Sanna, 2014). Essas falhas, que podem derivar de simples
+erros de digitação à ausência de processos robustos de validação, geram consequências nega-
+tivas diretas: o retrabalho de servidores para corrigir informações manualmente, o extravio
+de notificações e cobranças que impactam a arrecadação, e o aumento de custos operacionais.
+Diante deste cenário, o Aprendizado de Máquina (AM) surge como uma abordagem estratégica,
+oferecendo técnicas capazes de identificar padrões e classificar a validade de endereços em
+grande escala. Este trabalho propõe o desenvolvimento de um modelo baseado em AM para
+classificar os endereços dos contribuintes da SEFAZ-CE, visando aprimorar a qualidade dos
+dados e, consequentemente, modernizar a gestão tributária no estado.
+2 DESENVOLVIMENTO
+O projeto foi estruturado a partir da análise da literatura, seguida por uma metodolo-
+gia rigorosa de tratamento de dados, modelagem e análise de resultados.
+2.1 Trabalhos Relacionados
+A classificação de endereços com Aprendizado de Máquina é um tema de relevância
+internacional. O trabalho de Munjas e Batanovi´c (Munjas; Batanovi´c, 2021), por exemplo,
+abordou a classificação automática de endereços do setor imobiliário dos EUA em seis categorias
+de qualidade. Utilizando uma abordagem comparativa, os autores testaram algoritmos como Re-
+gressão Logística, SVM e Random Forest, concluindo que modelos não-lineares, especialmente
+o Random Forest, apresentaram o melhor desempenho. De forma complementar, o trabalho de
+Comber e Arribas-Bel (Comber; Arribas-Bel, 2019) explorou inovações de PLN para a tarefa
+de correspondência de endereços (address matching), validando o uso de Conditional Random
+Fields (CRFs) para segmentação de endereços e word2vec para capturar a semântica, reforçando
+o potencial de técnicas avançadas de pré-processamento.
+2.2 Metodologia
+A abordagem metodológica deste trabalho é estruturada em um fluxo de trabalho
+sistemático, composto por etapas sequenciais que vão desde a aquisição dos dados até a análise
+final, conforme ilustra a Figura 1.
+3
+Figura 1 — Fluxograma da metodologia de pesquisa.
+Fonte: Elaborado pelo Autor.
+O processo inicia-se com a Coleta dos Dados e Geração do Dataset. Nesta fase, os
+dados brutos foram extraídos diretamente da base da SEFAZ-CE, passando por um processo
+de consolidação e anonimização que resultou em um dataset final com 2.848.070 registros,
+focado exclusivamente nos atributos de endereço. A etapa seguinte é a Análise Exploratória dos
+Dados (AED), nesta fase, o dataset consolidado foi investigado profundamente com estatísticas
+descritivas para identificar padrões, quantificar a frequência de valores ausentes (como visto
+na Figura 2) e diagnosticar os principais tipos de inconsistências cadastrais, guiando assim as
+decisões de pré-processamento.
+Com os dados compreendidos, o fluxo segue para a Classificação dos Contribuintes,
+que representa o núcleo do desenvolvimento dos modelos. Esta etapa foca na aplicação de
+algoritmos de aprendizado supervisionado. Serão treinados e comparados diferentes classifica-
+dores, como Naive Bayes, Support Vector Machines (SVM) e métodos Ensemble. Por fim, o
+processo é concluído com a Avaliação dos Modelos e a Análise dos Resultados. A performance
+de cada classificador será medida quantitativamente por meio da Matriz de Confusão e métricas
+derivadas, como acurácia, precisão, revocação e F1-Score (Hastie; Tibshirani; Friedman, 2009),
+permitindo uma análise crítica e comparativa da eficácia de cada abordagem.
+2.3 Resultados
+A Análise Exploratória de Dados revelou a criticidade do problema. Conforme
+ilustrado na Figura 2, campos essenciais para a localização do contribuinte apresentam um
+percentual de ausência extremamente relevante, como ’numero’ (43,51%) e ’cep’ (18,98%).
+A análise da coluna ‘municipio‘ também identificou mais de 690.000 registros sem uma de-
+signação válida. A investigação em subgrupos revelou ainda que contribuintes com status
+"EXCLUIDO"apresentaram a maior taxa de CEPs ausentes (15,87%).
+4
+Figura 2 — Distribuição percentual de valores nulos por atributo.
+Fonte: Elaborado pelo Autor.
+2.4 Discussão
+Os resultados apresentados não são apenas números, mas indicam desafios sistêmicos
+no processo de cadastro da SEFAZ-CE. A alta ausência de dados em campos como ’número’
+e ’CEP’ impede diretamente a comunicação e a fiscalização, gerando custos operacionais com
+retrabalho e perdas de receita por notificações não entregues. A correlação entre o status
+"EXCLUIDO"e a má qualidade dos dados sugere que a desatualização cadastral é um problema
+crônico, que se agrava com a inatividade da empresa. Esses achados reforçam a justificativa para
+uma solução automatizada, pois a correção manual em um volume de mais de 2,8 milhões de
+registros é inviável. Um modelo de AM, portanto, não é apenas uma ferramenta de correção,
+mas uma estratégia para otimizar a gestão fiscal, permitindo que a SEFAZ foque seus recursos
+em casos prioritários identificados pelo próprio modelo.
+3 CONSIDERAÇÕES FINAIS
+Os resultados preliminares confirmam a complexidade do problema de qualidade
+de dados de endereço na SEFAZ-CE e reforçam a necessidade de soluções automatizadas.
+O desenvolvimento de um modelo de classificação com Aprendizado de Máquina, conforme
+proposto, apresenta um potencial significativo para mitigar as ineficiências operacionais atuais.
+Ao categorizar automaticamente os tipos de erro, a solução poderá direcionar ações de correção,
+reduzir o retrabalho manual e aumentar a eficácia da comunicação com o contribuinte. Como
+trabalhos futuros, espera-se treinar e validar os modelos de classificação propostos e, por fim,
+elaborar recomendações para a integração da solução com os sistemas de gestão tributária da
+SEFAZ, contribuindo para a modernização e eficiência do órgão.
+5
+REFERÊNCIAS
+COMBER, Sam; ARRIBAS-BEL, Daniel. Machine learning innovations in address matching: A
+practical comparison of word2vec and CRFs. Transactions in GIS, v. 23, n. 2, p. 334–348,
+2019. DOI: https://doi.org/10.1111/tgis.12522. eprint:
+https://onlinelibrary.wiley.com/doi/pdf/10.1111/tgis.12522.
+Disponível em
+https://onlinelibrary.wiley.com/doi/abs/10.1111/tgis.12522.
+HASTIE, Trevor; TIBSHIRANI, Robert; FRIEDMAN, Jerome. The Elements of Statistical
+Learning: Data Mining, Inference, and Prediction. 2nd. New York: Springer, 2009.
+MUNJAS, Ivana; BATANOVI ´C, Vuk. US address classification based on text processing and
+machine learning. In: p. 1–4. DOI: 10.1109/TELFOR52709.2021.9653380.
+ROCHA, Thiago Augusto Hernandes et al. Cadastro Nacional de Estabelecimentos de Saúde:
+evidências sobre a confiabilidade dos dados. Ciência & Saúde Coletiva, v. 23, n. 1, p. 229–240,
+2018.
+SANNA, Fernanda Amorim. A Importância da Integração de Dados para a Qualidade da
+Decisão do Gestor Público. Nov. 2014. Trabalho de Conclusão de Curso – Escola Nacional de
+Administração Pública, Brasília - DF. Trabalho apresentado como parte dos requisitos para
+obtenção do grau de Especialista em Gestão Pública.

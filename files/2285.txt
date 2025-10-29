@@ -1,0 +1,54 @@
+Otimização da Preparação para o ENEM com Inteligência
+Artificial: Uma Abordagem Baseada em
+Retrieval-Augmented Generation (RAG) e Fine-Tuning
+Évila Maria Vasconcelos de Araújo¹, Lafuente Paulino da Silva²,
+Guilherme Lopes dos Santos², Sávio Teixeira Pacheco², Paulo Victor Costa Ferreira²,
+Prof. Dr. Paulo Henrique Araújo Macedo³
+{lafuentepaulino, evilavasconcelos, paulovictorcosta}@alu.ufc.br,
+guilhermelopess698@gmail.com, steixeirapacheco@outlook.com, phmacedoaraujo@ufc.br
+Resumo
+A preparação para o Exame Nacional do Ensino Médio (ENEM) demanda ferramentas de estudo que ofereçam
+precisão, contexto e personalização, desafios onde modelos de Inteligência Artificial generativa generalistas
+frequentemente falham devido a inconsistências e falta de conhecimento específico. Estes modelos generalistas,
+como os LLMs de larga escala, operam sem uma base de dados factual e atualizada sobre o domínio específico
+do ENEM, levando ao fenômeno das "alucinações"— respostas plausíveis, porém incorretas ou inventadas.
+Além disso, a falta de personalização impede a adaptação ao ritmo e às dificuldades individuais de cada
+estudante, um pilar central para a eficiência no aprendizado de alto desempenho, especialmente em um exame
+de tamanha complexidade e concorrência. Este trabalho apresenta a arquitetura tecnológica da plataforma
+StudAI, uma solução desenvolvida para superar tais limitações. O foco deste artigo reside em dissecar o
+componente de software que serve como núcleo da plataforma, demonstrando sua viabilidade e eficácia técnica.
+O objetivo é detalhar e validar uma abordagem de IA que integra Retrieval-Augmented Generation (RAG)
+com um modelo de linguagem submetido a Fine-Tuning. A metodologia consiste na construção de uma base de
+conhecimento vetorial a partir de um corpus de questões, gabaritos comentados e materiais teóricos do ENEM.
+Este processo envolve uma etapa de pré-processamento e "chunking"(segmentação) dos documentos, seguida
+da sua conversão em representações numéricas (vetores) através de modelos de "embedding"otimizados
+para a língua portuguesa. A qualidade desta base vetorial é determinante para o sucesso da etapa de
+recuperação, pois ela constitui o "conhecimento profundo"e factual que a IA irá consultar, garantindo que
+as informações sejam específicas do domínio do ENEM. O sistema RAG, atuando como um mecanismo de
+busca semântica em tempo real, utiliza essa base para recuperar informações contextualmente relevantes a
+cada interação do usuário. Este contexto recuperado é, então, dinamicamente injetado no "prompt"enviado a
+um Large Language Model (LLM) que, por sua vez, foi ajustado (Fine-Tuning). O Fine-Tuning é crucial
+pois adapta o modelo não apenas para mimetizar o estilo linguístico do exame, mas para adotar um tom
+pedagógico, capaz de explicar raciocínios complexos, detalhar o passo a passo de uma resolução e guiar o
+estudante na identificação de suas próprias lacunas de conhecimento, simulando a interação com um tutor
+especializado. Nesse sentido, esta arquitetura híbrida assegura um alto grau de fidelidade factual, minimizando
+alucinações, visto que o LLM é instruído a basear sua resposta primariamente nos fatos fornecidos pelo
+RAG, e maximizando a relevância pedagógica do conteúdo gerado. A validação da proposta será realizada
+por meio de testes de usabilidade e análise de métricas de desempenho com estudantes do IFCE campus
+Quixadá, combinando abordagens qualitativas e quantitativas. A análise qualitativa envolverá entrevistas e
+questionários pós-teste (como o System Usability Scale - SUS) para aferir a experiência do usuário (UX) e a
+percepção de valor. A análise quantitativa medirá objetivamente o engajamento na plataforma, o desempenho
+acadêmico em simulados e a capacidade de personalização adaptativa do sistema, focando na precisão das
+respostas, eficácia e satisfação do usuário. Espera-se demonstrar que a aplicação de RAG e Fine-Tuning
+representa uma contribuição significativa para a tecnologia educacional, oferecendo uma solução robusta e
+especializada para a preparação para o ENEM. Além da contribuição técnica no campo do Processamento de
+Linguagem Natural aplicado, o projeto visa contribuir para a democratização do acesso a ferramentas de
+estudo de alta qualidade, reduzindo desigualdades educacionais e oferecendo um recurso que, diferentemente
+de soluções estáticas, aprende e se adapta continuamente ao usuário.
+Palavras-chave: Inteligência Artificial na Educação, Retrieval-Augmented Generation (RAG), Fine-Tuning,
+Preparação para o ENEM, Tecnologia Educacional.
+ODS: 4 - Educação de Qualidade; 10 - Redução das Desigualdades
+¹ Autor principal
+² Coautor(es)
+³ Orientador(a)
+1

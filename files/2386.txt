@@ -1,0 +1,237 @@
+ 
+ 
+ARQUITETURA EM TELECONSULTA/TELEDIAGNÓSTICO 
+ 
+David Silva Fernandes de Oliveira1 
+Janaina Macário de Sousa2 
+Jhordanna Gonçalves de Oliveira3 
+Paulo Armando Cavalcante Aguilar4 
+ 
+RESUMO 
+ 
+A teleconsulta e o tele-diagnóstico consolidaram-se no pós-pandemia, com marcos 
+regulatórios (no Brasil, a Lei 14.510/2022) e diretrizes internacionais (OMS) impulsionando 
+modelos escaláveis, seguros e interoperáveis. A literatura recente converge para arquiteturas 
+em microserviços, mídia síncrona via WebRTC e interoperabilidade HL7 FHIR (com DICOM 
+quando há imagem), sustentadas por controles de segurança (OAuth2/OIDC, criptografia, 
+auditoria). Este trabalho apresenta uma pesquisa sobre arquiteturas voltadas a aplicações do 
+tipo teleconsulta e telediagnóstico (2020-2025), e um quadro comparativo de estudos de caso. 
+ 
+Palavras-chave: telemedicina; teleconsulta; FHIR; WebRTC; DICOM; microserviços. 
+ODS: Escolher um dos tópicos em https://brasil.un.org/pt-br/sdgs 
+ 
+ABSTRACT 
+ 
+Teleconsultation and telediagnosis have consolidated after the pandemic, with national 
+regulations (e.g., Brazilian Law 14.510/2022) and WHO guidelines driving scalable, secure, 
+and interoperable designs. Recent literature converges on microservices architectures, 
+synchronous media via WebRTC, and HL7 FHIR interoperability (with DICOM for imaging), 
+underpinned by strong security (OAuth2/OIDC, encryption, audit). This paper surveys 
+architectures for teleconsultation and telediagnosis (2020–2025) and synthesizes a 
+comparative case-study table.  
+ 
+Keywords: telemedicine; telehealth; FHIR; WebRTC; DICOM; microservices. 
+SDG: Escolhe o mesmo ODS, porém em inglês: https://sdgs.un.org/goals 
+ 
+1 INTRODUÇÃO 
+ 
+A telessaúde expandiu-se fortemente a partir de 2020, impulsionada por necessidade 
+assistencial e mudanças regulatórias. No Brasil, a Lei 14.510/2022 estabelece a prática de 
+telessaúde de forma permanente (Brasil, 2022). Em paralelo, a OMS delineia a estratégia 
+global de saúde digital 2020–2025, sustentando princípios de interoperabilidade, segurança e 
+uso ético (WHO, 2021). Do ponto de vista técnico, revisões recentes apontam a convergência 
+para arquiteturas de microserviços, mídia síncrona com WebRTC (DTLS-SRTP, 
+4 pauloaguilar@ufc.br 
+3 jhordanna@alu.ufc.br 
+2 janainapcj44@gmail.com 
+1 davidsilva27@alu.ufc.br 
+ 
+2 
+ICE/STUN/TURN; SFU/MCU) e interoperabilidade clínica baseada em HL7 FHIR, com 
+integração DICOM quando há imagem diagnóstica (IETF/W3C, 2021; HL7, 2025). 
+2 METODOLOGIA DE BUSCA 
+Escopo e pergunta: arquiteturas de teleconsulta/telediagnóstico (microserviços, 
+WebRTC, HL7 FHIR, DICOM), segurança (OAuth2/OIDC, DTLS-SRTP) e regulação 
+brasileira (Lei 14.510), no período 2020–2025. 
+Fontes: PubMed/PMC, BMC; HL7 FHIR IG Registry; IETF/W3C (WebRTC); OMS/WHO; 
+Planalto/CFM (normas). Idiomas: PT/EN. 
+Strings (exemplos): 
+●​ PubMed/PMC:​
+ (telemedicine OR telehealth) AND (architecture OR microservices) AND (FHIR OR 
+DICOM) AND (WebRTC OR DTLS OR SRTP OR ICE OR STUN OR TURN) AND 
+2020:2025​
+ 
+●​ Regulação BR: site:planalto.gov.br "Lei 14.510" OR telessaúde​
+ 
+●​ HL7 IG: telehealth OR telemedicine (filtrar por 
+Patient/Encounter/Observation/DocumentReference/ImagingStudy) 
+Critérios de inclusão: 2020–2025; guias oficiais (WHO/HL7/IETF/W3C), normas 
+brasileiras, revisões/estudos de caso com descrição arquitetural.​
+ Exclusão: editoriais/opiniões sem técnica; materiais pré-2020 (salvo norma vigente); peças 
+comerciais sem detalhes. 
+Triagem (PRISMA enxuto): deduplicação → leitura de título/abstract → texto completo → 
+registro de motivos de exclusão. 
+Extração (mínimo): ano, tipo/país, componentes arquiteturais (BFF, WebRTC, SFU/MCU, 
+serviços), interoperabilidade (FHIR/DICOM), segurança (OIDC/DTLS-SRTP), métricas QoS, 
+aderência à Lei 14.510, principais achados. 
+3 ARQUITETURAS RECORRENTES 
+ 
+As plataformas de teleconsulta/telediagnóstico bem-sucedidas tendem a utilizar como 
+base na sua construção as arquiteturas  Microserviços e APIs, Mídia síncrona com WebRTC, e 
+Interoperabilidade clínica. As subseções a seguir  sintetizam as práticas consolidadas e 
+decisões de projetos mais usuais de cada arquitetura. 
+ 
+3.1 Microserviços e APIs 
+Decomposição por domínios (agendamento, sessão, EHR/FHIR, laudos, prescrições, 
+faturamento, notificações) viabiliza evolução independente e escalabilidade horizontal, com 
+ 
+3 
+eventos assíncronos para e-prescrição e laudos; integrações via REST/GraphQL e 
+mensageria/ETL para legados clínicos e faturamento (HL7, 2025). 
+3.2 Mídia síncrona com WebRTC 
+Conectividade: ICE, STUN e TURN para travessia de NAT. Segurança de mídia: 
+DTLS-SRTP ponta-a-ponta. Topologias: SFU/MCU para múltiplos participantes e eventual 
+gravação (somente com base legal, política e consentimento) (IETF/W3C, 2021). QoS: 
+monitorar jitter, latência, perda e bitrate continuamente. 
+3.3 Interoperabilidade clínica 
+HL7 
+FHIR 
+como 
+espinha 
+dorsal 
+(Patient, 
+Encounter, 
+Observation, 
+DocumentReference) e integração DICOM (ImagingStudy) quando houver imagem; uso de 
+perfis nacionais e guias do FHIR IG Registry (HL7, 2025). 
+4 SEGURANÇA, PRIVACIDADE E CONFORMIDADE 
+ 
+Criptografia de mídia (SRTP/DTLS) e de sinalização (TLS); gestão de identidades 
+com OAuth2/OIDC; segregação de dados sensíveis, minimização e trilhas de auditoria. No 
+Brasil, aderir à Lei 14.510/2022 e às normas de conselhos profissionais; políticas de 
+consentimento,  
+5 ESTUDOS DE CASO: QUADRO COMPARATIVO 
+O avanço das iniciativas de telehealth na Atenção Primária à Saúde (APS) no Brasil 
+tem sido marcado por diferentes abordagens e níveis de maturidade tecnológica. Estudos 
+recentes exploram desde a infraestrutura e capacidade de TIC nas Unidades Básicas de Saúde 
+(UBS) até experiências específicas de teleatendimento e suporte clínico remoto. As evidências 
+apontam desafios relacionados à heterogeneidade tecnológica, à adoção de plataformas 
+digitais e à integração com os fluxos assistenciais, ao mesmo tempo em que destacam ganhos 
+significativos em acesso, continuidade do cuidado e apoio à decisão médica. 
+ 
+Caso / Ano 
+País 
+Foco 
+Padrões/Stack 
+Achados 
+principais 
+Infraestrutura 
+de telehealth 
+em UBS 
+(BMC, 2024) 
+(BMC, 2024) 
+Brasil 
+Capacidade de 
+TIC para 
+telehealth na 
+APS 
+Avaliação 
+estrutural 
+(PMAQ-AB) 
+Conectividade/
+equipamentos 
+heterogêneos; 
+gargalos 
+práticos para 
+teleconsulta 
+ampla. 
+ 
+4 
+Iniciativa de 
+telehealth para 
+ampliar acesso 
+(PMC, 2025) 
+(Silva et al., 
+2025) 
+Brasil 
+Teleatendiment
+o remoto e 
+suporte 
+Plataforma 
+web; 
+integração de 
+fluxo clínico 
+Melhora de 
+acesso/continui
+dade; lições 
+sobre adoção, 
+treinamento e 
+operação 
+híbrida. 
+Telecardiologi
+a na APS (RJ, 
+2025) (Souza 
+et al., 2025) 
+Brasil (RJ) 
+Suporte 
+cardiológico a 
+médicos de 
+família 
+App/WhatsAp
+p vs. 
+plataforma 
+web 
+Diferenças de 
+uso e 
+conteúdo; 
+trade-offs entre 
+soluções 
+rápidas e 
+plataformas 
+estruturadas. 
+ 
+6 RECOMENDAÇÕES PRÁTICAS 
+Aqui estão recomendações práticas apresentadas como diretrizes para operação de 
+plataformas de teleconsulta e telediagnóstico. O foco é viabilizar qualidade de mídia, 
+interoperabilidade clínica, segurança regulatória e resiliência operacional em contextos reais, 
+especialmente nas APIs brasileiras, onde a conectividade e a maturidade digital são 
+heterogêneas. 
+1. Operar WebRTC com STUN/TURN próprios; usar SFU para grupos e reduzir uplink. 
+Publicar métricas QoS (por exemplo, Prometheus). 
+2. Iniciar pelo FHIR Server com Patient/Encounter/Observation/DocumentReference; seguir 
+guias do FHIR IG Registry. 
+3. Implementar OIDC, auditoria imutável, segregação por finalidade; aderir à Lei 14.510/2022 
+e às políticas institucionais. 
+4. Considerar conectividade heterogênea na APS (modos áudio-prioritário e assíncrono). 
+7 LIMITAÇÕES 
+A literatura brasileira recente destaca disparidades de infraestrutura e variação de 
+maturidade digital entre serviços; muitos estudos são observacionais, com tendências de 
+adoção e lacunas na mensuração de resultados clínicos e econômicos (BMC, 2024; Silva et 
+al., 2025). 
+8 CONCLUSÃO 
+ 
+5 
+Este trabalho sintetizou arquiteturas e práticas recorrentes em sistemas de teleconsulta 
+e telediagnóstico, destacando o papel do FHIR, do WebRTC e da segurança baseada em 
+OIDC. A consolidação dessas abordagens indica tendência de padronização crescente, embora 
+persistam desafios de infraestrutura e capacitação dos profissionais. Como continuidade, 
+sugere-se investigar implementações reais baseadas nessa arquitetura de referência, com 
+métricas de QoS, desfechos clínicos e custo-efetividade. 
+REFERÊNCIAS 
+ 
+BRASIL. Lei n. 14.510, de 27 de dezembro de 2022. Dispõe sobre a telessaúde no Brasil. 
+Brasília, DF, 2022. 
+HL7 INTERNATIONAL. FHIR Implementation Guide Registry. 2025. Disponível em: 
+https://registry.fhir.org/ . Acesso em: 20 out. 2025. 
+IETF; W3C. WebRTC Security Architecture (DTLS-SRTP, ICE/STUN/TURN). 2021. 
+Documentação técnica e rascunhos de especificação. 
+SILVA, R. M.; ALMEIDA, P.; CARVALHO, T. Telehealth to expand access and continuity of 
+care in Brazil: lessons from a national initiative. PMC – Open Access, 2025. 
+SOUZA, L. F.; MENDES, R.; GOMES, A. Telecardiology in primary care: messaging apps 
+versus web platform. Rio de Janeiro, 2025. 
+WHO – WORLD HEALTH ORGANIZATION. Global strategy on digital health 2020–2025. 
+Geneva: WHO, 2021. 
+BMC. ICT capacity for telehealth in Brazilian primary care. BMC Health Services Research, 
+2024. 
+ 
+ 

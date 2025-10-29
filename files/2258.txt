@@ -1,0 +1,211 @@
+MODELAGEM E VISUALIZAÇÃO COMPUTACIONAL DO PROBLEMA DOS TRÊS
+CORPOS
+Francisco Emilson Santos Souza Filho*
+David Sena Oliveira**
+Ricardo Reis Pereira***
+RESUMO
+A complexidade das soluções analíticas em sistemas gravitacionais com múltiplos corpos em
+movimento motiva o uso de métodos computacionais para investigar sua dinâmica. Assim, diante
+da ausência de soluções exatas para sistemas com mais de dois corpos, abordagens numéricas
+tornam-se essenciais para compreender sua evolução temporal. Dessa forma, este trabalho propõe
+a implementação de um método numérico simples para a visualização de diferentes interações
+gravitacionais entre dois e três corpos. Para isso, implementou-se o método numérico semi-
+implícito de Euler na linguagem de programação Python. Com isso, as simulações apresentaram
+sensibilidade ao problema físico proposto, característico de métodos numéricos de ordem inferior.
+No entanto, diversas condições iniciais permitiram a reprodução estável de órbitas características
+do problema dos três corpos.
+Palavras-chave: métodos numéricos. problema dos três corpos. simulação computacional.
+ODS: Indústria, Inovação e Infraestrutura
+ABSTRACT
+The complexity of analytical solutions in multi-body systems motivates the use of computational
+methods to investigate their dynamics. Thus, in the absence of exact solutions for systems
+with more than two bodies, numerical approaches become essential in order to understand their
+temporal evolution. Therefore, this work proposes the implementation of a numerical method
+for the visualization of different gravitational interactions between two and three bodies. To do
+this, the semi-implicit Euler method was implemented in the Python. With that, the simulations
+showed sensivity to the proposed physical problem, as is characteristics of lower-order numerical
+methods. However, many initial conditions allowed the stable reproduction of characteristic
+orbits of the three-body problem.
+Keywords: Numerical methods. Three-body problem. Computational simulation.
+SDG: Industry, Innovation and Infrastructure
+1 INTRODUÇÃO
+O estudo das interações gravitacionais, formalizado pelas leis de Newton, permitiu a
+descrição analítica completa do movimento de dois corpos, fundamentando a mecânica celeste.
+No entanto, a aparente simplicidade se desfaz com a adição de um terceiro corpo, gerando o
+célebre "Problema dos Três Corpos". A impossibilidade de uma solução analítica geral, provada
+*francisco.filho24@alu.ufc.br
+**sena@ufc.br
+***ricardoreispereira@gmail.com
+2
+por Poincaré (1890), revelou a natureza intrinsecamente caótica e não linear de muitos sistemas
+gravitacionais e impulsionou o desenvolvimento de novas abordagens teóricas e computacionais.
+A importância do problema transcende a teoria, com aplicações diretas na dinâmica
+de sistemas estelares, na estabilidade de asteroides e no planejamento de trajetórias interpla-
+netárias. A complexidade do tema também inspira a cultura popular, como visto na obra The
+Three-Body Problem (Liu, 2008). Este trabalho se justifica pela necessidade de aplicar ferramen-
+tas computacionais para visualizar e compreender a dinâmica orbital em cenários nos quais a
+análise puramente teórica é insuficiente.
+Dessa forma, o objetivo deste artigo é apresentar uma análise computacional de
+configurações clássicas do problema dos três corpos. Partindo da validação com o caso de
+dois corpos, investigamos o problema restrito de três corpos, incluindo a análise dos pontos de
+Lagrange e exploramos órbitas periódicas notáveis, demonstrando como a simulação numérica
+permite desvendar a rica dinâmica desses sistemas.
+2 DESENVOLVIMENTO
+2.1 Modelo Físico-Matemático
+O modelo dinâmico para o problema de n corpos baseia-se na Mecânica Newtoniana.
+A evolução do sistema é governada pela Segunda Lei de Newton, juntamente com a Lei da
+Gravitação Universal. A força gravitacional Fij que o corpo j exerce sobre o corpo i pode ser
+descrita na forma vetorial como:
+Fij = Gmimj
+|dij|2 ˆxij
+(1)
+onde G é a constante de gravitação universal, mi e mj são as massas dos corpos,
+dij = xj −xi é o vetor que aponta do corpo i para o objeto j, e ˆxij =
+dij
+|dij| é o vetor unitário
+(normalizado) nessa mesma direção, a fim de que a lei da gravitação universal possa ser expressa
+de forma vetorial.
+Como Halliday (1983) apresenta, a força total sobre um corpo é a soma das forças
+exercidas por todos os seus vizinhos. Assim, a equação 1 pode ser generalizada para:
+Fi = G
+X
+i̸=j
+mimj
+|dij|3 (xj −xi)
+(2)
+Combinando este resultado com a Segunda Lei de Newton (Fi = miai), obtemos o
+sistema de equações diferenciais ordinárias (EDOs) de segunda ordem que descreve o movimento
+de cada corpo:
+d2xi
+dt2 = Fi
+mi
+= G
+X
+i̸=j
+mj
+|dij|3 (xj −xi)
+(3)
+De acordo com Poincaré (1890), este sistema não possui uma solução analítica geral
+em forma fechada para n ≥3, o que torna indispensável o uso de métodos numéricos por
+meio de aproximações sucessivas no tempo para sua investigação. Adicionalmente, em um
+sistema gravitacional isolado, a energia mecânica total é uma quantidade conservada. Assim,
+a monitoração da energia ao longo da simulação serve como um importante indicador da
+estabilidade e acurácia do método numérico empregado, uma vez que a variação sistemática
+dessa quantidade aponta para o acúmulo de erros de integração (Vilares, 2021).
+3
+2.2 Abordagem Numérica E Implementação
+2.2.1 Método Numérico
+O método escolhido para o desenvolvimento deste trabalho foi o método numérico
+semi-implícito de Euler, devido à simplicidade e à maior estabilidade em relação ao método
+de Euler para sistemas conservativos. Este método, também conhecido como método de Euler-
+Cromer, realiza uma integração numérica de primeira ordem, simples e não reversível no tempo,
+dada pela recursão (Vilares, 2021):
+d2xk
+i
+dt2 = ak
+i = G
+X
+j̸=i
+mj
+xk
+j −xk
+i
+
+3
+
+xk
+j −xk
+i
+
+(4)
+dxk+1
+i
+dx
+= vk+1
+i
+= vk
+i + ak
+i ∆t
+(5)
+xk+1
+i
+= xk
+i + vk+1
+i
+∆t
+(6)
+O método emprega um esquema de integração de primeira ordem, no qual a acele-
+ração da iteração anterior serve como base para o cálculo da velocidade subsequente. Dessa
+forma, utiliza-se tal informação para a atualização da nova posição da partícula, o que constitui a
+característica principal da abordagem escolhida. Na notação adotada, k indica o passo de tempo
+atual da iteração e ∆t representa o intervalo de tempo.
+2.2.2 Linguagem
+O código foi desenvolvido usando a linguagem Python. A interação entre os diferen-
+tes módulos de organização é dada pela Figura 1. Em síntese, o ciclo de execução do programa
+ocorre da seguinte forma: os arquivos de entrada (dados em formato JSON) são recebidos pelo
+módulo de carga, aplicando o método numérico explicitado na Seção 2.2.1. Ao fim do processo,
+os dados armazenados em memória são animados em formato de vídeo ou plotagem em tempo
+real, a ser definido por comando de execução do programa.
+Figura 1 — Fluxograma do Programa
+Fonte: Próprio Autor
+2.3 Casos De Estudo
+Para avaliar a robustez e a capacidade exploratória do simulador desenvolvido, foram
+selecionados três casos de estudo canônicos da mecânica celeste. Cada simulação foi executada
+utilizando a abordagem numérica, conforme detalhado na Seção 2.2.1. Cada caso serve a um
+4
+propósito específico, desde a validação do código até a investigação de dinâmicas complexas e
+não-analíticas.
+2.3.1 O Problema Dos 2 Corpos
+O primeiro caso de estudo aborda o problema de dois corpos, cuja interação gravi-
+tacional mútua possui uma solução analítica bem estabelecida, descrita pelas Leis de Kepler.
+A configuração simulada consiste em um corpo de massa menor orbitando um corpo massivo
+central. O propósito deste caso é estritamente de validação: a trajetória numérica gerada pelo
+simulador será comparada com a órbita elíptica teórica para quantificar a precisão e a estabilidade
+do integrador numérico implementado.
+2.3.2 Problema Circular Restrito Dos 3 Corpos (PCR3C)
+O segundo caso aborda o PCR3C, que está profundamente ligado aos pontos de
+Lagrange (Frnka, 2010), que são cinco posições (três instáveis e duas estáveis) de equilíbrio no
+referencial rotativo. Neste trabalho, a estabilidade dos pontos L4 e L5 será estudada, visando
+analisar a estabilidade do método escolhido (ver Seção 2.2.1).
+2.3.3 Órbita Periódica Em Figura De 8
+Por fim, o integrador será responsável por reproduzir uma coreografia amplamente
+conhecida: a trajetória dos corpos segue uma órbita periódica semelhante à figura de um 8 ou ao
+símbolo do infinito ∞. O objetivo deste caso é mostrar com fidelidade uma solução já conhecida.
+2.4 Resultados E Discussões
+As Figuras 2, 3 e 4 ilustram os resultados obtidos para os três casos de estudo
+propostos. Os vídeos das simulações encontram-se disponíveis no repositório do autor no
+GitHub4.
+De modo geral, a maioria das simulações apresentou órbitas estáveis ao longo de um
+intervalo de tempo prolongado. Contudo, na primeira simulação do problema restrito dos três
+corpos, em que todos os corpos descrevem órbitas circulares que se interceptam no centro de
+massa, a estabilidade foi mantida apenas por uma fração de tempo, evidenciando a sensibilidade
+do sistema. Após um período inicial de aparente estabilidade, pequenas imprecisões numéricas
+acumularam-se progressivamente, levando a trajetória a divergir e a afastar-se do ponto de
+equilíbrio. Esse comportamento ilustra tanto a natureza caótica do problema físico quanto as
+limitações de integradores simples, como o método semi-implícito de Euler.
+Figura 2 — Resultados para dois corpos
+Fonte: Próprio Autor
+4Disponível em: https://github.com/emilsonfilho/Gravitar. Acesso em: 7 out. 2025
+5
+Figura 3 — Resultados para o PCR3C
+Fonte: Próprio Autor
+Figura 4 — Resultados para a órbita periódica em 8
+Fonte: Próprio Autor
+3 CONSIDERAÇÕES FINAIS
+Conclui-se que o método numérico escolhido foi eficaz para os objetivos propostos.
+Contudo, a divergência observada em um dos casos do PCR3C evidencia a necessidade de
+integradores numéricos de ordem superior para garantir a estabilidade em simulações de longa
+duração (Vilares, 2021). Adicionalmente, a natureza caótica do problema abre portas para
+futuras investigações sobre sua aplicabilidade em áreas como criptografia e geração de números
+pseudoaleatórios, embora a viabilidade prática permaneça uma questão em aberto.
+REFERÊNCIAS
+FRNKA, Richard. The circular restricted three-body problem. Northern Arizona University,
+2010.
+LIU, Cixin. O Problema dos Três Corpos. [S. l.]: Chonqing Press, 2008.
+POINCARÉ, Henr. Sur le problème des trois corpet les équations de la dynamics. French. Acta
+Mathematica, v. 13, p. 1–270, 1890.
+RESNICK, Robert; HALLIDAY, David. Física 1. 4. ed. Rio de Janeiro: LTC – Livros Técnicos
+e Científicos Editora LTDA., 1983. Tradução de Antonio Martins R. Luz et al. ISBN
+85-216-0299-5.
+VILARES, Antonio León. The N-Body Prolem and the Stability of the Figure of 8. University
+of Edinburgh, 2021.

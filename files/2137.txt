@@ -1,0 +1,35 @@
+DESENVOLVIMENTO, MANUTENÇÃO E EVOLUÇÃO DO SISTEMA WEB DO ALMOXARIFADO 
+DA UFC – CAMPUS QUIXADÁ 
+ 
+Calebe Mesquita da Silva, Abdul Hamid Matos moreira 
+{calebcamesquita@alu.ufc.br , calebemesquita.13@gmail.com} hamid@ufc.br , …. 
+ 
+RESUMO 
+ 
+A gestão eficiente dos materiais acadêmicos exige soluções que garantam organização, segurança, 
+automação, sendo indispensável que ambientes que tratam de materiais de domínio público tenham 
+tais características. Nesse contexto, o almoxarifado da Universidade Federal do Ceará, no campus 
+de Quixadá, ao longo dos últimos anos passou por vários processos de modernização visando a 
+maior confiabilidade na hora do controle sobre os empréstimos. O presente trabalho tem como 
+objetivo apresentar as atividades de manutenção, adaptação e também implementação realizadas no 
+sistema web do almoxarifado no ano de 2025, promovendo neste ano um foco maior em segurança, 
+automação e integridade. A metodologia adotada consistiu na identificação de limitações, definição 
+de etapas de correção, implementação de novas funcionalidades e acompanhamento do uso por 
+alunos e administradores no ambiente universitário. Então, os principais desenvolvimentos realizados 
+no atual ano incluíram a criação de um processo de backup automatizado do banco de dados, com 
+criptografia adicional, e envio seguro para a nuvem, a implementação da funcionalidade de 
+cancelamentos de pedidos realizados pelo usuário antes de sua aprovação por um administrador do 
+sistema, a possibilidade de bloqueio temporário ou permanente de equipamentos e componentes 
+para fins de reservas institucionais ou manutenção, além da modularização do sistema e correção de 
+bugs que comprometem a integridade do software. A média aproximada de 250 pedidos por mês 
+letivo, considerando pedidos como um ou mais itens que mostram a necessidade do aprimoramento 
+e manutenção constante da aplicação web do almoxarifado. Como atividades em desenvolvimento, 
+destacam-se primeiramente a criação do deploy automatizado, logo após, adição de fotos em perfis e 
+itens e melhoria das notificações por e-mail. Por fim, conclui-se que as melhorias realizadas no 
+sistema tornam o mesmo essencial para o gerenciamento do almoxarifado desta forma, reduzindo 
+falhas humanas e aumentando a segurança e garantindo o apoio contínuo a práticas acadêmicas e 
+estudo dos alunos. 
+ 
+Palavras-chave: Almoxarifado. Sistema Web. Automação. Gestão de recursos. 
+ODS:  Indústria, Inovação e Infraestrutura. 
+ 

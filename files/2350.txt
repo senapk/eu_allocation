@@ -1,0 +1,52 @@
+ARQUITETURA IOT COM PLANEJAMENTO AUTOMATIZADO PARA
+EFICIÊNCIA ENERGÉTICA NO CAMPUS UFC-QUIXADÁ
+William Marreiro Brito, Arthur Roberto da Silva, Ana Lívia da Silveira Lopes, Pedro Nobrega
+Damacena, Marcus Vinicius Alves Nogueira, Maria Viviane Menezes
+{william04, arthurroberto, slopeslivia, pedronobrega, marcusnogueira}@alu.ufc.br,
+vivianemenezes@ufc.br
+RESUMO
+O crescimento populacional e o desenvolvimento econômico têm impulsionado o aumento do
+consumo de energia, sendo que em prédios públicos, como universidades, os sistemas de climati-
+zação e iluminação representam uma parcela expressiva desse consumo. A Universidade Federal
+do Ceará (UFC), por exemplo, teve um gasto anual superior a R$14,8 milhões em 2022. Embora
+a adoção de tecnologias de automação baseadas em Internet das Coisas (IoT) possa contribuir
+para a redução do desperdício, soluções exclusivamente baseadas em IoT tendem a desconsi-
+derar a dinamicidade dos espaços e o comportamento dos usuários. Diante disso, o objetivo
+deste trabalho é propor a integração de uma camada física, composta por sensores e atuadores,
+a um sistema de planejamento automatizado para otimizar o uso de recursos energéticos no
+campus da UFC Quixadá. A integração visa possibilitar a auto-adaptação dos dispositivos às
+condições e necessidades específicas do ambiente em tempo real, minimizando o consumo de
+energia enquanto mantém o conforto e a segurança dos usuários. Para superar as limitações das
+abordagens tradicionais, o sistema utiliza conceitos de Inteligência Artificial, especificamente
+o Planejamento Automatizado. Esta é uma subárea da IA que se concentra na criação de se-
+quências de ações para que um agente inteligente alcance suas metas, utilizando uma descrição
+formal do ambiente (domínio) e do problema em linguagens como PDDL. Diferentemente de
+outras técnicas, o planejamento automatizado independe da necessidade de grandes volumes
+de dados. A solução integra essa capacidade de planejamento com dispositivos IoT, que utili-
+zam protocolos leves como MQTT para monitorar e atuar no ambiente físico. A metodologia
+baseia-se em uma arquitetura de quatro camadas implementada no Campus da UFC Quixadá.
+A (i) Camada Física inclui sensores de temperatura e umidade (DHT11), contagem de pessoas
+(VL53L0X), medição de corrente (SCT-013-000) e atuadores (LED IR e relés) para controlar
+lâmpadas, projetores e ar-condicionado. Esses dispositivos comunicam-se via MQTT. A (ii)
+camada Middleware utiliza a plataforma FIWARE, onde o Orion Broker gerencia as informa-
+ções de contexto recebidas do IoT Agent. A (iii) Camada de Gerência consome os dados do
+Orion Broker via HTTP e utiliza um tradutor para converter o estado do ambiente em objetos
+e predicados PDDL. Por fim, a (iv) Camada de Planejamento utiliza um Gerador de Problema
+para instanciar o estado atual e, em conjunto com o domínio pré-definido, utiliza o planejador
+Temporal Fast Downward para gerar um plano de ações. Como resultado, o trabalho apresenta
+a modelagem do domínio smart_campus em PDDL, que define predicados (como device-on) e
+ações durativas (como turn_off_light) que consideram fluentes numéricos, como a ocupação da
+sala. Também foi modelado o problema de planejamento para uma sala específica do campus
+(PET TI) e realizada a instalação física dos dispositivos para testar a viabilidade da arqui-
+tetura. O sistema obtém os resultados gerando um plano que busca satisfazer a meta, como
+a minimização da métrica total-energy-consumed, e o plano é então traduzido de volta pela
+Camada de Gerência em comandos executáveis pelos atuadores na Camada Física. A principal
+contribuição da proposta é a implantação e validação da arquitetura em um ambiente físico real,
+e não apenas em simulação. Isso permite que o sistema seja alimentado com dados em tempo
+real e possa se auto adaptar a dinâmicas complexas do ambiente, como a movimentação de
+usuários, superando limitações de abordagens simuladas. Como trabalhos futuros, pretende-se
+expandir a instalação para outras salas e avaliar o impacto real no consumo total de energia do
+campus.
+Palavras-chave: Eficiência energética. Internet das Coisas (IoT). Planejamento automati-
+zado. Inteligência Artificial (IA).
+ODS: 7 Energia limpa e acessível.

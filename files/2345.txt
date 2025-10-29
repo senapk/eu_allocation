@@ -1,0 +1,46 @@
+QUFC - UM AMBIENTE DE APRENDIZADO COLABORATIVO
+Luis Felippe Morais de Lima, Renan Victor, Marcelo Mikael, Paulo Vitor, Guilherme
+Pinheiro, Francisco Victor da Silva Pinheiro
+luisfelippem@gmail.com, renan.almeida@alu.ufc.br, marcelo.mplp@hotmail.com,
+guipinheiro17@alu.ufc.br, paulov14@alu.ufc.br, victorpinheiro@ufc.br
+No ambiente universitário, muitos alunos enfrentam dificuldades para encontrar materiais
+relevantes e diretamente relacionados aos conteúdos de suas disciplinas, o que dificulta um es-
+tudo mais direcionado e eficiente. Esses materiais costumam ser obtidos em redes sociais, por
+meio da interação entre colegas ou da busca por conteúdos de apoio em plataformas voltadas à
+resolução de questões. Embora esses ambientes possam, em alguns casos, suprir parcialmente
+essa necessidade, sua natureza descentralizada e foco amplo dificultam a localização de mate-
+riais específicos ao contexto de um campus universitário. Diante dessa problemática, surgiu o
+QUFC, um sistema mobile cujo principal objetivo é disponibilizar um ambiente no qual uni-
+versitários possam compartilhar listas, resolver exercícios, publicar vídeos com resoluções de
+questões e formar grupos de estudo, de modo a facilitar o acesso a materiais relevantes, impul-
+sionar o desempenho acadêmico e fortalecer a comunidade estudantil. O projeto fundamenta-se
+nos conceitos de aprendizagem colaborativa, tecnologia educacional e acessibilidade digital. A
+aprendizagem colaborativa estimula o engajamento e o sentimento de pertencimento do aluno
+ao ambiente universitário; as tecnologias educacionais, por sua vez, promovem autonomia e
+personalização do estudo; e a acessibilidade digital assegura que o conhecimento seja distri-
+buído de forma inclusiva, superando barreiras geográficas, econômicas e cognitivas. A ideação
+do projeto surgiu da necessidade de desenvolver uma solução de impacto real nas disciplinas
+de Desenvolvimento de Software para Dispositivos Móveis e Projeto Integrado III, a partir da
+perspectiva de alunos que enfrentam dificuldades para encontrar materiais úteis de estudo. O
+desenvolvimento ocorre de forma colaborativa entre os autores, seguindo etapas bem definidas,
+como concepção da ideia, levantamento de requisitos, definição do público-alvo, prototipagem,
+implementação do aplicativo e testes iniciais. Foram adotadas metodologias ágeis, como Scrum
+e Kanban, para facilitar o acompanhamento do progresso e a organização das tarefas. A apli-
+cação foi projetada para o ambiente mobile, sendo desenvolvida em Kotlin, no Android Studio,
+com back-end em Node.js para gerenciar o fluxo de dados. Utiliza-se o banco de dados não
+relacional Firebase Firestore, escolhido por sua escalabilidade e fácil integração com o ambiente
+mobile, além da API do Dailymotion, responsável pelo armazenamento e consumo dos vídeos
+publicados, otimizando recursos e desempenho. Essas tecnologias permitem a criação de uma
+aplicação escalável, de boa usabilidade e alta disponibilidade. Espera-se que o QUFC promova
+o aprendizado colaborativo entre os alunos, ao possibilitar o compartilhamento de arquivos,
+vídeos, simulados e a formação de grupos de estudo. Além disso, o projeto busca fortalecer a
+comunidade acadêmica dentro e fora do sistema, contribuindo para o aprimoramento do desem-
+penho dos estudantes. Assim, o QUFC tem potencial para gerar impacto positivo no contexto
+educacional e social universitário, ao oferecer uma plataforma acessível, inclusiva e colaborativa,
+voltada especificamente para diferentes universidades.
+Palavras-chave: Educação.
+Aplicativo Mobile.
+Aprendizagem Colaborativa.
+Tecnologia
+Educacional.
+ODS: ODS 4 - Educação de Qualidade.

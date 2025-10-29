@@ -1,0 +1,37 @@
+MINHA NARRATIVA SOBRE DADOS E COMUNICAÇÃO
+João Vitor Rodrigues Santos, Ester Holanda Ravette, Carlos Igor Ramos Bandeira
+joaorodrigues@alu.ufc.br, taynaravette@alu.ufc.br, carlosigor@ufc.br
+RESUMO
+Esse trabalho tem como finalidade apresentar um relato das experiências vivenciadas durante
+o projeto de criação de painéis, com ênfase na narrativa baseada em dados.
+A bolsa do
+projeto pertence ao programa de Iniciação Acadêmica (BIA), que proporciona a estudantes
+em situação de vulnerabilidade socioeconômica apoio financeiro e oportunidades de iniciação à
+universidade, seja no âmbito da pesquisa, extensão, inovação e ensino. Durante a participação
+no projeto, tive a oportunidade de aprofundar meus conhecimentos nas áreas de análise de
+dados e inteligência de negócios, compreendendo melhor estratégias para comunicar ideias e
+informações de forma eficaz e utilizá-las para orientar processos de tomada de decisão. Para
+a pesquisa de conteúdo e fundamentação teórica necessária à construção dos materiais, utilizei
+livros e artigos especializados, o que me permitiu situar melhor o tema e obter informações
+mais detalhadas. Outro aspecto bastante relevante do projeto foi a elaboração, em conjunto
+com outros membros da equipe, de um material didático sobre visualização e narrativa baseada
+em dados. Durante a construção desse material, foram discutidos diversos pontos a respeito
+do que incluir e do que não seria essencial abordar, considerando o objetivo e a forma de
+utilização do recurso. Essa experiência possibilitou uma rica troca de perspectivas, em que
+cada participante contribuiu com visões diferentes sobre o conteúdo e exemplos de situações
+nas quais a visualização de dados pode ser aplicada de maneira eficiente. Essa iniciativa também
+me aproximou bastante do universo da docência, permitindo compreender melhor como é
+desenvolvido um material didático: onde buscar informações, como organizar os conteúdos
+da forma mais adequada e em que momentos simplificar sem comprometer a essência do
+conhecimento. Os aprendizados adquiridos foram aplicados além do contexto do projeto, uma
+vez que passei a desenvolver maior senso crítico para selecionar a melhor forma de apresentar
+informações em atividades acadêmicas. Isso incluiu o uso de gráficos claros e objetivos, adaptados
+ao contexto, além de contribuir para a produção de materiais didáticos mais consistentes, com
+foco na pesquisa de boas fontes, na organização de conteúdos e no trabalho em equipe. Além de
+favorecer o desenvolvimento dos participantes, o projeto também trouxe benefícios ao ambiente
+acadêmico como um todo: para os discentes, oferece uma nova maneira de refletir sobre o papel
+dos dados e apresenta uma área em ascensão no mercado de trabalho; já para os docentes,
+aponta alternativas sobre como apresentar gráficos, informações e resultados de forma mais
+eficaz em sala de aula
+Palavras-chave: Narrativa baseada em dados. Visualização de dados. Análise de dados.
+ODS: Educação de Qualidade

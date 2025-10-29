@@ -1,0 +1,158 @@
+UMA ANÁLISE SOBRE A EVASÃO NO CURSO DE ENGENHARIA DE
+COMPUTAÇÃO NO CAMPUS QUIXADÁ
+Ana Amélia de Sousa Santos*
+David Sena Oliveira**
+Pedro Henrique Magalhães Botelho***
+RESUMO
+Este trabalho apresenta uma análise de dados sobre a situação acadêmica do curso de Engenharia
+de Computação da Universidade Federal do Ceará (UFC), campus Quixadá, com foco na evasão
+dos discentes. A análise baseia-se em resultados extraídos de painéis institucionais e em uma
+interpretação do fluxograma curricular, com o objetivo de elucidar os desafios estruturais que
+impactam a permanência dos estudantes.
+Palavras-chave: evasão universitária. problema institucional. estrutura curricular.
+ODS: Educação de Qualidade.
+ABSTRACT
+This paper presents a data analysis of the academic situation of the Computer Engineering
+course at the Federal University of Ceará (UFC), Quixadá campus, focusing on student dropout
+and retention. The analysis is based on results extracted from institutional dashboards and on
+an interpretation of the curricular flowchart, with the objective of elucidating the structural
+challenges that impact student permanence.
+Keywords: university dropout. student retention. curricular structure.
+SDG: Quality Education.
+1 INTRODUÇÃO
+A universidade é um caminho que abre portas na vida dos discentes, sendo uma opor-
+tunidade positiva para o futuro profissional e que ajuda diversas pessoas ao longo do progresso
+acadêmico. De acordo com (Silva; Teixeira, 2013), “as experiências de formação no ensino
+superior são fundamentais para o desenvolvimento profissional”, uma vez que proporcionam não
+apenas conhecimento teórico, mas também “o desenvolvimento de competências úteis ao mundo
+do trabalho”.
+Nesse contexto, a análise sobre a evasão no curso de Engenharia de Computação
+torna-se essencial para entender os fatores estruturais e pedagógicos que contribuem para o
+abandono dos discentes. Este artigo visa evidenciar possíveis dificuldades na estrutura curricular,
+por meio de uma análise de dados sobre índices de reprovação em disciplinas iniciais, que
+são pré-requisitos para disciplinas anuais, retenção de discentes e desistência, assim chamando
+atenção para essas causas estruturais que impactam a permanência estudantil.
+*anaamelia@alu.ufc.br
+**sena@ufc.br
+***pedro.botelho@ufc.br
+2
+2 DESENVOLVIMENTO
+Nesta seção, detalha-se a metodologia empregada na análise dos dados acadêmicos
+do curso de Engenharia de Computação do campus de Quixadá da UFC. Foram considerados
+os requisitos curriculares das disciplinas, como pré-requisitos e ofertas anuais, cruzando-se as
+informações obtidas com os dados estatísticos referentes à permanência e à motivação estudantil.
+Gráficos e tabelas foram gerados para ilustrar os principais resultados e facilitar a compreensão
+dos impactos da estrutura curricular sobre o desempenho dos discentes. Para o tratamento e a
+filtragem desses dados, utilizou-se a linguagem de programação Python.
+2.1 Análise Dos Dados Acadêmicos
+Os dados gerados pelo Censo da Educação Superior, e pelos indicadores de qualidade
+dos discentes do campus de Quixadá, sugerem a existência de fatores ou barreiras que dificultam
+o progresso acadêmico dos alunos.
+De acordo com a Figura 1, que apresenta o acompanhamento das coortes do curso de
+Engenharia de Computação entre os anos de 2018 e 2023, o percentual de desistência ultrapassou
+70%, enquanto a taxa média de permanência manteve-se em torno de 8,3% nesse mesmo período.
+Esses números indicam um quadro preocupante de evasão e baixa retenção estudantil.
+Figura 1 — Fonte: Prograd
+2.2 Estrutura Curricular
+A análise da estrutura curricular revela que existem atualmente vinte e quatro dis-
+ciplinas ofertadas apenas uma vez por ano, conforme indicado na Figura 2. Um exemplo é a
+disciplina “Técnicas de Programação para Sistemas Embarcados I” (ou TPSE I), que exige como
+pré-requisito “Estrutura de Dados” (ou ED), que por sua vez, tem como pré-requisito a disciplina
+“Fundamentos de Programação” (ou FUP).
+Para analisar o percentual de aprovação nas disciplinas de ED e de FUP foi necessário
+obter os registros de todas essas turmas de 2015 até 2025 e filtrar com base nos alunos de
+Engenharia de Computação. A coordenação da UFC campus Quixadá disponibilizou os dados
+3
+através de planilhas no excel e, para filtragem de dados, foi utilizado a linguagem de programação
+Python, assim como é mostrado na Figura 3.
+Figura 2 — Fonte: UFC Quixadá
+Essas disciplinas iniciais apresentam altas taxas de reprovação entre os discentes de
+Engenharia de Computação: 43,66% (210 aprovados de 481) em ED e 58,96% (398 aprovados
+de 675) em FUP no período de 2015 a 2025, segundo dados obtidos no SIGAA. Essa configu-
+ração curricular acarreta um grande prejuízo ao aluno que não consegue aprovação em nessas
+disciplinas, pois é necessário aguardar um ano inteiro para seguir na sequência curricular e fazer
+TPSE I, já que só é ofertada no primeiro semestre do ano.
+Figura 3 — Fonte: do Autor
+O mesmo problema acontece com outras disciplinas anuais, como Circuitos Digitais
+(ou CD) e Sistemas Digitais (ou SD). De forma a mitigar estes problemas, a coordenação do
+curso moveu CD para o 3º semestre, já tendo também aberto turmas da disciplina no segundo
+semestre do ano. Isso evidencia que a coordenação pode ser aberta para melhorias.
+4
+Figura 4 — Fonte: Prograd
+2.3 Impactos Na Permanência E Motivação Dos Estudantes
+Os indicadores de qualidade do campus Quixadá mostram que, ao longo dos anos, o
+percentual de discentes que desistiram do curso aumentou significativamente, enquanto o percen-
+tual de conclusão diminuiu. Além disso, os indicadores mostram que o curso de Engenharia de
+Computação tem a menor taxa de concluintes no período de 2019 a 2023, de 2,2%, apresentado
+na Figura 4.
+Esse cenário reforça a necessidade de uma análise mais profunda da estrutura curri-
+cular e de sua influência na motivação e no desempenho acadêmico. A oferta anual de grande
+parte das disciplinas faz com que o estudante que enfrenta dificuldades nas matérias iniciais tenha
+o progresso no curso comprometido, prolongando de forma significativa o tempo necessário para
+concluir o bacharelado.
+2.4 Consequências E Desmotivação Estudantil
+Essa limitação de disciplinas anuais impacta diretamente a motivação dos alunos,
+pois impede uma nova tentativa imediata nas disciplinas reprovadas e reduz a perspectiva de
+avanço no curso. Como resultado, muitos discentes sentem-se desmotivados e deslocados, o
+que aumenta a tendência à evasão e dificulta a conclusão do curso dentro do tempo previsto.
+Como pode ser visto na tabela da Figura 5, gerada pela Prograd, nota-se que a evasão aumenta
+drasticamente no segundo semestre letivo.
+2.5 Sugestões De Melhorias
+Uma das principais propostas é criar turmas no contraturno para alunos que repro-
+varam ou estão atrasados no curso, começando pelas disciplinas com maior índice de retenção.
+Esse modelo já funciona bem em FUP e pode ser expandido para outros componentes críticos.
+Além disso, aumentar a oferta de monitorias para disciplinas anuais seria uma forte rede de apoio
+estudantil.
+O problema da oferta anual de algumas disciplinas também merece atenção. O
+exemplo de CD e SD ilustra bem: quem reprova em CD precisa esperar um ano para cursá-la
+de novo, e só depois de passar é que pode fazer SD, no pior caso, são dois anos de atraso só
+5
+Figura 5 — Fonte: Prograd
+nessa sequência. Passar um ano inteiro longe do conteúdo dificulta a retenção do conhecimento
+e desmotiva bastante.
+Outros problemas estruturais impactam diretamente nisso: o campus possui pouquís-
+simas placas didáticas Beaglebone Black, usada em várias disciplinas, o que dificulta muito o
+estudo dos alunos, e consequentemente o avanço no curso. Além disso, em um único semestre
+duas disciplinas usam esta mesma placa: “Organização de Computadores e Linguagens de
+Montagem II” e TPSE II, o que dificulta bastante o rodízio de placas.
+Portanto, essas mudanças visam “destravar” o fluxo do curso, dar mais flexibilidade
+para quem enfrenta dificuldades e mostrar que existe um caminho para a recuperação sem
+precisar estagnar por tanto tempo. Isso tende a aumentar a taxa de conclusão e diminuir a evasão,
+já que os alunos irão ver progresso concreto e sentir que o curso está estruturado para apoiá-los.
+3 CONSIDERAÇÕES FINAIS
+Os resultados apresentados neste estudo evidenciam os desafios enfrentados pelos
+alunos de Engenharia de Computação no campus Quixadá, destacando o impacto da estrutura
+curricular e das altas taxas de reprovação, especialmente nas disciplinas iniciais. A análise dos
+dados elucida que a oferta anual de algumas disciplinas e as restrições para novas tentativas
+após reprovações são fatores que contribuem para o aumento da evasão e para a desmotivação
+estudantil.
+Reforçando, assim, a necessidade de repensar estratégias pedagógicas e administrati-
+vas, estimulando soluções futuras que diminuam a problemática. A reflexão e o diálogo contínuo
+entre docentes, gestores e discentes são fundamentais para a construção de um ambiente mais
+acolhedor e propício à formação integral dos futuros engenheiros.
+A reprovação pode levar o aluno a repensar sua permanência no curso, já que a
+perspectiva de estender a graduação por vários anos o incentiva a migrar para outra área. É
+necessário, portanto, como trabalho futuro, identificar se os evadidos deixam a universidade ou
+apenas trocam de curso.
+6
+REFERÊNCIAS
+PROGRAD. Evasão e Retenção. 2025. Disponível em
+https://app.powerbi.com/view?r=eyJrIjoiYzI4MjMzYjktNmMyOS00ZmE4
+LWE3MzEtODVjY2QwNzhmMTNiIiwidCI6ImI1OTFhZTU0LTMzYzItNDU4OS1
+iZTY2LTkwMjFhNDE5NmM3YyJ9. Acesso em: 10 out. 2025.
+PROGRAD. Indicador de Qualidade, UFC Quixadá. 2025. Disponível em https:
+//www.canva.com/design/DAGrMY8sjfY/kPLROLhTxQRKg1i7IQhK7w/edit.
+Acesso em: 10 set. 2025.
+QUIXADÁ, UFC. PPC EC. Quixadá CE, p. 4, 2024. Disponível em
+https://ec.quixada.ufc.br/documentos/. Acesso em: 6 out. 2025.
+SI3ASPRD03. Sistema Integrado de Gestão de Atividades Acadêmicas. 2025. Disponível em
+https://si3.ufc.br/sigaa/verTelaLogin.do;jsessionid=
+F92A28C9404380204CB40FFBEE2F26CA.node23. Acesso em: 2025.
+SILVA, Cláudia Sampaio Corrêa da; TEIXEIRA, Marco Antônio Pereira. Experiências de
+Estágio: Contribuições para a Transição Universidade-Trabalho. Paidéia, Ribeirão Preto, v. 23,
+n. 54, p. 103–112, jan. 2013. DOI: 10.1590/1982-43272354201312. Disponível em
+https://doi.org/10.1590/1982-43272354201312. Acesso em: 6 out. 2025.
+(silva2013) (Quixadá, 2024) (Prograd, 2025a) (Prograd, 2025b) (Si3asprd03., 2025)
+AGRADECIMENTOS
+Agradeço aos meus orientadores David Sena e Pedro Botelho, que disponibilizaram
+do seu tempo para me orientar sobre esse tema tão importante.

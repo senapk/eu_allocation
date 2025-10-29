@@ -1,0 +1,194 @@
+UM CHATBOT PARA AUXILIAR NA RECEPÇÃO DE ESTUDANTES
+UNIVERSITÁRIOS INGRESSANTES
+Sheiely do Ó Nascimento*
+Marcos Oliveira**
+Erlânio Freire Barros***
+Enyo Gonçalves†
+RESUMO
+Estudantes ingressantes frequentemente enfrentam dificuldades para encontrar informações
+essenciais (bolsas, detalhes de cursos, uso da biblioteca, restaurante universitário, etc.), pois elas
+estão dispersas em diversos sites e documentos. Este artigo apresenta o BichoBot, um chatbot no
+Telegram desenvolvido para o campus da UFC–Quixadá que centraliza o acesso a orientações
+institucionais. Construído com Rasa, RAG e o modelo LLaMA 3, o sistema fornece respostas
+contextuais e confiáveis. Avaliações realizadas com calouros indicam um bom desempenho na
+resolução de dúvidas frequentes e na melhoria do acesso à informação.
+Palavras-chave: LLM. RAG. Chatbot.
+ODS: Industria, Inovação e Infraestrutura.
+1 INTRODUÇÃO
+Estudantes ingressantes frequentemente enfrentam dificuldades de adaptação, pois
+informações institucionais essenciais estão descentralizadas em diversos sites e documentos. Na
+UFC–Quixadá, conteúdos importantes estão dispersos entre o Regimento Geral5, os serviços de
+assistência estudantil e as diretrizes das bibliotecas6. Iniciativas como o PET-Recebe (Sampaio et
+al., 2024) evidenciam a necessidade de um acesso centralizado e interativo durante o acolhimento
+dos calouros. Paralelamente, os avanços em Inteligência Artificial e em sistemas conversacionais
+(Rocho et al., 2024) tornaram os chatbots ferramentas essenciais para a recuperação rápida de
+informações, embora agentes tradicionais apresentem escopo interpretativo limitado (Rahman;
+Mamun; Islam, 2017). Este artigo apresenta o BichoBot, um chatbot projetado para auxiliar
+estudantes ingressantes com dúvidas sobre o campus e informações institucionais. Ele adota
+uma arquitetura em camadas que combina RASA (RASA TECHNOLOGIES, 2025), geração
+aumentada por recuperação (RAG) (Lewis et al., 2020) e um modelo de linguagem de larga
+escala para produzir respostas contextuais e com características humanas, além de lidar melhor
+com perguntas ambíguas ou informais, comuns entre novos alunos (Rocho et al., 2024; Kuratomi
+et al., 2024). Avaliações realizadas com calouros da UFC–Quixadá indicaram feedback positivo,
+demonstrando a eficácia do BichoBot no apoio à integração estudantil.
+*sheielynascimento@gmail.com
+**marcos.oliveira@ufc.br
+***erlanio.freire@alu.ufc.br
+†enyo@ufc.br
+5https://www.ufc.br/a-universidade/documentos-oficiais/326-regimento-geral
+-da-ufc
+6https://biblioteca.ufc.br/pt/
+2
+2 DESENVOLVIMENTO
+A Figura 1 apresenta a arquitetura proposta para o BichoBot.
+Figura 1 — Aquitetura do chatbot
+O BichoBot adota um pipeline duplo: o RASA responde a perguntas frequentes e
+bem estruturadas (FAQs), enquanto o caminho de Geração Aumentada por Recuperação (RAG)
+lida com consultas mais complexas e densas em políticas institucionais. No RAG, a consulta
+do usuário é embutida (embedded) e comparada com documentos armazenados no Qdrant7;
+os trechos mais relevantes são fornecidos a um modelo LLaMA 38 hospedado localmente via
+Ollama9, que gera a resposta final e contextualizada. O Telegram10 atua como interface
+conversacional, e todos os serviços são executados em uma máquina virtual (VM) provisionada
+pelo campus. Uma fila de mensagens Redis11 regula o tráfego e garante o processamento
+confiável e serializado. Essa arquitetura combina recuperação precisa com geração fluente,
+oferecendo respostas confiáveis às dúvidas institucionais dos calouros.
+2.1 Análise E Pré-processamento De Dados
+Uma etapa essencial na construção do bot foi a análise e o pré-processamento dos
+dados12. Durante essa fase, foram mapeadas as principais fontes de informação, incluindo
+documentos institucionais, dados relevantes sobre a universidade, documentos importantes como
+o Regimento Geral13, editais, sites oficiais, bem como normas e procedimentos acadêmicos.
+Também foi utilizado o Manual de Sobrevivência dos Calouros, que reúne informações essenciais
+sobre bolsas, serviços disponíveis e a vida no campus.
+7https://qdrant.tech/
+8https://ai.meta.com/blog/meta-llama-3/
+9https://ollama.com/
+10https://t.me/ufc_bicho_bot
+11https://redis.io/
+12https://drive.google.com/drive/folders/172iZouzZR3MxBOYbq-qzmD6R85ooJAFh?
+usp=sharing
+13https://www.ufc.br/a-universidade/documentos-oficiais/326-regimento-geral
+-da-ufc
+3
+2.1.1 Implementação Do RAG
+Para questões mais complexas, além do escopo básico do RASA, utilizou-se a
+Geração Aumentada por Recuperação (RAG), capaz de responder com base em diversos tipos
+de arquivo (HTML, DOC, PDF etc.). Os documentos utilizados para o treinamento do modelo
+foram aqueles mencionados na Seção 2.1. O RAG gera respostas selecionando as partes mais
+relevantes dos documentos, que foram divididas em parágrafos autocontidos. Esses parágrafos
+foram convertidos em vetores numéricos por meio de embeddings gerados com modelos da
+Hugging Face utilizando a biblioteca Sentence-Transformers (Reimers; Gurevych, 2019), sendo
+armazenados no banco vetorial Qdrant para busca eficiente por similaridade. Os parágrafos mais
+relevantes encontrados pela proximidade vetorial são então fornecidos ao modelo de linguagem
+(LLM) para gerar respostas precisas. A comunicação e o gerenciamento de filas são realizados
+por um serviço denominado WORKER, conforme ilustrado na Figura 1.
+3 AVALIAÇÃO DO BICHOBOT
+Para avaliar o BichoBot, foi conduzido um estudo com estudantes ingressantes dos
+cursos de graduação do campus da UFC–Quixadá. Um questionário14 foi desenvolvido em
+três etapas: a primeira coletou informações de perfil dos participantes; a segunda consistiu em
+questões quantitativas baseadas em uma escala Likert de 1 a 5 (1 – Discordo totalmente, 2 –
+Discordo parcialmente, 3 – Neutro, 4 – Concordo parcialmente, 5 – Concordo totalmente); e
+a terceira incluiu perguntas qualitativas para coleta de percepções e sugestões. As perguntas
+foram elaboradas com base na Teoria Unificada de Aceitação e Uso da Tecnologia (UTAUT)
+(Venkatesh et al., 2003). O questionário foi validado por meio de um teste piloto com um
+professor doutor em Ciência da Computação, após o qual foram realizadas correções a partir do
+feedback recebido. Os participantes foram recrutados por dois métodos: abordagens aleatórias
+no campus, onde os estudantes interagiram com o BichoBot e responderam ao questionário, e
+visitas em salas de aula de disciplinas introdutórias do primeiro semestre, onde o BichoBot foi
+apresentado e o formulário de avaliação aplicado. O estudo ocorreu entre maio e junho de 2025,
+com 42 participantes.
+3.1 Perfil Dos Participantes
+Todos os participantes eram estudantes do primeiro semestre dos cursos de Engenha-
+ria de Software, Engenharia de Computação e Ciência da Computação. Todos se identificaram
+como alunos da UFC–Quixadá e relataram uso frequente de smartphones e plataformas digitais.
+3.2 Resultados Da Avaliação
+A análise quantitativa envolveu 11 questões (Tabela 1) abordando aspectos como
+facilidade de uso, clareza da linguagem, autonomia promovida e intenção de uso futuro.
+As respostas obtidas demonstram uma recepção amplamente positiva ao BichoBot.
+A Figura 2 apresenta a distribuição das respostas para cada uma das 11 perguntas, indicando
+quantas vezes cada valor da escala (de 1 a 5) foi atribuído.
+Observa-se uma baixa presença de respostas negativas, com a maioria das avaliações
+concentradas entre 4 e 5, especialmente nas questões relacionadas à clareza da linguagem
+(Q11), facilidade de uso (Q9), melhora no acesso à informação (Q3) e utilidade (Q5), refletindo
+a aceitação do chatbot. A questão Q10, referente ao tempo de resposta, apresentou dados
+14https://forms.gle/Re2AhSnwKfiafUva6
+4
+Tabela 1 — Mapeamento das questões quantitativas (Q1 a Q11)
+ID
+Questão
+Q1
+Tenho intenção de continuar usando o BichoBot.
+Q2
+O BichoBot é relevante para a vida acadêmica do calouro.
+Q3
+O BichoBot facilita o acesso a informações importantes na UFC–
+Quixadá.
+Q4
+Usar o BichoBot torna a adaptação à universidade mais fácil.
+Q5
+Acredito que o BichoBot é útil para calouros da UFC–Quixadá.
+Q6
+Usar o BichoBot me ajuda a resolver dúvidas mais rapidamente.
+Q7
+O BichoBot melhora minha autonomia como estudante.
+Q8
+O BichoBot ajuda a encontrar respostas que seriam difíceis de
+descobrir sozinho.
+Q9
+O BichoBot foi fácil de usar.
+Q10
+O tempo de resposta do bot foi suficientemente rápido.
+Q11
+A linguagem utilizada pelo bot foi clara e fácil de entender.
+Figura 2 — Distribuição das respostas por questão (escala de 1 a 5).
+mais negativos em comparação às demais, mas ainda prevaleceu entre as opções neutra e de
+concordância parcial. Essa situação pode ter ocorrido devido à infraestrutura limitada disponível
+para hospedar o sistema do bot no campus, ocasionando atrasos de alguns minutos nas respostas
+quando muitos estudantes o utilizavam simultaneamente, fato relatado durante os testes em sala
+de aula. Entre as percepções qualitativas dos usuários, destaca-se a necessidade apontada por um
+participante de acesso ao bot em outras plataformas. Outro ponto identificado foi o tempo de
+resposta lento, atribuído à falta de recursos técnicos. Um usuário enfatizou a importância de um
+menu direto para as opções do bot, enquanto outro sugeriu expandir o escopo das respostas para
+incluir tópicos mais específicos, como estágios, além de disponibilizar um tutorial de uso.
+4 CONSIDERAÇÕES FINAIS
+Os recentes avanços em chatbots focados em domínios específicos destacam a ne-
+cessidade de abordagens de desenvolvimento mais interativas e dinâmicas. Apresentamos o
+BichoBot, projetado para auxiliar calouros da UFC–Quixadá na busca por informações institucio-
+nais, combinando RASA com geração aumentada por recuperação (RAG), apoiado por um banco
+5
+de dados relacional e o Qdrant para armazenamento estruturado e semântico, sendo entregue via
+Telegram. Os resultados iniciais indicam suporte efetivo para dúvidas sobre regras e serviços do
+campus, aprimorando o acesso e a experiência do usuário. Como trabalhos futuros, planeja-se
+um estudo qualitativo durante o segundo semestre letivo de 2025 e o desenvolvimento de um
+módulo administrativo para generalizar o bot a outras universidades por meio de um banco de
+domínios centralizado e personalizável.
+REFERÊNCIAS
+KURATOMI, Gustavo et al. A RAG-Based Institutional Assistant. In: ANAIS do XXI Encontro
+Nacional de Inteligência Artificial e Computacional. Belém/PA: SBC, 2024. p. 755–766. DOI:
+10.5753/eniac.2024.245243. Disponível em
+https://sol.sbc.org.br/index.php/eniac/article/view/33841.
+LEWIS, M. et al. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. In:
+PROCEEDINGS of the 38th International Conference on Machine Learning (ICML). [S. l.]:
+ICML, 2020.
+RAHMAN, A M; MAMUN, Abdullah Al; ISLAM, Alma. Programming challenges of chatbot:
+Current and future prospective. In: 2017 IEEE Region 10 Humanitarian Technology Conference
+(R10-HTC). [S. l.: s. n.], 2017. p. 75–78. DOI: 10.1109/R10-HTC.2017.8288910.
+RASA TECHNOLOGIES. Rasa: Open Source Conversational AI. [S. l.]: Rasa Technologies,
+2025. Disponível em: https://rasa.com. Acesso em: 26 jan. 2025.
+REIMERS, Nils; GUREVYCH, Iryna. Sentence-BERT: Sentence Embeddings using Siamese
+BERT-Networks. CoRR, abs/1908.10084, 2019. arXiv: 1908.10084. Disponível em
+http://arxiv.org/abs/1908.10084.
+ROCHO, Rafael et al. Integrating LLMs and Chatbots Technologies - A Case Study on Brazilian
+Transit Law. In: ANAIS do XXI Encontro Nacional de Inteligência Artificial e Computacional.
+Belém/PA: SBC, 2024. p. 731–742. DOI: 10.5753/eniac.2024.245203. Disponível em
+https://sol.sbc.org.br/index.php/eniac/article/view/33839.
+SAMPAIO, A. Guilherme et al. PET-Recebe: Apresentando um Campus Universitário Temático
+na Área de Tecnologia da Informação para Estudantes de Escolas Públicas do Interior do Ceará.
+In: ANAIS do XXX Workshop de Informática na Escola. Rio de Janeiro/RJ: SBC, 2024.
+p. 598–610. DOI: 10.5753/wie.2024.242418. Disponível em
+https://sol.sbc.org.br/index.php/wie/article/view/31095.
+VENKATESH, V. et al. User Acceptance of Information Technology: Toward a Unified View.
+MIS Quarterly, v. 27, n. 3, p. 425–478, 2003.
+AGRADECIMENTOS
+Agradecemos ao Programa de Educação Tutorial em Tecnologia da Informação
+(PET-TI) pelo apoio financeiro. Agradecemos também à Bolsa de Iniciação Científica da UFC
+pelo suporte concedido.

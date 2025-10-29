@@ -1,0 +1,38 @@
+Inteligência Artificial & Machine Learning aplicados a negócios 
+ 
+Cleicinara Neves Braga Fernandes, Marcelo Martins da Silva 
+{cleicinara.fernandes, cleicifernandes12 }@alu.ufc.br, gmail@ufc.br, [martins2016eng]@gmail.com 
+ 
+RESUMO  
+Este trabalho, desenvolvido dentro do programa de iniciação científica, busca compreender 
+como a Inteligência Artificial (IA) e o Machine Learning (ML) vêm sendo aplicados nos 
+negócios e de que forma essas tecnologias ajudam no crescimento e na inovação das 
+empresas. Nos últimos anos, a IA e o ML têm ganhado muito destaque por facilitarem 
+tarefas que antes dependiam apenas do ser humano, trazendo mais agilidade, precisão e 
+eficiência para diferentes setores. O objetivo do projeto é analisar como essas ferramentas 
+podem contribuir para otimizar processos, apoiar decisões e gerar vantagem competitiva, 
+principalmente para empresas de pequeno e médio porte. A base teórica parte da ideia de 
+que a IA envolve sistemas que simulam o raciocínio humano, enquanto o ML é a parte da IA 
+que aprende padrões a partir de dados e usa esse aprendizado para melhorar o 
+desempenho de tarefas e prever resultados. A pesquisa foi organizada em quatro etapas: 
+primeiro, uma revisão de estudos e artigos sobre o uso de IA e ML em empresas e startups; 
+depois, uma análise das principais ferramentas disponíveis no mercado e de como elas 
+podem ser aplicadas de forma prática; em seguida, a criação de modelos experimentais 
+voltados à análise de dados e comportamento do consumidor; e, por fim, a reflexão sobre 
+os benefícios e os cuidados necessários no uso dessas tecnologias. Espera-se como 
+resultado compreender melhor as vantagens e dificuldades encontradas pelas empresas 
+que tentam aplicar IA e ML, além de propor orientações que facilitem essa adoção de forma 
+mais eficiente e acessível. Conclui-se que o estudo ajuda a reforçar a importância da 
+tecnologia nos negócios atuais, mostrando como a Inteligência Artificial pode se tornar uma 
+aliada estratégica para inovação, crescimento e desenvolvimento sustentável, tanto no meio 
+acadêmico quanto no mercado. 
+Palavras-chave: 
+Inteligência 
+Artificial. 
+Machine 
+Learning. 
+Inovação. 
+Negócios. 
+Transformação Digital.​
+ODS: 9 - Indústria, Inovação e Infraestrutura 
+ 

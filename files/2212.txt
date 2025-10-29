@@ -1,0 +1,245 @@
+ 
+ 
+ 
+FACILITANDO A JORNADA FITNESS: DESIGN E TECNOLOGIA PARA UMA 
+ADESÃO DURADOURA 
+ 
+Antônio Selton Colares Maia1​
+Atila Pereira Calisto2​
+ Cícero Higor de Medeiros Carnaúba3​
+ Joilson Leitão de Freitas Junior4​
+Rayane Kelly de Sousa Freitas5​
+Marcelo Martins da Silva6 
+RESUMO 
+ 
+Este artigo apresenta um projeto com o objetivo de combater o sedentarismo, e facilitar a 
+adesão a um melhor estilo de vida. Para conseguir realizar isso foi aplicada uma pesquisa e 
+uma análise de necessidades com o intuito de compreender o contexto, dificuldades e 
+motivações de pessoas sedentárias. Com base nos resultados obtidos, foi desenvolvido uma 
+proposta que combina dieta personalizada e treinos adaptativos em um ambiente gamificado. 
+O aplicativo TrainUp, criado a partir dessa proposta, utiliza tecnologias e princípios de design 
+centrados no usuário com o propósito de promover uma rotina saudável, através da integração 
+entre inteligência artificial, um ambiente gamificado, e personalização voltado para o usuário. 
+O aplicativo oferece uma experiência socialmente engajante, que não apenas incentiva o 
+usuário nas práticas de atividades físicas, como faz questão de construir um ambiente que os 
+usuários possam desenvolver hábitos duradouros e assim alcançar não só um bem-estar físico, 
+como mental.  
+ 
+Palavras-chave: Sedentarismo. Bem-Estar. Gamificação. 
+ODS: Saúde e Bem-Estar 
+ 
+ABSTRACT 
+This article presents a project aimed at combating sedentarism and facilitating adherence to a 
+better lifestyle. To achieve this, a survey and needs analysis were applied with the purpose of 
+understanding the context, difficulties, and motivations of sedentary individuals. Based on the 
+results obtained, a proposal was developed that combines a personalized diet and adaptive 
+workouts in a gamified environment. The TrainUp application, created from this proposal, 
+uses user-centered design principles and technologies with the goal of promoting a healthy 
+routine, through the integration of artificial intelligence, a gamified environment, and 
+user-oriented personalization. The application offers a socially engaging experience that not 
+only encourages the user to engage in physical activities but also makes a point of building an 
+6 martins2016eng@gmail.com 
+5 rayanekfreitas@alu.ufc.br 
+4 joilsonfreitas2000@alu.ufc.br 
+3 higormcarnauba@alu.ufc.br 
+2 atilacalisto@alu.ufc.br 
+1 selton.cmaia08@alu.ufc.br 
+ 
+2 
+environment where users can develop lasting habits and thus achieve not only physical but 
+also mental well-being. 
+Keywords: Sedentarism. Well-being. Gamification.​
+SDG: Good Health and Well-Being 
+ 
+1 INTRODUÇÃO 
+ 
+O sedentarismo é a falta de atividade física regular, e um dos principais fatores de 
+risco para o desenvolvimento de doenças crônicas não transmissíveis, como diabetes, 
+obesidade, problemas cardiovasculares e até mesmo câncer. Esse problema tem raízes desde o 
+período da Revolução Industrial, quando o homem, que antes vivia na zona rural e exercia um 
+trabalho pesado, migrou para os centros urbanos e adotou uma rotina mais sedentária. Nos 
+dias de hoje, segundo a Organização Mundial da Saúde (OMS), cerca de 1,8 bilhão de adultos 
+no mundo são considerados sedentários, o que representa aproximadamente um terço dos 
+adultos do mundo [OMS 2022]. 
+No Brasil, os números são ainda mais preocupantes. De acordo com o Instituto 
+Brasileiro de Geografia e Estatística (IBGE), 47% dos adultos são considerados sedentários, 
+enquanto 84% dos jovens não cumprem a recomendação mínima de atividade física [IBGE 
+2022]. Esse cenário é agravado pela alta taxa de desistência em academias, onde 
+aproximadamente 50% dos novos membros abandonam seus programas de exercícios nos 
+primeiros seis meses, muitas vezes devido à falta de motivação, planejamento inadequado ou 
+dificuldades em conciliar dieta e treino [LIZ et al., 2016].  
+Nesse contexto, a tecnologia tem se mostrado uma ferramenta poderosa para 
+facilitar a adesão a hábitos saudáveis. Soluções que integram inteligência artificial, 
+personalização de planos podem aumentar a motivação e o engajamento dos usuários, 
+tornando a jornada em busca da saúde mais interativa e acessível. Com base nesses princípios, 
+este projeto propõe o desenvolvimento de uma solução inovadora, que combina dieta 
+personalizada, treinos adaptativos e mecanismos de gamificação para auxiliar na construção 
+de uma rotina equilibrada e sustentável, promovendo a saúde e o bem-estar de forma eficiente 
+e duradoura. 
+ 
+2 METODOLOGIA 
+ 
+Para o desenvolvimento deste projeto, utilizamos o Design de Interação proposto 
+por Preece, Sharp e Rogers [2013]. Essa metodologia se baseia em um processo iterativo 
+dividido em quatro etapas principais: Identificação de necessidades e definição de requisitos, 
+(Re)design, Construção de uma versão interativa e Avaliação. Optou-se por esse modelo 
+devido à sua abordagem centrada no usuário, permitindo ajustes contínuos com base em 
+feedback e discussões da equipe ao longo do desenvolvimento. 
+A primeira etapa, Identificação de necessidades e definição de requisitos, 
+começou com uma análise inicial do problema. O objetivo foi compreender melhor os 
+desafios enfrentados pelos usuários alvo. Para isso, realizamos reuniões para mapear questões 
+relevantes e foi aplicado um questionário anônimo online via Google Forms. As respostas 
+coletadas auxiliaram na identificação de padrões de comportamento, dificuldades comuns e 
+motivações do público-alvo. A partir dos dados coletados, foi iniciada a etapa de (Re)design, 
+na qual foram debatidas diferentes abordagens para o problema. E foram criadas personas e 
+cenários de uso, representando perfis distintos de usuários e permitindo uma melhor 
+visualização das necessidades específicas de cada grupo. Nesse momento, foram analisadas 
+ 
+3 
+diversas ideias e, após discussões sobre viabilidade e impacto, decidiu-se pela solução final: 
+um aplicativo com intuito de facilitar a adesão a hábitos saudáveis, com elementos de 
+gamificação para motivar o usuário. Com a ideia bem definida, iniciou a fase de Construção 
+de uma versão interativa, onde desenvolveu-se um protótipo interativo. Esse protótipo 
+permitiu testar fluxos de interação e validar as principais decisões de design antes da 
+implementação final. Durante essa etapa, a interface foi ajustada e aprimorada, focado na 
+usabilidade com base em novas observações e testes internos. Por fim, a etapa de Avaliação 
+envolveu o teste de uso com usuários reais, e com o feedback obtido foi possível identificar 
+pontos de melhoria, tanto na interação e fluxo das telas como no conceito geral de uso do 
+aplicativo. 
+Esse ciclo foi repetido sempre que necessário, garantindo que a solução final 
+estivesse alinhada às necessidades dos usuários e oferecesse uma experiência envolvente e 
+prática. O processo colaborativo, aliado à metodologia iterativa, foi essencial para a 
+finalização do protótipo interativo, o relatório, e o vídeo de demonstração. 
+ 
+3 JUSTIFICATIVA 
+ 
+O processo de design deste projeto foi guiado por uma pesquisa inicial 
+envolvendo problemas de saúde em comum entre a população, foi então identificado o 
+sedentarismo como um dos problemas mais comuns entre jovens e adultos, tanto no Brasil, 
+quanto no mundo, buscou-se formas de amenizar esse problema, foi realizada a produção de 
+um questionário online anônimo, que buscou entender os desafios e motivações de indivíduos 
+que desejam adotar e manter hábitos saudáveis. A pesquisa contou com a participação de 34 
+pessoas, sendo a maioria entre 21 e 30 anos, e revelou que as principais motivações para 
+frequentar a academia incluem melhorar a saúde (35%) e ganhar força (25%). No entanto, os 
+participantes também destacaram dificuldades como o custo (40%) e a falta de tempo (30%) 
+para manter uma dieta adequada. 
+Um dado importante foi que a maioria dos participantes relatou não seguir uma 
+dieta regular. Por isso, a solução foi projetada para oferecer dietas que recomendam alimentos 
+acessíveis e fáceis de preparar, pensando na realidade do dia a dia das pessoas. Além disso, 
+cerca de metade dos participantes já usaram algum aplicativo para auxiliar no treino ou na 
+dieta, mas as ferramentas não atendem plenamente às suas necessidades, com base nisso foi 
+priorizada a integração entre dieta e treino, utilizando inteligência artificial para oferecer um 
+acompanhamento contínuo e adaptável.  
+Entre as funcionalidades mais desejadas pelos participantes estavam notificações 
+e lembretes para manter a disciplina, acompanhamento alimentar, rotinas de treino 
+personalizadas, como também rankings, níveis, conquistas e recompensas, tudo isso se 
+desenvolveu em um ambiente gamificado de competição saudável, visando transformar a 
+prática de exercícios em uma experiência mais interativa e motivadora. 
+Priorizou-se a criação de uma ferramenta que facilite a adoção de hábitos 
+duradouros, diminuindo o sedentarismo e incentivando as pessoas a permanecerem nas 
+academias. Ao unir tecnologia, personalização e estratégias de engajamento, a solução se 
+apresenta como uma ferramenta inovadora para combater o sedentarismo e promover 
+mudanças positivas no comportamento dos usuários. Assim, é esperado contribuir não apenas 
+para o bem-estar individual, mas também para a construção de uma sociedade mais ativa e 
+saudável. 
+ 
+4 SOLUÇÃO PROPOSTA 
+ 
+ 
+4 
+A solução proposta, denominada TrainUp, é um aplicativo móvel que visa facilitar 
+a adoção de hábitos saudáveis, combatendo o sedentarismo e promovendo uma rotina 
+equilibrada e sustentável. O aplicativo combina dietas personalizadas, treinos adaptativos e 
+mecanismos de gamificação para oferecer uma experiência interativa e motivadora. 
+ 
+4.1 O Sistema 
+ 
+​
+O TrainUp é um sistema que opera em três pilares principais: dieta personalizada, 
+treinos adaptativos e gamificação. A seguir, descrevemos o funcionamento de cada 
+componente e como eles se integram para oferecer uma experiência completa ao usuário. 
+ 
+4.1.1 Dieta Personalizada 
+​
+ 
+O aplicativo utiliza inteligência artificial para criar planos alimentares personalizados, 
+considerando as preferências, restrições alimentares e objetivos de cada usuário. A dieta é 
+ajustada de acordo com o progresso do usuário e as mudanças em suas rotinas. 
+ 
+4.1.2 Treinos Adaptativos 
+ 
+​
+O TrainUp oferece rotinas de exercícios adaptativos, que evoluem conforme o 
+desempenho e as metas do usuário. Os treinos são projetados para diferentes níveis de 
+condicionamento físico, desde iniciantes até avançados, e podem ser realizados em casa ou na 
+academia. 
+ 
+4.1.3 Gamificação 
+​
+Para aumentar a motivação e o engajamento, o TrainUp incorpora elementos de 
+gamificação, transformando a prática de exercícios e a adoção de hábitos saudáveis em uma 
+experiência lúdica e competitiva. 
+Figura 1 – Em ordem, Tela inicial com status do usuário, tela para geração de dieta 
+personalizada com IA, tela de Treino adaptativos, e tela de finalização de treino com ganho de 
+XP e ranking entre amigos. 
+ 
+ 
+Fonte: Elaborada pelos autores. protótipo no figma: https://bit.ly/4qkmM65. Video Pitch: 
+https://youtu.be/OgNdM14D2Gs  
+ 
+5 CONSIDERAÇÕES FINAIS 
+ 
+5 
+​
+ 
+​
+Diante do desafio de combate ao sedentarismo e à dificuldade de adesão a rotinas 
+saudáveis, a solução proposta por este artigo visa, por meio do uso de design focado no 
+usuário, dieta personalizada, treinos adaptativos e um ambiente gamificado, aumentar a 
+motivação e adesão a um estilo de vida mais saudável, de forma acessível e interativa. 
+Como trabalhos futuros, pretende-se realizar testes de usabilidade com usuários para 
+avaliar a experiência e interface da solução proposta por meio do protótipo desenvolvido na 
+ferramenta Figma. Esses testes permitirão identificar oportunidades de melhorias na 
+navegação, na disposição das informações e na personalização dos treinos e dietas, a fim de 
+garantir uma interação intuitiva e motivadora do usuário com o TrainUp.  
+ 
+REFERÊNCIAS 
+ 
+CARLA MARIA DE LIZ, ALEXANDRO ANDRADE, (2016) “Análise qualitativa dos 
+motivos de adesão e desistência da musculação em academias” Revista Brasileira de Ciências 
+do Esporte, Volume 38, Issue 3, Pages 267-274. 
+ 
+LIMA JUNIOR, L.C. E SANTOS, L.G.G. 2022. Fatores Motivacionais Que Levam À Prática 
+Da Musculação. Boletim de Conjuntura (BOCA). 10, 30 (jun. 2022), 42–56. 
+ 
+MARQUES, A., PERALTA, M., GOUVEIA, É., & FONSECA, A. (2017). Barreiras para a 
+prática de exercício físico: um estudo centrado nos motivos associados a um locus de controle 
+intrínseco. 
+ 
+RODRIGUES, A. L. P., & SANTOS, R. V. (2016) . Aspectos motivacionais para a prática de 
+musculação entre jovens de 18 a 25 anos no município de Fortaleza – CE. Revista Brasileira 
+de Prescrição e Fisiologia do Exercício, 10(58). 
+ 
+ROMERO, B. F., CASTANHO, G. K. F., & CHIMINAZZO, J. G. (2017).Motivação e 
+atividade física: os projetos de extensão na universidade. Pensar a Prática, 20(1). 
+ 
+SANTOS, F. C. (2018). Motivação à prática de atividades físicas: um estudo com praticantes 
+de musculação. FAGOC-Multidisciplinar, 3(1). 
+ 
+ANDRADE, A. (2001). Ocorrência e controle subjetivo do stress na percepção de bancários 
+ativos e sedentários: a importância do sujeito na relação atividade física e saúde Tese 
+(Doutorado em Engenharia da Produção) – Centro Tecnológico, Universidade Federal de 
+Santa Catarina, Florianópolis. 
+ 
+BARBOSA, Simone; SILVA, Bruno. Interação Humano-Computador e Experiência do 
+Usuário. 1. ed. Rio de Janeiro: Elsevier, 2021. 
+ 
+BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. Interação 
+Humano-Computador. 1. ed. São Paulo: Campus/Elsevier, 2010. 
+ 
+ORGANIZAÇÃO MUNDIAL DA SAÚDE. (2010). Relatório mundial sobre a saúde: 
+financiamento dos sistemas de saúde - o caminho para a cobertura universal. Genebra: OMS. 
+ 
+GAMEFIC. (2023).Gamificação na academia. Disponível em: 
+https://www.gamefic.me/blog/gamificacao-na-academia/. Acesso em: 11 de fev. 2025. 
+ 

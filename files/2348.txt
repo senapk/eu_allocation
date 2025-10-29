@@ -1,0 +1,31 @@
+Ataques Jamming em redes de drones
+Jeandro de Mesquita Bezzera1, Maely Vitória Gomes Lira1
+1Universidade Federal do Ceará (UFC) - Campus Quixadá
+Av. José de Freitas Queiroz, 5003 – Cedro, 63902-580 - Quixadá-CE
+{jeandro@ufc.br, liramaelly}@alu.ufc.br
+RESUMO
+O uso de Aeronaves Remotamente Pilotadas(RPA), Unammed Aerial Vehicle(UAV), mais
+conhecidos também como drones, tem aumentado nos últimos anos e isso se deve a sua
+versatilidade de uso, como por exemplo em uso militar, construção civil, monitoramento
+ambiental e até entrega de cargas. Tais veiculos possuem uma variedade de tecnologias
+embarcadas que os tornam atrativos e de fácil uso. Contudo, existem vulnerabilidades
+cibernéticas, sendo o jamming o mais comum por bloquear a comunicação sem fio entre
+o transmissor e receptor por meio da adição de um sinal interferente até o momento em
+que a sensibilidade do receptor não seja suficiente para identificar os sinais, perdendo
+assim o enlace de comunicação. O objetivo deste trabalho é analisar os principais tipos
+de ataques de jamming em redes UAV e avaliar técnicas de mitigação para aumentar a
+resiliência do sistema. Inicialmente, revisamos conceitos de redes UAV, classificando suas
+topologias e protocolos de comunicação mais comuns, como IEEE 802.11 e 4G/5G. Em
+seguida, descrevemos a metodologia adotada: um teste utilizando duas ESP32, uma
+como transmissor e outra como receptor, e opcionalmente, uma terceira com um gerador
+de tráfego. A ideia é simular um enlace de comunicação entre dois drones e ver como
+eles se comportam sob interferência. Como resultados esperados, consideramos que,
+ao reproduzir de forma controlada, e sem emissão de sinais ao ar livre, um enlace de
+rádio entre duas placas e analisar o impacto de uma fonte de interferência, seria pos-
+sível observar a degradação do desempenho e a perda de sinal do drone, evidenciando
+assim o impacto dos ataques jamming. Por fim, como considerações finais, concluímos
+que a compreensão detalhada do comportamento do jamming permite propor soluções
+mais robustas, aumentando a confiabilidade das redes UAV e preparando o terreno para
+aplicações críticas.
+Palavras-chave: Jamming. Drones. Ataques Cibernéticos.
+1

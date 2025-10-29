@@ -1,0 +1,190 @@
+ 
+ 
+ 
+PEQUENOS E DISTÓPICOS PASSOS NARRATIVOS: RELATO SOBRE 
+ATIVIDADE DE CRIAÇÃO DE QUADRINHOS COMO TUTORIA CRIATIVA PARA 
+ALUNOS DE DESIGN DIGITAL 
+ 
+Alexandre Ferreira de Oliveira1 
+Tarcísio Bezerra Martins Filho2 
+João Vilnei de Oliveira Filho3 
+ 
+RESUMO 
+ 
+O presente artigo relata uma experiência desenvolvida no âmbito da monitoria do Programa 
+de Iniciação à Docência (PID) do curso de Design Digital da Universidade Federal do Ceará, 
+Campus Quixadá. A atividade consistiu em uma oficina de criação de histórias em quadrinhos 
+voltada para alunos ingressantes, com objetivo de apresentar metodologias de design 
+aplicadas à narrativa visual e estimular a integração entre teoria e prática criativa. A proposta 
+buscou aproximar os discentes do processo de construção de trabalhos autorais, utilizando 
+ferramentas como briefing, brainstorming, moodboard e storyline para a elaboração de 
+roteiros e personagens ambientados em um universo cyberpunk distópico baseado em cidades 
+cearenses. O desenvolvimento foi dividido em três etapas: pesquisa e conceituação, 
+caracterização e roteirização, e, por fim, a quadrinização e diagramação das páginas. A 
+atividade possibilitou aos alunos compreender o potencial interdisciplinar dos quadrinhos e a 
+relevância do design na estruturação de narrativas visuais. Os resultados demonstraram forte 
+engajamento dos participantes, que destacaram a oficina como uma oportunidade de 
+aprendizado criativo e colaborativo, aproximando o conteúdo teórico do curso à prática 
+projetual. 
+Palavras-chave: Quadrinhos. Desenvolvimento. Educação. 
+ODS: 4. Educação de Qualidade. 
+ 
+ABSTRACT 
+ 
+This article reports on an experience developed within the Teaching Initiation Program (PID) 
+of the Digital Design course at the Federal University of Ceará, Quixadá Campus. The 
+activity consisted of a comic book creation workshop aimed at first-semester students, with 
+the objective of presenting design methodologies applied to visual storytelling and fostering 
+creative and collaborative learning. The workshop guided participants through stages of 
+research, concept development, character design, and script creation, based on a general 
+briefing that combined the cyberpunk theme with Ceará’s cultural and geographic context in a 
+dystopian setting. Each group developed a unique narrative exploring both graphic and 
+narrative aspects of design, using tools such as briefing, brainstorming, moodboard, and 
+3 joaovilnei@gmail.com 
+2 tarcisiobmf@ufc.br 
+1 Alexandreddferreiraa@alu.ufc.br 
+ 
+2 
+storyline. The activity promoted student engagement and critical reflection on the 
+intersections between design and popular culture.  
+ 
+Keywords: Comics. Development. Education. 
+SDG: 4. Quality Education. 
+1 INTRODUÇÃO 
+​
+Os quadrinhos nem sempre foram aceitos como uma forma paralela de consumir 
+cultura por meio da literatura. No final do século XX, ocorriam as perseguições às histórias 
+em quadrinhos lideradas por pais e educadores que acreditavam que os quadrinhos eram os 
+principais responsáveis por criar “relações problemáticas” com os leitores mais jovens, 
+comparando-os com livros e outros materiais mais tradicionais de consumo que aparentavam 
+serem mais “propícios” para o consumo (Wertham, 1954; Moya, 1986). 
+Como apontam Setubal e Rebouças (2015), a inserção dos quadrinhos em espaços 
+escolares foi consolidada no Brasil a partir dos anos 1990, quando políticas públicas e os 
+Parâmetros Curriculares Nacionais começaram a reconhecer a necessidade de novas 
+linguagens no processo educacional. Hoje a relação cultural na leitura de quadrinhos vem 
+sendo modificada, sugerindo que o consumo de gibis esteja sendo mais aceito nos meios 
+educacionais especialmente pela facilidade da leitura desses materiais. Um exemplo de espaço 
+onde a dinâmica entre quadrinhos e educação se somam é a Oficina Invisível de Investigação 
+em Quadrinhos, grupo de pesquisa vinculados à Pós-Graduação em Comunicação da UFC 
+(PPGCOM) que discutem sobre a criação de histórias em quadrinhos, assim como apresentam 
+pesquisas posicionadas sobre a prática. Recentemente tiveram um de seus livros indicado ao 
+37º Prêmio HQMix, o livro “Quadrinhos, Comunicação e entremeios: Diálogos Possíveis”. A 
+principal proposta do livro é apresentar uma produção acadêmica sobre quadrinhos em 
+diálogo com áreas como Artes, Educação, Design e Linguística. 
+A popularização de obras como as comics americanas, manhwas e mangás orientais 
+fez com que diversos jovens pudessem desenvolver suas próprias histórias em quadrinhos 
+independentes. Especialmente no Brasil, a prática vem ganhando mais espaço nos meios 
+digitais, como por exemplo o estúdio de desenvolvimento de quadrinhos nacionais Shonen 
+West, uma plataforma que viabiliza “mangás brasileiros” de diversos autores que pode ser 
+acessada por meio de uma assinatura mensal. 
+Segundo Frison (2016), a monitoria é uma prática adotada para reforçar ou expandir as 
+discussões e aplicações da sala de aula, que em muitos casos auxilia os monitorandos a 
+desenvolver e debater as suas competências a fim de melhorar o desempenho acadêmico. EM 
+Design Digital, os alunos bolsistas do Programa de Iniciação à Docência (PID) semanalmente 
+encontram-se em uma sala de laboratório para auxiliar os alunos calouros em suas atividades 
+nas cadeiras de Multimídia, Edição de imagem, Modelagem e demais atividades que são 
+ofertadas pelo curso.  
+Em um desses encontros semanais, participamos no desenvolvimento de uma 
+atividade de criação de quadrinhos pensada como proposta metodológica para os alunos do 
+primeiro semestre de Design Digital, explorando as similaridades entre design e narrativa 
+gráfica, buscando apoiar a cultura da criação de HQs no meio acadêmico e reforçando a visão 
+ 
+3 
+de que os quadrinhos não apenas representam lazer, mas também contribuem para a formação 
+crítica, criativa e sociocultural dos estudantes (Setubal, Rebouças, 2015). 
+2  CONTEXTUALIZAÇÃO E OBJETIVO 
+O foco principal para definir a estrutura dessa atividade esteve no estilo de produção 
+dos mangás, utilizado como justificativa para compreender o cenário atual de quadrinhos 
+brasileiros, que têm adotado essa estética narrativa de forma cada vez mais recorrente nos 
+últimos anos (Santos, 2016). 
+Como exemplo dessa tendência, destaca-se o quadrinho Rei de Lata (Ferreira, 
+Jefferson. 2021), cuja narrativa e estética dialogam com o estilo japonês, mesmo sendo 
+produzido e roteirizado por um Brasileiro. Em julho de 2025, a obra iniciou a produção de 
+uma série animada, compilando os capítulos da publicação, também realizada por um estúdio 
+brasileiro, o que reforça a expansão desse tipo de linguagem no mercado nacional. 
+Foi desenvolvida uma abordagem em sala de aula com os discentes, sob supervisão do 
+professor orientador, na qual se discutiu o desenvolvimento, as pesquisas e os diferentes 
+formatos de histórias em quadrinhos.  
+Para a realização da atividade, o professor estabeleceu exigências mínimas para a 
+entrega e distribuiu um briefing linear a todos os participantes. Os discentes, divididos em 
+grupos de trabalho, deveriam desenvolver um roteiro que abordasse uma narrativa de caráter 
+pós-apocalíptico tecnológico, ambientada em cidades do Ceará escolhidas como cenários 
+temáticos para a construção dos quadrinhos. 
+Visando manter a atividade alinhada às metodologias de design, o primeiro encontro 
+foi dedicado à fase de pré-projeto. Utilizando como base o livro Briefing: a gestão do projeto 
+de design (Phillips, 2015), os grupos avaliaram as exigências apresentadas pelo professor, 
+documentaram a proposta e iniciaram um processo de brainstorming, com apoio dos 
+monitores, a fim de levantar ideias iniciais para os roteiros. 
+No segundo momento, foi desenvolvido o trabalho de caracterização, em que os 
+discentes elaboraram os personagens e suas especificidades no roteiro. Para tal, tomou-se 
+como referência o livro de Weiland (2016), que discute como os arcos narrativos contribuem 
+para estruturar histórias de forma mais interessante e envolvente. A partir dessa base, foi 
+aplicada uma técnica de storyline, que permitiu aos grupos esboçar a narrativa geral sem 
+compromisso imediato com a versão final, favorecendo a criatividade e a experimentação para 
+o rumo que a história poderia tomar. 
+Por fim, utilizamos técnicas de quadrinização e narrativa para a criação dos rascunhos 
+desenhados à mão. Usamos o moodboard feito no primeiro encontro como base para garantir 
+a entrega pedida pelo professor e para alinhar a identidade visual do projeto com os desenhos 
+dos personagens e cenários. Os monitores auxiliaram a montagem com dicas de roteiro, 
+avaliação das falas dos personagens e outras referências de mídias que se assemelhavam com 
+as histórias construídas pelos discentes.  
+ 
+4 
+3 ENTREGA DOS MATERIAIS E AVALIAÇÃO 
+Os alunos conseguiram entregar e concluir a atividade proposta pelo professor, que 
+avaliou, por meio de uma apresentação em sala de aula, os materiais de cada equipe e suas 
+características. Propôs uma atividade opcional na qual os alunos poderiam retornar a essas 
+histórias com o intuito de finalizar o material com a inserção de páginas, melhorar a escrita 
+das falas entre outras alterações que fossem pertinentes. Como cita Witherby, A., & Carpenter, 
+S. (2021), sobre a estratégia de retornar à uma tarefa já desenvolvida, onde o conhecimento 
+com o tempo fica cada vez mais rico, o que facilita na melhora significativa ao corrigir uma 
+atividade feita anteriormente. 
+4 CONSIDERAÇÕES FINAIS 
+Foi uma atividade enriquecedora, para os monitores e monitorados. A experiência 
+cultural e individual do consumo de outras mídias foi pertinente para auxiliar o 
+desenvolvimento do projeto em questão. Os discentes compartilharam um feedback positivo e 
+caloroso sobre a atividade dentro de sala de aula, apontando que foi um momento divertido e 
+importante para correlacionar a criação de uma mídia cultural sem muita visibilidade com os 
+processos de produtos usando as metodologias do design. Dada à positividade da recepção da 
+atividade, juntamente da carência da criação de quadrinhos dentro do campus, cabe a 
+possibilidade do desenvolvimento de outros projetos futuros que envolvam a criação de 
+histórias em quadrinhos que possam não somente serem desenvolvidas, mas também 
+divulgadas no ambiente virtual. 
+ 
+REFERÊNCIAS 
+ 
+CAMPOS, M. F. H.; LOMBOGLIA, R. HQ: uma manifestação de arte. In: LUYTEN, S. M. 
+B. (Org.). Histórias em Quadrinhos: leitura crítica. 3. ed. São Paulo: [Editora não informada], 
+1989. p. 10-17. 
+CIRNE, Moacy. Uma introdução política aos quadrinhos. Rio de Janeiro: Angra; Achiame, 
+1982. 
+FRISON, L. (2016). Monitoria: uma modalidade de ensino que potencializa a aprendizagem 
+colaborativa e autorregulada. , 27, 133-153. https://doi.org/10.1590/0103-7307201607908. 
+FERREIRA, Jefferson. Rei de Lata. São Paulo: NewPOP Editora, 2021. Volume 1. 
+HQMIX 37º. Disponível em: https://blog.hqmix.com.br/noticias/lista-dos-indicados. Acesso 
+em: 02. Out. 2025. 
+NAKAMURA, Lucinete Ornagui de Oliveira; VOLTOLINI, Ana Graciela Mendes F. da 
+Fonseca; BERTOLOTO, José Serafim. O uso de histórias em quadrinhos no ensino: teoria, 
+prática e BNCC. Revista Educação Pública, v. 20, nº 29, 4 de agosto de 2020. Disponível em: 
+https://educacaopublica.cecierj.edu.br/artigos/20/29/o-uso-de-historias-em-quadrinhos-no-ens
+ 
+5 
+ino-teoria-pratica-e-bncc 
+PHILLIPS, Peter L. Briefing: a Gestão do Projeto de Design. São Paulo: Blucher, 2015. 
+SANTOS, R., Vergueiro, W., & Wanderley, V. (2016). The Manga Style in Brazil. , 61-70. 
+https://doi.org/10.4324/9781315584898-8. 
+SETUBAL, F. M. R.; REBOUÇAS, M. L. M. Quadrinhos e educação: uma relação complexa. 
+Revista Brasileira de História da Educação, Maringá, v. 15, n. 1, p. 301-334, jan./abr. 2015. 
+Disponível em: http://dx.doi.org/10.4025/rbhe.v15i1.551. 
+SHONEN WEST – Seu Mangá Brasileiro! Disponível em: https://swmangas.com/. Acesso 
+em: 02 out. 2025. 
+WERTHAM, F. Seduction of the innocent: the influence of comic books on today’s youth. 
+New York: Rinehart & Company, 1954. 
+WEILAND, K. M. Creating Character Arcs. [s.l.] M.M. Mukhi & Sons, 2023. 
+WITHERBY, A., & Carpenter, S. (2021). The rich-get-richer effect: Prior knowledge predicts 
+new learning of domain-relevant information.. Journal of experimental psychology. Learning, 
+memory, and cognition. https://doi.org/10.1037/xlm0000996. 
+ 
+ 
+ 
+ 

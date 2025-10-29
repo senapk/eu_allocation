@@ -1,0 +1,258 @@
+NÚMERO DE 2-QUEIMA PARA GRAFOS LEQUE
+Gabriel Ileis Araújo Vieira*
+Atílio Gomes Luiz**
+RESUMO
+A 2-queima de um grafo é um processo iterativo de otimização que visa encontrar a menor
+quantidade de rodadas necessárias para a queima de todos os vértices de um grafo. Dado um
+grafo G, existem apenas dois estados para cada vértice de G, ou ele está queimado ou não
+queimado. O processo de 2-queima de G inicia-se na rodada t = 0, na qual todos os vértices
+começam não queimados. Quando um vértice é queimado, ele permanece queimado até o final
+do processo. A cada nova rodada t ≥1, novos vértices são queimados executando-se pelo menos
+uma das duas seguintes operações: (i) escolha um vértice não queimado para ser queimado, (ii)
+queime todos os vértices que possuem pelo menos dois vizinhos queimados na rodada t −1.
+O número de 2-queima de um grafo G é o menor número de rodadas necessárias para que
+todos os vértices de G sejam queimados. A presente pesquisa, caracterizada como um trabalho
+de natureza teórica e exploratória e fundamentada em um processo de revisão bibliográfica e
+dedução formal, visa determinar o número de 2-queima para a família de grafos leque.
+Palavras-chave: Teoria dos Grafos. 2-Queima. Grafos leque. Matemática Discreta.
+ODS: Indústria, Inovação e Infraestrutura.
+ABSTRACT
+The 2-burning of a graph is an iterative optimization process that aims to find the minimum
+number of rounds required to burn all vertices of a graph. Let G be a graph. Each vertex of G
+can be in two states: burned or unburned. The 2-burning process of G begins at rount t = 0, in
+which all vertices start as unburned. Once a vertex is burned, it remains burned until the end
+of the process. In each new round t ≥1, new vertices are burned by performing at least one
+of the following two operations: (i) choose an unburned vertex to be burned, or (ii) burn any
+vertex that has at least two burned beighbors from round t −1. The 2-burning number of a graph
+G is the minimum number of rounds required for all vertices of G to be burned. The present
+research, characterized as a work of a theorical and exploratory nature and based on a process of
+literature review and formal deduction, aims to determine the 2-burning number for the family of
+fan graphs.
+Keywords: Graph Theory. 2-Burning. Fan Graphs. Discrete Mathematics.
+SDG: Industry, Inovation and Infrastructure.
+1 INTRODUÇÃO
+Em 2014, Bonato, Janssen e Roshanbin (2014) modelaram o fenômeno de contágio
+social por meio de um processo, que eles denominaram processo de queima. Esse processo
+ocorre em unidades discretas de tempo, denominadas rodadas, capaz de quantificar o quão
+*gabrielileis@alu.ufc.br
+**gomes.atilio@ufc.br
+2
+rápido se dá a queima de um grafo. O grafo, neste caso, representa uma rede em que os vértices
+correspondem aos indivíduos e estes são conectados por arestas se a interação entre os indivíduos
+correspondentes é garantida. No processo de queima, cada vértice só pode estar no estado
+queimado ou no estado não queimado. O processo inicia-se na rodada t = 0, na qual todos os
+vértices do grafo começam não queimados. Uma vez que um vértice torna-se queimado, ele
+permanece nesse estado até o final do processo. Em cada próxima rodada t ≥1, novos vértices
+são queimados de acordo com as seguintes regras: (i) escolha um vértice não queimado para
+ser queimado, (ii) queime todos os vértices que possuem pelo menos um vizinho queimado na
+rodada t −1. As rodadas terminam quando todos os vértices do grafo estiverem queimados.
+Chamamos a regra (i) de queima direta e a regra (ii) de queima indireta. O vértice escolhido na
+queima direta é denominado fonte de queima. Um processo de queima de um grafo G resulta em
+uma sequência de queima S = (x1, . . . , xb), onde cada xi ∈S corresponde à fonte de queima
+escolhida na rodada t = i, para i = 1, . . . , b.
+Em 2021, Li, Qin e Li (2021) propuseram uma generalização para o processo de
+queima de grafos. Esse novo processo é denominado r-queima de um grafo e é definido a
+seguir. Durante o processo de r-queima, existem apenas dois estados para os vértices do grafo:
+queimado ou não queimado. Inicialmente, na rodada t = 0, todos os vértices começam no
+estado não queimado. Um vértice queimado permanece nesse estado até o final do processo.
+Em cada próxima rodada t ≥1, um vértice não queimado é escolhido para ser queimado, ou
+todos os vértices que tenham pelo menos r vizinhos queimados na rodada t −1 serão queimados
+na rodada t. Para um dado grafo G e um número inteiro r ≤∆(G), chamamos o vértice si de
+fonte de queima se si for selecionado na rodada t = i no processo de r-queima de G. Se todos
+os vértices do grafo forem queimados após k rodadas pelo processo de r-queima, chamamos a
+sequência S = (s1, s2, . . . , sk) de sequência de r-queima do grafo G.
+Dado um grafo G, o número de r-queima de G é o menor número de rodadas para o
+qual todos os vértices de G tornam-se queimados, e é denotado por br(G). Repare que o processo
+da 1-queima é equivalente ao processo de queima padrão definido anteriormente. Logo, disso
+concluímos que b1(G) = b(G).
+Li, Qin e Li (2021) determinaram o valor do parâmetro br(G) para diversas famílias
+de grafos, entre elas uma classe chamada grafos leques. Durante o estudo do problema da
+2-queima os autores do presente texto notaram que o resultado para o número de 2-queima dos
+grafos leques estava incorreto. Portanto, neste trabalho, apresentamos um outro valor para o
+número de 2-queima desta família juntamente com sua demonstração.
+2 PRELIMINARES
+Nesta seção são desenvolvidos os conceitos fundamentais para a compreensão do
+problema apresentado no presente texto. Na Seção 2.1, são introduzidas as definições de teoria
+dos grafos. Todas as definições tem como base os livros (Chartrand; Zhang, 2012; West, 2000).
+A Seção 2.2 aprofunda o conceito de 2-queima de grafos. O material que serviu como base para
+a escrita desta seção foram os artigos de Jacobs, Messinger e Trenk (2024) e Li, Qin e Li (2021).
+2.1 Conceitos Básicos De Teoria Dos Grafos
+Neste trabalho, todos os grafos G = (V, E) são simples, finitos e não direcionados.
+Ademais, escrevemos V (G) e E(G) para destacar que o conjunto de vértices e o conjunto de
+arestas pertencem a um determinado grafo G.
+Denotamos por G −e ou G −M o subgrafo de G obtido pela remoção da aresta e
+ou do conjunto de arestas M, respectivamente. Igualmente, denotamos como G −v ou G −S o
+3
+subgrafo obtido pela remoção do vértice v ou do conjunto de vértices S, respectivamente. Um
+grafo H é dito subgrafo de G se V (H) ⊆V (G) e E(H) ⊆E(G). Dizemos que G contém
+H como subgrafo e denotamos por H ⊆G. Se H ⊆G e V (H) = V (G), então dizemos que
+H é subgrafo gerador de G. Um subgrafo induzido é obtido pela remoção de um conjunto de
+vértices. Assim, escrevemos G[T] para G −T, onde T = V (G) −T. Dizemos que G[T] é o
+subgrafo de G induzido por T.
+Temos que a junção de dois grafos G e H, denotada por G + H, é um grafo I com
+V (I) = V (G) ∪V (H), E(I) = E(G) ∪E(H) ∪{uv | u ∈V (G), v ∈V (H)}. Uma roda,
+denotada por Wn, é a junção de um ciclo Cn com K1, enquanto um leque, denotado por Fn, é
+um grafo obtido pela junção de um caminho Pn com K1. Por exemplo, a Figura 1 apresenta o
+leque F5.
+3
+4
+1
+4
+4
+2
+Figura 1 — Grafo leque F5 com uma sequência de 2-queima. O número dentro de cada vértice indica em que
+rodada ele foi queimado. Um vértice é vermelho se ele foi escolhido como fonte de queima.
+2.2 2-Queima Em Grafos
+O Algoritmo 1 fornece uma descrição precisa do processo de 2-queima em um grafo
+com uma sequência de fontes de queima especificada. Note que o algoritmo sempre termina,
+dado que o grafo é finito.
+Algoritmo 1: Processo de 2-queima
+Input: Um grafo G e uma sequência (s1, s2, . . . , sm) de vértices de V (G).
+Output: O número de rodadas necessárias para que todos os vértices queimem ou -1 se
+a sequência não conseguir queimar G.
+1 for v ∈V (G) do
+2
+inicializa v como não queimado.
+3 j ←1
+4 while todos os vértices não estiverem queimados do
+5
+if j ≤m e sj não está queimado then
+6
+queime o vértice sj.
+7
+for todo vértice v com pelo menos dois vizinhos queimados na rodada j −1 do
+8
+if v não está queimado then
+9
+queime v.
+10
+if todos os vértices estão queimados then
+11
+return j
+12
+if j > m e nenhum vértice queimou na rodada j then
+13
+return −1
+14
+j ←j + 1
+4
+Definição 2.1. Uma sequência de 2-queima para um grafo G é uma sequência S = (s1, . . . , sm)
+de vértices de G para a qual todos os vértices de G estão queimados ao final da execução do
+Algoritmo 1.
+Definição 2.2. Se S = (s1, . . . , sm) é uma sequência de 2-queima para o grafo G, então o
+comprimento de S, denotado por len(S), é m, e rd(S) é a saída do Algoritmo 1, isto é, o número
+de rodadas até que todos os vértices de G estejam queimados.
+Definição 2.3. O número de 2-queima de um grafo G, denotado por b2(G), é o menor número
+de rodadas necessárias para queimar todos os vértices de V (G). Uma sequência de 2-queima
+que alcança esse número mínimo de rodadas é dita ótima. O número de fontes de 2-queima para
+o grafo G é o comprimento mínimo de uma sequência de 2-queima ótima para G e é denotado
+por t2(G).
+Teorema 2.4 (Jacobs, Messinger e Trenk (2024)). Se G e H são grafos conexos e H é subgrafo
+gerador de G, então b2(G) ≤b2(H) e t2(G) ≤t2(H).
+Teorema 2.5 (Jacobs, Messinger e Trenk (2024)). Se Wn é uma roda de ordem n ≥5, então
+b2(Wn) =
+l√n + 6
+m
+.
+3 RESULTADOS
+O teorema a seguir apresenta o resultado principal deste trabalho, que é o valor exato
+correto para o número de 2-queima dos grafos leque.
+Teorema 3.1. Para todo inteiro n ≥5, temos que b2(Fn) =
+l√n + 6
+m
+.
+Demonstração. Precisamos provar que, se Fn é um leque de ordem n ≥5, então b2(Fn) =
+l√n + 6
+m
+. Vamos provar que
+l√n + 6
+m
+≤b2(Fn) ≤
+l√n + 6
+m
+.
+Caso 1 (prova do limitante inferior): Como Fn é subgrafo gerador de Wn, pelos Teoremas 2.4
+e 2.5, temos que b2(Fn) ≥b2(Wn) =
+l√n + 6
+m
+.
+Caso 2 (prova do limitante superior): Seja Fn = Pn + K1 um leque com V (Pn) =
+{0, 1, . . . , n −1} e V (K1) = {n}. Seja k =
+l√n + 6
+m
+e m um inteiro positivo tal que
+2km −m2 ≥n + 6, mas 2kr −r2 < n + 6 para todo r < m. A seguir, construímos uma sequên-
+cia de 2-queima S = (s1, s2, . . . , sm) que não contém o vértice universal de Fn e mostramos que
+S queima Fn em k rodadas ou menos. A seguir apresentamos uma definição recursiva para as
+fontes que serão escolhidas:
+sj =
+
+
+
+
+
+
+
+
+
+
+
+
+
+k −3
+se j = 1;
+s1 + 2(k −3) + 1
+se j = 2;
+s2 + 2(k −3) + 1
+se j = 3;
+sj−1 + (k −j + 1) + (k −j)
+se 4 ≤j ≤m.
+A partir da fórmula recursiva para os valores de si definida acima, é possível derivar
+fórmulas explícitas para os vértices-fonte, conforme mostrado abaixo:
+• s1 = k −3;
+• s2 = 3(k −3) + 1;
+5
+• s3 = 5(k −3) + 2;
+• sj = (2j −1)k −(i2 −i + 7) para 4 ≤j ≤m.
+É possível verificar que m ≤3 somente quando n ≤9 e, em cada um desses casos,
+nossa sequência é uma sequência de 2-queima para o leque Fn. Assim, no restante desta prova,
+consideramos m ≥4. O que fazemos abaixo é provar que, ao final de k rodadas, todos os
+vértices do Fn estarão queimados.
+Ao final da rodada t = 3, os três vértices-fonte s1, s2, s3 e o vértice universal de Fn
+estarão queimados. Assim, em cada próxima rodada, todo vértice não queimado em Pn que
+for vizinho de um vértice queimado em Pn torna-se queimado na próxima rodada. Considere
+os vértices v ∈V (Pn) tais que s1 < v < s2. Por construção, existem 2(k −3) desses vértices,
+e cada um deles está a uma distância de no máximo k −3 de s1 ou s2 ao longo do caminho.
+Como s1, s2 e o vértice universal estão queimados a partir da rodada 3 e existem k rodadas no
+total, o vértice v se tornará queimado ao final da rodada k. O mesmo vale para v no intervalo
+s2 < v < s3.
+A seguir, considere os vértices v com sj−1 < v < sj, para algum j com 4 ≤j ≤m.
+Pela construção, sj −sj−1 = 1 + (k −j + 1) + (k −j), então há (k −j) + (k −(j −1)) vértices
+estritamente entre sj e sj−1 ao longo do caminho Pn. Os k −j vértices mais próximos de sj
+ficam queimados até a rodada k, já que sj fica queimado na rodada j e restam k −j rodadas. De
+modo semelhante, os k −(j −1) vértices mais próximos de sj−1 também ficam queimados até a
+rodada k. Assim, mais uma vez, o vértice v estará queimado após a rodada k.
+Por fim, consideremos os vértices v com sm < v < n −1. Tomando a forma
+explícita para o valor de sm, temos que sm = 2mk −m2 + m −k −7. Logo, sm + (k −m) =
+2mk −m2 + m −k −7 + (k −m) = 2mk −m2 −7 = m(2k −m) −7 ≥n + 6 −7 = n −1.
+Como o vértice sm queima na rodada t = m e existem k −m rodadas restantes, os vértices v
+com sm < v ≤n −1 estarão queimados até o final da rodada k. Assim, S é uma sequência de
+2-queima para o leque Fn e rd(S) ≤k =
+l√n + 6
+m
+.
+Pelos Casos 1 e 2, fica provado que b2(Fn) =
+l√n + 6
+m
+.
+REFERÊNCIAS
+BONATO, Anthony; JANSSEN, Jeannette; ROSHANBIN, Elham. Burning a Graph as a Model
+of Social Contagion. In: BONATO, Anthony; GRAHAM, Fan Chung; PRAŁAT, Paweł (ed.).
+Algorithms and Models for the Web Graph. Cham: Springer International Publishing, 2014.
+p. 13–22.
+CHARTRAND, Gary; ZHANG, Ping. A First Course in Graph Theory. [S. l.: s. n.], 2012.
+JACOBS, C.B.; MESSINGER, M.E.; TRENK, A.N. The 2-burning number of a graph. Ars
+Combinatoria, v. 161, p. 211–230, 2024.
+LI, Yinkui; QIN, Xiaoxiao; LI, Wen. The generalized burning number of graphs. Applied
+Mathematics and Computation, v. 411, p. 126306, 2021.
+WEST, Douglas B. Introduction to Graph Theory. [S. l.: s. n.], 2000.

@@ -1,0 +1,28 @@
+LABORATÓRIO DE IMPRESSÃO 3D: RELATO DE EXPERIÊNCIA 
+Gustavo Gomes Sousa, Abdul Hamid Matos Moreira 
+(gustavo.sousa2917@gmail.com, hamid.moreira@gmail.com) 
+RESUMO
+A  impressão  3D  consolida-se  como  uma  tecnologia  de  fabricação  digital  transformadora,  com
+aplicações multidisciplinares. No laboratório do campus, a demanda por serviços de impressão da
+comunidade acadêmica requer operação e manutenção especializadas dos equipamentos. O objetivo
+desta experiência foi atuar no gerenciamento e operação do laboratório de impressão 3D, prestando
+suporte técnico à comunidade universitária e garantindo o funcionamento contínuo e eficiente dos
+recursos disponíveis. A tecnologia funciona por fabricação aditiva, materializando objetos físicos a
+partir de modelos digitais mediante a deposição sucessiva de camadas de filamentos termoplásticos,
+como ABS (mais resistente ao calor e impactos) e PLA (biodegradável e de fácil usabilidade).As
+atividades,  realizadas  no  laboratório  de  impressão  3D  do  campus,  incluíram  o  recebimento  e
+verificação de modelos 3D de discentes e docentes, o "fatiamento" (slicing) no software PrusaSlicer
+com ajuste de parâmetros como temperatura, velocidade, preenchimento e adição de suportes, a
+impressão propriamente dita, o monitoramento constante do processo para evitar falhas, a execução
+de limpezas periódicas e manutenções corretivas e preventivas nos equipamentos GTMax3D H5, e a
+atualização do manual de uso do laboratório. Como resultado da experiência, dominou-se o fluxo de
+trabalho completo da impressão 3D, desde a preparação do arquivo até a pós-produção, e foram
+solucionados diversos problemas técnicos, como falhas de impressão por entupimento de bico,
+empenamento de peças e necessidade de troca de componentes como a base de vidro e suporte do
+filamento.  Esta  iniciação  tecnológica  permitiu  não  apenas  o  domínio  técnico-operacional  da
+tecnologia, mas também o desenvolvimento de competências transversais cruciais, como resolução
+de problemas, comunicação técnica e suporte ao usuário, contribuindo significativamente para a
+formação profissional do bolsista e consolidando o laboratório como um recurso de apoio essencial
+ao ensino, pesquisa e extensão na universidade. 
+Palavras-chave: Impressão 3D. Laboratório. Bolsista. Slicing. 
+ODS: 9 - Indústria, Inovação e Infraestrutura.

@@ -1,0 +1,169 @@
+DESENVOLVIMENTO DA PÁGINA WEB LINHA DO TEMPO - CEGO ADERALDO:
+CULTURA DIGITAL E ACESSÍVEL
+Carlos Eduardo Teixeira Alves1
+Pedro Matheus Vieira Pinheiro2
+Paulo Victor Barbosa de Sousa3
+RESUMO
+O presente trabalho busca apresentar todo o processo de desenvolvimento e implementação da
+página web Linha do Tempo - Cego Aderaldo, ferramenta cultural ligada à Casa de Saberes Cego
+Aderaldo, espaço gerido em parceria com o Instituto Dragão do Mar (IDM). O projeto oferece
+uma experiência visual e acessível, prototipada com o Figma e programada em JavaScript com
+as bibliotecas React e Tailwind CSS, assim, destacando momentos importantes da trajetória
+de Cego Aderaldo, de forma cronológica. A inserção desta página demonstrou o potencial da
+tecnologia, mesmo aplicada de forma simples, como meio para valorizar a memória e a cultura de
+uma comunidade. Com base em concepções sobre a construção dessas aplicações, este trabalho
+relata os detalhes e progressos na elaboração desse produto, que tem o objetivo de incentivar a
+tradição local de Quixadá.
+Palavras-chave: Cultura. Plataforma digital. Acessibilidade. Memória.
+ODS: Indústria, inovação e infraestrutura.
+ABSTRACT
+This paper presents the complete process of developing and implementing the Cego Aderaldo
+Timeline web page, a cultural tool linked to the Casa de Saberes Cego Aderaldo, a space
+managed in partnership with the Dragão do Mar Institute (IDM). The project provides a visual
+and accessible experience, prototyped with Figma and programmed in JavaScript with the React
+and Tailwind CSS libraries, thereby highlighting important moments in Cego Aderaldo’s journey
+in chronological order. The launch of this page demonstrated the potential of technology, even
+when applied in a simple way, as a means to enhance the memory and culture of a community.
+Based on conceptions about the construction of these applications, this work reports the details
+and progress involved in creating this product, which aims to promote the local tradition of
+Quixadá.
+Keywords: Culture. Digital platform. Accessibility. Memory.
+SDG: Industry, Innovation and Infrastructure.
+1 INTRODUÇÃO
+O site sobre a história de Cego Aderaldo surgiu a partir de uma concepção construída
+e idealizada primordialmente pelo Setor de Comunicação da Casa de Saberes Cego Aderaldo,
+que trabalhou em pontos para arquitetar um material novo, intuitivo e totalmente digital, como
+1 caduteix@alu.ufc.br
+2 pedro.matheus@idm.org.br
+3 paulo.victor@ufc.br
+2
+forma de complementar um pouco da tão rica cultura do Sertão Central, seguindo a figura do
+então poeta e mestre cultural de Quixadá, Aderaldo Ferreira de Araújo, mais conhecido como
+"Cego Aderaldo". Este projeto foi realizado como parte da Bolsa de Iniciação Acadêmica (BIA),
+que visa à integração entre a Universidade Federal do Ceará, Campus Quixadá, e a Casa de
+Saberes Cego Aderaldo.
+O artigo adota uma metodologia que sintetiza múltiplas informações descritivas e
+técnicas, buscando assim caracterizar a fundo o processo de desenvolvimento e a implementação
+da plataforma, descrevendo as etapas primordiais trabalhadas durante o projeto. A coleta de
+dados se baseou na análise dos artefatos do projeto, desde a prototipagem do design até as linhas
+de código, além de observações providas da visão do participante primordial no processo de
+materialização do site, o programador.
+Uma das principais vantagens de ter um site web para uma instituição cultural é
+aumentar sua visibilidade e alcance (Almeida, 2024). Com isso, a proposta principal da aplicação
+é de disponibilizar um conteúdo objetivo e revisado, mas principalmente, fácil de ser acessado e
+entendido, ao mesmo tempo que amplia o alcance coletivo da memória patrimonial referente ao
+grande popular cearense que fez história com suas rimas.
+2 ELABORAÇÃO DO PROJETO
+O projeto se iniciou mediante a alguns debates internos entre a equipe de comuni-
+cação da Casa de Saberes e os alunos bolsistas da Universidade Federal do Ceará (UFC) sobre
+como reunir um material sucinto a respeito da caminhada e histórias mais marcantes do poeta
+Cego Aderaldo. A maneira pensada logo de início, mas que delimitou certeiramente o objetivo
+principal, foi a ideia de organizar todas essas informações no layout de uma linha do tempo
+aonde as datas seriam postas cronologicamente e cada uma iria se portar como um acesso aos
+fatos da vida de Cego Aderaldo naquele determinado ano.
+2.1 Fonte De Pesquisa
+Toda a parte de pesquisa que referencia à história de Cego Aderaldo e os principais
+acontecimentos de sua vida, para anexar aos elementos da plataforma, foi preparada primeira-
+mente no formato de um roteiro objetivo que separa todos os principais episódios de cada etapa.
+O conteúdo, que resume os principais episódios da vida do poeta, foi extraído diretamente do
+livro de Rosemberg Cariry, "Cego Aderaldo, o homem, o poeta e o mito". O texto foi sintetizado
+cronologicamente entre as datas, para tornar eficiente a tarefa de aplicar no site os detalhes desse
+acervo produzido.
+2.2 Design Da Página
+A tarefa de montagem do protótipo ficou responsável majoritariamente por Carolaine
+Lima, também aluna da Universidade Federal do Ceará (Campus Quixadá) no curso de Design
+Digital e então funcionária da Casa de Saberes, mas que anteriormente também já desenvolveu
+atividades de integração através da Bolsa de Iniciação Acadêmica (BIA).
+Dessa forma, para fazer todo o desenho e confecção dos componentes do site, ela
+utilizou o Figma, uma plataforma de design colaborativa baseada na web para criar interfaces
+de usuário (UI) e experiência de usuário (UX) para produtos digitais. O Figma facilita muito o
+trabalho do desenvolvedor, que como colaborador do projeto, tem acesso a todas as medidas e
+moldes disponíveis na hora de aplicar ao código. A Figura 1 retrata a diagramação e organização
+dos elementos do projeto sendo aplicados na interface de produção do Figma.
+3
+Figura 1 — Projeto da Linha do Tempo na Interface do Figma
+Fonte: Autor, 2025
+3 DESENVOLVIMENTO DO SITE
+O site caracteriza-se como uma SPA (Single Page Application), ou seja, carrega
+uma única página e apresenta dinamicamente o conteúdo selecionado. Por ter uma estrutura de
+organização relativamente simples, carrega uma linha de montagem concreta e bem direta ao
+ponto, com ferramentas já estabelecidas no mercado e abertas à manutenção de curto e longo
+prazo. A Figura 2 ilustra a página principal do site, demonstrando seu layout e design.
+Figura 2 — Página principal
+Fonte: Autor, 2025
+3.1 Ferramentas Principais
+A página é executada na web em JavaScript, a linguagem de programação usada
+para criar toda a interatividade do site. Segundo Lins (2019), o uso de frameworks/bibliotecas
+torna mais simples o desenvolvimento de aplicações web tanto de pequeno quanto de grande
+porte, pois os mesmos permitem o reuso de componentes de telas da aplicação. Assim, como
+biblioteca principal4, o React foi o escolhido para conciliar a organização dos componentes
+usados durante o código, facilitando a manutenção ao complementar o próprio JavaScript. Na
+4 Biblioteca é uma coleção de código pré-escrito e reutilizável que fornece funcionalidades específicas e otimi-
+zadas para o código, permitindo que o desenvolvedor evite criar a lógica do zero e agilizando o processo de
+desenvolvimento.
+4
+estilização5, Tailwind CSS foi o framework mais cabível ao projeto, isso se levar em consideração
+sua simplicidade e eficiência, principalmente ao ser direcionado pelo protótipo do Figma.
+Alguns utilitários também foram imprescindíveis, como o Vite, que serviu para
+construir o ambiente de pacotes e módulos padrões da maneira mais ágil possível. Além disso, o
+Yarn foi responsável por gerenciar todas as dependências na estrutura, auxiliando suas instalações,
+atualizações e configurações.
+3.2 Acessibilidade
+Conforme Ferraz (2020), a acessibilidade na web está relacionada diretamente com
+a eliminação de barreiras em páginas para que pessoas com deficiência tenham autonomia na
+rede de internet. Com isso, encontra-se uma importante necessidade de trazer toda a informação
+possível do material elaborado ao alcance de todas as pessoas que tenham acesso, incluindo
+indivíduos com algum grau de deficiência, seja ela auditiva, visual ou cognitiva.
+Assim, para tornar o site acessível ao maior número de pessoas possível, foram
+implementados alguns recursos essenciais. Dentre eles, a audiodescrição se faz presente nos
+textos de cada modal das datas na linha do tempo. Para isso, é utilizado uma API (Application
+Programming Interface) externa da ElevenLabs, que oferece um serviço com plano gratuito de
+TTS (Text To Speech), ou seja, uma inteligência artificial que sintetiza o texto destinado em falas
+sintéticas mas com vozes naturais, assim a história pode ser "ouvida"e compreendida por todos.
+Dessa maneira, para a comunidade com deficiência auditiva, o site conta com a
+integração do VLibras, uma ferramenta do próprio governo. O VLibras permite que o conteúdo
+textual seja traduzido para a Língua Brasileira de Sinais, facilitando o acesso à informação e
+promovendo a inclusão. A Figura 3 apresenta o serviço na página.
+Figura 3 — VLibras Aplicado na Página
+Fonte: Autor, 2025
+5 Estilização é o processo de controlar a aparência visual (cores, fontes, leiaute) de uma aplicação. Em desenvol-
+vimento web, é fundamental para assegurar a separação de responsabilidades, permitindo que o desenvolvedor
+isole a lógica de apresentação (CSS) do conteúdo e da estrutura (HTML/JavaScript). Este princípio não só garante
+uma interface coesa e responsiva, como é essencial para a manutenção, escalabilidade e inclusão de recursos de
+acessibilidade.
+5
+3.3 Hospedagem
+Para disponibilizar o site no ar oficialmente, o serviço de hospedagem escolhido foi o
+Netlify, uma opção gratuita e simples de usar, o que garantiu que as manutenções e atualizações
+ocorressem de forma totalmente eficiente, mas mantendo a segurança. Embora gratuito, o serviço
+é ideal para aplicações como a Linha do Tempo, uma SPA que funciona apenas ao lado do
+cliente.
+4 CONSIDERAÇÕES FINAIS
+A página web Linha do Tempo - Cego Aderaldo foi desenvolvida com o principal
+propósito de reunir numa exposição digital, um material intuitivo e dinâmico sobre a história
+do poeta, juntamente da atenção à todos os públicos que possam interagir com a plataforma,
+disponibilizando as informações com recursos de acessibilidade ao alcance de qualquer um.
+Como menciona Almeida (2024), hoje não há dúvida do quão importante a internet e os sites
+web se tornaram para a cultura. Com essa produção, é presumível que as exposições e trabalhos
+da Casa de Saberes certamente sejam enriquecidas, à partir do momento que essa simples, mas
+marcante ferramenta de informação, ganha vida.
+Sendo assim, o trabalho representa um avanço significativo para a promoção da
+cultura local e patrimonial de Quixadá, retratando a vida do poeta, músico e cantador mais
+importante da então região, Aderaldo Ferreira de Araújo, o Cego Aderaldo. O projeto cabe
+à ampliar sua proposta futuramente, sendo aberto a aderir melhorias ou concepções novas de
+funcionalidades, mas nunca deixando de acompanhar a Casa de Saberes, que a partir de agora
+expande seu acervo.
+REFERÊNCIAS
+ALMEIDA, Lucas Duarte. Desenvolvimento de uma plataforma de artistas monlevadenses
+para a Casa de Cultura. 2024. Diss. (Mestrado) – Instituto de Ciências Exatas e Aplicadas,
+Universidade Federal de Ouro Preto, João Monlevade. Disponível em http://sei.ufop.br/sei/
+controlador_externo.php?acao=documento_conferir&id_orgao_acesso_externo=0. Acesso em:
+30 set. 2025.
+FERRAZ, Reinaldo. Acessibilidade na web: boas práticas para construir sites e aplicações
+acessíveis. São Paulo: Casa do Código, 2020. 246 p. ISBN 978-65-86110-10-4.
+LINS, Gabriel de Souza. Utilizando ReactJS para o desenvolvimento de um sistema de
+alocação e reserva de salas no campus da UFC em Quixadá. 2019. F. 36. Trabalho de
+Conclusão de Curso – Universidade Federal do Ceará, Campus de Quixadá, Quixadá, Ceará.
+Graduação em Sistemas de Informação. Disponível em
+http://www.repositorio.ufc.br/bitstream/handle/49762/1/2019_tcc_gdeslins.pdf. Acesso em: 30
+set. 2025.

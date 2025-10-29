@@ -1,0 +1,200 @@
+ 
+ 
+ 
+IDENTIFICANDO OS FATORES QUE MEDEM O IMPACTO DE CHATBOTS DE IA 
+GENERATIVA COMO FERRAMENTA DE APRENDIZADO NO ENSINO MÉDIO 
+ 
+ 
+Evynne Ferreira Avelino1 
+Marcos Antonio de Oliveira2 
+ 
+ 
+RESUMO 
+ 
+Este trabalho tem como objetivo identificar as métricas que possam qualificar o uso de 
+chatbots de Inteligência Artificial Generativa no processo de ensino-aprendizagem no ensino 
+médio brasileiro. A pesquisa proposta será de caráter qualitativo e quantitativo, com a coleta 
+de percepções de professores e alunos em escolas de ensino médio. A análise dos dados será 
+realizada utilizando a metodologia de análise temática, visando compreender como estes 
+Chatbots podem impactar o suporte ao aprendizado e a motivação dos estudantes. Além disso, 
+o estudo abordará as possíveis implicações éticas e pedagógicas associadas à implementação 
+dessa tecnologia. Os resultados esperados visam fornecer diretrizes para o uso eficaz e 
+responsável dos Chatbots no contexto educacional, auxiliando os docentes na incorporação de 
+novas tecnologias. 
+ 
+ 
+Palavras-chave: Ensino-aprendizado. chatbot. Chatbot. Métricas. Educação de qualidade. 
+Ensino Médio. Inteligência Artificial. Ferramentas de Aprendizado. 
+ODS: Educação de qualidade. 
+ 
+ABSTRACT 
+ 
+This work aims to identify the metrics that can qualify the use of generative artificial 
+intelligence chatbots in the teaching-learning process in Brazilian high schools. The proposed 
+research will have both qualitative and quantitative approaches, collecting perceptions from 
+teachers and students in high schools. Data analysis will be carried out using the thematic 
+analysis methodology, seeking to understand how these chatbots can impact learning support 
+and student motivation. In addition, the study will address the possible ethical and 
+pedagogical implications associated with the implementation of this technology. The expected 
+results aim to provide guidelines for the effective and responsible use of Chatbots in the 
+educational context, assisting teachers in incorporating new technologies. 
+ 
+ 
+Keywords: Teaching and learning. Chatbot. Chatbot. Metrics. Quality education. High 
+school. Artificial intelligence. Learning tools. 
+SDG: Quality education. 
+ 
+ 
+2 marcos.oliveira@ufc.br 
+1 evynneav@alu.ufc.com 
+ 
+2 
+1 INTRODUÇÃO 
+ 
+Devido às suas características, chatbots como o ChatGPT apresentam grande 
+potencial de aplicação no campo da educação. Benefícios como o suporte imediato ao aluno e 
+sua maior motivação e engajamento para com o ambiente de estudo podem ser obtidos com o 
+uso dessa tecnologia (Okonkwo; Ade-Ibijola, 2021). Entretanto, seu uso de forma indevida 
+acarreta problemas como a ausência de interação humana no processo de aprendizagem 
+(AGUIAR, 2023).  
+Este projeto de pesquisa tem como foco compreender quais são os fatores que 
+determinam como chatbots podem ser integrados ao ensino médio, período crucial em que os 
+alunos se preparam tanto para o ingresso no ensino superior quanto para o mercado de 
+trabalho. Encontrar as métricas para a avaliação desse tema, tendo como público-alvo 
+professores e alunos, é de suma importância para esclarecer como a tecnologia pode auxiliar 
+na formação de cidadãos para os desafios do século XXI. 
+ 
+ 
+ 
+2 TRABALHOS RELACIONADOS 
+ 
+Nesta seção, são apresentados estudos e pesquisas que abordam o impacto do uso 
+de chatbots baseados em inteligência artificial generativa no contexto educacional. A revisão 
+busca identificar contribuições relevantes que fundamentem teoricamente este trabalho, 
+permitindo compreender as diferentes abordagens, metodologias e resultados já obtidos em 
+investigações anteriores.  
+ 
+2.1 The Impact Of ChatGPT On Higher Education 
+ 
+Dempere et al. (2023) realizaram uma revisão sistemática sobre o uso de chatbots 
+de inteligência artificial no ensino superior, buscando compreender seus benefícios e 
+limitações. O estudo conclui que o ChatGPT pode melhorar a experiência de aprendizagem, 
+mas também apresenta desafios éticos, de privacidade e de integridade acadêmica. Os 
+resultados reforçam a necessidade de pesquisas adicionais sobre o impacto dessas tecnologias 
+na educação. 
+ 
+2.2 What ChatGPT Means For Universities: Perceptions Of Scholars And Students 
+ 
+Firat (2023) investigou as percepções de acadêmicos e estudantes sobre o papel 
+do ChatGPT nas universidades, utilizando uma análise temática de conteúdo. O autor destaca 
+que a IA pode favorecer o ensino personalizado e a inovação educacional, embora traga 
+desafios em avaliação, alfabetização digital e ética. O estudo contribui para compreender as 
+transformações que o uso do chatbot pode gerar no ambiente acadêmico. 
+ 
+3 FUNDAMENTAÇÃO TEÓRICA 
+ 
+3.1 Tecnologia e educação no Brasil 
+ 
+No Brasil, a história da inserção das Tecnologias de Informação e comunicação na 
+educação básica começou na década de 1980, com a criação de políticas públicas por órgãos 
+do governo federal, como o Ministério da Educação (VALENTE; ALMEIDA, 2020). Um 
+exemplo que pode ser citado é o Programa Nacional de Informática na Educação (Proinfo), 
+ 
+3 
+criado em 1997 para promover o uso da tecnologia como ferramenta de enriquecimento 
+pedagógico no ensino público fundamental e médio. Em 2007 foi reestruturado e passou a ter 
+o objetivo de promover o uso pedagógico das tecnologias de informação e comunicação nas 
+redes públicas de educação básica. 
+Programas sociais como o Proinfo são assegurados pela 5° competência geral da 
+Base Nacional Comum Curricular, documento normativo que define as aprendizagens 
+essenciais que todos os alunos devem desenvolver na educação infantil, no ensino 
+fundamental e no ensino médio, em todo o território nacional: 
+ 
+5° Competência  
+Compreender, utilizar e criar tecnologias digitais de informação e comunicação 
+de forma crítica, significativa, reflexiva e ética nas diversas práticas sociais 
+(incluindo as escolares) para se comunicar, acessar e disseminar informações, 
+produzir conhecimentos, resolver problemas e exercer protagonismo e autoria 
+na vida pessoal e coletiva.(BRASIL, 2018, p. 09) 
+ 
+ 
+O avanço das Tecnologias de Informação e Comunicação (TIC) nas últimas 
+décadas tem revolucionado diversos setores, incluindo a educação. Dentro desse contexto, a 
+Inteligência Artificial (IA) se destaca como uma das tecnologias emergentes mais 
+promissoras, capaz de transformar profundamente as práticas pedagógicas e os processos de 
+aprendizagem. 
+ 
+ 
+3.2 Chatbots De IA Generativa 
+ 
+Chatbots são sistemas de inteligência artificial projetados para interagir com 
+usuários por meio de linguagem natural, simulando diálogos humanos. Entre os modelos mais 
+avançados está o ChatGPT, desenvolvido pela OpenAI, baseado na arquitetura de 
+transformadores e treinado com grandes volumes de dados textuais. Ele é capaz de 
+compreender, gerar e contextualizar respostas de maneira coerente, aplicando técnicas de deep 
+learning e reinforcement learning, o que o torna uma ferramenta versátil para atividades 
+educacionais, criativas e de suporte técnico (WU et al., 2023). 
+ 
+4 METODOLOGIA 
+ 
+O presente projeto de pesquisa é de caráter qualitativo e será executado em 2025. 
+O estudo tem como objetivo compreender as percepções de alunos e professores do ensino 
+médio sobre o uso dos chatbots no processo de ensino-aprendizagem. Para isso, serão 
+elaborados dois questionários, um voltado aos alunos e outro aos docentes, com base em uma 
+revisão da literatura sobre o tema, abordando aspectos como ensino personalizado, avaliação, 
+ética e confiança nas respostas do chatbot. As perguntas serão inspiradas em trabalhos como o 
+de Firat (2023), de modo a garantir relevância teórica e comparabilidade dos resultados. 
+Os dados coletados serão analisados por meio da Análise Temática (AT), 
+conforme proposta por Souza (2019), que compreende as etapas de familiarização com os 
+dados, geração de códigos, identificação, revisão e definição de temas, culminando na 
+elaboração de um relatório interpretativo. 
+ 
+ 
+ 
+ 
+ 
+4 
+5 CONCLUSÃO 
+ 
+Essa metodologia permitirá identificar os principais eixos que estruturam as 
+percepções dos participantes, evidenciando benefícios, desafios e implicações do uso de 
+Chatbots de IA generativa na educação. Espera-se que os resultados possibilitem compreender 
+como estes podem contribuir para o aprimoramento das práticas pedagógicas, seja no apoio ao 
+processo de aprendizagem individual, no estímulo à autonomia dos estudantes ou na 
+personalização das experiências educacionais. 
+Além disso, a pesquisa pretende oferecer subsídios concretos para que professores 
+e gestores escolares possam adotar essa tecnologia de forma ética e responsável, em 
+consonância com os princípios da BNCC. 
+Ao identificar métricas que qualifiquem o impacto do uso de Chatbots no ensino 
+médio, o estudo busca também contribuir para o avanço das discussões sobre inovação 
+educacional no contexto brasileiro, destacando o equilíbrio necessário entre o uso pedagógico 
+da inteligência artificial e o papel insubstituível da mediação humana no processo de 
+ensino-aprendizagem. Por fim, espera-se que este trabalho sirva de base para futuras 
+pesquisas e políticas públicas voltadas à integração da IA generativa na educação, 
+estimulando uma cultura de experimentação tecnológica que valorize o pensamento crítico, a 
+criatividade e a formação de cidadãos preparados para os desafios da sociedade digital 
+contemporânea. 
+ 
+ 
+ 
+REFERÊNCIAS 
+ 
+AGUIAR, Janderson Jason Barbosa. Inteligência Artificial e Tecnologias Digitais na 
+Educação: oportunidades e desafios. Open Minds International Journal, São Paulo, p. 
+183–188, ago. 2023. 
+BRASIL. Ministério da Educação. Base Nacional Comum Curricular. Brasília, 2018. 
+DEMPERE, Juan; MODUGU, Kennedy; HESHAM, Allam; RAMASAMY, Lakshmana 
+Kumar. The impact of ChatGPT on higher education. Frontiers in Education, v. 8, p. 
+1206936, 2023. 
+FIRAT, Mehmet. What ChatGPT means for universities: Perceptions of scholars and 
+students. Journal of Applied Learning and Teaching, v. 6, n. 1, p. 57–63, 2023. 
+OKONKWO, Chinedu Wilfred; ADE-IBIJOLA, Abejide. Chatbots applications in 
+education: A systematic review. Computers and Education: Artificial Intelligence, v. 2, p. 
+100033, 2021. 
+SOUZA, Luciana Karine de. Análise Temática. Arquivos Brasileiros de Psicologia, Rio de 
+Janeiro, v. 71, n. 2, p. 51–67, maio/ago. 2019. 
+WU, Tianyu; HE, Shizhu; LIU, Jingping; SUN, Siqi; LIU, Kang; HAN, Qing-Long; TANG, 
+Yang. A brief overview of ChatGPT: The history, status quo and potential future 
+development. IEEE/CAA Journal of Automatica Sinica, v. 10, n. 5, p. 1122–1136, 2023. 
+ 
+ 

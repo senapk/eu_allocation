@@ -1,0 +1,235 @@
+LINGUAGEM SIMPLES COM LLMS: AVALIAÇÃO DE SIMILARIDADE
+SEMÂNTICA
+João Pedro Holanda*
+Regis Pires Magalhães **
+Camilo Camilo Almendra ***
+RESUMO
+Atualmente, a importância de transmitir informações de forma simples acessível para o público
+está crescendo rapidamente no Brasil, com o movimento da linguagem simples sendo adotado
+por múltiplas instituições. LLMs podem ser uma ótima forma de simplificar documentos,
+mas o uso de modelos proprietários possui desvantagens como a dependência do fornecedor
+e o alto custo de operação. Este trabalho trata de uma avaliação de simplificação textual,
+seguindo princípios da linguagem simples, de editais públicos divulgados pela UFC Inova, em
+LLMs abertos e proprietários. A avaliação utilizou a similaridade semântica com modelos de
+embedding. Resultados mostram que 10 dos 11 modelos tiveram valores médios superiores a
+0,96 na similaridade do cosseno e apenas o modelo Phi3 teve resultados piores, com 0,84.
+Palavras-chave: simplificação textual. linguagem Simples. embeddings semânticos. grandes
+modelos de linguagem.
+ODS: Paz, Justiça e Instituições Eficazes
+ABSTRACT
+Currently, the relevance of providing simple and accessible information to the public is growing
+quickly in Brasil, with the plain language movement being adhered by multiple brazilian institu-
+tions. LLMs can be an excellent tool for simplifying documents, but usage of proprietary models
+includes disadvantages like vendor locking and high cost of operation. This work presents
+an evaluation of text simplification of UFC Inova’s public notices, following plain language
+practices with proprietary and open LLMs. The evaluation process used the semantic similarity
+defined by embedding models. Results point out that 10 out of 11 models scored over 0.96 in the
+cosine similarity metric, and only the Phi3 model performed worst with 0.84.
+Keywords: text simplification. plain language. embeddings semânticos. large language models.
+SDG: Peace, Justice and Strong Institutions.
+1 INTRODUÇÃO
+Atualmente, existe uma constante demanda por documentos mais acessíveis ao
+público geral. A UFC Inova já publica documentos simplificados, mas eles são redigidos de
+forma manual e isso demanda tempo de treinamento e redação dos profissionais envolvidos. Por
+isso, o uso de Inteligência Artificial mostra-se como uma oportunidade de acelerar a redação de
+*joaopedroph.alu@ufc.br
+**regismagalhaes@ufc.br
+***camilo.almendra@ufc.br
+2
+documentos em linguagem simples, além de reduzir a carga de trabalho dos colaboradores da
+instituição.
+Este trabalho apresenta um recorte de uma pesquisa em andamento sobre o desem-
+penho da simplificação textual segundo princípios da linguagem simples em um formato de
+zero-shot prompting, onde 9 modelos abertos disponíveis na plataforma Ollama são comparados
+com os modelos proprietários Gemini 2.5 Pro e Flash segundo múltiplos aspectos. O aspecto
+apresentado aqui é o da similaridade semântica entre os documentos.
+1.1 Linguagem Simples
+Um aspecto fundamental da comunicação pública é ser transparente e inteligível por
+toda a população para a promoção de uma sociedade igualitária e que garanta o direito de acesso
+à informação garantido pela Constituição Federal (Presidente da República, 2025). E o principal
+movimento que vem ganhando força no Brasil é a Linguagem Simples.
+Segundo a (IPL Federation, 2019) “uma comunicação está em linguagem clara
+quando o texto, a estrutura e o design são tão claros que o público-alvo consegue encontrar
+facilmente o que procura, compreender o que encontrou e usar essa informação.”.
+As principais vantagens de utilizar a linguagem simples são: maior acessibilidade,
+redução na necessidade por suporte especializado, maior adesão do público e menos erros em
+submissões. O que é mostrado inclusive em casos de orgãos governamentais que conseguiram
+reduzir gastos e melhorar sua comunicação (Cuesta; Reyes; Roseth, 2019)
+1.2 Embeddings
+Atualmente a forma mais utilizada de representação semântica é a vetorial, onde o
+significado de cada palavra é representado por meio de um vetor de números reais com múltiplas
+dimensões (normalmente centenas). Essa representação é parte integral dos Grandes Modelos de
+Linguagem com arquitetura de Transformers. E a principal base teórica para essa implementação
+é a hipótese distributiva, que afirma que palavras que ocorrem em contextos parecidos tendem a
+ter significados próximos (Jurafsky; Martin, 2025; Seno et al., 2024).
+A métrica utilizada para avaliar a similaridade entre documentos nesse trabalho é a
+similaridade do cosseno, que é definida como a medida entre dois vetores a partir do cosseno do
+ângulo entre eles (Seno et al., 2024). A fórmula completa está presente na Equação 1.
+Cos =
+x · y
+∥x∥∥y∥=
+Pn
+i=1 xiyi
+qPn
+i=1 x2
+i
+qPn
+i=1 y2
+i
+(1)
+2 TRABALHOS RELACIONADOS
+Em (Färber et al., 2025) os autores descrevem um sistema web de simplificação
+textual para diferentes públicos, considerando um princípio da linguagem simples: uso de
+sentenças curtas. A avaliação realizando a avaliação de semelhança entre os textos com a métrica
+BLEU (Papineni et al., 2002).
+(Day et al., 2025) e (Farajidizaji; Raina; Gales, 2024) também avaliaram a simplifi-
+cação textual, mas não levando em conta a linguagem simples. O primeiro trabalho investiga
+como diferentes estratégias de prompt influenciam na simplificação, enquanto que o segundo
+trata da adaptação de um mesmo texto a diferentes níveis de inteligibilidade. Ambos utilizam a
+métrica BERTScore para avaliar a similaridade entre as simplificações e o conteúdo original.
+3
+Dessa forma, a inovação deste trabalho se dá pela adoção de múltiplas práticas da
+linguagem simples em conjunto com a avaliação semântica com embeddings, ainda que não
+utilize uma métrica tão robusta quanto os trabalhos de (Farajidizaji; Raina; Gales, 2024) e (Day
+et al., 2025). Além disso, este trabalho compara um número maior de modelos de linguagem
+com diversos tamanhos.
+3 METODOLOGIA
+3.1 Conjunto De Dados
+O conjunto de dados considerado foram 10 documentos publicados pela UFC Inova
+em 2025. Todos os documentos foram convertidos para o formato Markdown com o auxílio do
+Google Gemini, e elementos não relevantes foram removidos manualmente.
+3.2 Simplificação E Similaridade Semântica
+O processo de simplificação textual considerou diferentes padrões de linguagem
+simples e utilizou um prompt que orientava aos modelos quais práticas de linguagem adotarem
+na simplificação. O conteúdo foi enviado de forma segmentada em chunks de até 4000 caracteres
+4. Ao final do processo, todas as respostas do modelo eram concatenadas de volta em um único
+documento.
+A extração de Embeddings foi feita utilizando o modelo Bertimbau de (Souza;
+Nogueira; Lotufo, 2020) e a biblioteca PyTorch (Ansel et al., 2024). Para evitar que aspectos não
+textuais e de formatação influenciassem na análise, os textos originais e gerados pelos modelos
+passaram por um processo de limpeza, onde as tabelas, caracteres de marcação, numerações de
+tópicos (e.g. 1), 1. e 1- ) e excessos de espaços em branco foram removidos.
+4 RESULTADOS
+Após a geração dos textos, realizou-se uma verificação manual no conteúdo de cada
+texto gerado. A quantidade de documentos com alucinações foi registrada para cada modelo e
+está presente na Tabela 1. As respostas que foram consideradas alucinações eram as que repetiam
+as instruções do prompt diretamente, que geraram conteúdo ininteligível ou com mais de três
+parágrafos em Inglês.
+Tabela 1 — Número de alucinações encontradas por modelo
+Modelo
+Número de documentos com alucinações
+phi3:3.8b
+7
+granite3-dense:8b
+3
+granite3-dense:2b
+1
+qwen2.5:14b
+1
+Na tabela 2 está a similaridade do cosseno média entre todos os documentos para
+cada modelo. Nela pode-se observar, primeiro, que todos os modelos abertos, com exceção do
+Phi3, tiveram resultados mais próximos do que as duas versões do Google Gemini, e, segundo,
+que 10 dos 11 modelos tiveram similaridade maior que 0.96.
+4O conteúdo do prompt, juntamente com a implementação da similaridade do cosseno está disponível nesse link:
+https://gist.github.com/Joao-Pedro-P-Holanda/1fa3950c69d96bfa3167d16e9b492
+bc3
+4
+Tabela 2 — Similaridade do cosseno média por modelo e valores extremos encontrados
+Modelo
+Similaridade do Cosseno
+cow-gemma2_tools:2b
+0,990878
+deepseek-r1:14b
+0,983625
+gemini-2.5-flash-preview-04-17
+0,969680
+gemini-2.5-pro-preview-05-06
+0,978275
+gemma3:4b
+0,993582
+granite3-dense:2b
+0,984072
+granite3-dense:8b
+0,993095
+llama3.2:3.2b
+0,991698
+phi3:3.8b
+0,840665
+phi4:14.7b
+0,988800
+qwen2.5:14b
+0,98868
+Menor valor
+Maior valor
+0.71430 (Phi3:3.8b)
+0.99899 (Granite3-dense:8b)
+5 CONSIDERAÇÕES FINAIS
+Neste trabalho foi apresentada uma avaliação da similaridade de documentos simpli-
+ficados com zero-shot prompting por 9 modelos diferentes e duas versões do Gemini 2.5. Onde
+apenas o modelo Phi3: teve performance inferior ao Gemini.
+Ainda que valores altos de similaridade (>0.96) tenham sido observados, é necessário
+que outros modelos e configurações sejam testados para validar a hipótese de que a simplificação
+automática não modificou as informações presentes no texto.
+O efeito das alucinações também é digno de destaque, causando uma piora de
+performance significativa no modelo onde esse fenômeno foi observado com mais frequência.
+Para trabalhos futuros existe a possibilidade de considerar métricas mais robustas,
+como o Bertscore (Zhang et al., 2020) que acrescenta precisão e revocação ao cálculo da
+similaridade do cosseno. Os testes também podem ser realizados com diferentes modelos e
+configurações de sobreposição para aumentar a abrangência da análise. Além disso, o processo
+de chunking pode ser aprimorado para utilizar o chunking semântico.
+REFERÊNCIAS
+ANSEL, Jason et al. PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode
+Transformation and Graph Compilation. In: 29TH ACM International Conference on
+Architectural Support for Programming Languages and Operating Systems, Volume 2 (ASPLOS
+’24). [S. l.]: ACM, abr. 2024. DOI: 10.1145/3620665.3640366. Disponível em
+https://docs.pytorch.org/assets/pytorch2-2.pdf.
+CUESTA, Ana María; REYES, Angela; ROSETH, Benjamin. The Importance of Clarity:
+Impacts of Colombia’s ’Lenguaje Claro’ Program on Reducing Administrative Burdens. English.
+IDB Publications, maio 2019. Publisher: Inter-American Development Bank. DOI:
+10.18235/0001683. Disponível em https://doi.org/10.18235/0001683.
+Acesso em: 7 out. 2025.
+DAY, Stephanie L. et al. Evaluating GenAI for Simplifying Texts for Education: Improving
+Accuracy and Consistency for Enhanced Readability. [S. l.]: arXiv, jan. 2025. 0 citations
+(Semantic Scholar/DOI) [2025-04-12] arXiv:2501.09158 [cs]. DOI:
+10.48550/arXiv.2501.09158. Disponível em
+http://arxiv.org/abs/2501.09158. Acesso em: 12 abr. 2025.
+5
+FARAJIDIZAJI, Asma; RAINA, Vatsal; GALES, Mark. Is It Possible to Modify Text to a Target
+Readability Level? An Initial Investigation Using Zero-Shot Large Language Models. In:
+CALZOLARI, Nicoletta et al. (ed.). Proceedings of the 2024 Joint International Conference
+on Computational Linguistics, Language Resources and Evaluation (LREC-COLING
+2024). Torino, Italia: ELRA e ICCL, maio 2024. p. 9325–9339. Disponível em
+https://aclanthology.org/2024.lrec-main.815/. Acesso em: 22 jun. 2025.
+FÄRBER, Michael et al. SimplifyMyText: An LLM-Based System for Inclusive Plain Language
+Text Simplification. en. In: HAUFF, Claudia et al. (ed.). Advances in Information Retrieval.
+Cham: Springer Nature Switzerland, 2025. p. 418–424. ISBN 978-3-031-88717-8. DOI:
+10.1007/978-3-031-88717-8_32.
+IPL FEDERATION. Plain Language Definitions - International Plain Language Federation.
+[S. l.: s. n.], jun. 2019. Disponível em
+https://www.iplfederation.org/plain-language-definitions/.
+JURAFSKY, Daniel; MARTIN, James H. Speech and language processing: An introduction
+to natural language processing, computational linguistics, and speech recognition with
+language models. 3rd. [S. l.: s. n.], 2025. Disponível em
+https://web.stanford.edu/~jurafsky/slp3/.
+PAPINENI, Kishore et al. Bleu: a Method for Automatic Evaluation of Machine Translation. In:
+ISABELLE, Pierre; CHARNIAK, Eugene; LIN, Dekang (ed.). Proceedings of the 40th Annual
+Meeting of the Association for Computational Linguistics. Philadelphia, Pennsylvania, USA:
+Association for Computational Linguistics, jul. 2002. p. 311–318. DOI:
+10.3115/1073083.1073135. Disponível em
+https://aclanthology.org/P02-1040/. Acesso em: 2 jul. 2025.
+PRESIDENTE DA REPÚBLICA. Art. 5, inc. XXXIII da Constituição Federal de 88. pt-BR.
+[S. l.: s. n.]. Disponível em
+https://www.jusbrasil.com.br/topicos/10729747/inciso-xxxiii-do-
+artigo-5-da-constituicao-federal-de-1988. Acesso em: 14 maio 2025.
+SENO, Eloize Rossi Marques et al. Semântica distribucional. In: CASELI, H. M.;
+NUNES, M. G. V. (ed.). Processamento de Linguagem Natural: Conceitos, Técnicas e
+Aplicações em Português. 3. ed. [S. l.]: BPLN, 2024. cap. 10. ISBN 978-65-01-20581-6.
+Disponível em https://brasileiraspln.com/livro-pln/3a-edicao/parte-
+significado/cap-semantica-distribucional/cap-semantica-
+distribucional.html.
+SOUZA, Fábio; NOGUEIRA, Rodrigo; LOTUFO, Roberto. BERTimbau: Pretrained BERT
+models for brazilian portuguese. In: CERRI, Ricardo; PRATI, Ronaldo C. (ed.). Intelligent
+systems. Cham: Springer International Publishing, 2020. p. 403–417. ISBN 978-3-030-61377-8.
+ZHANG, Tianyi et al. BERTScore: Evaluating Text Generation with BERT. [S. l.]: arXiv,
+fev. 2020. arXiv:1904.09675 [cs]. DOI: 10.48550/arXiv.1904.09675. Disponível em
+http://arxiv.org/abs/1904.09675. Acesso em: 3 jul. 2025.

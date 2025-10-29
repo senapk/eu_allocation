@@ -1,0 +1,623 @@
+ESTUDO DE UM ALGORITMO MEMÉTICO
+PARA O PROBLEMA DO CAIXEIRO VIAJANTE
+Pablo Vinícios da Silva Araújo*
+Atílio G. Luiz**
+RESUMO
+Este trabalho apresenta o desenvolvimento e análise de desempenho de um Algoritmo Memético
+para a resolução do Problema do Caixeiro Viajante (PCV). O método proposto consiste em
+uma abordagem híbrida que integra um Algoritmo Genético com a heurística de busca local
+2-Opt. A eficácia do algoritmo é validada através de uma análise experimental em instâncias do
+benchmark TSPLIB95. Os resultados demonstram a robustez do método, que consistentemente
+encontra as soluções ótimas conhecidas para diversos grafos e apresenta um gap de optimalidade
+inferior a 3% para a maioria dos problemas testados.
+Palavras-chave: Problema do Caixeiro Viajante. Algoritmo Genético. Grafo. Otimização.
+ODS: ODS 9, ODS 4
+ABSTRACT
+This work presents the development and performance analysis of a Memetic Algorithm for
+solving the Traveling Salesman Problem (TSP). The proposed method consists of a hybrid ap-
+proach that integrates a Genetic Algorithm with the 2-Opt local search heuristic. The algorithm’s
+effectiveness is validated through an experimental analysis on instances from the TSPLIB95
+benchmark. The results demonstrate the method’s robustness, as it consistently finds the known
+optimal solutions for several graphs and presents a gap to the optimum of less than 3% for most
+of the tested problems.
+Keywords: Traveling Salesman Problem. Genetic Algorithm. Graph. Optimization.
+SDG: ODS 9, ODS 4
+1 INTRODUÇÃO
+Dado um grafo G = (V, E), um ciclo em G é uma sequência alternada de vértices
+e arestas C = (v0, e1, v1, e2, v2, . . . , ek, vk) tal que ei = vi−1vi ∈E para todo 1 ≤i ≤k e
+tal que v0 = vk. Dizemos que o ciclo C é hamiltoniano se os vértices v0, v1, . . . , vk−1 são
+todos distintos. Um grafo é completo se uv ∈E para qualquer par de vértices u, v ∈V .
+No Problema do Caixeiro Viajante (PCV), é dado como entrada um grafo completo G, que
+possui um custo inteiro não-negativo c(uv) associado a cada aresta uv ∈E, e deve-se encontrar
+um ciclo hamiltoniano em G de custo mínimo. O custo de um ciclo é a soma dos custos de
+suas arestas (Applegate et al., 2007). O PCV é um problema clássico e amplamente estudado
+em Otimização Combinatória, com aplicações práticas reais em diversas áreas, tais como
+Logística e Transporte (roteamento de veículos, coleta de lixo e varredura de ruas, distribuição
+de produtos perecíveis), Manufatura e Planejamento de Produção (furação de placas de circuito
+*pablo.araujo@alu.ufc.br
+**gomes.atilio@ufc.br
+2
+impresso, impressoras 3D e plotters), Robótica e Automação, além de Bioinformática e Genômica
+(montagem de genomas e sequências) (Applegate et al., 2007).
+O PCV é classificado como um problema NP-difícil: até o momento em que escreve-
+mos este texto, não foi divulgado nenhum algoritmo que resolva o PCV em tempo polinomial
+determinístico, o que torna sua resolução exata inviável para grandes instâncias (Applegate et al.,
+2007). A fim de lidar com essa complexidade, diversas técnicas heurísticas e exatas vêm sendo
+amplamente utilizadas (Toaza; Esztergar-Kiss, 2023). Uma dessas técnicas são os Algoritmos
+Genéticos (AGs), que, segundo John Holland (Holland, 1975), seu criador, são algoritmos
+heurísticos adaptativos inspirados no processo evolutivo da seleção natural e da genética proposta
+por Charles Darwin. De acordo com Bryant (Bryant, 2000), os AGs têm mostrado-se eficazes na
+busca de soluções aproximadas para o PCV.
+O PCV é um problema clássico de otimização, assim como o AG é uma meta-
+heurística elementar. Ambos, quando combinados, fornecem uma ótima introdução ao estudo das
+heurísticas em otimização. Um dos objetivos do Programa de Iniciação à Docência - PID consiste
+em “envolver o monitor em atividades associadas à pesquisa”. Portanto, como o estudante Pablo
+Araújo tem sido monitor do PID em Algoritmos e Complexidade Computacional, o professor
+orientador propôs o estudo e a aplicação de um algoritmo genético ao problema do caixeiro
+viajante como introdução à atividade de pesquisa, com fins de aprimoramento do conhecimento
+de projeto e análise de algoritmos do bolsista.
+O estudante implementou um algoritmo genético híbrido para o PCV, tomando como
+base inicial o trabalho de (Boeing, 2023). Neste documento, apresentamos o algoritmo que
+foi adaptado e discutimos os resultados obtidos. Os resultados produzidos pelo AG foram
+comparados aos valores ótimos conhecidos para os grafos da base TSPLIB (Reinelt, s.d.). Na
+próxima seção, descrevemos o algoritmo genético que foi desenvolvido neste trabalho.
+2 DESCRIÇÃO DO ALGORITMO GENÉTICO MEMÉTICO
+O AG recebe como entrada um grafo completo G e o comportamento do AG é
+controlado por um conjunto de parâmetros, que incluem: o tamanho da população (N), a taxa de
+mutação (Tm) e o tamanho da elite (k). Dentre estes, (N) e (Tm) são parâmetros de controle
+fundamentais em algoritmos genéticos clássicos (Goldberg, 1989). O processo evolutivo é
+finalizado por um de dois critérios de parada: atingir o número máximo de gerações (Gmax) ou
+a estagnação (Smax), que diz respeito ao número limite de gerações criadas sem uma melhora
+significativa; caso isso aconteça, o AG interrompe as operações para o caso específico. A
+inicialização do AG e os operadores genéticos que foram utilizados são apresentados a seguir.
+Representação da Solução: Dado como entrada um grafo completo ponderado G = (V, E) com
+V = {0, 1, . . . , n −1}, um indivíduo é representado como um array de inteiros A de tamanho n
+que nada mais é do que uma permutação dos elementos do conjunto V .
+Geração da População Inicial: A população inicial é criada de modo que N −3 de seus
+indivíduos sejam permutações de V aleatoriamente geradas e 3 indivíduos restantes sejam
+gerados por uma heurística gulosa de construção de rotas descrita por (Merz; Freisleben, 2002).
+Esses 3 indivíduos são inseridos na população inicial como forma de melhorar o desempenho do
+AG desde o início do seu processamento.
+A cada geração, o AG aplica uma série de operadores genéticos nos indivíduos da
+população, modificando-a. Esses operadores são descritos a seguir.
+Elitismo: Nesta etapa, os k melhores indivíduos (a elite) da população atual são copiados para a
+nova população (Goldberg, 1989).
+3
+Busca Local: Esta etapa é que faz o nosso algoritmo genético ser híbrido (memético). Aqui,
+aplicamos um procedimento de busca local, chamado 2-OPT, em cada indivíduo da elite. Este
+procedimento de busca local está descrito em (Merz; Freisleben, 2002).
+Os N−k indivíduos restantes da nova população são gerados por meio de reprodução,
+utilizando operadores clássicos para problemas de permutação.
+Operador de Seleção: Para selecionar os progenitores, ou seja, os indivíduos que irão gerar
+descendentes, foi implementado o operador clássico de seleção por torneio (Goldberg, 1989).
+Neste método, um subconjunto de cinco indivíduos é escolhido aleatoriamente da população
+atual. O indivíduo com o melhor valor de aptidão (menor custo) dentro deste subconjunto é
+declarado o vencedor do torneio e selecionado como um dos pais. O processo é repetido para
+selecionar o segundo progenitor.
+Operador de Cruzamento: Este operador recombina o material genético de dois progenitores
+a fim de gerar dois novos descendentes. O operador implementado foi o Order Crossover
+(OX) (Goldberg, 1989). Neste método, um segmento consecutivo do cromossomo do primeiro
+pai é copiado diretamente para o primeiro filho. Os genes restantes são, então, preenchidos na
+ordem em que aparecem no segundo progenitor, descartando os que estiverem repetidos. Assim,
+garantimos que o novo indivíduo gerado é, de fato, uma permutação dos vértices do grafo. A
+geração do segundo filho é feita de forma semelhante, trocando a ordem dos pais.
+Operador de Mutação: A fim de manter a diversidade dos indivíduos, foi utilizada a Mutação
+por Troca (Swap Mutation) (Goldberg, 1989). Ela é aplicada aos dois filhos gerados na etapa
+anterior com probabilidade (Tm), trocando a posição de dois genes quaiquer no cromossomo.
+A nova população, composta pela elite refinada e pelos filhos gerados, substitui a
+população anterior. O valor de aptidão (custo da solução) de todos os indivíduos é avaliado, a
+melhor solução global é atualizada, e o ciclo se repete até que um dos critérios de parada (Gmax)
+ou (Smax) seja satisfeito. Ao final, exportamos para um documento CSV: o grafo, os vértices
+(cidades), número da execução, melhor solução, tempo de execução e data de execução para
+fins comparativos com os resultados ótimos dos referidos grafos propostos por (Reinelt, s.d.). O
+código para o AG está disponível no link: https://github.com/PabloVini28/genetic-algorithm.git.
+3 RESULTADOS OBTIDOS
+A configuração da máquina, que foi utilizada para fazer os testes, é composta por
+um processador Intel Core i5-13420H, sistema operacional Ubuntu 24.04.3 LTS. Os valores dos
+parâmetros passados para testagem estão descritos na tabela 1.
+Parâmetro
+Valor
+Descrição
+Número de Gerações
+500
+O número máximo de iterações que o algoritmo executará.
+Taxa de Mutação
+0.02 (ou 2%)
+A probabilidade de um indivíduo sofrer uma mutação a cada geração.
+Tamanho da População
+100
+O número de soluções (indivíduos) mantidas em cada geração.
+Estagnação Máxima
+200
+O número de gerações sem melhora que o algoritmo espera antes de parar.
+Número de Execuções
+10
+Quantas vezes o algoritmo é executado para cada grafo, para fins estatísticos.
+Limite de Vértices
+400
+Limite para carregar os grafos (ignora grafos com mais de 400 cidades).
+Elitismo
+10%
+A porcentagem dos melhores indivíduos que são garantidos na próxima geração.
+Tabela 1 — Parâmetros do Algoritmo Genético Memético.
+Os resultados obtidos, apresentados na Tabela 2, revelam o bom desempenho da
+abordagem memética implementada. O algoritmo demonstrou ser particularmente eficaz em
+4
+instâncias de pequeno e médio porte, encontrando a solução ótima conhecida (GAP de 0.00%)
+para diversos grafos. Este sucesso em problemas com até 58 vértices valida a capacidade do
+algoritmo de convergir para a melhor solução global quando o espaço de busca é mais restrito.
+Segundo a Tabela 2, para instâncias mais complexas, o GAP (Gap to the Optimum)
+permanece notavelmente baixo, geralmente abaixo de 4%. Mesmo em grafos maiores, como
+a280 e rd400, onde o GAP atinge 3.68% e 4.48% respectivamente, os resultados foram
+considerados razoáveis para um algoritmo memético inicial. Este aumento gradual do GAP com
+o número de vértices é esperado, pois a complexidade do problema cresce exponencialmente.
+Ao analisarmos o desvio padrão, que se manteve baixo na maioria dos casos, indica
+que o algoritmo é consistente e confiável, produzindo resultados de alta qualidade de forma
+recorrente a cada execução. A combinação da exploração global do Algoritmo Genético com a
+intensificação local da busca 2-Opt se provou uma estratégia poderosa, permitindo que o método
+escape de ótimos locais e refine soluções promissoras com eficiência.
+4 CONSIDERAÇÕES FINAIS
+A construção do Algoritmo Genético Memético para o Problema do Caixeiro Vi-
+ajante possibilitou um aprofundamento prático e teórico em otimização de algoritmos para
+resolução de problemas NP-difíceis. Este estudo tornou mais claro para o estudante o processo
+de implementação e a validação de uma meta-heurística complexa, compreendendo na prática
+o delicado equilíbrio entre a exploração global, promovida pelo Algoritmo Genético, e a in-
+tensificação local, realizada pela busca 2-Opt. Como trabalhos futuros, o algoritmo poderá ser
+aprimorado pela experimentação com outras buscas locais como a 3-Opt e operadores genéticos
+mais sofisticados, como o Crossover PMX (Bryant, 2000). Por fim, agradeço à Universidade
+Federal do Ceará (UFC) e ao Programa de Iniciação à Docência (PID) pela oportunidade e pelo
+fomento à pesquisa, que foram essenciais para a realização deste trabalho.
+REFERÊNCIAS
+APPLEGATE, David L. et al. The Traveling Salesman Problem: A Computational Study
+(Princeton Series in Applied Mathematics). USA: Princeton University Press, 2007.
+BOEING, Tiago. Algoritmo Genético para o Problema do Caixeiro Viajante. [S. l.: s. n.],
+2023. Acessado em: 15 outubro 2025. Disponível em https:
+//github.com/tiagoboeing/algoritmo-genetico-caixeiro-viajante.
+BRYANT, Kylie. Genetic Algorithms and the Travelling Salesman Problem. [S. l.: s. n.],
+2000. Article / Technical Report.
+GOLDBERG, David E. Genetic algorithms in search, optimization, and machine learning.
+[S. l.]: Addison-Wesley Professional, 1989.
+HOLLAND, John H. Adaptation in Natural and Artificial Systems. Ann Arbor, MI:
+University of Michigan Press, 1975.
+MERZ, Peter; FREISLEBEN, Bernd. Memetic Algorithms for the Traveling Salesman Problem.
+Complex Systems, v. 13, 2002.
+5
+Tabela 2 — Comparativo de Resultados: Algoritmo Genético vs. Ótimo Conhecido
+Grafo
+Vértices
+Ótimo Conhecido
+Melhor Fitness (GA)
+Média Fitness
+Desvio Padrão
+Tempo Melhor (µs)
+GAP (%)
+a280
+280
+2579
+2674
+2719.3
+28.3
+55717900.0
+3.68
+att48
+48
+10628
+10648
+10785.1
+111.4
+1133200.0
+0.19
+bayg29
+29
+1610
+1610
+1629.5
+9.3
+536400.0
+0.00
+bays29
+29
+2020
+2020
+2031.8
+8.1
+507900.0
+0.00
+berlin52
+52
+7542
+7596
+7859.2
+140.8
+1338000.0
+0.72
+bier127
+127
+118282
+120881
+122565.8
+1153.5
+7401700.0
+2.20
+brazil58
+58
+25395
+25395
+25395.0
+0.0
+1591300.0
+0.00
+brg180
+180
+1950
+1950
+1959.0
+9.4
+11546100.0
+0.00
+burma14
+14
+3323
+3323
+3323.0
+0.0
+307600.0
+0.00
+ch130
+130
+6110
+6269
+6336.9
+52.8
+7637000.0
+2.60
+ch150
+150
+6528
+6797
+6856.6
+48.0
+10701200.0
+4.12
+d198
+198
+15780
+16000
+16114.4
+64.5
+22456200.0
+1.39
+dantzig42
+42
+699
+701
+709.4
+5.8
+887900.0
+0.29
+eil101
+101
+629
+639
+655.9
+8.5
+4177200.0
+1.59
+eil51
+51
+426
+428
+434.8
+4.5
+2016800.0
+0.47
+eil76
+76
+538
+546
+554.8
+5.1
+2406900.0
+1.49
+fri26
+26
+937
+937
+946.1
+8.7
+421900.0
+0.00
+gil262
+262
+2378
+2424
+2452.7
+22.1
+38321200.0
+1.93
+gr120
+120
+6942
+7131
+7214.5
+53.0
+6550500.0
+2.72
+gr137
+137
+69853
+71402
+71860.8
+283.4
+9242600.0
+2.22
+gr17
+17
+2085
+2085
+2088.5
+2.4
+291400.0
+0.00
+gr202
+202
+40160
+41603
+41930.5
+271.1
+22170600.0
+3.59
+gr21
+21
+2707
+2707
+2707.0
+0.0
+351200.0
+0.00
+gr229
+229
+134602
+139442
+140742.6
+693.3
+30055800.0
+3.59
+gr24
+24
+1272
+1272
+1272.0
+0.0
+410100.0
+0.00
+gr48
+48
+5046
+5058
+5113.1
+38.8
+1140200.0
+0.24
+gr96
+96
+55209
+55863
+56604.9
+369.9
+4244400.0
+1.18
+hk48
+48
+11461
+11556
+11712.1
+65.0
+1149200.0
+0.83
+kroA100
+100
+21282
+21542
+21757.6
+120.9
+4638100.0
+1.22
+kroA150
+150
+26524
+27183
+27481.9
+151.0
+11283000.0
+2.48
+kroA200
+200
+29368
+30032
+30421.4
+148.1
+22850900.0
+2.26
+kroB100
+100
+22141
+22655
+22763.7
+45.1
+5006600.0
+2.32
+kroB150
+150
+26130
+26752
+27204.9
+293.8
+11961700.0
+2.38
+kroB200
+200
+29437
+30396
+30813.0
+283.9
+22391000.0
+3.26
+kroC100
+100
+20749
+20982
+21138.1
+93.5
+4899800.0
+1.12
+kroD100
+100
+21294
+21791
+22101.5
+193.0
+4856300.0
+2.33
+kroE100
+100
+22068
+22204
+22497.3
+135.8
+4894300.0
+0.62
+lin105
+105
+14379
+14602
+14705.4
+52.9
+5157800.0
+1.55
+lin318
+318
+42029
+43126
+44107.1
+510.9
+74967300.0
+2.61
+pr107
+107
+44303
+44326
+44351.4
+58.0
+5196000.0
+0.05
+pr124
+124
+59030
+59246
+59754.2
+371.1
+7040200.0
+0.37
+pr76
+76
+108159
+109278
+109870.6
+401.9
+2618700.0
+1.03
+rat99
+99
+1211
+1234
+1250.5
+9.8
+4174000.0
+1.90
+rd100
+100
+7910
+8035
+8183.4
+93.0
+4464400.0
+1.58
+rd400
+400
+15281
+15966
+15982.4
+15.9
+133706400.0
+4.48
+si175
+175
+21407
+21464
+21513.2
+29.3
+14504300.0
+0.27
+st70
+70
+675
+682
+688.2
+4.3
+1967200.0
+1.04
+swiss42
+42
+1273
+1273
+1291.7
+12.6
+843400.0
+0.00
+ts225
+225
+126643
+128443
+129071.6
+310.1
+25885000.0
+1.42
+tsp225
+225
+3916
+4021
+4081.8
+52.9
+26315300.0
+2.68
+u159
+159
+42080
+43444
+43733.0
+169.1
+12482200.0
+3.24
+ulysses16
+16
+6859
+6859
+6868.2
+5.4
+261300.0
+0.00
+ulysses22
+22
+7013
+7013
+7066.2
+35.9
+362500.0
+0.00
+REINELT, Gerhard. TSPLIB95. [S. l.: s. n.]. Heidelberg University, Institute of Computer
+Science. Accessed: 2025-10-15. Disponível em
+http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/.
+TOAZA, Bladimir; ESZTERGAR-KISS, Domokos. A review of metaheuristic algorithms for
+solving TSP-based scheduling optimization problems. Applied Soft Computing Journal,
+Elsevier, v. 148, p. 110908, 2023. DOI: 10.1016/j.asoc.2023.110908.

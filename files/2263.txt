@@ -1,0 +1,31 @@
+DESENVOLVIMENTO DE API ESCALÁVEL EM FASTAPI PARA
+APLICAÇÃO DE GESTÃO E MENTORIA ACADÊMICA
+Antonio Felipe Lima Rodrigues, Francisco Victor da Silva Pinheiro
+antoniofelipe@alu.ufc.br, victor.pinheiro.mr@gmail.com
+RESUMO
+O processo de monitoria acadêmica dentro da universidade é de importância incontestável para
+a democratização do acesso ao ensino. No entanto, podemos observar frequentemente que esse
+processo enfrenta grandes desafios de organização, comunicação e acessibilidade, gerando cir-
+cunstâncias que comprometem a efetividade da monitoria. O objetivo geral deste trabalho é
+desenvolver uma API escalável que dê suporte para um aplicativo móvel de gestão e mento-
+ria acadêmica, propondo a otimização do processo de monitoria por meio da centralização de
+informações e da melhoria da comunicação entre os envolvidos. API é a sigla em inglês para
+Application Programming Interface, ou interface de programação de aplicativos. A API pode
+ser compreendida como um conjunto de ferramentas, definições e protocolos que permitem
+que diferentes aplicações se comuniquem de forma simples e eficiente. Dessa forma, a solução
+pode se comunicar com outros serviços sem precisar saber como eles foram implementados,
+gerando economia de tempo e dinheiro. Desenvolvemos a API utilizando FastAPI, que é um
+framework web para o desenvolvimento de APIs em Python, sendo reconhecido por sua alta
+performance e projetado para ser fácil de aprender e utilizar. A construção do trabalho consis-
+tiu no levantamento das necessidades do sistema, definição das tecnologias a serem utilizadas,
+implementação da API com FastAPI e na execução de testes manuais para validar as funciona-
+lidades. Implementamos a API em uma arquitetura monolítica, persistindo dados por meio do
+sistema de gerenciamento de banco de dados PostgreSQL e gerenciando versões de código com
+Git e GitHub. Além disso, seguimos uma abordagem incremental durante o desenvolvimento.
+Como resultado, entregamos uma API básica, funcional e com ampla margem para evolução,
+projetada para ser consumida pela aplicação móvel, permitindo otimizar o gerenciamento de
+atividades de monitoria. Ao final, nossa solução contribuirá para manter um processo de mo-
+nitoria mais organizado, transparente e eficiente e permitirá futuras expansões e ampliações de
+funcionalidades.
+Palavras-chave: API. Monitoria. FastAPI. Gerenciamento.
+ODS: Educação de Qualidade

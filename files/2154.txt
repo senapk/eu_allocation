@@ -1,0 +1,29 @@
+Evoluc¸˜ao do Projeto Smart Recycle: Aplicac¸˜ao da Engenharia
+de Software e Prototipac¸˜ao de Interfaces
+Jos´e Carlos Bertini de Almeida1 , Francisco Helder Candido dos Santos Filho1 ,
+Carlos Igor Ramos Bandeira1
+1Universidade Federal do Cear´a (UFC)
+CEP 63902-580 – Quixad´a – CE – Brasil
+jbertini@alu.ufc.br
+{helderhdw, carlosigor}@ufc.br
+RESUMO
+O objetivo deste trabalho ´e apresentar a evoluc¸˜ao do projeto Smart Recycle, um soft-
+ware voltado a gest˜ao e a comercializac¸˜ao de res´ıduos s´olidos recicl´aveis. Inicialmente,
+verificou-se que n˜ao havia uma documentac¸˜ao estruturada e flex´ıvel de engenharia de
+software,o que dificultava a organizac¸˜ao interna da equipe e prejudicava o andamento do
+desenvolvimento.Como destacado por Pressman & Maxim (2021), ”o software, em todas
+as suas formas e em todos os seus dom´ınios de aplicac¸˜ao, deve passar pelos processos
+de engenharia de software”.Ent˜ao foi usado um modelo de documentac¸˜ao de Engenha-
+ria de Software que permitiu registrar requisitos funcionais e n˜ao funcionais, organizar
+conhecimentos obtidos junto de atores do projeto e descrever casos de uso para orientar
+o desenvolvimento.A metodologia incluiu reuni˜oes em equipe, sess˜oes de brainstorming
+com stakeholders e uso de documentos anteriores e anotac¸˜oes. Al´em disso, foram rea-
+lizadas outras atividades, como a prototipac¸˜ao de interfaces para validac¸˜ao de fluxos de
+interac¸˜ao, a construc¸˜ao de um formul´ario para melhorar a compreens˜ao dos usu´arios e a
+criac¸˜ao de um guia de estilo para estabelecer uma identidade visual consistente.Essas tare-
+fas resultaram em avanc¸os significativos na comunicac¸˜ao da equipe, no alinhamento com
+as necessidades dos atores e no fortalecimento da continuidade do projeto, facilitando sua
+evoluc¸˜ao por futuros integrantes.
+Palavras-chave: Engenharia de Software, Smart Recycle, Prototipac¸˜ao de Interfaces .
+Referˆencias: PRESSMAN, R. S.; MAXIM, B. R. Engenharia de Software: uma aborda-
+gem profissional. 9. ed. Porto Alegre: AMGH, 2021.

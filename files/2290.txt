@@ -1,0 +1,47 @@
+AUXÍLIO NA CÉLULA DE DESENVOLVIMENTO DE JOGOS E INTRODUÇÃO A CONCEITOS 
+BÁSICOS 
+ 
+Damião Gomes da Silva Neto, Paulo Armando Cavalcante Aguilar 
+ 
+{damiaoneto, pauloaguilar}@alu.ufc.br, @ufc.br 
+ 
+RESUMO 
+ 
+Diante do crescente interesse na indústria de jogos digitais e da carência de espaços 
+acessíveis para a aquisição de conhecimento fundamental, identificou-se a necessidade de 
+criar um ambiente de aprendizado colaborativo para iniciantes. A complexidade inicial das 
+ferramentas e a vasta gama de conceitos teóricos e práticos representam barreiras 
+significativas para novos talentos que desejam ingressar na área de desenvolvimento de 
+jogos. Nesse contexto, o objetivo central deste trabalho foi auxiliar na estruturação e 
+execução de uma célula de estudos em desenvolvimento de jogos, oferecendo suporte 
+direto às aulas ministradas e promovendo a capacitação dos participantes com os pilares 
+essenciais da criação de um jogo. A iniciativa abordou conceitos cruciais, como a função 
+das game engines, que são softwares integrados que fornecem as ferramentas necessárias 
+para a criação de jogos, e aprofundou-se na engine Godot, uma plataforma de código 
+aberto escolhida por sua acessibilidade e curva de aprendizado amigável para iniciantes. 
+Além disso, foi introduzido o conceito de sistema de versionamento de código, uma prática 
+indispensável no desenvolvimento de software que permite o gerenciamento de alterações 
+em arquivos ao longo do tempo, facilitando o trabalho em equipe e o controle de versões do 
+projeto. A metodologia adotada consistiu em uma série de encontros formativos, onde foram 
+realizadas aulas expositivas e discussões guiadas. Os procedimentos incluíram uma 
+introdução aos conceitos básicos do desenvolvimento de jogos, a apresentação e 
+exploração prática da engine Godot, uma aula dedicada exclusivamente ao tema de 
+versionamento de código, a qual foi ministrada por mim, e um panorama sobre o mercado 
+atual de desenvolvimento de jogos, abordando suas oportunidades e desafios. O papel 
+desempenhado foi de suporte ativo em todas as etapas, auxiliando os participantes com 
+dúvidas e reforçando os conteúdos apresentados. Como resultado, espera-se que os 
+participantes tenham assimilado uma base teórica e prática sólida, capacitando-os a iniciar 
+seus próprios projetos e a compreender o fluxo de trabalho de um desenvolvedor de jogos. 
+A consolidação desse aprendizado será obtida através da organização de uma game jam, 
+um evento onde os participantes serão incentivados a criar um jogo em um curto período, 
+aplicando de forma prática e colaborativa todo o conhecimento adquirido durante os 
+encontros da célula. Portanto, esta iniciativa servirá não apenas para democratizar o acesso 
+à educação em desenvolvimento de jogos, mas também para fomentar a criação de uma 
+comunidade local de desenvolvedores, estimulando a troca de experiências e a colaboração 
+em futuros projetos. O projeto cumpre um papel fundamental ao capacitar indivíduos com 
+habilidades técnicas e teóricas, preparando-os para um mercado de trabalho em constante 
+expansão e promovendo o desenvolvimento de novas soluções criativas e tecnológicas. 
+ 
+Palavras-chave: Desenvolvimento de Jogos, Godot Engine, Versionamento de Código, Célula de 
+Estudos, Game Jam, Capacitação Tecnológica. 
+ODS: 4. Educação de Qualidade; 8. Trabalho Decente e Crescimento Econômico. 

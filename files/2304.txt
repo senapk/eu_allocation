@@ -1,0 +1,50 @@
+COMPETIÇÃO E ENGAJAMENTO: O IMPACTO DO AWS DEEP RACER NA PERMANÊNCIA  DE 
+ESTUDANTES À FACULDADE 
+ 
+Edivar Cruz Carvalho Filho, Marcelo Martins da Silva 
+ 
+{edivarcruz}@alu.ufc.br, gmail.com, [martins2016eng]@gmail.com 
+ 
+ 
+ 
+RESUMO 
+ 
+ 
+ 
+A evasão nos cursos  problema tem sido um desafio recorrente no ensino superior, especialmente no 
+Campus da Universidade Federal do Ceará em Quixadá. Isso impacta diretamente a formação de 
+profissionais qualificados e a conclusão dos cursos. Fatores como a adaptação ao ambiente 
+universitário, a falta de motivação, o distanciamento entre teoria e prática e fatores externos 
+contribuem para esse cenário. Nesse contexto, o incentivo à participação em atividades 
+extracurriculares e competições acadêmicas surge como alternativa para promover o engajamento 
+estudantil e contribuir para a permanência nos cursos.  Este trabalho visa analisar o impacto do 
+projeto AWS Deep Racer como estratégia de incentivo à permanência nos cursos de computação no 
+Campus de Quixadá, investigando como a participação em competições pode aumentar o interesse 
+dos alunos e melhorar sua motivação. O AWS Deep Racer, plataforma educacional desenvolvida 
+pela Amazon Web Services (AWS), utiliza conceitos de inteligência artificial e aprendizado por reforço 
+para permitir que os participantes treinem modelos que controlam carros autônomos. A proposta 
+integra prática tecnológica e aprendizado ativo, estimulando a resolução de problemas reais, a 
+criatividade e o trabalho em equipe. Esses princípios contribuem para o desenvolvimento de 
+competências técnicas e socioemocionais, fortalecendo o vínculo dos estudantes com o curso e 
+ampliando sua motivação. A pesquisa adota uma abordagem qualitativa, descritiva e exploratória, 
+configurando-se como um estudo de caso no Campus da UFC em Quixadá e de outros participantes 
+do Brasil. A metodologia inclui o relato de experiência do bolsista do Programa de Acolhimento e 
+Incentivo à Permanência (PAIP), que atua como monitor do projeto AWS Deep Racer, além da coleta 
+de dados por meio de formulários online e entrevistas semiestruturadas com estudantes e 
+funcionários da AWS. A análise será descritiva, buscando identificar percepções e benefícios da 
+atividade sobre o engajamento e a permanência. Espera-se que os resultados mostrem aumento no 
+engajamento dos alunos com o curso e a área de computação, o desenvolvimento de competências 
+técnicas e socioemocionais, e o fortalecimento do senso de pertencimento à comunidade acadêmica. 
+Esses resultados serão analisados por meio das respostas dos participantes, comparando suas 
+percepções antes e depois da participação no projeto. O projeto é esperado como modelo de prática 
+pedagógica inovadora e como inspiração para iniciativas que reduzam a evasão nos cursos de 
+tecnologia. Ao final, os resultados poderão subsidiar novas estratégias institucionais para 
+permanência e engajamento estudantil, demonstrando que atividades competitivas e tecnológicas, 
+como o AWS Deep Racer, são eficazes para aproximar teoria e prática, reforçar o protagonismo dos 
+estudantes e fortalecer o vínculo entre ensino e inovação acadêmica. 
+ 
+ 
+Palavras chave:. AWS Deep Racer.  Evasão Acadêmica. Aprendizado Ativo. Engajamento Estudantil 
+ODS: 4 - Educação de Qualidade 
+ 
+ 

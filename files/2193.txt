@@ -1,0 +1,34 @@
+“O SOM DA NOITE”: UMA FERRAMENTA PARA AUXILIAR CRIAÇÃO, PERSONALIZAÇÃO E 
+ADMINISTRAÇÃO DE WEBRÁDIOS 
+Nathan dos Santos da Silva, Jefferson de Carvalho Silva 
+nathansantos@alu.ufc.br, jeffersoncarvalho@ufc.br  
+ 
+RESUMO 
+ 
+O Brasil conta com acesso à internet em mais de 90% de seus domicílios. Esse é um meio de 
+comunicação que promove uma troca de paradigma nas relações interpessoais, nas prestações de 
+serviços e até nos meios de comunicação tradicionais. Trata-se, ainda, de um país com um consumo 
+de áudio acentuadíssimo, com cerca de 79% da população ouvindo rádio diariamente e 38% dessa 
+fatia da população admitindo que a possibilidade de acompanhar esse meio de comunicação por via 
+internética transformou esse seu hábito. Este trabalho tem, como objetivo, disponibilizar publicamente 
+um sistema chamado “O Som da Noite”, que agirá nessas oportunidades ao permitir que qualquer 
+usuário da internet exerça sua liberdade de expressão e imprensa ao criar, personalizar e administrar 
+sua própria webrádio por intermédio de um painel administrativo. Ela transmitirá arquivos de áudio ou 
+a voz de seu(s) administrador(es) para a audiência, quando assim ele(s) o desejar(em). Pelo fato de 
+as webrádios criadas com o sistema provavelmente não escalarem a nível considerável e os dados 
+delas serem fortemente padronizados, o paradigma de banco de dados escolhido foi o relacional, 
+fornecido pelo SGBD PostgreSQL. A ferramenta para desenvolvimento de interfaces escolhida foi a 
+biblioteca React, por sua facilidade de desenvolvimento, numerosas possibilidades e fácil manutenção. 
+A estética do painel administrativo da aplicação consistirá em um tributo ao retrofuturismo, com 
+inspiração especial na estética synthwave oitentista. A coleta de dados para embasar os requisitos do 
+sistema foi realizada nas mais diversas subculturas virtuais, mas principalmente entre os alunos de 
+cursos e semestres variados da UFC de Quixadá. A validação da interface do painel administrativo e 
+da rádio criada dar-se-á mediante avaliação heurística e teste de usabilidade com usuários potenciais. 
+Até o momento, foi iniciada a escrita da interface da webrádio criada pelo usuário e planejada a 
+arquitetura da camada lógica, com sua implementação ainda dando os primeiros passos. Espera-se 
+que, com o sucesso deste trabalho, o sistema resultante possa ser empregado por empreendedores 
+para fortalecer sua marca, além de poder também ser usado por influenciadores ou artistas 
+independentes e até instituições para veicular de forma contínua os conteúdos audiofônicos que criam. 
+ 
+Palavras-chave: Webrádio. Comunicação. Inclusão. Transmissão. 
+ODS: Indústria, Inovação e Infraestrutura. 

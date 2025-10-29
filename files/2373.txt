@@ -1,0 +1,272 @@
+AVALIANDO A ALEXA ATRAVÉS DE DADOS DE AVALIAÇÕES ESPONTÂNEAS
+Francisco Moreira*
+Pedro Neves**
+Marcelo Martins***
+RESUMO
+A assistentes de voz Alexa auxilia usuários em tarefas, controle de dispositivos
+inteligentes e acesso a informações. Apesar disso, reviews no Google Play revelam problemas na
+experiência do usuário. Este artigo analisa problemas de usabilidade da Alexa através do modelo
+MALTU de reviews espontâneas extraídas do Google Play. A análise identificou dificuldades de
+aprendizado e memorabilidade, falhas na sincronização, problemas de invisibilidade e atenção.
+Palavras-chave: Análise de dados. Alexa. MALTU.
+ODS: Redução das desigualdades
+ABSTRACT
+Alexa help users perform tasks, control smart devices, and access information. However, reviews
+on Google Play reveal recurring issues in the user experience. This paper analyzes usability
+issues in Alexa using the MALTU model, based on the classification of spontaneous user reviews
+extracted from Google Play. The analysis identified challenges related to learnability and
+memorability, synchronization failures, invisibility, and issues concerning user attention.
+Keywords: Data Analysis. Alexa. MALTU.
+SDG: Reduced Inequalities
+1 INTRODUÇÃO
+A Amazon Alexa é um dos assistentes virtuais mais amplamente utilizados. Ela
+permite que os usuários realizem tarefas cotidianas por comandos de voz e controlem dispositivos
+domésticos inteligentes a partir de inteligência artificial e processamento de linguagem natural,
+promovendo automação, conveniência e eficiência energética .
+No entanto, para que sistemas como a Alexa contribuam de fato para o suporte às
+atividades diárias, é essencial que a interação ocorra com o mínimo de intervenção e falhas
+(Carvalho; Castro Andrade; Oliveira, 2018). Apesar da ampla adoção, análises de avaliações na
+plataforma Google Play revelam desafios recorrentes na experiência do usuário com a Alexa,
+incluindo falhas de sincronização, dificuldades na compreensão de comandos, limitações de
+usabilidade do aplicativo e problemas de comunicabilidade. Além disso, a Alexa traz um desafio
+de interação que é a interação conversacional. Saber o que e como perguntar ainda é um desafio
+para muitos (Valtolina; Barricelli; Di Gaetano, 2020).
+O objetivo deste trabalho é compreender os desafios de usabilidade da Alexa. Os
+resultados evidenciam que as avaliações oferecem dados cruciais, especialmente relacionadas à
+invisibilidade do sistema, falhas de sincronização e desafios de aprendizado e memorização. A
+análise também aponta problemas decorrentes de comandos mal interpretados e da complexidade
+da interface do aplicativo.
+*fcmcneto@gmail.com
+**pedroneves05@alu.ufc.br
+***martings2016eng@gmail.com
+2
+2 TRABALHOS RELACIONADOS
+2.1 Da Curiosidade Ao Conhecimento: Comunicabilidade E Experiência Do Usuário
+Iniciante E Habitual Da Amazon Alexa
+O trabalho de (Castro et al., 2023) investiga a experiência de uso da Alexa a partir
+da comparação entre usuários iniciantes e habituais, utilizando os modelos MAC, PANAS e
+UEQ. O estudo revela que, embora iniciantes demonstrem entusiasmo inicial, rapidamente
+enfrentam dificuldades com comandos, configurações e compreensão da interface; usuários mais
+experientes também relatam frustração, especialmente em tarefas complexas ou diante de falhas
+de interpretação do sistema, restringindo o uso a comandos simples e rotinas conhecidas. Esses
+achados dialogam com os resultados do presente estudo, que identificou, por meio de avaliações
+espontâneas de usuários, diversas rupturas na comunicabilidade da Alexa — como ausência
+de feedback claro, dificuldades na execução de comandos e confusão quanto à organização da
+interface. A persistência desses problemas ao longo do tempo sugere que não se trata apenas de
+um desafio da fase inicial de uso, mas de um obstáculo recorrente que compromete a qualidade
+da experiência em diferentes perfis de usuários.
+2.2 Talk To Me: Exploring User Interactions With The Amazon Alexa
+O estudo de (Lopatovska et al., 2019) investigou as interações cotidianas de 19
+usuários com a Alexa em ambiente doméstico, por meio de diários estruturados e questionários
+demográficos. Os resultados indicam que a maioria das interações envolve tarefas simples e re-
+petitivas, como tocar músicas, consultar a previsão do tempo e controlar dispositivos conectados,
+enquanto tarefas mais complexas, como buscas informacionais abertas, geram maior insatisfação
+ou falhas de compreensão. Usuários mais experientes tendem a obter melhores resultados na
+formulação de comandos, embora ainda enfrentem limitações. Curiosamente, muitos mantêm
+uma percepção positiva da Alexa mesmo diante de falhas recorrentes, o que pode refletir uma
+expectativa reduzida quanto à precisão ou uma valorização da experiência interativa em si. Além
+disso, observou-se uma queda na frequência de uso após os primeiros meses, possivelmente
+motivada por frustração acumulada ou perda de interesse.
+3 METODOLOGIA
+Para avaliar a usabilidade da Alexa, foi utilizado o MALTU Estendido, um método
+que se destaca por sua capacidade de categorizar aspectos diversos da experiência do usuário a
+partir de dados textuais extraídos de sistemas sociais.
+3.1 Aplicação Do MALTU Estendido
+A aplicação do MALTU Estendido seguiu os procedimentos descritos em (Feitosa,
+2022). Inicialmente, as PRUs relacionadas ao aplicativo Alexa foram coletadas na Google Play
+Store, de forma automatizada. A coleta automatizada foi realizada por meio de um algoritmo
+desenvolvido em Python, utilizando as bibliotecas Pandas4 e Google Play Scraper5, executado
+no ambiente Google Colab.
+Foram selecionados apenas os comentários com até 3 estrelas, visando concentrar a
+análise em feedbacks que apontassem problemas reais. Em seguida, foi realizada uma limpeza
+da amostra, removendo comentários irrelevantes ou genéricos.
+4https://pandas.pydata.org/
+5https://pypi.org/project/google-play-scraper/
+3
+As PRUs selecionadas foram organizadas em uma planilha e classificadas segundo
+parte das categorias do MALTU Estendido, a saber:
+• Funcionalidade mencionada: para melhor entendimento do uso descrito;
+• Critérios de usabilidade: eficácia, eficiência, satisfação, segurança, utilidade, memorabili-
+dade e aprendizado;
+• Características do artefato, incluindo as AMICCaS (Aspectos de Mobilidade, Invisibili-
+dade, Conectividade Contínua e Sensibilidade ao Contexto);
+4 RESULTADOS E DISCUSSÕES
+Ao todo, foram coletadas de maneira automática, cerca de 230 PRUs da plataforma
+Google Play do aplicativo Amazon Alexa com 3 estrelas ou menos. Após uma leve filtragem de
+PRUs que não se aplicavam, foram classificadas 211 PRUs. Para explicar a UX e usabilidade,
+foram selecionadas as categorias funcionalidade, critérios de qualidade e AMICCaS.
+Tabela 1 — Critérios de qualidade das PRUs da Alexa
+Critério
+Nº de PRUs
+Porcentagem
+Eficiência
+156
+73,9%
+Aprendizado
+26
+12,3%
+Eficácia
+19
+9%
+Memorabilidade
+8
+3,7%
+Em relação aos critérios de qualidade, exibidos na tabela 1, a maioria das PRUs
+indicou eficiência, indicando que o sistema funcionou, porém, de maneira aquém do esperado,
+como as PRUs 131 “Can no longer share lists between my Wife and I.” e 76 “Devices constantly
+skipping smart home routines as well as the app itself are missing routine executions. Very
+unreliable!”. As PRUs sobre aprendizado indicam dificuldades em entender como o sistema
+funciona, como nas PRUs 178 “Confusing setup” e 170 “interface is getting too complicated
+and busy to look at. (...)”. As PRUs de memorabilidade mostram as questões de aprender a
+usar persistem para alguns mesmo depois, como as PRUs 195 “Recent updates specifically make
+it harder to access basic Alexa functions. Strange” e 197 “this is terrible, there’s no viable easy
+way to do anything”. Algumas PRUs indicam eficácia, onde o sistema não funcionou para o
+usuário, como as PRUs 16 “I needed to factor reset this device, now it’s stuck in zombies mode
+and will not allow setup!” e 62 “I can connect my phone to the Alexa wifi for but this alexa app
+WILL NOT find my device. so useless that I have an echo and I can’t even use it.”.
+Em relação as AMICCaS, como pode ser visto na tabela 2, aquela que houve o maior
+número de PRUs foi a invisibilidade, indicando que o sistema ubíquo não funciona de forma
+natural e minimamente perceptível para o usuário, gerando atritos de usabilidade e rupturas
+de comunicabilidade, como indicado nas PRUs 105 “confusing setup”, 108 “It’s AWFUL!
+Constantly going black, can’t make changes to the name Alexa addresses me, horrible useer
+experience, not easy to use, can’t choose profile picture...”, 171 “App is confusing. Can’t tell
+which device I still have and which ones I don’t ” e 70 "Could you make this less intuitive?
+Trying to find or complete a task requires the completion of a labyrinth of actions [...].". Logo
+4
+Tabela 2 — AMICCaS das PRUs da Alexa
+AMICCaS
+Nº de PRUs
+Porcentagem
+Invisibilidade
+86
+40,7%
+Sincronicidade
+58
+27,4%
+Não se aplica
+46
+21,8%
+Atenção
+14
+6,6%
+Mobilidade
+7
+3,3%
+atrás ficou a sincronicidade, mostrando problemas de conexão entre o aparelho ubíquo, o celular
+e a internet, como nas PRUs 59 “suddenly can’t edit settings for any of my devices. wake up
+lighting stopped working. bugs continue to appear randomly.” e 62 “I can connect my phone to
+the Alexa wifi for but this alexa app WILL NOT find my device. (. . . )”. Houveram, também, PRUs
+relativas a atenção, indicando que os usuários se sentiram sobrecarregados pelo sistema, e PRUs
+relacionadas a mobilidade, que indicam problemas entre os dispositivos com a ação do tempo
+e mudanças na rede e ambiente, como na PRU 52 “always had trouble connecting previous
+Alexa’s back up to the app once disconnected. it seems to make the app loose connection and
+nothing works. I then need to uninstall the app and reinstall and hope that works ”. As PRUs
+classificadas como “não se aplica” indicam que, na PRU, não há nada classificável mencionando
+as qualidade ubíquas.
+Tabela 3 — Funcionalidades das PRUs da Alexa
+Funcionalidade
+Nº de PRUs
+Porcentagem
+Sincronização e automação
+56
+26,5%
+Interface
+44
+20,8%
+Geral
+23
+10,9%
+Chatbot
+22
+10,4%
+Bugs
+16
+7,5%
+Desempenho e lentidão
+15
+7,1%
+Funcionalidade removida
+10
+4,7%
+Incompatibilidade
+9
+4,2%
+Anúncios
+8
+3,7%
+Dispositivos
+6
+2,8%
+Notificações
+4
+1,9%
+Quanto as funcionalidades relatadas pelas PRUs e observáveis na tabela 3, a conexão
+entre os dispositivos e as automações foi a que mais se repetiu, mostrando problemas de conexão
+entre o celular e a Alexa e outros apps, como Spotify, como nas PRUs 46 “Randomly plays
+routines I haven’t set up, usually at 2am. Keeps telling me that my parents have the time set aside
+for other things, like I’m a kid!! can’t figure out any way to fix it ”, 46 “doesn’t always work or in
+the wrong room answering. ” e 53 “Nothing works any more, Spotify connection, Flash briefing
+with very little help available to investigate. ”. Depois, a interface foi a funcionalidade com
+mais PRUs, onde os usuários indicam dificuldades para fazer o que querem no app devido ao
+5
+grande número de funcionalidades presente na Alexa, e pode ser visto nas PRUs 170 “interface
+is getting too complicated and busy to look at. I do not feel like opening the app and tweak
+anything after things are set up” e 185 “app is difficult to use. lights won’t reconnect and is
+asking me to enable skills which doesn’t work. very poor user experience ”.
+As PRUs marcadas como geral não apontam uma funcionalidade específica, como
+as PRUs 151 “Very irritating!!” e 146 “not good quality”. As PRUs sinalizadas com Chatbot
+falam sobre a inteligência, captação e capacidades da Alexa, como nas PRUs 28 “Pretty archaic
+compared to new AI’s, needs a massive upgrade. (. . . ). ” e 30 “we have to learn more than Alexa.
+I like other ai. Alexa is friggin specific, minimal. (. . . ) she quits lots. ". Bugs foram relatados em
+alguma PRUS, como a 11 “poor performance and bugs ” e 18 “buggy, can be unresponsive”.
+Houveram PRUs relacionadas.
+Desempenho e lentidão foi relatada, como pode ser visto na PRU 111 “To clunky to
+use properly slow and keeps hanging ”. Em funcionalidades removidas estão alguns problemas
+com apps linkados e a remoção da funcionalidade de compartilhar a lista de compras, como foi
+mostrado previamente nas PRUs 129 e 131. A incompatibilidade com alguns dispositivos foi
+relatada, como na PRU 160 “The app is completely unusable on my Pixel 8 Pro.”. Anúncios
+foram motivo de reclamação, como na PRU 4 “Love it, but I do not want her to try selling me
+stuff!!!”. O dispositivo em si também foi alvo de PRUs, como a 121 “had power issues lost
+alexa now I can’t even download Alexa app to to reinstall ” e 123 “Alexa is malfunctioning at
+present. This was a bad time to ask me what I think of the platform. ”. As notificações em tempo
+errado, não tendo como pará-las ou não tocando foram relatadas, como na PRU 210 “The fact
+that I CAN NOT switch of news notifications has brought me to the point where I have thrown
+away my alexa’s ( yes - multiple ) ”.
+5 CONSIDERAÇÕES FINAIS
+Este estudo teve como objetivo compreender a usabilidade da Alexa a partir da
+aplicação do modelo MALTU Estendido. A análise permitiu identificar padrões recorrentes
+de falhas na interação, com destaque para as categorias de invisibilidade e sincronicidade,
+evidenciando a dificuldade do sistema em tornar visíveis seus estados e ações de forma clara e
+contextualizada.
+Os resultados mostram que, mesmo em um sistema amplamente utilizado e bem
+avaliado como a Alexa, persistem desafios significativos de usabilidade e comunicabilidade que
+impactam diretamente a experiência do usuário, como pode ser visto nos estudos relacionados
+de (Castro et al., 2023; Lopatovska et al., 2019).
+O uso do modelo MALTU Estendido mostrou-se eficaz na identificação de percep-
+ções de insatisfação e frustração expressas nas PRUs. No entanto, outras abordagens metodoló-
+gicas poderiam complementar essa análise, especialmente no que diz respeito à identificação
+de falhas técnicas específicas no design da interface ou na arquitetura do sistema, conforme
+sugerido por (Souza Filho; Brito; Sampaio, 2020). Como trabalhos futuros, propõe-se um estudo
+comparativo entre as avaliações do atual modelo alexa e o novo modelo que trará uma nova ia e
+diversas funcionalidades.
+REFERÊNCIAS
+CARVALHO, Rainara Maia; CASTRO ANDRADE, Rossana Maria de;
+OLIVEIRA, Káthia Marçal de. AQUArIUM-A suite of software measures for HCI quality
+evaluation of ubiquitous mobile applications. Journal of Systems and Software, Elsevier,
+v. 136, p. 101–136, 2018.
+6
+CASTRO, Mariana et al. Da Curiosidade ao Conhecimento: Comunicabilidade e Experiência do
+Usuário Iniciante e Habitual da Amazon Alexa. In: SBC. SIMPÓSIO Brasileiro sobre Fatores
+Humanos em Sistemas Computacionais (IHC). [S. l.: s. n.], 2023. p. 73–83.
+FEITOSA, Carlos Eduardo Almeida. Estendendo o modelo maltu para a avaliação da
+usabilidade e experiência do usuário em sistemas ubíquos, 2022.
+LOPATOVSKA, Irene et al. Talk to me: Exploring user interactions with the Amazon Alexa.
+Journal of Librarianship and Information Science, SAGE Publications Sage UK: London,
+England, v. 51, n. 4, p. 984–997, 2019.
+SOUZA FILHO, José Cezar de; BRITO, Marcos Randel Freitas; SAMPAIO, Andréia Libório.
+Comparing heuristic evaluation and MALTU model in interaction evaluation of ubiquitous
+systems. In: PROCEEDINGS of the 19th Brazilian Symposium on Human Factors in
+Computing Systems. [S. l.: s. n.], 2020. p. 1–10.
+VALTOLINA, Stefano; BARRICELLI, Barbara Rita; DI GAETANO, Serena. Communicability
+of traditional interfaces VS chatbots in healthcare and smart home domains. Behaviour &
+Information Technology, Taylor & Francis, v. 39, n. 1, p. 108–132, 2020.

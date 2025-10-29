@@ -1,0 +1,207 @@
+ 
+ 
+ 
+Organização da jornada literária 
+Um aplicativo para o acompanhamento da leitura 
+ 
+Julian Cardoso1 
+Rewelli Oliveira2 
+Miqueias Bento3 
+Kauan Cavalcante4 
+Diana Braga5 
+ 
+RESUMO 
+A leitura constitui um dos pilares para o desenvolvimento pessoal, social e cognitivo. No 
+entanto, a manutenção de uma rotina sistemática e organizada de leitura ainda representa um 
+desafio para grande parte dos leitores. Neste artigo é apresentado um protótipo de um 
+aplicativo, denominado Livo, voltado à organização da jornada literária pessoal, cujo 
+propósito é auxiliar leitores no gerenciamento de livros, acompanhamento do progresso de 
+leitura e registro de experiências individuais. A proposta surgiu da percepção da ausência de 
+ferramentas integradas e intuitivas para auxiliar os leitores a organizar suas leituras pessoais. 
+Para entender melhor esse contexto,  foi conduzida uma pesquisa aplicada com 108 
+participantes, que buscou compreender hábitos, motivações e dificuldades relacionadas à 
+leitura. Com base nos dados obtidos, foram definidos e priorizados requisitos funcionais e não 
+funcionais, organizados em épicos, features e user stories, que orientaram o desenvolvimento 
+do sistema. O projeto segue uma abordagem iterativa e centrada no usuário, fundamentada em 
+práticas de Engenharia de Requisitos e Design de Interação, garantindo aderência às 
+necessidades reais do público-alvo. Até o momento, foi desenvolvido um protótipo funcional 
+no Figma, que representa a etapa inicial para construção do Produto Mínimo Viável (MVP). O 
+Livo alinha-se ao ODS 4 — Educação de Qualidade, promovendo o incentivo à leitura e o 
+engajamento cultural por meio da tecnologia. 
+Palavras-chave: Engenharia de Software. Requisitos de Software. Leitura digital. 
+ODS: Educação de Qualidade 
+ 
+ABSTRACT 
+Reading constitutes one of the pillars of personal, social, and cognitive development. 
+However, maintaining a systematic and organized reading routine remains a challenge for 
+many readers. This article presents a prototype of an application called Livo, designed to 
+support the organization of one’s personal literary journey. Its purpose is to assist readers in 
+managing their books, tracking reading progress, and recording individual experiences. The 
+proposal emerged from the observation of the lack of integrated and intuitive tools to help 
+readers organize their personal reading activities. To better understand this context, an applied 
+study was conducted with 108 participants, aiming to explore reading habits, motivations, and 
+difficulties. Based on the collected data, functional and non-functional requirements were 
+defined and prioritized, structured into epics, features, and user stories, which guided the 
+3kauanper@alu.ufc.br 
+2diana@ufc.br 
+1juliancardoso@alu.ufc.br 
+ 
+ 
+2 
+system’s development. The project follows an iterative and user-centered approach, grounded 
+in Requirements Engineering and Interaction Design practices, ensuring alignment with the 
+real needs of the target audience. So far, a functional prototype has been developed in Figma, 
+representing the initial stage toward building the Minimum Viable Product (MVP). Livo 
+aligns with SDG 4 — Quality Education, promoting reading encouragement and cultural 
+engagement through technology. 
+ 
+Keywords: Software Engineering. Software Requirements. Digital reading. 
+SDG: Escolhe o mesmo ODS, porém em inglês: https://sdgs.un.org/goals 
+ 
+1 INTRODUÇÃO 
+A leitura é amplamente reconhecida como um dos pilares da formação pessoal, social 
+e cognitiva do indivíduo, sendo essencial para o desenvolvimento do pensamento crítico, da 
+empatia e da capacidade de interpretação (FREIRE, 1989; CHARTIER, 1998). No entanto, 
+apesar de sua importância, manter uma rotina de leitura consistente ainda representa um 
+desafio para grande parte das pessoas, especialmente diante das inúmeras distrações e 
+demandas da vida contemporânea. 
+Com o avanço da digitalização, os hábitos de leitura têm se transformado. O livro 
+físico, embora ainda valorizado, divide espaço com plataformas digitais, e-books e aplicativos 
+que oferecem praticidade e acesso imediato a grandes acervos (SOUZA, 2021; SILVA, 2020). 
+Esse novo cenário amplia as possibilidades de leitura, mas também evidencia a necessidade 
+de ferramentas que apoiem o leitor na organização, acompanhamento e planejamento de suas 
+metas literárias. 
+Diante desse contexto, o projeto Livo surge como uma proposta inovadora voltada ao 
+apoio da experiência leitora digital. A plataforma permite que o usuário gerencie sua 
+biblioteca pessoal, acompanhe o progresso por páginas, crie prateleiras personalizadas e 
+registre resenhas, promovendo maior autonomia e engajamento em sua jornada literária. A 
+iniciativa parte da observação de que, embora existam diversas plataformas voltadas à leitura, 
+poucas priorizam a gestão pessoal da leitura — isto é, a capacidade do leitor de construir, 
+refletir e acompanhar o próprio percurso literário de forma ativa e organizada. 
+ 
+2 METODOLOGIA 
+2.1 Fundamentação Metodológica 
+A metodologia adotada neste trabalho fundamenta-se nos princípios da Engenharia de 
+Software e do Design Centrado no Usuário (DCU), buscando garantir que o desenvolvimento 
+do sistema reflita as necessidades reais dos leitores. O projeto segue uma abordagem iterativa 
+e incremental, permitindo ajustes contínuos nas funcionalidades com base no feedback dos 
+usuários a cada ciclo de desenvolvimento. Essa escolha metodológica promove maior 
+aderência às expectativas do público-alvo e favorece a construção progressiva de uma versão 
+inicial funcional da aplicação. 
+2.2 Atividades da Engenharia de Requisitos 
+As atividades de Engenharia de Requisitos foram conduzidas desde o início do 
+projeto. Inicialmente, realizou-se a elicitação de requisitos por meio de um formulário online 
+ 
+3 
+e entrevistas com stakeholders interessados. Na sequência, aplicaram-se as etapas de análise e 
+especificação, nas quais os dados coletados foram interpretados e transformados em requisitos 
+funcionais e não funcionais, devidamente priorizados. Por fim, conduziu-se à validação dos 
+requisitos, assegurando que estes representassem adequadamente as expectativas do 
+público-alvo. 
+2.3 Análise dos Dados 
+A coleta de dados ocorreu por meio de uma pesquisa quantitativa e qualitativa, 
+envolvendo 108 participantes. O instrumento de pesquisa buscou compreender o perfil dos 
+leitores, seus hábitos de leitura, formas de organização e principais dificuldades encontradas 
+durante a jornada literária. Os resultados foram analisados estatisticamente e interpretados de 
+forma descritiva, permitindo identificar padrões de comportamento e necessidades não 
+atendidas. Esses achados forneceram subsídios diretos para a priorização das funcionalidades 
+do sistema. 
+2.4 Definição dos Requisitos 
+Com base na análise dos dados, os requisitos foram definidos e organizados segundo 
+os níveis de épicos, features e histórias de usuário, conforme as práticas recomendadas pela 
+Engenharia de Software. Essa estrutura favoreceu a rastreabilidade, a clareza e a priorização 
+das demandas de desenvolvimento, além de facilitar a comunicação entre os membros da 
+equipe. As funcionalidades priorizadas concentram-se na gestão da biblioteca pessoal, 
+acompanhamento de progresso, criação de prateleiras personalizadas e registro de resenhas. 
+2.5 Design e Prototipação 
+Após a definição dos requisitos, iniciou-se o processo de design e prototipação 
+utilizando a ferramenta Figma, resultando em um protótipo de alta fidelidade. O design seguiu 
+princípios de usabilidade, acessibilidade e estética minimalista, priorizando a navegação 
+intuitiva e a experiência do usuário. As principais telas desenvolvidas contemplam a 
+biblioteca pessoal, o histórico de resenhas, o progresso de leitura e a visualização por 
+prateleiras. Essa etapa consolidou a base visual e funcional para o desenvolvimento do MVP, 
+que será posteriormente validado com usuários reais por meio de testes de usabilidade e 
+métricas de satisfação. 
+ 
+3 RESULTADOS E DISCUSSÃO 
+Com a análise do formulário, percebe-se que cerca de 66% dos participantes não 
+organizam suas leituras de forma frequente, enquanto 34% afirmam fazê-lo regularmente. 
+Essa falta de organização reflete-se na forma como o acompanhamento das leituras é feito: 
+57% dos participantes relataram organizar suas leituras apenas mentalmente, sem o uso de 
+listas, planilhas ou ferramentas específicas. 
+Os resultados preliminares indicam a viabilidade e a relevância da proposta. A análise 
+das respostas revelou que 72% dos participantes relataram dificuldades em manter controle 
+sobre os livros lidos ou desejados. Entre as principais dificuldades mencionadas, 61,7% 
+afirmaram ter dificuldade em manter regularidade na leitura, 16,8% relataram esquecer onde 
+pararam e 12,1% apontaram a ausência de ferramentas adequadas. Um grupo menor, cerca de 
+ 
+4 
+16%, indicou não ter dificuldades relevantes, embora alguns tenham mencionado fatores 
+pontuais, como falta de tempo ou disciplina. 
+Além disso, 67% dos participantes afirmaram que usariam um aplicativo voltado para 
+a organização da leitura, que oferecesse recursos como biblioteca de acervos, 
+acompanhamento de progresso e categorização dos livros. Outros 22,4% responderam que 
+talvez usariam, enquanto 10,3% declararam não ter interesse em utilizar esse tipo de 
+ferramenta. Esses dados reforçam a necessidade de uma solução digital voltada à gestão da 
+jornada literária, oferecendo praticidade e estímulo à continuidade da leitura. 
+Com base nessas evidências, foram priorizadas funcionalidades voltadas para a gestão 
+do progresso de leitura, a organização por status (“Quero Ler”, “Lendo”, “Lido”, 
+“Abandonado” e “Emprestado”), a criação de prateleiras personalizadas e a elaboração de 
+resenhas associadas às páginas lidas. 
+O protótipo atual do Livo apresenta uma interface minimalista e acessível, com foco 
+na usabilidade e em uma experiência visual agradável. As telas de biblioteca e de visualização 
+de livro permitem que o leitor veja seus livros organizados por status e acesse rapidamente 
+informações sobre seu progresso, conforme ilustrado na Imagem 1. 
+A combinação entre os princípios de Engenharia de Requisitos, Design de Interação e 
+prototipagem de interface tem permitido a construção de um produto coerente com as 
+necessidades reais dos leitores. A próxima etapa do projeto consiste na implementação do 
+Produto Mínimo Viável (MVP), que permitirá a validação prática do sistema com usuários 
+reais, além da coleta de métricas de usabilidade e satisfação para aperfeiçoar o produto. 
+Imagem 1. Telas do protótipo de alta fidelidade no Figma. 
+ 
+Fonte: Protótipo de alta fidelidade no Figma da aplicação. 
+¹ Fonte: Dados da pesquisa “Hábitos de leitura e organização da jornada literária” (2025). 
+ 
+4 CONSIDERAÇÕES FINAIS 
+ 
+​
+Este trabalho teve como objetivo o desenvolvimento de um protótipo de aplicativo 
+voltado ao apoio de leitores na gestão de suas atividades de leitura, buscando promover maior 
+engajamento, constância e organização no hábito de ler. O desenvolvimento do Livo 
+demonstra o potencial da tecnologia como ferramenta de apoio educacional e de autogestão, 
+ 
+5 
+ao integrar recursos de gerenciamento de biblioteca, acompanhamento de progresso e registro 
+de leituras em uma interface intuitiva e acessível. 
+​
+A pesquisa exploratória inicial foi essencial para embasar o design e o escopo 
+funcionando do aplicativo, revelando que a dificuldade em manter uma rotina estruturada é 
+uma realidade comum entre leitores de diferentes perfis. A partir dessa constatação, o Livo se 
+propõe como uma solução que combina princípios de Engenharia de Requisitos, Design de 
+Interação e Educação, oferecendo um ambiente digital que incentiva o hábito de leitura de 
+maneira personalizada, inclusiva e conectada aos objetivos da Agenda 2030, especialmente o 
+ODS 4 - Educação de Qualidade. 
+​
+Como trabalhos futuros, propõe-se a implementação do Produto Mínimo Viável 
+(MVP), seguida da realização de testes com usuários reais e da análise de métricas de 
+usabilidade e satisfação. Essas etapas permitirão validar empiricamente a eficácia da solução, 
+aperfeiçoar suas funcionalidades e consolidar o Livo como uma ferramenta efetiva de apoio à 
+leitura e à formação de leitores mais autônomos e engajados. 
+ 
+REFERÊNCIAS 
+ 
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. ABNT NBR 6022: informação 
+e documentação: artigo em publicação periódica técnica e/ou científica: apresentação. 2. 
+ed. Rio de Janeiro, 2018. 
+BASTOS, Cleverson Leite; KELLER, Vicente. Aprendendo a aprender: introdução à 
+metodologia científica. 19. ed. Petrópolis: Vozes, 2006. 
+PRESSMAN, Roger S.; MAXIM, Bruce R. Engenharia de Software: uma abordagem 
+profissional. 9. ed. Porto Alegre: AMGH, 2021. 
+ 
+ - Planilha 
+Pesquisa sobre hábitos de leitura e organização da jornada literária  (respostas)
+com respostas dos formulários 
+ 
+ - Planilha de Requisitos 
+Backlog - Livo
+ 

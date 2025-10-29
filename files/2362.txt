@@ -1,0 +1,37 @@
+O PROGRAMA DE APOIO À PERMANÊNCIA E O COMBATE À EVASÃO
+NO CAMPUS DE QUIXADÁ: UM RELATO DE EXPERIÊNCIA FOCADO EM
+COMPETIÇÕES DE INOVAÇÃO.
+José David Melo dos Santos, Marcelo Martins da Silva
+{dmelo8185, mmartins@ufc.br}@alu.ufc.br
+RESUMO
+Neste resumo, descrevo minhas atividades desenvolvidas no Programa de Apoio e Incentivo à
+Permanência. O programa, focado em fomentar a participação em competições acadêmicas e
+de inovação, viabilizou minha atuação em múltiplas frentes. Minha principal linha de traba-
+lho centrou-se no desenvolvimento do projeto "VisionHead", com o qual apresentei um artigo
+científico na conferência internacional INTERACT 2025.
+O mesmo projeto foi selecionado
+para apresentação no Salão do Inventor 2025, evento no qual participei como voluntário em
+outras propostas. Minha participação estendeu-se a outros eventos científicos, como o CSBC
+(Congresso da Sociedade Brasileira de Computação) através do SEMISH 2025. Além das com-
+petições diretas, acompanhei e prestei apoio a outras equipes de competição do campus, a AWS
+DeepRacer e SBESC 2025, consolidando os objetivos da bolsa. A metodologia de trabalho foi,
+portanto, inteiramente orientada à preparação competitiva, alinhando-se diretamente ao ob-
+jetivo de permanência qualificada. O programa entende que a participação em desafios reais
+funciona como um fator de retenção crucial. Diferente de um apoio financeiro passivo, a bolsa
+exigiu de mim um engajamento prático que conecta diretamente a teoria da sala de aula com
+desafios tecnológicos. O apoio foi fundamental para viabilizar os ciclos de desenvolvimento do
+projeto "VisionHead", uma solução que me demandou aprofundamento em visão computacional
+e Interação Humano-Computador. Este fomento não se resumiu à pesquisa, mas foi crucial para
+garantir os meios logísticos e financeiros para que eu pudesse efetivamente submeter, ser aceito
+e me apresentar nestes fóruns, transformando o esforço acadêmico em uma realização concreta
+e tangível, um fator chave para a minha motivação e permanência no curso.Como resultado,
+a estratégia da bolsa em focar na participação em competições como um mecanismo direto de
+retenção estudantil demonstrou alta eficácia. Minha presença ativa em múltiplos eventos de
+prestígio não apenas validou a aplicação dos recursos, mas gerou em mim um impacto motiva-
+cional significativo, mitigando os fatores que frequentemente levam à desistência do curso. O
+programa deu visibilidade às pesquisas do Campus de Quixadá e fortaleceu minha formação ao
+oferecer metas claras, desafios e reconhecimento, fatores essenciais para minha permanência.
+Concluo que o apoio foi decisivo para minha integração e para prevenir a evasão por meio de
+uma permanência ativa e significativa.
+Palavras-chave: Permanência Estudantil, Competições Acadêmicas, IHC.
+ODS: ODS 4 - Educação de Qualidade

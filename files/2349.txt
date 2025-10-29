@@ -1,0 +1,37 @@
+UM ESTUDO COMPARATIVO ENTRE AS TECNOLOGIAS DE
+DESENVOLVIMENTO MOBILE: REACT NATIVE, FLUTTER E KOTLIN
+Letícia França Farias, Jefferson de Carvalho Silva
+leticia_farias@alu.ufc.br, jeffersoncarvalho@ufc.br
+RESUMO
+Este trabalho apresenta uma análise comparativa entre as principais tecnologias de desenvol-
+vimento móvel, destacando as principais tecnologias usadas na atualidade no desenvolvimento
+mobile: React Native e Flutter, para desenvolvimento multiplataforma e a linguagem de progra-
+mação Kotlin, com o objetivo de identificar a tecnologia é a mais popular, acessível e compatível
+com as demandas atuais do mercado de aplicativos móveis. Com o crescimento acelerado do
+uso de dispositivos móveis e da diversidade de plataformas e linguagens disponíveis, fica cada
+dia mais evidente a necessidade de orientar desenvolvedores e empresas na escolha de ferra-
+mentas que combinem alto desempenho, facilidade de uso e baixo custo de implementação,
+além de atender às exigências de segurança, manutenção e escalabilidade. O desenvolvimento
+nativo e o multiplataforma diferem-se principalmente na abordagem, nas linguagens utilizadas
+e no desempenho, fatores que impactam diretamente a eficiência, os custos e a complexidade
+do processo de desenvolvimento. O desenvolvimento nativo consiste na criação de aplicações
+específicas para cada sistema operacional, utilizando linguagens, tecnologias e SDKs recomen-
+dados pelos próprios fornecedores, como Java ou Kotlin no Android e Swift ou Objective-C
+no iOS. Essa estratégia oferece acesso total aos recursos do dispositivo e melhor desempenho,
+devido à integração direta com as APIs nativas. No entanto, exige equipes especializadas em
+cada plataforma, o que aumenta o tempo e os custos de desenvolvimento e manutenção, além
+de demandar versões distintas do aplicativo para cada sistema. Já o desenvolvimento multi-
+plataforma baseia-se em uma única base de código compatível com diferentes plataformas, por
+meio de frameworks que adaptam a interface e as funcionalidades para Android, iOS e outros
+sistemas. Essa abordagem proporciona maior eficiência, redução de custos e agilidade na im-
+plementação, além de simplificar a manutenção, já que as atualizações são aplicadas de forma
+unificada. A metodologia adotada para este estudo consiste em uma análise comparativa entre
+as tecnologias citadas, com dados obtidos em fontes como relatórios de mercado, repositórios
+do GitHub, Google Trends, Stack Overflow e publicações acadêmicas. O estudo avalia critérios
+quantitativos e qualitativos, como popularidade, nível de adoção, atividade da comunidade,
+documentação, maturidade tecnológica e perspectivas de mercado. Com isso, busca-se iden-
+tificar qual tecnologia apresenta maior relevância, sustentabilidade e potencial de inovação no
+desenvolvimento de aplicativos móveis.
+Palavras-chave: Desenvolvimento móvel. Aplicativos multiplataforma. React Native. Flut-
+ter. Kotlin
+ODS: ODS 9 – Indústria, Inovação e Infraestrutura.

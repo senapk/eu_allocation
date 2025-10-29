@@ -1,0 +1,136 @@
+CRIAÇÃO DA IDENTIDADE VISUAL DO WORKSHOP DE TECNOLOGIA DA
+INFORMAÇÃO DO SERTÃO CENTRAL 2025
+Kalmax dos Santos Sousa*
+Beatriz Nascimento de Oliveira**
+Danilo dos Santos Gomes***
+Mariana Pereira da Silva†
+Vitória Ashiley Lopes Ferreira‡
+Rainara Maia Carvalho¶
+RESUMO
+Este artigo apresenta o processo de criação da identidade visual do Workshop de Tecnologia
+da Informação do Sertão Central (WTISC) 2025, evento de extensão anual promovido pelo
+Programa de Educação Tutorial em Sistemas de Informação (PET-SI) da Universidade Federal
+do Ceará, Campus de Quixadá. O desenvolvimento seguiu a metodologia Double Diamond,
+priorizando um processo colaborativo e fundamentado em pesquisa visual. As etapas envolveram
+a definição do tema, a escolha da paleta de cores, a criação do logotipo e o desenvolvimento
+dos materiais gráficos. O resultado é uma identidade moderna e vibrante, que reflete o caráter
+tecnológico do evento e sua conexão com o Sertão Central.
+Palavras-chave: identidade visual. tecnologia. comunicação.
+ODS: Educação de Qualidade
+ABSTRACT
+This paper presents the design process of the visual identity for the 2025 edition of the Workshop
+on Information Technology of the Sertão Central (WTISC), an annual extension event promoted
+by the Tutorial Education Program Information Systems (PET-SI) of the Federal University of
+Ceará, Campus Quixadá. The process followed the Double Diamond methodology, emphasizing
+collaborative and research-based design. The stages comprised the definition of the theme, color
+palette, logo, and graphic applications. The resulting identity blends modernity, technology, and
+regional culture, strengthening the event’s role in linking academia and the job market.
+Keywords: visual identity. technology. communication.
+SDG: Quality Education
+1 INTRODUÇÃO
+O Workshop de Tecnologia da Informação do Sertão Central (WTISC) é uma ati-
+vidade de extensão promovida desde 2008 pelo Programa de Educação Tutorial Sistemas de
+*kalmaxs@alu.ufc.br
+**beatriznascimento@alu.ufc.br
+***danilogomes@alu.ufc.br
+†marianapereira@alu.ufc.br
+‡ashiley@alu.ufc.br
+¶rainara@ufc.br
+2
+Informação (PET-SI) da Universidade Federal do Ceará (UFC), Campus Quixadá. O evento
+tem como principal objetivo promover a difusão de conhecimento sobre as diversas áreas da
+Tecnologia da Informação (TI), criando um espaço de integração entre academia, mercado e
+comunidade (Silva et al., 2023).
+Ao longo de suas edições, o WTISC consolidou-se como um dos eventos mais
+relevantes do Sertão Central, contribuindo para a formação de estudantes e o fortalecimento das
+soft skills e competências técnicas demandadas pelo setor de tecnologia. Em 2025, o evento
+chegou à sua XVIII edição, trazendo o tema “Carreiras Tech: da universidade ao mercado de
+trabalho”, voltado à preparação dos discentes para os desafios e oportunidades do mercado
+profissional.
+Portanto, a equipe de design ficou responsável pela criação da identidade visual que
+representasse o novo tema, valorizando a conexão entre inovação tecnológica e a identidade
+regional de Quixadá. O processo de design adotou a metodologia Double Diamond, proposta
+por (Council, 2005), permitindo uma abordagem iterativa, colaborativa e centrada no público.
+2 DESENVOLVIMENTO
+O desenvolvimento da identidade visual seguiu as quatro etapas principais do Double
+Diamond: Descobrir, Definir, Desenvolver e Entregar. A seguir, são descritos os processos e
+decisões que compuseram cada fase.
+2.1 Descobrir
+As reuniões iniciais ocorreram no início do semestre letivo, meses antes da realização
+do evento (25 a 27 de junho de 2025). Nessa fase, buscou-se compreender o público-alvo e o
+propósito central da edição. Cada integrante do PET-SI foi incentivado a propor temas potenciais,
+que depois foram debatidos e combinados, culminando em votação. O tema escolhido foi
+“Carreiras Tech: da universidade ao mercado de trabalho”, que expressa o compromisso do
+evento com a formação profissional e a inserção dos estudantes no mercado de TI.
+Paralelamente, iniciou-se uma pesquisa de referências visuais em eventos nacionais
+e internacionais de tecnologia, observando tendências cromáticas, tipográficas e estilísticas. O
+objetivo era construir uma linguagem visual moderna, dinâmica e alinhada ao público jovem
+universitário.
+2.2 Definir
+Com base nas referências coletadas, foram elaboradas 22 paletas de cores, cada uma
+composta por três tonalidades, utilizando a ferramenta Coolors7 para geração e visualização. As
+opções foram submetidas à votação entre os membros do PET-SI.
+As oito paletas mais votadas foram reavaliadas em uma reunião, levando em conta
+contraste, legibilidade e originalidade. A paleta vencedora foi composta pelas cores Laranja
+(#FF5C39), Amarelo (#FFC03F) e Roxo (#673FC2) — com o roxo como cor principal, repre-
+sentando uma harmonia de cores baseada no esquema complementar dividido.
+Após a escolha, a equipe realizou o refinamento cromático, ajustando saturações e
+criando subtons para aplicações digitais e impressas, garantindo harmonia entre os materiais
+como consta na Figura 1.
+7https://coolors.co/
+3
+Figura 1 — Style Guide do WTISC 2025.
+Fonte: Elaborado pelo autor
+2.3 Desenvolver
+A etapa de desenvolvimento centrou-se na criação do logotipo e dos elementos
+gráficos complementares. Considerando o tema e a localização do evento, decidiu-se representar
+graficamente a galinha choca, formação rochosa símbolo da cidade de Quixadá, que já apareceu
+anteriormente atrelada à divulgação do evento, integrando-a a ícones que remetem a diferentes
+áreas da tecnologia, como: programação, ciência de dados, design e gestão. Como é apresentado
+na Figura 2.
+Figura 2 — Rascunhos e variações exploradas na criação da logomarca.
+Fonte: Elaborado pelo autor
+Foram produzidas quatro variações de logo, que passaram por votação e refinamento
+até chegar à versão final, equilibrando modernidade, regionalidade e clareza simbólica.
+A identidade foi aplicada a uma variedade de materiais gráficos: camisa oficial,
+4
+Figura 3 — Logotipo final e suas variações cromáticas.
+Fonte: Elaborado pelo autor
+banners, postagens em redes sociais, adesivos e marca-páginas. A camisa foi um dos produtos de
+maior sucesso, com cerca de 132 unidades vendidas, demonstrando a aceitação e o engajamento
+do público com a estética visual do evento.
+Além disso, os marca-páginas foram criados com uma pegada espacial, explorando o
+fato de que Quixadá também é conhecida por ser um polo de relatos de avistamentos de Objetos
+Voadores Não Identificados (OVNIs). Essa escolha ampliou a dimensão simbólica da identidade,
+unindo tecnologia e espaço. Também foram desenvolvidos produtos para a lojinha do evento,
+como adesivos temáticos de tecnologia e bottons dos cursos, que, embora nem todos diretamente
+ligados à identidade visual, reforçaram o caráter jovem e criativo da marca WTISC.
+2.4 Entregar
+A etapa final consistiu na aplicação prática e validação da identidade visual. A
+combinação das cores vibrantes e o uso da galinha choca como ícone principal proporcionaram
+uma comunicação visual coerente e reconhecível. A estética moderna e o conjunto de produtos
+criaram um senso de pertencimento entre os participantes, consolidando a identidade do WTISC
+como símbolo de inovação no Sertão Central. A Figura 4 mostra a aplicação da identidade visual
+durante o evento.
+3 CONSIDERAÇÕES FINAIS
+O processo de criação da identidade visual do WTISC 2025 demonstrou a importân-
+cia de metodologias colaborativas no design aplicado à extensão universitária. O uso do Double
+Diamond permitiu explorar múltiplas possibilidades visuais, validar ideias em conjunto com o
+público e fundamentar decisões com base em pesquisa e experimentação.
+Os resultados mostraram que uma identidade bem construída vai além da estética:
+ela gera engajamento, pertencimento e valor simbólico. As vendas expressivas das camisas, a
+5
+Figura 4 — Aplicação final da identidade visual no contexto do evento.
+Fonte: Elaborado pelo autor
+receptividade dos materiais e a presença marcante das cores nas mídias e produtos comprovam o
+sucesso do projeto.
+Como trabalhos futuros, pretende-se expandir o sistema visual para plataformas
+digitais interativas, criar templates reutilizáveis para futuras edições e documentar o processo
+como referência metodológica para o PET-SI e demais grupos da UFC.
+REFERÊNCIAS
+COUNCIL, Design. The ’Double Diamond’ Design Process Model. [S. l.: s. n.], 2005.
+https://www.designcouncil.org.uk. Accessed: 2025-10-16.
+SILVA, Michel O. et al. WTISC - Workshop de Tecnologia da Informação do Sertão Central:
+descrição e avaliação da experiência dos participantes na edição XVI - 2023. In:
+UNIVERSIDADE FEDERAL DO CEARÁ (UFC). ANAIS do Encontro Universitário da
+Universidade Federal do Ceará. Quixadá: [s. n.], 2023. Campus Quixadá.

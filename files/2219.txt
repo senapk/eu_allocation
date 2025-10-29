@@ -1,0 +1,199 @@
+Da Coleta `a Visualizac¸˜ao Avanc¸ada: Integrac¸˜ao de Dados
+LoRa com FIWARE e Grafana para An´alise Meteorol´ogica
+I. V. S. Silva1, D. B. Assunc¸˜ao1, C. I. R. Bandeira1,
+E. M. G. Stancanelli1, F. H. C. dos Santos Filho1,
+L. G. C. Rˆego2
+1Universidade Federal do Cear´a (UFC) - Campus de Quixad´a
+Caixa Postal 5003 – 63.902-580 – Quixad´a - CE – Brasil
+2Instituto Federal de Educac¸˜ao, Ciˆencia e Tecnologia do Cear´a (IFCE)
+- Campus de Quixad´a – Quixad´a - CE – Brasil
+{isaacvinicius2121, diogoassuncao}@alu.ufc.br
+{carlosigor, elvis.stancanelli, helderhdw}@ufc.br
+gustavo.coutinho@ifce.edu.br
+Abstract. This paper presents the evolution of a LoRa-based meteorological
+monitoring system at the UFC Quixad´a campus. The new architecture integra-
+tes the FIWARE platform for standardized data management and Grafana for
+real-time analytical visualization. Data including precipitation, temperature,
+humidity, and other variables were analyzed, enabling seasonal pattern identi-
+fication and time series persistence. Results demonstrate transmission stability
+and the effectiveness of LoRa-FIWARE-Grafana integration, allowing advanced
+analysis for smart agriculture and sustainable environmental monitoring.
+Resumo. Este artigo apresenta a evoluc¸˜ao de um sistema de monitoramento
+meteorol´ogico LoRa no campus da UFC em Quixad´a. A nova arquitetura inte-
+gra a plataforma FIWARE, para gerenciamento padronizado de dados, e o Gra-
+fana, para visualizac¸˜ao anal´ıtica em tempo real. A an´alise de dados abrangendo
+precipitac¸˜ao, temperatura, umidade e outras vari´aveis permitiu a identificac¸˜ao
+de padr˜oes sazonais e a persistˆencia de s´eries temporais. Os resultados demons-
+tram a estabilidade da transmiss˜ao e a efic´acia da integrac¸˜ao LoRa-FIWARE-
+Grafana, permitindo an´alises avanc¸adas e contribuindo para a agricultura in-
+teligente e o monitoramento ambiental.
+1. Introduc¸˜ao
+O monitoramento clim´atico ´e essencial para a agricultura diante das mudanc¸as clim´aticas
+e da busca por pr´aticas sustent´aveis. Vari´aveis como precipitac¸˜ao, temperatura, umidade e
+vento subsidiam a gest˜ao h´ıdrica e a tomada de decis˜ao [Geoinova 2023]. Nesse contexto,
+soluc¸˜oes de IoT viabilizam automac¸˜ao e acompanhamento em tempo real; entre elas,
+a comunicac¸˜ao LoRa (Long Range) destaca-se pelo longo alcance com baixo consumo
+energ´etico, adequada a ´areas rurais e remotas [AgroThings 2024].
+Dando continuidade a [Silva et al. 2024], implementamos no campus da UFC em
+Quixad´a um sistema que integra sensores meteorol´ogicos a um Registrador de Dados
+CR206 e a um microcontrolador ESP32 TTGO LoRa, validando a coleta e a transmiss˜ao
+de dados. A etapa inicial, por´em, restringia-se `a confirmac¸˜ao de recebimento de frames,
+sem persistˆencia ou an´alise hist´orica. Este trabalho aprofunda a arquitetura ao incorporar
+o FIWARE para gerenciamento padronizado e escal´avel de dados e o Grafana para dash-
+boards e an´alises avanc¸adas. Apresentam-se resultados do primeiro semestre de 2025,
+com identificac¸˜ao de padr˜oes sazonais e evidˆencias de robustez do sistema, gerando in-
+sights aplic´aveis `a agricultura sustent´avel e `a pesquisa em IoT ambiental.
+2. Fundamentac¸˜ao Te´orica
+Esta sec¸˜ao apresenta os fundamentos das principais tecnologias empregadas neste estudo:
+a soluc¸˜ao de comunicac¸˜ao LoRa, a plataforma de gerenciamento de dados FIWARE e a
+ferramenta de visualizac¸˜ao Grafana.
+A tecnologia LoRa (Long Range) provˆe comunicac¸˜ao sem fio na ca-
+mada
+f´ısica,
+permitindo
+enlaces
+de
+longa
+distˆancia
+com
+baixo
+consumo
+energ´etico [Bouguera et al. 2018].
+Sua modulac¸˜ao Chirp Spread Spectrum con-
+fere robustez a interferˆencias.
+O protocolo de rede LoRaWAN ´e respons´avel pela
+comunicac¸˜ao e seguranc¸a na camada MAC [Milarokostas et al. 2022]. Essa combinac¸˜ao
+de longo alcance e eficiˆencia energ´etica torna o LoRa adequado a cen´arios remotos e de
+dif´ıcil acesso, como sistemas de monitoramento ambiental com infraestrutura limitada.
+O FIWARE ´e um middleware aberto para gest˜ao de dados de contexto em IoT,
+baseado no padr˜ao NGSI. Seu n´ucleo, o Orion Context Broker, mant´em em tempo
+real o estado de entidades, enquanto Generic Enablers modulares—IoT Agents e per-
+sistˆencia (Cygnus, QuantumLeap)—viabilizam interoperabilidade em dom´ınios como
+cidades/agricultura inteligentes, Ind´ustria 4.0, energia e edif´ıcios [Barriga et al. 2022].
+Neste trabalho, um IoT Agent traduz mensagens para NGSI, o Orion atualiza o contexto,
+e o QuantumLeap registra s´eries temporais consumidas pelo Grafana, assegurando inte-
+gridade, padronizac¸˜ao e escalabilidade do monitoramento.
+O Grafana ´e uma plataforma open-source para visualizac¸˜ao e an´alise em tempo
+real, com suporte a m´ultiplas fontes (relacionais, s´eries temporais e IoT) e a diversos com-
+ponentes gr´aficos, medidores, tabelas e alertas [Al Fajar and Samijayani 2021]. Neste tra-
+balho, ele se conecta `a camada de persistˆencia do FIWARE, que armazena os dados mete-
+orol´ogicos coletados via LoRa, permitindo monitoramento cont´ınuo de temperatura, umi-
+dade, radiac¸˜ao solar, precipitac¸˜ao e velocidade/direc¸˜ao do vento. Os dashboards favore-
+cem a detecc¸˜ao de tendˆencias e anomalias e subsidiam decis˜oes r´apidas; pela atualizac¸˜ao
+em tempo real, o Grafana ´e essencial em aplicac¸˜oes IoT para acompanhamento do estado
+dos sensores e avaliac¸˜ao eficiente das condic¸˜oes clim´aticas [Nor et al. 2017].
+3. Metodologia
+A metodologia foi organizada em trˆes etapas: (i) recapitulac¸˜ao da arquitetura de hardware
+para coleta e transmiss˜ao, desenvolvida previamente; (ii) detalhamento da nova arquite-
+tura de software para gerenciamento e visualizac¸˜ao (FIWARE + Grafana); e (iii) definic¸˜ao
+do per´ıodo e dos m´etodos de an´alise dos dados meteorol´ogicos coletados.
+O sistema de aquisic¸˜ao descrito em [Silva et al. 2024] baseia-se na estac¸˜ao me-
+teorol´ogica revitalizada no campus da UFC em Quixad´a. O Datalogger CR206 (Camp-
+bell Scientific) lˆe e armazena dados de direc¸˜ao/velocidade do vento (03002 Wind Sentry
+Figura 1. Arquitetura integrada de coleta (esq.) e de gerenciamento (dir.).
+Set), radiac¸˜ao solar (CS300), temperatura e umidade (CS215) e precipitac¸˜ao (pluviˆometro
+52202). Para automac¸˜ao da transmiss˜ao e monitoramento remoto, um ESP32 LoRa TTGO
+SX1276 realiza a leitura serial do CR206 e envia registros via LoRaWAN a um gateway
+local, que agrega os pacotes e os encaminha `a camada de processamento em nuvem.
+A plataforma de software, hospedada em servidor do campus, gerencia o fluxo
+fim a fim: o gateway publica leituras no broker MQTT (Mosquitto); um IoT Agent traduz
+mensagens para NGSI e atualiza o Orion Context Broker; a persistˆencia hist´orica ´e rea-
+lizada por Generic Enablers (e.g., QuantumLeap); e o Grafana consome a base de s´eries
+temporais, assegurando padronizac¸˜ao, escalabilidade e reprodutibilidade aos gr´aficos.
+Para viabilizar hist´orico e an´alise de longo prazo, os dados mantidos pelo Orion
+Context Broker s˜ao persistidos em um banco de s´eries temporais, assegurando a integri-
+dade dos registros e o acompanhamento cont´ınuo das vari´aveis meteorol´ogicas. A seguir,
+o Grafana conecta-se a essa base para visualizac¸˜ao e explorac¸˜ao interativa. Dashbo-
+ards dinˆamicos exibem temperatura, umidade, precipitac¸˜ao e radiac¸˜ao solar, com filtros
+temporais, atualizac¸˜ao em tempo real e correlac¸˜oes entre parˆametros ambientais. Essa
+abordagem favorece a identificac¸˜ao de tendˆencias e anomalias e apoia decis˜oes r´apidas.
+A ´ultima etapa consistiu na an´alise dos dados.
+Delimitou-se uma janela de
+observac¸˜ao de 6 meses. Atrav´es do Grafana foi planejada uma an´alise descritiva para
+identificar padr˜oes sazonais, valores m´edios, m´aximos e m´ınimos, bem como correlac¸˜oes.
+Figura 2. Painel no Grafana com vari´aveis ambientais.
+4. Resultados e Discuss˜oes
+A implementac¸˜ao da nova arquitetura de software, descrita na sec¸˜ao anterior, permitiu a
+superac¸˜ao das limitac¸˜oes do trabalho de 2024. Enquanto o sistema anterior validava ape-
+nas o recebimento de pacotes de dados (frames) no servidor, a integrac¸˜ao com o FIWARE
+e o Grafana habilitou o armazenamento persistente e a an´alise de s´eries temporais dos
+dados meteorol´ogicos. O principal resultado desta evoluc¸˜ao ´e a capacidade de monitorar
+e analisar o hist´orico de dados da estac¸˜ao meteorol´ogica da UFC Quixad´a. A plataforma
+Grafana permite n˜ao apenas a visualizac¸˜ao das vari´aveis clim´aticas ao longo do tempo,
+mas tamb´em disponibiliza an´alises estat´ısticas autom´aticas, como os valores m´ınimos,
+m´aximos e m´edios para cada parˆametro, como ser´a detalhado a seguir.
+Foram analisados os dados referentes a dois per´ıodos representativos do clima lo-
+cal. O primeiro vai de 29 de janeiro a 12 de marc¸o de 2025, caracter´ıstico da estac¸˜ao chu-
+vosa na regi˜ao. A Figura 3 apresenta o painel de monitoramento do per´ıodo, destacando
+a ocorrˆencia de picos de precipitac¸˜ao, temperaturas mais amenas e n´ıveis de umidade
+relativa consistentemente elevados.
+Em contraste, a Figura 4 apresenta os dados coletados entre 25 de setembro e
+17 de outubro de 2025, per´ıodo caracterizado pela baixa pluviosidade t´ıpica da estac¸˜ao
+seca. Observa-se a ausˆencia de precipitac¸˜ao, temperaturas m´edias mais elevadas e reduc¸˜ao
+acentuada da umidade relativa do ar, evidenciando a capacidade do sistema em registrar e
+diferenciar padr˜oes sazonais de forma precisa e cont´ınua.
+Os resultados indicam estabilidade no monitoramento prolongado e confirmam a
+efic´acia da integrac¸˜ao LoRa–FIWARE–Grafana, melhorando a gest˜ao dos dados e subsi-
+diando an´alises clim´aticas e a tomada de decis˜ao em pr´aticas agr´ıcolas sustent´aveis.
+5. Conclus˜ao
+Este trabalho apresentou a evoluc¸˜ao de um sistema de coleta para uma plataforma de
+monitoramento meteorol´ogico robusta e escal´avel. A integrac¸˜ao de FIWARE e Grafana
+a uma estac¸˜ao revitalizada com LoRaWAN superou a limitac¸˜ao de mera confirmac¸˜ao de
+frames, passando a oferecer gerenciamento padronizado de dados, persistˆencia hist´orica
+e visualizac¸˜ao anal´ıtica em tempo real.
+A combinac¸˜ao de hardware legado e middleware moderno mostrou-se alternativa
+de baixo custo e alta eficiˆencia para ambientes rurais com conectividade limitada. Como
+Figura 3. Dashboard: dados meteorol´ogicos de 29/01/2025 a 12/03/2025.
+Figura 4. Dashboard: dados meteorol´ogicos de 25/09/2025 a 17/10/2025.
+pr´oximos passos, a base de dados padronizada viabiliza o uso de t´ecnicas de IA para
+detecc¸˜ao de eventos, gerac¸˜ao de alertas e modelos de previs˜ao, fortalecendo a tomada de
+decis˜ao em tempo real e apoiando a agricultura inteligente.
+Referˆencias
+AgroThings
+(2024).
+Lora
+–
+uma
+soluc¸˜ao
+para
+a
+conectividade
+no
+campo.
+Dispon´ıvel
+em:
+https://agrothings.net/blog/
+lora-uma-solucao-para-a-conectividade-no-campo/. Acessado em
+08 de novembro de 2024.
+Al Fajar, M. C. and Samijayani, O. N. (2021). Realtime greenhouse environment moni-
+toring based on lorawanprotocol using grafana. In 2021 International Symposium on
+Electronics and Smart Devices (ISESD), pages 1–5. IEEE.
+Barriga, J. A., Clemente, P. J., Hern´andez, J., and P´erez-Toledano, M. A. (2022).
+Simulateiot-fiware: Domain specific language to design, code generation and execute
+iot simulation environments on fiware. IEEE Access, 10:7800–7822.
+Bouguera, T., Diouris, J.-F., Chaillout, J.-J., Jaouadi, R., and Andrieux, G. (2018). Energy
+consumption model for sensor nodes based on lora and lorawan. Sensors, 18(7):2104.
+Geoinova
+(2023).
+A
+importˆancia
+das
+estac¸˜oes
+agrometeorol´ogicas
+na
+agricultura.
+Dispon´ıvel
+em:
+https://geoinova.com.br/
+a-importancia-das-estacoes-agrometeorologicas-na-agricultura/.
+Acessado em 08 de novembro de 2024.
+Milarokostas, C., Tsolkas, D., Passas, N., and Merakos, L. (2022). A comprehensive
+study on lpwans with a focus on the potential of lora/lorawan systems. IEEE Commu-
+nications Surveys & Tutorials, 25(1):825–867.
+Nor, R. F. A. M., Zaman, F. H., and Mubdi, S. (2017). Smart traffic light for congestion
+monitoring using lorawan. In 2017 IEEE 8th Control and System Graduate Research
+Colloquium (ICSGRC), pages 132–137. IEEE.
+Silva, I. V. S., Bandeira, C. I. R., Stancanelli, E. M. G., Santos Filho, F. H. C., Rˆego, L.
+G. C., and Aguilar, P. A. C. (2024). Um caso de aplicac¸˜ao da tecnologia lora na coleta
+de dados meteorol´ogicos e integrac¸˜ao com um sistema de monitoramento. Encontros
+Universit´arios da Universidade Federal do Cear´a – Campus de Quixad´a.

@@ -1,0 +1,42 @@
+​Desenvolvimento da Interface de um Aplicativo Educacional com Foco em​
+​Acessibilidade e Mentoria Acadêmica​
+​Autor:​​João Emanoel Moura Pereira​
+​E-mail:​​joaoe866@gmail.com​
+​Orientador:​​Francisco Victor da SIlva Pinheiro​
+​Co-autor:​​Francisco Victor da Silva Pinheiro​
+​Resumo​
+​O​ ​contexto​ ​deste​ ​projeto​ ​reside​ ​na​ ​premente​ ​necessidade​ ​de​ ​promover​ ​a​ ​inclusão​ ​e​
+​combater​ ​a​ ​evasão​ ​no​ ​ambiente​ ​acadêmico,​ ​especialmente​ ​entre​ ​estudantes​ ​com​
+​deficiência,​​um​​grupo​​que​​historicamente​​enfrenta​​barreiras.​​Reconhecemos​​que​​o​​suporte​
+​personalizado​​é​​vital​​para​​garantir​​o​​sucesso​​e​​o​​desenvolvimento​​pleno​​desses​​alunos.​​A​
+​falta​​de​​ferramentas​​integradas​​que​​combinem​​acessibilidade,​​gestão​​de​​estudos​​e​​mentoria​
+​representa​​uma​​lacuna​​significativa​​nas​​políticas​​de​​assistência​​estudantil,​​o​​que​​motivou​​a​
+​criação​ ​desta​ ​solução​ ​inovadora.​ ​O​ ​objetivo​ ​principal​ ​deste​ ​trabalho​ ​é​ ​desenvolver​ ​um​
+​aplicativo​​mobile​​integrado​​que​​ofereça​​ferramentas​​de​​acessibilidade​​digital,​​planejamento​
+​acadêmico​ ​e​ ​mentoria,​ ​visando​ ​apoiar​ ​estudantes​ ​universitários​ ​em​ ​suas​ ​atividades,​
+​promovendo​​inclusão,​​melhor​​desempenho​​acadêmico.​​Também​​consideramos​​a​​relevância​
+​da​ ​mentoria​ ​como​ ​ferramenta​ ​de​ ​desenvolvimento​ ​comportamental​ ​e​ ​profissional,​
+​alinhando-se​​à​​perspectiva​​do​​ciclo​​de​​vida​​do​​estudante​​na​​universidade.​​A​​metodologia​
+​adotada​ ​para​ ​o​ ​desenvolvimento​ ​deste​ ​software​ ​é​ ​de​ ​natureza​ ​aplicada​ ​e​ ​de​ ​caráter​
+​interdisciplinar.​ ​O​ ​processo​ ​se​ ​inicia​ ​com​ ​a​ ​Pesquisa​ ​e​ ​Levantamento​ ​de​ ​Requisitos,​
+​identificando​ ​as​ ​necessidades​ ​dos​ ​estudantes​ ​universitários​​em​​um​​ambiente​​acadêmico​
+​não​​especificado.​​Em​​seguida,​​procedemos​​com​​a​​Pesquisa​​sobre​​as​​Tecnologias​​para​​a​
+​escolha​ ​da​ ​stack​ ​mobile.​ ​As​ ​etapas​ ​subsequentes​ ​envolvem​ ​o​ ​desenvolvimento​ ​dos​
+​módulos​​(gerenciamento​​de​​contas​​e​​disciplinas)​​em​​que​​o​​trabalho​​na​​parte​​do​​Front-end​
+​foi​ ​determinante​ ​para​ ​garantir​ ​uma​ ​Interface​​do​​Usuário​​(UI/UX)​​intuitiva​​e​​acessível.​​Os​
+​principais​ ​procedimentos​ ​e​ ​instrumentos​ ​incluem​ ​a​ ​programação​ ​mobile​ ​e​ ​a​ ​criação​ ​de​
+​funcionalidades​​como​​cadastro,​​login,​​adicionar​​disciplinas,​​adicionar​​atividades​​e​​avisos.​​O​
+​acompanhamento​ ​é​ ​feito​ ​por​ ​meio​ ​de​ ​reuniões​ ​semanais.​ ​Os​ ​resultados​ ​esperados​
+​consistem​ ​na​ ​entrega​ ​do​ ​Aplicativo​ ​de​ ​Gestão​ ​e​ ​Mentoria​ ​Acadêmica​ ​em​ ​sua​ ​primeira​
+​versão​​(v1),​​funcional​​e​​pronto​​para​​testes.​​A​​discussão​​dos​​resultados​​se​​dará​​por​​meio​​da​
+​análise​ ​dos​​Testes​​e​​Avaliação​​de​​Usabilidade,​​que​​medirão​​o​​impacto​​da​​ferramenta​​na​
+​redução​​da​​evasão​​e​​na​​melhoria​​do​​desempenho.​​Esperamos​​comprovar​​que​​a​​integração​
+​das​​funcionalidades​​é​​eficaz​​na​​promoção​​de​​um​​ambiente​​acadêmico​​mais​​equitativo​​e​​na​
+​potencialização​​do​​sucesso​​estudantil.​​Em​​conclusão,​​este​​projeto​​serve​​como​​um​​modelo​
+​replicável​ ​de​ ​tecnologia​ ​assistiva​ ​aplicada​ ​à​ ​educação​ ​superior,​ ​posicionando​ ​a​
+​universidade​ ​como​ ​referência​ ​em​ ​inovação​ ​e​ ​responsabilidade​ ​social.​ ​Ele​ ​não​ ​apenas​
+​oferece​ ​um​ ​suporte​ ​concreto​ ​para​ ​o​ ​aluno,​ ​melhorando​ ​seu​ ​desenvolvimento​ ​e​
+​desempenho, mas também fortalece as políticas institucionais de inclusão.​
+​Palavras-chave:​​Flutter. Interface de Usuário. Aplicativo​​Educacional. Acessibilidade.​
+​Mentoria Acadêmica.​
+​ODS:​​Educação de Qualidade.​

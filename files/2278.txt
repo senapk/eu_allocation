@@ -1,0 +1,168 @@
+ANÁLISE DA ROBUSTEZ DE ENLACES LORA COM TÉCNICAS DE COMBINAÇÃO
+EM CONFIGURAÇÕES SIMO
+Ana Beatriz Leite Damascena*
+Alicia Maria Gualberto Lima**
+Francisco Helder Candido dos Santos Filho***
+Elvis Miguel Galeas Stancanelli†
+RESUMO
+Este artigo avalia o desempenho da transmissão LoRa sob diferentes condições de canal, com
+foco na configuração SIMO (Entrada Única e Múltiplas Saídas), que emprega múltiplas antenas
+receptoras para aumentar a robustez da comunicação. Foi desenvolvida uma ferramenta compu-
+tacional em Python para simular a transmissão e recepção de sinais LoRa sob diferentes modelos
+de canal, incluindo AWGN e Rayleigh, aplicando a técnica de Combinação por Máxima Razão
+(MRC). As simulações confirmaram o ganho teórico esperado em canal AWGN, validando a
+precisão do simulador, e revelaram desempenho superior ao previsto teoricamente em canais
+Rayleigh, demonstrando maior resistência ao desvanecimento por multipercurso. Os resulta-
+dos evidenciam que a diversidade espacial proporcionada pela configuração SIMO aumenta
+significativamente a confiabilidade e a qualidade dos enlaces LoRa. Esses achados reforçam o
+potencial do LoRa em ambientes desafiadores, especialmente para aplicações de Internet das
+Coisas, monitoramento remoto e sistemas críticos que demandam comunicação confiável em
+condições adversas.
+Palavras-chave: LoRa. SIMO. Diversidade espacial.
+ODS: Indústria, inovação e infraestrutura.
+ABSTRACT
+This paper evaluates the performance of LoRa transmission under different channel conditions,
+focusing on the SIMO (Single Input Multiple Output) configuration, which employs multiple
+receiving antennas to enhance communication robustness. A computational tool was developed
+in Python to simulate LoRa signal transmission and reception under various channel models,
+including AWGN and Rayleigh, applying the Maximal Ratio Combining (MRC) technique.
+The simulations confirmed the expected theoretical gain in the AWGN channel, validating the
+simulator’s accuracy, and revealed superior performance compared to theoretical predictions in
+Rayleigh channels, demonstrating greater resistance to multipath fading. The results show that
+the spatial diversity provided by the SIMO configuration significantly increases the reliability and
+quality of LoRa links. These findings reinforce the potential of LoRa in challenging environments,
+particularly for Internet of Things applications, remote monitoring, and critical systems requiring
+reliable communication under adverse conditions.
+Keywords: LoRa. SIMO. Spatial diversity.
+SDG: Industry, Innovation and Infrastructure.
+*anabeatrizlecena@alu.ufc.br
+**aliciamariagl@alu.ufc.br
+***helderhdw@ufc.br
+†elvis.stancanelli@ufc.br
+2
+1 INTRODUÇÃO
+O avanço das redes de comunicação sem fio tem impulsionado a busca por soluções
+que ofereçam maior alcance, robustez e baixo custo para suportar o crescimento exponencial
+de dispositivos conectados na Internet das Coisas (IoT). Nesse contexto, a tecnologia LoRa
+(Long Range) destaca-se pela modulação Chirp Spread Spectrum (CSS), que proporciona alta
+imunidade a interferências e permite a recepção de sinais mesmo em ambientes com propagação
+complexa e ruído elevado (Semtech Corporation, 2025b). Entretanto, o aumento do tráfego e
+os efeitos do multipercurso dificultam a manutenção da qualidade dos enlaces. Portanto, este
+trabalho investiga o desempenho da tecnologia LoRa em diferentes condições de desvanecimento,
+empregando diversidade espacial para compreender como parâmetros do sistema influenciam
+a taxa de erro de bits (Bit Error Rate — BER). (Lima et al., 2024). A pesquisa utiliza uma
+ferramenta computacional desenvolvida para simular e validar o impacto da diversidade espacial
+na robustez do enlace LoRa sob condições realistas de canal.
+2 FUNDAMENTAÇÃO TEÓRICA
+2.1 SIMO E SISO
+A tecnologia SIMO (Entrada Única e Múltiplas Saídas) envolve um transmissor com
+uma antena e múltiplos receptores independentes, que captam o mesmo sinal por diferentes
+caminhos, sofrendo variações distintas devido ao desvanecimento (Mahmood et al., 2018). Já
+a configuração SISO (Entrada Única e Saída Única) utiliza uma única antena transmissora e
+receptora, sendo mais simples, porém mais suscetível a interferências. O principal benefício do
+SIMO é aproveitar a independência dos sinais recebidos para aplicar técnicas de combinação,
+aumentando a confiabilidade da comunicação e reduzindo a taxa de erro de bits.
+2.2 Tecnologia LoRa E LoRaWAN
+O sistema LoRa é composto pela camada física (PHY), responsável pela modulação
+e comunicação de longo alcance com baixo consumo, e pelo protocolo LoRaWAN, que gerencia
+a rede e os dispositivos (Mahmood et al., 2018). A modulação Chirp Spread Spectrum (CSS)
+oferece alta imunidade a interferências e permite a recepção de sinais abaixo do nível de ruído,
+ideal para ambientes com difícil propagação, como áreas urbanas densas ou remotas (Peppas
+et al., 2022). Parâmetros como o spreading factor (SF) aprimoram a sensibilidade e a robustez
+do enlace, garantindo comunicação confiável em diversas aplicações. O protocolo LoRaWAN
+realiza o gerenciamento da camada de rede, incluindo autenticação, segurança e controle de
+dispositivos distribuídos (Semtech Corporation, 2025a), possibilitando soluções eficientes e
+duradouras para aplicações de IoT em larga escala.
+2.3 Canais AWGN E Rayleigh
+A avaliação do desempenho do sistema de comunicação é realizada por meio de
+dois modelos clássicos de canal: AWGN e Rayleigh. O canal AWGN (Ruído Branco Gaussiano
+Aditivo) é utilizado como referência teórica, representando um cenário ideal onde a única
+degradação do sinal é causada pela adição de ruído gaussiano, sem efeitos de desvanecimento.
+Já o canal Rayleigh modela ambientes caracterizados por multipercurso, sem componente
+dominante de linha de visão, refletindo condições reais em ambientes urbanos ou internos com
+múltiplos obstáculos. Esse modelo é fundamental para analisar a robustez das transmissões em
+situações adversas de propagação, onde os efeitos de desvanecimento são predominantes.
+3
+3 METODOLOGIA
+Este trabalho utiliza um simulador de enlace desenvolvido em Python para avaliar o
+desempenho do sistema LoRa em canais AWGN e Rayleigh, aplicando técnicas de diversidade
+espacial na configuração SIMO. Foram definidos parâmetros como faixa de SNR (sinal-ruído),
+spreading factor (SF), largura de banda, número de antenas receptoras e quantidade de símbolos
+processados. Os sinais LoRa foram gerados com modulação Chirp Spread Spectrum (CSS)
+e os canais modelados para representar condições ideais (AWGN) e reais de desvanecimento
+multipercurso (Rayleigh).
+Na recepção, aplicou-se a técnica de Máxima Razão de Combinação (MRC) para
+combinar os sinais das antenas e otimizar a SNR, reduzindo a taxa de erro de bits (BER). A
+BER foi calculada pela comparação entre símbolos transmitidos e recebidos. Os resultados das
+configurações SIMO foram validados comparando-se ao caso SISO, analisando a aderência à
+teoria de ganho por diversidade 10 log10 N, onde N é o número de antenas receptoras.
+4 RESULTADOS
+4.1 Canal AWGN
+Para avaliar o ganho teórico de diversidade, utilizou-se o canal AWGN aplicando
+a técnica de Combinação por Máxima Razão (MRC) com diferentes números de antenas re-
+ceptoras na configuração SIMO. As Figuras 1a e 1b mostram que o aumento de antenas reduz
+significativamente a taxa de erro de bits (BER), conforme a expressão teórica de diversidade
+espacial 10 log10 N. A Figura 1 apresenta as curvas de BER em função da razão sinal-ruído
+(SNR) para diferentes fatores de espalhamento (SFs), confirmando esse comportamento.
+O eixo horizontal representa a SNR, cuja redução (movendo-se à esquerda) indica
+deterioração do sinal, enquanto o eixo vertical mostra a BER, com menores valores representando
+maior precisão de comunicação. A queda consistente da BER com o aumento do número de
+antenas valida o desempenho da técnica MRC no cenário simulado.
+Figura 1 — Desempenho da BER no canal AWGN para a configuração SIMO com N antenas receptoras e
+combinação MRC.
+(a) N = 2
+(b) N = 8
+Fonte: Elaborado pelo autor.
+4
+4.2 Canal Rayleigh
+Após validar o simulador no canal AWGN, conduziram-se simulações no canal
+Rayleigh para avaliar o desvanecimento por multipercurso usando MRC e configurações SIMO
+com várias antenas receptoras. Os resultados superaram a previsão teórica clássica de ganho por
+diversidade, indicando maior robustez frente ao desvanecimento. Esse comportamento é consis-
+tente com a literatura recente, como ilustrado na Figura 3 do artigo Performance Improvement
+of LoRa Modulation with Signal Combining and Semi-Coherent Detection (Nguyen; Nguyen;
+Bedeer, 2021) em que se compara o ganho de diversidade para SF = 10 ao variar o número de
+antenas receptoras de 1 a 4.
+A Figura 2 mostra que as curvas simuladas da ferramenta se alinham aos dados do
+artigo, especialmente no ponto de BER igual a 10−2 para configurações SISO, SIMO 1x2 e 1x4,
+validando o simulador.
+Figura 2 — Desempenho da BER no canal Rayleigh para a configuração SIMO com N antenas receptoras e
+combinação MRC.
+(a) N = 2
+(b) N = 4
+Fonte: Elaborado pelo autor.
+Figura 3 — Taxas de erro de bits (BER) para diferentes detecções em canal AWGN e canal Rayleigh, variando o
+número de antenas (L = 1, 2, 3, 4).
+Fonte: Nguyen et al., (2021).
+5
+5 CONCLUSÃO
+A ferramenta computacional desenvolvida demonstrou boa aderência às teorias
+clássicas no canal AWGN, validando seu uso para simulação precisa em cenários ideais. No
+entanto, os testes em canal Rayleigh superaram as expectativas teóricas, evidenciando maior
+robustez da comunicação em ambientes sujeitos a desvanecimento e multipercurso do que
+o previsto. Mesmo não seguindo a expressão teórica 10 log10 N, a comparação direta com
+outros trabalhos da literatura confirmou a validade dos resultados obtidos, demonstrando que
+o comportamento observado está de acordo com a tendência experimental relatada por autores
+recentes. A ferramenta desenvolvida provou ser flexível, modular e adequada para diferentes
+configurações de simulação, possibilitando a variação de parâmetros como número de antenas,
+Spreading Factor (SF) e SNR, o que amplia seu potencial de uso em estudos futuros.
+Esses achados contribuem para o avanço do conhecimento na área de comunicação
+sem fio de longo alcance, evidenciando as vantagens e limitações do uso de diversidade espacial
+para otimizar a confiabilidade e a eficiência de sistemas baseados em modulação LoRa.
+REFERÊNCIAS
+LIMA, Alicia Maria Gualberto et al. Um Estudo da Diversidade Espacial na Comunicação em
+Redes LPWAN utilizando MIMO e SIMO. In: ENCONTROS Universitários UFC Quixadá.
+Quixadá, CE, Brasil: [s. n.], 2024. Disponível em
+https://www.quixada.ufc.br/evento/encontros-universitarios/.
+MAHMOOD, Aamir et al. Scalability Analysis of a LoRa Network under Imperfect
+Orthogonality. IEEE Transactions on Industrial Informatics, v. 15, n. 3, p. 1–8, 2018.
+NGUYEN, The Khai; NGUYEN, Ha H.; BEDEER, Ebrahim. Performance Improvement of
+LoRa Modulation with Signal Combining and Semi-Coherent Detection. arXiv preprint
+arXiv:2102.11509, 2021. arXiv:2102.11509v2, eess.SP, 22 Jun 2021. Disponível em
+https://arxiv.org/abs/2102.11509.
+PEPPAS, Kostas et al. New Results for the Error Rate Performance of LoRa Systems over
+Fading Channels. Sensors, MDPI, v. 22, n. 9, p. 3350, 2022. DOI: 10.3390/s22093350.
+SEMTECH CORPORATION. LoRaWAN Standard | LoRa. Acesso em: 12 out. 2025. 2025.
+Disponível em https://www.semtech.com/lora/lorawan-standard.
+SEMTECH CORPORATION. Semtech LoRa Technology Overview. Acesso em: 7 out. 2025.
+2025. Disponível em https://www.semtech.com/lora/what-is-lora.

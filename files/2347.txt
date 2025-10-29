@@ -1,0 +1,30 @@
+TÉCNICAS DE AUMENTO DE DADOS BASEADAS EM SÉRIE TEMPORAL
+PARA APRENDIZADO CONTRASTIVO NA DETECÇÃO DE INTRUSÃO
+EM REDES IOT
+Francisca Ariane S. da Silva, Jeandro Mesquita Bezerra
+francisca.silva@alu.ufc.br, jeandro@ufc.br
+RESUMO
+O aumento da complexidade dos ataques em redes de Internet das Coisas (IoT) tem impul-
+sionado a necessidade de sistemas de detecção de intrusão (IDS) mais eficazes e generalizáveis.
+Modelos supervisionados tradicionais exigem grandes volumes de dados rotulados e, por isso,
+têm dificuldade em identificar ataques desconhecidos, como os de dia zero. O objetivo deste
+trabalho é aplicar técnicas de aumento de dados baseadas em séries temporais para aprimorar
+modelos de aprendizado auto-supervisionado voltados à detecção de intrusão em redes IoT.
+O estudo fundamenta-se no conceito de aprendizado auto-supervisionado, em que o modelo
+aprende representações úteis sem a necessidade de rótulos, destacando-se o método contras-
+tivo CLAN (Contrastive Learning using Augmented Negatives), que modela o tráfego benigno
+como uma única distribuição latente. A metodologia proposta envolve a aplicação de técnicas
+de aumento de dados — Permutation, Random Permutation, Window Slicing, Time Warping
+e Window Warping, Weighted DBA (Weighted Dynamic Time Warping Barycenter Avera-
+ging) — sobre amostras benignas do conjunto de dados TON_IoT. Essas transformações serão
+realizadas utilizando a biblioteca Dataugmenter e posteriormente avaliadas em modelos auto-
+supervisionados disponíveis no repositório non_contrastive_SSL_NIDS, o qual implementa
+métodos reprodutíveis como BYOL e SimSiam. Espera-se que o uso dessas técnicas amplie a
+diversidade das amostras benignas e melhore a capacidade dos modelos de distinguir padrões
+normais e anômalos sem depender de rótulos. A etapa seguinte consistirá na integração dessas
+técnicas com o CLAN, para avaliar o impacto do aumento de dados em tarefas contrastivas. O
+trabalho contribuirá para o desenvolvimento de soluções reprodutíveis e robustas de detecção
+de intrusão, com potencial aplicação em redes inteligentes e ambientes IoT de grande escala.
+Palavras-chave: Aumento de dados. Séries temporais. Aprendizado auto-supervisionado.
+CLAN. TON_IoT.
+ODS: Indústria, Inovação e Infraestrutura.

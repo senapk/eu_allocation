@@ -1,0 +1,224 @@
+TECNOLOGIA E DADOS PARA A SAÚDE INDÍGENA NO NORTE DO TOCANTINS:
+PROPOSTA DE UM SISTEMA DE INFORMAÇÃO SOBRE IMUNIZAÇÃO
+Gabriel Al-Samir G. Sales*
+Jose Vinicius E. Dias De Souza**
+Francisco Victor da S. Pinheiro***
+RESUMO
+O trabalho apresenta o desenvolvimento de um sistema web para o Polo Base de Saúde Indígena
+de Tocantinópolis-TO, voltado ao monitoramento da cobertura e do aprazamento vacinal de
+crianças de até 12 meses. Integrado ao SI-PNI, o sistema, construído com FastAPI e React,
+automatiza o processamento e a visualização dos dados, oferecendo uma interface acessível e
+recursos como exportação de relatórios. Os resultados indicam sua viabilidade e aplicabilidade
+em outros contextos da saúde pública.
+Palavras-chave: saúde indígena. imunização. sistema de informação.
+ODS: Saúde e Bem-Estar
+ABSTRACT
+The study presents the development of a web system for the Indigenous Health Base Center of
+Tocantinópolis-TO, aimed at monitoring vaccination coverage and scheduling for children up to
+12 months old. Integrated with the SI-PNI, the system, built with FastAPI and React, automates
+data processing and visualization, providing an accessible interface and features such as report
+export. The results indicate its feasibility and applicability in other public health contexts.
+Keywords: indigenous health. immunization. information system.
+SDG: : Good Health and Well-Being
+1 INTRODUÇÃO
+A eficácia dos programas de imunização, sobretudo em contextos vulneráveis, de-
+pende de sistemas informacionais robustos que viabilizem o monitoramento da cobertura vacinal
+e do aprazamento das doses — indicadores essenciais para detectar lacunas imunológicas e
+orientar estratégias de saúde (World Health Organization, 2020). O Programa Nacional de Imu-
+nizações (PNI), instituído em 1973, consolidou políticas públicas de vacinação e foi responsável
+por avanços como os Sistemas Informatizados de Imunização (SIIs), a exemplo do Sistema de
+Informação do Programa Nacional de Imunizações (SI-PNI), que desde 2010 permite o registro
+nominal dos vacinados e o acompanhamento automatizado das próximas doses (Domingues
+et al., 2015; Departamento de Análise em Saúde e Vigilância de Doenças não Transmissíveis,
+2019).
+Apesar desses avanços, a aplicação prática do SI-PNI em contextos locais ainda en-
+frenta entraves. Em muitos Polos Base de Saúde Indígena (PBIs), como o de Tocantinópolis-TO,
+*gabriel.alsamir@alu.ufc.br
+**joseedsouza@alu.ufc.br
+***victorpinheiro@ufc.br
+2
+o acesso às funcionalidades analíticas é limitado, obrigando as equipes de saúde a realizarem
+cálculos e registros manuais — o que compromete a precisão dos dados e dificulta a visualização
+de tendências vacinais. Esse cenário reforça a necessidade de soluções que promovam a inte-
+roperabilidade entre os sistemas nacionais e as realidades locais, com interfaces amigáveis e
+visualizações compreensíveis (Departamento de Análise em Saúde e Vigilância de Doenças não
+Transmissíveis, 2019).
+Diante disso, este trabalho apresenta a proposta de uma aplicação web voltada ao PBI
+de Tocantinópolis-TO, com o objetivo de integrar-se ao SI-PNI, automatizando o processamento
+de dados vacinais de crianças de até 12 meses e apresentar gráficos e indicadores sobre cobertura
+e aprazamento de forma clara, visual e contextualizada. Como principais contribuições, este
+trabalho apresenta: (i) a proposição de uma aplicação web interoperável com o SI-PNI, voltada
+ao contexto indígena; (ii) a transformação automatizada de dados brutos em indicadores vacinais
+acessíveis; (iii) a demonstração da viabilidade da ferramenta, com potencial de adaptação e
+expansão.
+2 TRABALHOS RELACIONADOS
+Na literatura, observa-se um crescimento de iniciativas voltadas à análise e desenvol-
+vimento de SIIs, com foco em modernização tecnológica e apoio à saúde pública. No entanto,
+ainda são limitadas as propostas que integram interoperabilidade, visualização acessível e apli-
+cabilidade em contextos vulneráveis como os polos de saúde indígena no Brasil. A seguir, são
+apresentados três estudos que dialogam com este trabalho, evidenciando avanços metodológicos
+e lacunas existentes.
+Scharf et al. (2021) discutem os desafios enfrentados pelos SIIs nos Estados Unidos,
+com base em análises conduzidas pelo CDC. O estudo identifica entraves legais e técnicos à
+integração de dados entre jurisdições, como a falta de padronização, infraestrutura deficiente e
+barreiras à interoperabilidade. São apresentados esforços recentes como o Immunization Gateway
+e o uso do padrão HL7, visando superar essas limitações.
+Rahmadhan e Handayani (2023) propõem um protótipo de SII para a Indonésia, com
+foco na informatização de registros ainda majoritariamente em papel. Utilizando a abordagem
+Design Science Research, os autores desenvolvem uma solução com interfaces específicas para
+usuários e profissionais de saúde, avaliando a usabilidade da ferramenta com mais de 300
+participantes. O sistema prevê integração com plataformas nacionais de saúde via o padrão
+FHIR.
+Brooks et al. (2024), em estudo conduzido pela OMS, analisam como diferentes
+países estruturaram SIIs durante a pandemia de COVID-19. A partir de dados do formulário
+OMS/UNICEF (JRF), o estudo identifica avanços em funcionalidades como agendamento,
+lembretes e gestão de estoques, mas também aponta desigualdades tecnológicas entre países,
+sobretudo em contextos de baixa infraestrutura.
+A Tabela 1 resume a comparação entre os trabalhos discutidos. Os critérios de
+análise consideraram: (i) o desenvolvimento de uma solução tecnológica prática; (ii) se há uma
+exploração das funcionalidades, arquitetura ou limitações dos SIIs; (iii) se o estudo discute
+estrategicamente o papel e os desafios desses sistemas na saúde pública; e (iv) se há um enfoque
+na promoção da equidade em saúde digital para populações vulneráveis. Observa-se que, embora
+os estudos discutidos avancem em diferentes frentes, a literatura nacional ainda carece de
+propostas aplicáveis voltadas ao fortalecimento dos SIIs em territórios indígenas.
+3
+Tabela 1 — Comparativo dos trabalhos relacionados.
+Trabalho
+Aplicação
+Prá-
+tica
+Análise Técnica
+dos SIIs
+Explora os Desa-
+fios
+População Vulne-
+rável
+Scharf et al. 2021
+Não
+Sim
+Sim
+Não
+Rahmadhan
+e
+Handayani 2023
+Sim
+Sim
+Não
+Sim
+Brooks
+et
+al.
+2024
+Não
+Sim
+Sim
+Não
+Trabalho proposto
+Sim
+Sim
+Sim
+Sim
+Fonte: Fonte da Tabela
+3 PROPOSTA
+O trabalho propõe o desenvolvimento de um sistema web interativo para o Polo
+Base Indígena de Tocantinópolis-TO, voltado ao acompanhamento da cobertura vacinal e do
+aprazamento de doses em crianças de até 12 meses. A solução integra-se ao SI-PNI, automati-
+zando a coleta e o processamento dos dados vacinais. O acesso será feito via autenticação pelo
+gov.br, garantindo segurança e compatibilidade com os mecanismos oficiais utilizados pelos
+profissionais de saúde.
+A arquitetura da aplicação será baseada em uma comunicação cliente-servidor.
+O back-end será desenvolvido em Python, utilizando o framework FastAPI para realizar as
+requisições à API do SI-PNI e processar os dados recebidos. Esses dados, após validação,
+limpeza e organização, serão estruturados para consumo pelo front-end da aplicação, construído
+em React. Para a exibição visual das informações, a interface utilizará a biblioteca Recharts,
+permitindo a construção de gráficos interativos e responsivos, alinhados às necessidades dos
+usuários finais.
+3.1 Visualização Dos Dados E Funcionalidades Para O Usuário
+As funcionalidades foram definidas com base nas necessidades identificadas junto aos
+profissionais do PBI de Tocantinópolis-TO, com foco na visualização de dados vacinais relevantes
+para a gestão local. A primeira diz respeito à cobertura vacinal, sendo exibida, para cada aldeia,
+a relação entre as vacinas manejadas, a população-alvo, o número de indivíduos imunizados
+e aqueles ainda não vacinados. Essas informações serão apresentadas em formato tabular e
+por meio de gráficos interativos, proporcionando uma visualização rápida e compreensível da
+situação vacinal por imunobiológico e território.
+A segunda envolve o aprazamento de doses. Tendo como base o Calendário de
+Vacinação SBIm Criança – 2024/2025, a aplicação cruzará os dados das doses já administradas
+em crianças indígenas com menos de 12 meses com o esquema vacinal recomendado, calculando
+automaticamente as próximas doses previstas. Os dados serão organizados por aldeia e por
+criança, com destaque para atrasos e intervalos ideais. Adicionalmente, será possível exportar os
+dados processados em formatos apropriados para elaboração de relatórios, apoiando a comunica-
+ção entre o PBI, o Distrito Sanitário Especial Indígena (DSEI) e demais instâncias envolvidas,
+além de subsidiar o planejamento estratégico das ações vacinais.
+Com esse conjunto de recursos, a ferramenta busca transformar dados brutos em
+informações visualmente acessíveis e assertivas, promovendo a usabilidade e a eficiência da
+tomada de decisão no contexto da atenção primária à saúde indígena.
+4
+3.2 Arquitetura Da Solução
+A arquitetura proposta para o sistema é delineada por três pilares: a segurança da
+informação, a modularidade dos componentes e a clara separação de responsabilidades. Esses
+pilares foram definidos com o propósito de garantir manutenibilidade e interoperabilidade com
+os sistemas externos (SI-PNI e gov.br). A Figura 1 mostra os componentes da arquitetura.
+Figura 1 — Diagrama de Componentes do Sistema.
+No front-end a arquitetura segue o padrão arquitetural MVVM (Model-View-ViewModel)
+que separa a lógica de apresentação da interface gráfica em três camadas distintas. A View é a
+camada que contém os componentes visuais com os quais o usuário interage diretamente. Em
+sequência, a camada de ViewModel atua como intermediária entre a interface e os dados. Já o
+Model encapsula os dados e representa o domínio da aplicação, junto com a lógica de negócios e
+validação.
+O back-end, por sua vez, é estruturado em três camadas principais, como apresentado
+na Figura 2. A camada de controladores expõe os pontos de entrada HTTP da aplicação, recebe
+a requisição, processa e valida a estrutura dos dados e, então, repassa os parâmetros estruturados
+para a camada de serviços. A camada de serviços centraliza a lógica do domínio; no caso, ela é
+responsável pelo processamento dos dados clínicos e geração de saídas para o front-end. Por
+fim, a camada de repositório não só é encarregada de se comunicar com a API do SI-PNI e
+receber os dados brutos, como também é implementada como uma Anti-corruption Layer (ACL),
+responsável por adaptar e transformar os dados recebidos, isolando as demais partes do sistema
+de possíveis inconsistências ou mudanças na interface externa do SI-PNI.
+Figura 2 — Definição da Arquitetura em Camadas do Back-end.
+4 CONCLUSÃO
+Este trabalho demonstrou a importância de sistemas de informação especializados
+para o monitoramento da cobertura vacinal e do aprazamento de doses, para crianças de até 12
+meses, com foco no PBI de Tocantinópolis-TO. A proposta responde diretamente aos desafios
+5
+enfrentados no território, como a ausência de ferramentas que permitam uma visualização clara
+dos indicadores vacinais e o alto custo logístico e humano das análises manuais realizadas atual-
+mente. A solução destaca-se por promover a interoperabilidade com o Sistema de Informação do
+Programa Nacional de Imunizações (SI-PNI), seguindo diretrizes semelhantes às discutidas por
+Scharf et al. (2021) e Rahmadhan e Handayani (2023), ao integrar dados nacionais, processando
+dados brutos, estruturando-os e transformando-os em informações compreensíveis.
+Como próximos passos, propõe-se o desenvolvimento completo do sistema e sua
+implantação, com avaliação em ambiente real. A partir dessa experiência, será possível expandir
+a ferramenta para outros PBIs do país, generalizando sua estrutura. Em longo prazo, considera-se
+ainda o desenvolvimento de uma versão ampliada, aplicável a diferentes Polos Base de Saúde no
+Brasil, contribuindo para a modernização dos sistemas de informação e à melhoria da gestão
+vacinal em diversos contextos.
+REFERÊNCIAS
+BROOKS, Donald J. et al. Developing National Information Systems to Monitor COVID-19
+Vaccination: A Global Observational Study. JMIR Public Health and Surveillance, JMIR
+Publications, v. 10, e62657, 2024. DOI: 10.2196/62657. Disponível em
+https://publichealth.jmir.org/2024/1/e62657.
+DEPARTAMENTO DE ANÁLISE EM SAÚDE E VIGILÂNCIA DE DOENÇAS NÃO
+TRANSMISSÍVEIS. Evolução dos sistemas de informação utilizados pelo Programa Nacional
+de Imunizações brasileiro. In: DEPARTAMENTO DE ANÁLISE EM SAÚDE E VIGILÂNCIA
+DE DOENÇAS NÃO TRANSMISSÍVEIS (ed.). Saúde Brasil 2019: uma análise da situação
+de saúde com enfoque nas doenças imunopreveníveis e na imunização. Brasília: Ministério
+da Saúde, 2019. p. 445–484. Disponível em
+https://svs.aids.gov.br/daent/centrais-de-
+conteudos/publicacoes/saude-brasil/saude-brasil-2019-analise-
+situacao-saude-enfoque-doencas-imunopreveniveis-imunizacao.pdf.
+DOMINGUES, Carla et al. Programa nacional de imunização: a política de introdução de novas
+vacinas. Revista Eletronica Gestão Saúde, v. 6, p. 3250, ago. 2015. DOI:
+10.18673/gs.v6i4.22110.
+RAHMADHAN, Muhamad Adhytia Wana Putra; HANDAYANI, Putu Wuri. Integrated
+Immunization Information System in Indonesia: Prototype Design Using Quantitative and
+Qualitative Data. JMIR Formative Research, JMIR Publications, v. 7, e53132, dez. 2023. DOI:
+10.2196/53132.
+SCHARF, Lynn Gibbs et al. Current Challenges and Future Possibilities for Immunization
+Information Systems. Academic Pediatrics, Elsevier, v. 21, 4S, s57–s64, maio 2021. DOI:
+10.1016/j.acap.2020.11.008.
+WORLD HEALTH ORGANIZATION. Global Strategy for Comprehensive
+Vaccine-Preventable Disease (VPD) Surveillance. Geneva: World Health Organization, jun.
+2020. Accessed: 2025-05-11. Disponível em
+https://cdn.who.int/media/docs/default-
+source/immunization/vpd_surveillance/bls20116-ia-global-
+strategy-english.pdf.

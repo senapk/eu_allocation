@@ -1,0 +1,41 @@
+CÉU SERTANEJO: DESVENDANDO OS MISTÉRIOS DO COSMOS – ESTRUTURAÇÃO DE 
+RECURSOS PARA A DIVULGAÇÃO CIENTÍFICA EM ASTRONOMIA 
+Francisco Maurílio Barbosa Freire, Luis Rodolfo Rebouças Coutinho 
+maurilio.miore@alu.ufc.br, rodolforbcoutinho@hotmail.com 
+ 
+RESUMO 
+Céu Sertanejo: Desvendando os Mistérios do Cosmos é um projeto vinculado ao Programa de 
+Iniciação Acadêmica da UFC, organizado pelo professor Luís Rodolfo Rebouças Coutinho, cujo 
+objetivo principal é promover a divulgação científica e a educação básica em astronomia. O projeto 
+utiliza uma abordagem de extensão, baseada na realização de observações noturnas com telescópio 
+e na produção de materiais didáticos , como guias, vídeos educativos e a utilização de softwares 
+planetários, visando engajar a comunidade da UFC do Campus Quixadá e o público leigo em geral. 
+Neste contexto, a função dos bolsistas foi estruturar a base técnica e pedagógica inicial, gerando os 
+recursos essenciais para a execução das atividades práticas e dos encontros abertos ao público. A 
+base conceitual deste trabalho de Iniciação Acadêmica está alinhada à Divulgação Científica, que 
+busca ampliar o acesso e o interesse da comunidade no conhecimento em Astronomia. O 
+desenvolvimento de guias e a análise de softwares têm como foco a aprendizagem prática, 
+fornecendo recursos para o manuseio dos equipamentos e a observação ativa do céu durante os 
+futuros encontros. A metodologia consistiu na execução de três etapas principais de coleta e análise 
+de dados. Primeiramente, foi realizada a análise documental do manual do telescópio, equipamento 
+disponibilizado para o projeto, para elaborar um relatório com a lista de peças e o procedimento de 
+montagem e uso do equipamento, essencial para o planejamento das sessões práticas. 
+Posteriormente, realizou-se o levantamento de vídeos didáticos de Astronomia em plataformas 
+abertas, selecionados com base em critérios de credibilidade, autoria e foco em informações 
+introdutórias para o público leigo. Por fim, desenvolvemos o estudo comparativo de softwares de 
+planetário de código aberto, como o Stellarium e o Cartes du Ciel, com o objetivo de identificar a 
+ferramenta mais adequada para auxiliar nas sessões de observação. Como resultados, o relatório da 
+análise do manual forneceu a base técnica para a primeira sessão de montagem do telescópio. O 
+levantamento de vídeos gerou um acervo para exibição nos encontros com o público. O estudo 
+comparativo dos softwares destacou o Stellarium como o programa ideal para o projeto devido à sua 
+interface amigável e recursos avançados, como catálogo de mais de 850 milhões de estrelas e 
+simulação em tempo real, que facilitam o planejamento e a localização de corpos celestes durante a 
+observação. Em conclusão, as atividades realizadas nesta fase da Iniciação Acadêmica foram 
+fundamentais para a estruturação e operacionalização do Projeto Céu Sertanejo, uma vez que 
+criaram a base técnica e o acervo pedagógico necessários para as atividades de extensão. A partir 
+deste trabalho, o próximo passo do projeto é a execução das sessões de observação e a produção 
+de material didático próprio, promovendo ativamente a divulgação do conhecimento em Astronomia e 
+a interação da comunidade com a ciência. 
+ 
+Palavras-chave: Divulgação Científica. Extensão Universitária. Astronomia 
+ODS: Educação de Qualidade 

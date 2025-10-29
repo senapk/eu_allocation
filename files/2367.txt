@@ -1,0 +1,176 @@
+Semi´otica Embarcada: Avaliac¸˜ao de sistemas embarcados
+atr´aves do M´etodo de Inspec¸˜ao Semi´otica(MIS)
+Jos´e Adrian Nascimento Silva1, Samuel Costa do Nascimento,1
+Danilo dos Santos Gomes1, Ingrid Teixeira Monteiro1
+1Campus de Quixad´a - Universidade Federal do Cear´a (UFC)
+Caixa Postal 5003 – 63.902-580 – Quixad´a - CE – Brasil
+jadriannassilva@alu.ufc.br, samuel@alu.ufc.br
+danilo@alu.ufc.br, ingrid@ufc.br
+Abstract. This article presents a semiotic analysis of two embedded systems
+— specifically, two treadmills — using the Semiotic Inspection Method (SIM)
+to construct the semiotic profile and compare the systems. The methodology
+examines how interaction elements (dynamic, static, and metalinguistic signs)
+on the panel influence the user experience. The results indicate that embedded
+systems, often designed with a focus solely on functionality, may present usabi-
+lity issues when the principles of Semiotic Engineering and Human-Computer
+Interaction (HCI) are not considered. The study highlights the importance of
+applying interface evaluation methods in systems with direct user interaction to
+ensure clarity, efficiency, and a better understanding of the system’s purpose.
+Keywords: Semiotic Inspection Method, SIM, Embedded Systems, signs, HCI.
+Resumo. Este artigo realiza uma an´alise semi´otica de dois sistemas embar-
+cados — especificamente, duas esteiras ergom´etricas — utilizando o M´etodo
+de Inspec¸˜ao Semi´otica (MIS) para construir o perfil semi´otico e comparar os
+sistemas.
+A metodologia investiga como os elementos de interac¸˜ao (signos
+dinˆamicos, est´aticos e metalingu´ısticos) do painel influenciam a experiˆencia
+do usu´ario. Os resultados indicam que sistemas embarcados, frequentemente
+projetados com foco apenas na funcionalidade, podem apresentar falhas de
+usabilidade quando desconsideram princ´ıpios da Engenharia Semi´otica e da
+Interac¸˜ao Humano-Computador (IHC). O estudo ressalta a importˆancia de apli-
+car m´etodos de avaliac¸˜ao de interface em sistemas com interac¸˜ao direta, asse-
+gurando clareza, eficiˆencia e melhor compreens˜ao do prop´osito do sistema pelo
+usu´ario.
+Palavras-chave: m´etodo de inspec¸˜ao semi´otica, MIS, Sistemas Embarcados,
+signos, IHC.
+1. Introduc¸˜ao
+Os sistemas embarcados est˜ao amplamente presentes em dispositivos cotidianos,
+operando de forma dedicada a func¸˜oes espec´ıficas, integrando software e hardware em
+uma ´unica plataforma (WOLF, 2021; HENSCHEN; LEE, 2023). Contudo, muitos priori-
+zam desempenho e funcionalidade, negligenciando a experiˆencia do usu´ario. A Interac¸˜ao
+Humano-Computador (IHC) e a Engenharia Semi´otica buscam suprir essa lacuna, ofe-
+recendo m´etodos que aprimoram a comunicac¸˜ao entre usu´ario e sistema. Entre eles,
+destaca-se o M´etodo de Inspec¸˜ao Semi´otica (MIS), que avalia interfaces por meio da
+an´alise de signos e da definic¸˜ao do perfil semi´otico (BARBOSA; SILVA, 2010). Este
+trabalho aplica o MIS `a an´alise do painel de uma esteira ergom´etrica, examinando seus
+signos (dinˆamicos, est´aticos e metalingu´ısticos) e verificando a coerˆencia entre o design
+e o prop´osito do sistema.
+2. Engenharia Semi´otica e M´etodo de Inspec¸˜ao Semi´otica (MIS)
+A Engenharia Semi´otica, ramo da Interac¸˜ao Humano-Computador (IHC), inter-
+preta sistemas computacionais como mensagens dos projetistas aos usu´arios, nas quais
+cada elemento da interface atua como um signo que orienta o uso (BARBOSA; SILVA,
+2021). Em sistemas embarcados, essa abordagem ´e essencial, pois restric¸˜oes f´ısicas e
+operacionais exigem interfaces claras e eficazes.
+O M´etodo de Inspec¸˜ao Semi´otica (MIS), desenvolvido no contexto da Engenharia
+Semi´otica, avalia como a interface comunica as intenc¸˜oes do projetista, buscando compre-
+ender sua “mensagem” durante a interac¸˜ao (LEIT ˜AO; SOUZA, 2005). O m´etodo classi-
+fica os signos em trˆes tipos: est´aticos (elementos fixos como ´ıcones e r´otulos), dinˆamicos
+(feedbacks e informac¸˜oes vari´aveis) e metalingu´ısticos (mensagens, instruc¸˜oes e avisos
+que explicam o pr´oprio sistema).
+A an´alise consiste em reconstruir a metacomunicac¸˜ao presente nesses signos,
+identificando coerˆencias ou falhas na comunicac¸˜ao projetista–usu´ario. Neste estudo, o
+MIS ´e aplicado `a avaliac¸˜ao dos pain´eis de duas esteiras ergom´etricas, investigando a cla-
+reza, coerˆencia e eficiˆencia comunicativa desses sistemas embarcados.
+2.1. Design de Interac¸˜ao em Sistemas Embarcados sob a ´Otica da Engenharia
+Semi´otica
+Em sistemas embarcados, onde a interac¸˜ao ´e direta e os recursos s˜ao limitados,
+o design deve garantir que a mensagem do projetista seja clara e compreens´ıvel. Esses
+sistemas atuam como meios de metacomunicac¸˜ao, em que o sucesso da interac¸˜ao depende
+da correta interpretac¸˜ao dos sinais visuais, sonoros e t´ateis.
+Frequentemente, o foco t´ecnico resulta em interfaces pouco intuitivas. A En-
+genharia Semi´otica enfatiza que o sistema deve n˜ao apenas funcionar, mas tamb´em
+“comunicar-se” com o usu´ario. Assim, o M´etodo de Inspec¸˜ao Semi´otica (MIS) permite
+avaliar se a metamensagem — a intenc¸˜ao global do projetista transmitida pela interface
+— ´e clara e eficaz, promovendo um design verdadeiramente centrado no usu´ario.
+3. Metodologia
+Este estudo utiliza o M´etodo de Inspec¸˜ao Semi´otica (MIS) para analisar a
+comunicac¸˜ao estabelecida entre o projetista e o usu´ario por meio das interfaces de pain´eis
+de esteiras ergom´etricas, consideradas sistemas embarcados com interac¸˜ao direta. O ob-
+jetivo ´e identificar como os elementos comunicativos (signos) expressam as intenc¸˜oes do
+projetista e se facilitam a compreens˜ao e o uso por parte do usu´ario.
+O procedimento seguiu as etapas propostas por (LEIT ˜AO; SOUZA, 2005),
+adaptadas `as caracter´ısticas dos sistemas embarcados.
+Inicialmente, realizou-se uma
+inspec¸˜ao visual detalhada dos pain´eis para identificar signos est´aticos, dinˆamicos e me-
+talingu´ısticos. Em seguida, cada signo foi analisado quanto ao seu papel comunicativo e
+contribuic¸˜ao para a mensagem global de metacomunicac¸˜ao (metamensagem) do sistema.
+3.1. Processo de Inspec¸˜ao
+A an´alise pelo MIS baseia-se na reconstruc¸˜ao da metamensagem comunicada im-
+plicitamente pelo projetista por meio do sistema. Parte-se da ideia de que todo sistema
+interativo “fala” com o usu´ario, transmitindo pressupostos como: “Eu, design, presumo
+que vocˆe conhece estas func¸˜oes”; “Eu, design, acredito que vocˆe entender´a este s´ımbolo”;
+“Eu, design, fornec¸o estas informac¸˜oes porque julgo que s˜ao ´uteis para o seu objetivo”.
+A clareza e a coerˆencia dessas mensagens foram verificadas comparando os sig-
+nificados transmitidos pelos signos est´aticos, dinˆamicos e metalingu´ısticos.
+Quando
+identificadas inconsistˆencias ou ambiguidades, estas foram consideradas falhas de
+metacomunicac¸˜ao, indicando poss´ıveis problemas de usabilidade e compreens˜ao.
+3.2. Procedimento de An´alise
+A an´alise foi dividida em trˆes etapas principais:
+1. Identificac¸˜ao dos Signos: Observac¸˜ao detalhada de cada painel para reconhecer
+elementos visuais, textuais e de feedback relevantes `a interac¸˜ao.
+2. Classificac¸˜ao dos Signos: Agrupamento dos elementos conforme sua natureza
+semi´otica — est´aticos, dinˆamicos ou metalingu´ısticos — segundo (LEIT ˜AO;
+SOUZA, 2005).
+3. Interpretac¸˜ao da Metacomunicac¸˜ao:
+Reconstruc¸˜ao das metamensagens
+impl´ıcitas em cada tipo de signo, avaliando se as intenc¸˜oes do projetista s˜ao coe-
+rentes com a interpretac¸˜ao esperada pelo usu´ario.
+Essa abordagem possibilitou identificar pontos fortes e fragilidades comunicativas
+nas interfaces, revelando n˜ao apenas problemas de usabilidade, mas tamb´em falhas mais
+profundas na comunicac¸˜ao projetista–usu´ario. Todos os resultados da aplicac¸˜ao do MIS
+nas duas esteiras podem ser encontradas no Google Drive no seguinte1.
+3.3. Comparac¸˜ao entre os Sistemas
+Ap´os as an´alises individuais, os perfis semi´oticos das duas esteiras foram compa-
+rados, evidenciando diferenc¸as na comunicabilidade. A comparac¸˜ao considerou aspec-
+tos como clareza das informac¸˜oes, consistˆencia entre signos, qualidade dos feedbacks e
+adequac¸˜ao da linguagem.
+Com isso, foi poss´ıvel determinar qual sistema apresenta comunicac¸˜ao mais co-
+erente e eficaz entre projetista e usu´ario, al´em de apontar oportunidades de melhoria no
+design de interfaces embarcadas.
+1https://drive.google.com/drive/folders/1_UdK1MqCD6qTEBDHhE3tVcl7XAAAEtpp?
+usp=sharing
+4. Resultados e Discuss˜ao
+A aplicac¸˜ao do M´etodo de Inspec¸˜ao Semi´otica (MIS) nas duas esteiras er-
+gom´etricas revelou diferenc¸as significativas na forma como cada painel comunica as
+intenc¸˜oes do projetista ao usu´ario.
+Na Esteira A, observou-se predominˆancia de signos est´aticos, como r´otulos e
+´ıcones fixos, que indicam claramente as func¸˜oes b´asicas (in´ıcio, parada e velocidade).
+No entanto, a ausˆencia de signos metalingu´ısticos — como mensagens explicativas ou
+instruc¸˜oes — limita a compreens˜ao por usu´arios inexperientes. A metamensagem predo-
+minante sugere: “Eu, design, presumo que vocˆe j´a conhece o funcionamento da esteira”,
+indicando uma comunicac¸˜ao voltada a usu´arios habituados ao equipamento.
+J´a a Esteira B apresenta um conjunto mais equilibrado de signos est´aticos e
+dinˆamicos. O painel fornece feedbacks visuais imediatos e instruc¸˜oes no visor digital,
+al´em de mensagens contextuais que guiam a operac¸˜ao. A metamensagem identificada foi:
+“Eu, design, quero garantir que vocˆe compreenda cada etapa do uso”, evidenciando uma
+abordagem mais centrada no usu´ario.
+Comparando os sistemas, constatou-se que a Esteira B possui maior coerˆencia
+comunicativa e melhor integrac¸˜ao entre signos, reduzindo ambiguidades e favorecendo
+a aprendizagem. Em contrapartida, a Esteira A, embora funcional, depende do conheci-
+mento pr´evio do usu´ario e pode gerar d´uvidas durante o uso inicial.
+De modo geral, a an´alise demonstra que a aplicac¸˜ao do MIS em sistemas embarca-
+dos permite identificar falhas de metacomunicac¸˜ao que n˜ao seriam detectadas apenas por
+m´etodos tradicionais de usabilidade. O m´etodo evidenciou que a clareza e a coerˆencia dos
+signos s˜ao determinantes para a boa experiˆencia de interac¸˜ao, especialmente em sistemas
+com recursos limitados de interface.
+5. Conclus˜ao
+A aplicac¸˜ao do M´etodo de Inspec¸˜ao Semi´otica (MIS) permitiu uma avaliac¸˜ao
+aprofundada da comunicabilidade em sistemas embarcados, especificamente nos pain´eis
+de duas esteiras ergom´etricas. A an´alise revelou que, embora as duas interfaces apre-
+sentem funcionalidades similares e atendam aos requisitos t´ecnicos b´asicos de operac¸˜ao,
+ambas falham em oferecer suporte comunicativo eficaz, especialmente para usu´arios inex-
+perientes. Ao classificar os signos em est´aticos, dinˆamicos e metalingu´ısticos, foi poss´ıvel
+identificar desalinhamentos entre a intenc¸˜ao do projetista e a interpretac¸˜ao do usu´ario. Em
+ambos os casos, predominam suposic¸˜oes sobre o conhecimento pr´evio do usu´ario, resul-
+tando em ausˆencia de explicac¸˜oes expl´ıcitas e signos metalingu´ısticos insuficientes para
+guiar corretamente a interac¸˜ao. Esse cen´ario pode comprometer a seguranc¸a, a eficiˆencia
+e a usabilidade do sistema. A comparac¸˜ao entre as duas inspec¸˜oes reforc¸a a importˆancia
+da Engenharia Semi´otica como abordagem complementar ao design funcional. O MIS
+mostrou-se eficaz ao evidenciar falhas de metacomunicac¸˜ao que n˜ao seriam percept´ıveis
+apenas com testes de usabilidade tradicionais. Assim, conclui-se que a adoc¸˜ao de m´etodos
+semi´oticos na avaliac¸˜ao e desenvolvimento de sistemas embarcados pode contribuir sig-
+nificativamente para a criac¸˜ao de interfaces mais acess´ıveis, claras e seguras, alinhadas `as
+necessidades reais dos usu´arios.
+Referˆencias
+BARBOSA, Simone D. J.; SILVA, Bruno Santana da. Interac¸˜ao
+Humano-Computador. 2. ed. Rio de Janeiro: Elsevier, 2010.
+.
+. 3. ed. Rio de Janeiro: Elsevier, 2021.
+HENSCHEN, Lawrence J.; LEE, Julia C. Embedded Systems Design: Methodologies
+and Issues. Cambridge: Morgan Kaufmann, 2023.
+LEIT ˜AO, Carla F; SOUZA, Clarisse S de. A semiotic inspection method for evaluating
+metacommunication in an interface. In: PROCEEDINGS OF THE 2ND LATIN
+AMERICAN CONFERENCE ON HUMAN-COMPUTER INTERACTION. [S.l.: s.n.],
+2005. P. 126–137.
+WOLF, Wayne. Computers as Components: Principles of Embedded Computing
+System Design. 4. ed. Cambridge: Morgan Kaufmann, 2021. ISBN 9780128186156.

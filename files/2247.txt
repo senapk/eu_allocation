@@ -1,0 +1,205 @@
+ 
+ 
+ 
+FANOUS: A CRIAÇÃO FONTE TIPOGRÁFICA DIGITAL 
+ 
+Thayná de Oliveira Cavalcante1 
+Ianara Sítila Soares Maciel2 
+Laryssa dos Santos Silva3 
+Tarcísio Bezerra Martins Filho4 
+ 
+RESUMO 
+ 
+O projeto Fanous consistiu na criação de uma fonte display inspirada nas lanternas de 
+Ramadã, desenvolvida a partir do conceito “Memórias Acesas”. Seguindo a metodologia de 
+Luiza Falcão (2021), o processo dividiu-se em briefing, experimentação tipográfica e 
+produção. Após o estudo histórico e simbólico do Egito, foram realizados testes manuais e 
+vetorização no Inkscape, seguidos da construção e ajustes no FontForge, com definição de 
+métricas, kerning e glifos complementares. O resultado final apresenta uma tipografia digital 
+autoral que une técnica e expressão cultural, simbolizando luz, memória e tradição egípcia. 
+ 
+Palavras-chave: Design digital. Tipografia digital. Fonte display. Egito. Fanous 
+ODS: 4 Educação de Qualidade 
+ 
+ABSTRACT 
+ 
+The Fanous project consisted of creating a display font inspired by Ramadan lanterns, 
+developed from the concept “Bright Memories.” Following the methodology of Luiza Falcão 
+(2021), the process was divided into briefing, typographic experimentation, and production. 
+After conducting a historical and symbolic study of Egypt, manual tests and vectorization 
+were built in Inkscape, followed by construction and adjustments in FontForge, with the 
+definition of metrics, kerning, and complementary glyphs. The final result presents an 
+original digital typeface that combines technique and cultural expression, symbolizing light, 
+memory, and Egyptian tradition. 
+ 
+Keywords: Digital Design. Digital typography. Display font. Egypt. Fanous. 
+SDG: 4 Quality Education 
+1 OBJETIVOS E MÉTODO 
+A escritora e designer norte-americana Ellen Lupton (2006) ressalta a tipografia como 
+uma ferramenta capaz de ser manipulada pelos seres humanos e, assim, relembra a 
+4 tarcisiobmf@ufc.br 
+3 01laryssasantos@gmail.com 
+2 ianara.maciel@alu.ufc.br  
+1 thaynaocavalcante@gmail.com 
+ 
+ 
+ 
+importância da prensa tipográfica de Johannes Gutenberg para a produção em massa. Nos 
+tempos atuais, a autora afirma que a tipografia acompanha as pessoas em quase todos os 
+lugares, estando presentes na vida delas desde a hora que acordam até quando vão dormir. 
+Diante da importância da área de design tipográfico, no curso de Design Digital, a 
+disciplina de Tipografia, com suporte no uso de metodologias ativas, principalmente na 
+Aprendizagem Baseada em Projetos, propôs a produção de um projeto de tipografia digital a 
+partir do país que cada equipe ficasse responsável por estudar, sendo esta a temática 
+previamente escolhida para a avaliação.   
+Este resumo trata-se, portanto, de um relato de experiência produzido a partir do 
+processo de desenvolvimento do trabalho, este que teve a escolha do tema realizada através 
+de um sorteio dos países, anteriormente escolhidos pelo docente, para os grupos já formados. 
+Com o resultado da dinâmica, o grupo responsável por este trabalho ficou encarregado de 
+desenvolver uma fonte tipográfica a partir das pesquisas acerca do Egito. 
+A metodologia projetual utilizada foi uma adaptação da proposta de criação de fontes 
+desenvolvida pela Luiza Falcão (2021), a qual também se divide em 3 etapas, sendo elas: 
+briefing, design e produção. Na fase inicial, o briefing, devem ser definidas as características 
+da fonte e o escopo do projeto, fazendo-se necessário uma pesquisa e análise prévia, de modo 
+a embasar a equipe na temática em questão e com um repertório visual. 
+Na fase de design, também chamada de experimentação tipográfica, o foco será garantir 
+que as características definidas anteriormente estejam explícitas na fonte e o espaçamento dos 
+caracteres. Recomenda-se que sejam feitas experimentações manuais antes que os desenhos 
+sejam levados ao digital. É apresentado também um mapa de derivação, no qual os caracteres 
+de base para caixa alta são “S, O, H, P e V”, enquanto para caixa baixa, “o, h, p e v”. 
+Na produção, os desenhos vetoriais são importados para o software específico de 
+tratamento de caracteres, onde são feitos os ajustes e testes das métricas e de kerning, assim 
+como, desenvolvidas as funções OpenType. Por fim, faz-se necessário o lançamento da fonte, 
+permitindo a instalação dela nas máquinas e, enfim, o uso para a produção de uma mancha 
+gráfica, uma amostra do tipo. 
+Por fim, é válido ressaltar que a abordagem apresentada pela pesquisadora Luiza Falcão 
+foi pensada para famílias de texto. Sendo assim, as adaptações aplicadas, e orientadas pelo 
+docente na disciplina, auxiliaram os discentes no desenvolvimento de uma fonte display. Tal 
+categoria tipográfica, como explica Falcão (2021) em sua tese, não se limita a critérios de 
+legibilidade, assumindo, por vezes, formas mais expressivas e ousadas cuja principal intenção 
+é ser “vista”, mais do que “lida”.  
+2 BRIEFING 
+A primeira etapa do projeto foi idealizada como a fase teórica e decisiva para o 
+desenvolvimento da tipografia, com o objetivo principal de buscar o aprofundamento sobre o 
+contexto através da análise visual, histórica e identitária do Egito.  
+Partindo de uma análise histórico-cultural, buscou-se compreender como os aspectos 
+simbólicos moldaram a percepção do mundo sobre o país e influenciaram sua representação 
+ 
+ 
+ 
+visual. A elaboração de uma linha do tempo, como metodologia da equipe, garantiu a 
+identificação de marcos significativos, os quais permitiram interpretar a persistência do 
+símbolo da luz como metáfora da vida, espiritualidade e continuidade cultural egípcia. Tal 
+etapa foi complementada com a produção de um moodboard, que sintetizou elementos 
+visuais e reforçou a conexão entre o método projetual e as práticas descritas por Lupton 
+(2006), nas quais a pesquisa imagética e a exploração visual são fundamentais para a 
+definição de estilo e conceito em design gráfico. A partir das discussões e técnicas de 
+brainstorming e rede semântica, emergiu o conceito “Memórias Acesas” para traduzir  a 
+resistência cultural e espiritual do Egito diante das transformações históricas. 
+A adoção de uma fonte display reforçou o caráter expressivo e comunicativo da proposta, 
+permitindo traduzir visualmente o brilho e a intensidade presentes no tema Memórias Acesas. 
+Conforme observa Cazon (2024, p. 40), “as fontes display reconhecem a curta duração do 
+encontro com quem lê e exploram ao máximo a capacidade expressiva da fonte, não 
+precisando respeitar todas as regras de conforto visual na leitura de textos longos”. Dessa 
+forma, a teoria e o resultado das pesquisas se refletem na construção de uma tipografia que 
+busca não apenas comunicar, mas também ressignificar visualmente a memória e a luz como 
+símbolos da identidade egípcia.  
+3 EXPERIMENTAÇÃO TIPOGRÁFICA  
+Com os parâmetros definidos, iniciaram-se os testes manuais nos papéis, experimentando 
+diferentes estilos e traços. Tais experimentações, desde o começo, serviram como modo de 
+verificar a viabilidade de colocar em prática não apenas o conceito geral do projeto, mas 
+também os parâmetros subjetivos e as ideias – ainda em processo de consolidação – do que 
+deveria compor a fonte tipográfica final. Para isso, o grupo optou por cada integrante 
+produzir à mão os caracteres de base para caixa alta, critério definido previamente, de modo a 
+explorar amplamente as possibilidades de criação.  
+Os encontros presenciais foram fundamentais para as escolhas de caminhos a serem 
+seguidos, características que deveriam permanecer ou serem aprimoradas em novos testes, 
+outras que deveriam ser descartadas. Isto é, inicialmente foi planejado que os caracteres 
+deveriam priorizar o comprimento horizontal em comparação com o vertical, porém, após 
+várias práticas, percebeu-se este parâmetro mais como um empecilho que algo propenso de 
+ser aperfeiçoado. Em contrapartida, o eixo diagonal de contraste dos caracteres, critério 
+desejado quando as primeiras experimentações passaram a ser concebidas, passou por 
+polimentos e ajustes até o resultado final. 
+Quando os testes passaram a ser enxergados como uma base sólida para o desenho das 
+demais letras, parte do grupo dedicou-se a realizar o processo de vetorização. Nessa etapa, 
+foram encontradas inconsistências e despadronizações, as quais encararam ajustes 
+significativos. O tratamento de uniformização foi feito com a funcionalidade de linhas de 
+grades do software livre de vetorização Inkscape. Ainda que o foco inicial tenha sido a 
+definição do alfabeto, os números e símbolos encararam o mesmo processo, a 
+experimentação manual e digital. Ainda no software foram desenvolvidos diferentes 
+ 
+ 
+ 
+pangramas, com o intuito de identificar previamente futuros ajustes necessários, como 
+kerning e sidebearing, além da avaliação das proporções e uniformidade dos caracteres. 
+4 PRODUÇÃO 
+A fase de produção iniciou-se com a digitalização dos esboços inspirados nas lanternas 
+de Ramadã e guiados pelo conceito definido no briefing. Os desenhos foram vetorizados no 
+Inkscape, software que permitiu o refinamento das curvas e proporções dos caracteres antes 
+de sua importação para o FontForge, o software livre eleito para a construção sistemática da 
+fonte. As métricas tipográficas foram definidas a partir do quadratim, equilibrando alturas de 
+ascendentes e descendentes e altura de x para garantir harmonia visual. As métricas objetivas 
+priorizadas foram caixa alta, curvas suaves, barra curvada, bojo reto, terminais finos e vértice 
+arredondado; enquanto as subjetivas buscaram transmitir contemporaneidade, sensorialidade, 
+instabilidade, aspecto artesanal e sensação de suspensão, que nortearam o caráter expressivo 
+da tipografia. 
+No FontForge, foram desenvolvidas as etapas de sistematização, ajustes técnicos e 
+implementação dos glifos. Além dos caracteres alfanuméricos, foram incluídos números, 
+ligaturas, caracteres especiais, diacríticos e glifos variáveis. Em relação aos diacríticos, 
+optou-se por vetorizá-los separadamente, para garantir maior controle sobre a altura e o 
+espaçamento entre os elementos. A criação dos glifos variáveis foi um processo intuitivo e 
+criativo, no qual diversas ideias surgidas durante a experimentação foram mantidas até a 
+versão final. O ajuste de espaçamento e kerning exigiu revisões e testes constantes para 
+assegurar equilíbrio óptico entre os caracteres e evitar uma aparência monoespaçada. Após a 
+fase de ajustes, a fonte foi exportada em formato OTF (OpenType Font), permitindo sua 
+instalação e aplicação em diferentes softwares de diagramação e design. 
+O resultado final expressa de forma equilibrada o conceito de “Memórias Acesas”, 
+unindo a técnica e a simbologia das lanternas de Ramadã. O produto final apresenta-se como 
+uma fonte decorativa na medida certa, de legibilidade controlada, curvas suaves e caráter 
+expressivo, refletindo a essência do projeto e o cuidado técnico empregado em todas as 
+etapas da produção. 
+Figura 1 – Tipografia Fanous. 
+Fonte: Desenvolvida pelos autores. 
+ 
+ 
+ 
+ 
+5 CONSIDERAÇÕES 
+Por fim, o desenvolvimento da tipografia “Fanous” evidenciou a importância da pesquisa 
+teórica e experimentação na criação das fontes digitais em geral. A utilização do método 
+proposto por Falcão (2021) mostrou-se eficiente para conduzir todo o processo de forma 
+gradual e organizada. 
+A experiência reforçou o papel da pesquisa visual e simbólica na definição do conceito 
+“Memórias Acesas”. O processo coletivo mediado por ferramentas digitais e técnicas 
+manuais contribuiu para o desenvolvimento de competências técnicas essenciais para o 
+projeto, como o domínio do FontForge, e a compreensão das métricas tipográficas. 
+A fonte está apenas em sua versão regular, ainda não possui variações, como itálico, 
+negrito, ou outras formas de expansão tipográfica. Apesar disso, o projeto sintetiza todo o 
+percurso de pesquisa e criação que foi desenvolvido pela equipe, consolidando uma prática de 
+design consciente, que visa amenizar perspectivas eurocêntricas e utilizar referências 
+culturais não ocidentais. Assim, a “Fanous” reafirma a ideia de que o design tipográfico não 
+precisa ser apenas uma família tipográfica vazia, e sem significado, mas uma forma de 
+transformar pesquisa e cultura em uma expressão visual significativa.  
+ 
+REFERÊNCIAS 
+CAZON, Eduardo. Tipografia e política. Pesquisa em Tipografia, v. 2. Florianópolis, SC: 
+Editora 
+Insular, 
+2024. 
+E-book 
+(PDF). 
+126 
+p. 
+Disponível 
+em: 
+https://tropego.com/wp-content/uploads/2025/05/tipografia-e-politica_ebook.pdf. Acesso em: 
+11 out. 2025. 
+ 
+FALCÃO, Luiza; ARAGÃO, Isabella Ribeiro; COUTINHO, Solange Galvão. A 
+estruturação de um método para a criação de fontes de texto: uma proposta direcionada 
+ao ensino do design de tipos. Estudos em Design, Rio de Janeiro, v. 29, n. 3, 2021. 
+Disponível em: https://estudosemdesign.emnuvens.com.br/design/article/view/1304. Acesso 
+em: 09 out. 2025. 
+LUPTON, E. Pensar com tipos: guia para designers, escritores, editores e estudantes. 
+São Paulo: Cosac Naify, 2006. 
+ 

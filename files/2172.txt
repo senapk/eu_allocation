@@ -1,0 +1,212 @@
+AVALIANDO EXPERIÊNCIA DO USUÁRIO EM JOGOS HÍBRIDOS DE
+STORYTELLING USANDO O HYBRIDGAMEPX
+Guilherme Gamal*
+Mariana Hofer**
+Paulyne Jucá***
+RESUMO
+Jogos híbridos são jogos que misturam componentes físicos ou analógicos com aplicativos
+digitais. Essa mistura cria novos desafios para a avaliação da experiência do jogador nesse tipo
+de jogo. O HybridGamePX foi criado para apoiar o playtest de jogos híbridos. O objetivo deste
+trabalho é apresentar os resultados da avaliação da experiência do jogador em jogos híbridos
+comerciais, principalmente considerando o storytelling. Este artigo é um resumo do artigo
+apresentado no SBGAMES 2025. Esse trabalho utiliza uma abordagem qualitativa baseada em
+playtesting, observação e grupo focal apoiado em entrevista com questionário semi-estruturado
+para avaliar os jogos Destinos e Forgotten Waters. Os resultados demonstram que os jogos
+avaliados possuem uma boa experiência do jogador, que o som e a narração ajudam na imersão
+dos jogadores e que a combinação de aplicativo com jogos de tabuleiro para jogos com forte
+componente narrativo são atrativos. O resultado também ajudou a demonstrar que o uso do
+HybridGamePX foi útil para apoiar a avaliação da experiência do jogador nos jogos híbridos
+selecionados.
+Palavras-chave: Jogos Híbridos, Experiência do Jogador, Playtest, HybridGamePX.
+ODS: Industria, Inovação e Infraestrutura
+ABSTRACT
+Abstract. Hybrid games are games that combine physical or analog components with digital
+applications. This combination creates new challenges for evaluating the player experience
+in this type of game. The HybridGamePX model was developed to support the playtesting of
+hybrid games. The objective of this study is to present the results of an evaluation of player
+experience in commercial hybrid games, with a special focus on storytelling. This paper is a
+summary of the paper presented at SBGAMES 2025. This research adopts a qualitative approach
+based on playtesting, observation, and focus groups supported by semi-structured interviews to
+assess the games Destinies and Forgotten Waters. The results show that the evaluated games
+provide a positive player experience, where sound and narration contribute to immersion, and
+the integration of applications with board games enhances the appeal of narrative-driven games.
+The study also demonstrates that HybridGamePX proved to be a useful tool for supporting the
+evaluation of player experience in the selected hybrid games.
+Keywords: Hybrid Games, Player Experience, Playtest, HybridGamePX.
+SDG: Industry, Innovation and Infrastructure
+*gamalsouzaguilherme@gmail.com
+**marianahofer@alu.ufc.br
+***paulyne@ufc.br
+2
+1 INTRODUÇÃO
+Jogos híbridos podem ter várias definições (Kankainen; Arjoranta; Nummenmaa,
+2017) que podem variar desde jogos que misturam gêneros de jogos diferentes ou jogos que
+misturam culturas diferentes. Esse trabalho considera que jogos híbridos são os jogos que
+combinam partes analógicas ou físicas com partes digitais. Apesar de existirem em menor
+número que jogos não híbridos, existem muitos jogos comerciais que pertencem a esse nicho
+dos jogos híbridos.
+O HybridGamePX (Jucá; Filho; Silva, 2023) é um modelo composto por um conjunto
+de 22 perspectivas e perguntas-guia para auxiliar no planejamento do playtesting de jogos
+híbridos, com foco em jogabilidade e experiência do jogador levando em consideração os
+desafios da hibridade. Uma dessas perspectivas está relacionada ao storytelling.
+Segundo o dicionário Oxford, storytelling é a atividade de contar e ler histórias.
+Estudos recentes destacam a importância da storytelling como fator central na experiência do
+jogador, influenciando tanto a jogabilidade quanto o engajamento emocional (Moser; Fang,
+2015). Em relação aos jogos híbridos, a presença de ferramentas ajuda a realçar e representar o
+tema e a história do jogo através do uso de sons, vídeos e animações (Rogerson; Sparrow; Gibbs,
+2021a).
+Nesse contexto de storytelling, este estudo apresenta os resultados da avaliação
+da experiência dos jogadores usando dois jogos híbridos (Forgotten Waters e Destinos) que
+possuem grande foco em storytelling usando as diretrizes avaliativas do HybridGamePX (Jucá;
+Filho; Silva, 2023). A pesquisa é qualitativa e usou observação e entrevista em grupo para
+coletar os dados sobre a experiência do jogador. Dessa forma, esta pesquisa contribui para o
+entendimento do papel do storytelling nos jogos híbridos e suas implicações para o design de
+futuras experiências interativas. Este artigo é um resumo do artigo apresentado no SBGAMES
+2025 (Hofer et al., 2025).
+2 TRABALHOS RELACIONADOS
+Marinho et al. (2024) avalia a experiência de do jogador em três jogos híbridos (Em
+busca do planeta X, Unlock! e Codenomes) utilizando diretrizes de avaliação fundamentadas no
+modelo HybridGamePX. A pesquisa abrange de forma ampla a interação entre jogadores e jogos
+híbridos, concentrando-se na experiência do usuário e no impacto das ferramentas digitais, sem
+se aprofundar em aspectos relacionados ao storytelling (Marinho; Gama; Jucá, 2024).
+3 JOGOS DE NARRATIVA (STORYTELLING) NO CONTEXTO DE JOGOS HÍBRIDOS
+Definido sob perspectiva de experiência de usuário [Weimin, 2022], jogos narrativos
+tem foco no enredo e no desenvolvimento de personagens, podendo até conter variantes da trama
+principal dependendo da forma como o jogador interage com o todo, sendo assim um grande
+convite a pensar em voz alta e analisar seus adversários.
+Storytelling é um dos oito domínios encontrados nos jogos híbridos comerciais
+(Rogerson; Sparrow; Gibbs, 2021b). No contexto de jogos híbridos, o storytelling pode aprimorar
+e representar os temas e histórias de um jogo e aumentam a imersão, tensão e engajamento
+dos jogadores no jogo (Rogerson; Sparrow; Gibbs, 2021b). O HybridGamePX apresenta 2
+perspectivas relacionadas ao storytelling, uma associada à jogabilidade e outra à experiência do
+jogador. Player Experience – Storytelling e Playability - Storytelling
+3
+4 METODOLOGIA
+A metodologia utilizada durante a pesquisa teve o objetivo de avaliar a experiência do
+jogador no uso dos jogos híbridos selecionados usando playtesting e o modelo HybridGamePX.
+Assim, os passos da metodologia foram: 1) Seleção de jogos híbridos comercialmente disponíveis
+em que os componentes narrativos fossem mais presentes, adequados ao público alvo (estudantes
+universitários familiarizados com jogos e com jogos de narrativa ou de RPG) e, preferencialmente,
+em português; 2) Planejamento do playtest com a formalização dos detalhes do playtest, definição
+do “Por quê?”, “Quem?”, “Onde?”, “O quê?”e “Como?” para cada playtest/jogo. Além disso,
+nesta etapa gerou-se os termos de compromissos adequados para cada jogo; 3) Realização do
+playtest. As sessões de jogos foram executadas e gravadas em áudio e fotografias, buscando
+captar pensamentos em voz alta e até interpretações de personagens como previsto em jogos de
+narrativa. Os dados qualitativos foram coletados pelo método da observação e grupo de foco
+usando um roteiro de entrevista semi-estruturada baseada no HybridGamePX; 4) Elaboração de
+relatório e avaliação final dos resultados, baseado nas observações dos pesquisadores e respostas
+dadas pelos jogadores nas entrevistas.
+5 RESULTADOS
+A presente seção apresenta os principais achados obtidos a partir da execução dos
+playtests, investigando como diferentes perfis de jogadores interagiram com suas mecânicas
+narrativas e seus comportamentos durante a gameplay. Todos os insights captados e premissas
+constatadas serão detalhados a seguir.
+5.1 Avaliação Destinos
+Destinos foi um jogo desbravado em duas vertentes diferentes: uma com versão
+reduzida de participantes altamente familiarizados com jogos na temática de RPG — sendo um
+deles um membro do grupo de pesquisa, infiltrado para captar mecânicas de blefe sobre o jogo
+— e outra partida com versão estendida e participantes fora do público-alvo de RPG.
+Comparando os dois playtests, fica perceptível a diferença de colaboração entre os
+envolvidos. Para participantes mais familiarizados com jogos de RPG, nota-se uma colaboração
+reduzida, onde cada um busca, de fato, apenas desenvolver sua própria história. Em contraste,
+encontramos uma colaboração mais cooperativa no playtest com membros do público geral —
+seja pela não familiaridade com o jogo ou pelo entrosamento ocorrido durante a gameplay, sem a
+malícia de saber que o destino de um influencia no destino do outro. Nesse sentido, foi possível
+observar jogadores trocando dicas sobre suas próprias decisões, com frases como: “E aí, o que
+vocês acham que eu devia fazer?” ou ainda: “Atenção, pessoal, vou soltar o meu item Cavalo
+aqui neste ponto do tabuleiro. Quem passar aqui pode pegar”.
+O jogo solicita que o texto seja lido em voz alta e isso aconteceu em ambos os
+playtests. Mas, o jogo não incentiva a interação direta entre os jogadores. Isso torna a experiência
+mais individual. Mesmo que em alguns momentos os jogadores tenham se apropriado do
+personagem (“Eu sou a bruxa”), aconteceu pouca discussão sobre as descobertas no desenrolar
+da história.
+As miniaturas do jogo pretendem acrescentar ainda mais imersão no jogo, mas elas
+só foram alvo de destaque e curiosidade no playtest com o especialista em RPG. Esse jogador
+tirou um tempo para observar os detalhes das miniaturas tanto do seu personagem quanto dos
+outros personagens do jogo. A miniatura do lobisomem foi a única que ganhou destaque nos
+4
+dois playtests, mas esse é um personagem central da história e é uma miniatura muito maior que
+as demais.
+Durante a entrevista com o público especialista em RPG, constatamos que a mecânica
+mais intrigante foi saber que o jogo guarda um histórico de atos e lugares por onde você passou
+— sendo esta não uma mecânica de consulta, mas algo que proporciona experiências únicas
+a cada jogador que revisita o mesmo local. Já no playtest com o público aberto, captamos
+como mecânica mais atrativa os próprios recursos narrativos do jogo de storytelling, como som,
+imagem e ambientação, além das grandes descobertas e reviravoltas da narrativa.
+5.2 Avaliação Forgotten Waters
+A avaliação de Forgotten Waters foi realizada por meio de dois playtests diferentes:
+Um playtest com cinco estudantes jogadores e/ou mestres de jogos de RPG participaram, além
+de um jogador iniciante, que não tinha experiência prévia com esse tipo de jogo. O segundo
+playtest do jogo foi aberto, isso é, para qualquer tipo de jogador. Por causa disso, cinco jogadores
+familiarizados com jogos de RPG e dois iniciantes participaram do playtest.
+Durante a preparação dos playtests, cada jogador escolheu a ficha de pirata que
+achou mais interessante. Alguns participantes notaram as diferenças mecânicas entre os piratas.
+Entretanto, as diferenças narrativas se sobressaíram e foram responsáveis pelo fator de escolha
+de cada jogador. A partir disso, alguns dos jogadores (no caso, os mais experientes com RPG)
+interpretaram suas ações a partir dos detalhes em suas fichas de piratas, como acontecimentos
+passados na história de seus piratas e também os acontecimentos que ocorriam durante o jogo a
+partir da progressão pessoal de cada um deles em seus objetivos.
+Quando os jogadores entenderam melhor as regras, cada vez mais a narrativa era
+visível. Em alguns momentos, os jogadores até mesmo criavam suas próprias histórias a partir
+da narrativa emergente. Ou seja, os jogadores falavam sobre pessoas, detalhes, lugares que em
+nenhum momento o jogo mencionava. Perto do final do playtest, dois dos jogadores utilizavam
+regras do jogo para decidir quem vencia em pequenas tarefas que eles mesmos determinavam, o
+que é algo muito comum em jogos de interpretação. Portanto, a presença de jogadores experientes
+em RPG permitia uma interação narrativa que provavelmente não seria possível pelas regras
+nativas do jogo.
+Durante a entrevista após o playtest, os jogadores se mostraram mais empolgados
+com a história que estavam contando a partir de seus personagens do que a história principal que
+o jogo contava. No final, a sensação era de que a narrativa é só um enfeite e não impactava nem
+a história principal e nem as regras em volta dos piratas e suas ações.
+6 CONCLUSÃO E TRABALHOS FUTUROS
+Esse trabalho teve como objetivo avaliar os jogos híbridos Destinos e Forgotten
+Waters usando o HybridGamePX com foco em storytelling. Foram realizados 4 playtests com
+públicos distintos como forma de avaliar diferentes aspectos da narrativa desses jogos.
+A partir da aplicação do modelo HybridGamePX na avaliação dos jogos Destinos e
+Forgotten Waters, foi possível observar como diferentes perfis de jogadores interagem com os
+elementos narrativos presentes em jogos híbridos. A pesquisa demonstrou que o storytelling,
+quando bem articulado entre o físico e o digital, contribui de forma significativa para a imersão e
+o engajamento da maioria dos participantes.
+No entanto, também ficou evidente que o impacto da narrativa pode variar de acordo
+com a familiaridade dos jogadores com jogos deste teor. Jogadores experientes tendem a
+interpretar e expandir a narrativa emergente com mais naturalidade e individualidade, enquanto
+5
+jogadores iniciantes valorizam mais os recursos audiovisuais e a ambientação sonora como
+guias da experiência, além de demonstrarem uma colaboração espontânea independente do teor
+colaborativo do jogo.
+Essas observações reforçam a ideia de que o design de jogos híbridos precisa consi-
+derar não apenas a qualidade da narrativa, mas também como ela incentiva ou limita a interação
+entre os participantes. Nesse sentido propomos como trabalhos futuros: A aplicação do Hybrid-
+GamePX em outros tipos de jogos narrativos híbridos, com diferentes temáticas e mecânicas;
+Investigações com públicos mais diversos; Aperfeiçoamento das diretrizes avaliativas do Hybrid-
+GamePX.
+7 AGRADECIMENTOS
+Esse trabalho é fruto de um projeto PIBIC com bolsas financiadas pela Funcap e pela
+Universidade Federal do Ceará. Os autores agradecem à FUNCAP e UFC pelo apoio financeiro
+concedido. Os autores agradecem também a todos os integrantes do grupo de pesquisa Marmota
+Factory.
+REFERÊNCIAS
+HOFER, Mariana et al. Avaliando Experiência do Usuário em Jogos Híbridos de Storytelling
+Usando o HybridGamePX. In: ANAIS do XXIV Simpósio Brasileiro de Jogos e Entretenimento
+Digital. Salvador/BA: SBC, 2025. p. 343–353. DOI: 10.5753/sbgames.2025.10234.
+JUCÁ, Paulyne; FILHO, José Cezar Souza; SILVA, José. HybridGamePX: Uma Proposta de
+Modelo para a Avaliação da Experiência do Jogador no Uso de Jogos Híbridos. In: ANAIS
+Estendidos do XXII Simpósio Brasileiro de Jogos e Entretenimento Digital. Rio Grande/RS:
+SBC, 2023. p. 213–223. DOI: 10.5753/sbgames_estendido.2023.233836.
+Disponível em https://sol.sbc.org.br/index.php/sbgames_estendido/
+article/view/27812.
+KANKAINEN, Ville; ARJORANTA, Jonne; NUMMENMAA, Timo. Games as Blends:
+Understanding Hybrid Games. Journal of Virtual Reality and Broadcasting, Duesseldorf
+University of Applied Sciences, v. 14, n. 4, 2017.
+MARINHO, Breno; GAMA, Mariana A.H.; JUCÁ, Paulyne Matthews. Avaliando a Experiência
+do Jogador em Jogos Híbridos Usando HybridGamePX. In: ANAIS do Simpósio Brasileiro de
+Jogos e Entretenimento Digital (SBGames). [S. l.: s. n.], 2024.
+MOSER, Christopher; FANG, Xiaowen. Narrative structure and player experience in
+role-playing games. International Journal of Human–Computer Interaction, v. 31, n. 2,
+p. 146–156, 2015.
+ROGERSON, Melissa J; SPARROW, Lucy A; GIBBS, Martin R. More Than a Gimmick -
+Digital Tools for Boardgame Play. Proc. ACM Hum.-Comput. Interact., ACM, v. 5, CHI
+PLAY, 2021.
+ROGERSON, Melissa J; SPARROW, Lucy A; GIBBS, Martin R. Unpacking “Boardgames with
+Apps”: The Hybrid Digital Boardgame Model. In: ACM. PROCEEDINGS of the 2021 CHI
+Conference on Human Factors in Computing Systems. New York, USA: [s. n.], 2021. (CHI ’21).

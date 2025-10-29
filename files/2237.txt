@@ -1,0 +1,247 @@
+ 
+ 
+ 
+A CONFECÇÃO DE AVIÕES DE PAPEL COMO ESTRATÉGIA DIDÁTICA PARA O 
+ENSINO DE TESTES DE SOFTWARE 
+ 
+Felipe de Sousa Rodrigues1 
+Jordan Pinheiro Mesquita2 
+Maria Cecília Rodrigues da Silva3 
+Vinicius Duarte dos Santos4 
+William Jardel de Oliveira5 
+Jeferson Kenedy Morais Vieira6 
+ 
+RESUMO 
+ 
+O ensino de Teste de Software, essencial na Engenharia de Software, enfrenta 
+desafios como o baixo engajamento dos alunos e a dificuldade de aplicar teoria na prática. 
+Este artigo apresenta o "Laboratório de Voos", uma prática didática lúdica que usa aviões de 
+papel como analogia ao ciclo de desenvolvimento e teste de software. A pesquisa envolve a 
+adaptação de práticas existentes, aplicação em sala e avaliação da percepção dos alunos. O 
+principal resultado é o método de ensino, com detalhes sobre sua execução e os conceitos 
+abordados. A avaliação mostra que a abordagem aumentou o engajamento e facilitou a 
+compreensão de conceitos-chave. Conclui-se que analogias tangíveis são funcionais para 
+enriquecer o ensino de Teste de Software. 
+ 
+Palavras-chave: Teste de Software. Metodologias Ativas. Gamificação. Ensino de 
+Engenharia de Software. Pesquisa Metodológica. 
+ODS: 4 - Educação de Qualidade. 
+ 
+ABSTRACT 
+ 
+Software Testing education, a key aspect of Software Engineering, often struggles 
+with student engagement and linking theory to practice. This article introduces "Laboratório 
+de Voos", a playful teaching method using paper airplanes to illustrate the software 
+development and testing lifecycle. The research includes adapting existing practices, 
+classroom implementation, and student perception evaluation. The main outcome is the 
+teaching method itself, detailing its use and covered concepts. Results show increased 
+engagement and improved understanding of core testing ideas. Tangible analogies prove to be 
+a functional strategy to enhance Software Testing education. 
+ 
+Keywords: Software Testing. Active Methodologies. Gamification. Software Engineering 
+Education. Methodological Research. 
+SDG: 4 - Quality Education 
+4 viniciusduarte@alu.ufc.br 
+5 william.jardel@alu.ufc.br 
+6 jefersonkenedy@ufc.br 
+3 jordanpinheiro@alu.ufc.br 
+2 cecilia04@alu.ufc.br 
+1 desousafelipe50@alu.ufc.br 
+ 
+2 
+ 
+1 INTRODUÇÃO 
+ 
+O ensino de Teste de Software é crucial na formação de profissionais em 
+Engenharia de Software, pois a qualidade do ensino impacta diretamente sua qualificação 
+(Benitti e Albano, 2023). A natureza abstrata da disciplina, no entanto, dificulta a 
+compreensão quando exposta a métodos tradicionais (Elgrably e Oliveira, 2018). Para superar 
+esses desafios e aumentar o engajamento, metodologias ativas, como atividades lúdicas (jogos 
+e simulações), são eficazes por estimular a colaboração e a resolução de problemas, 
+destacando-se o uso de analogias físicas  (Deterding et al., 2011). 
+Este trabalho propõe uma adaptação dessa prática para o Teste de Software, 
+simulando um ciclo de desenvolvimento em que os alunos constroem um avião de papel e 
+gerenciam seu processo de teste, aplicando conceitos como Teste de Compatibilidade, Linha 
+de Execução, Performance, Carga e Robustez (Myers, Sandler e Badgett, 2011; Bolanowski, 
+Ćmil e Starzec, 2024), garantindo que o produto final atenda aos requisitos. 
+ 
+1.1 Objetivos 
+ 
+O objetivo geral deste estudo é adaptar e avaliar uma prática didática baseada na 
+construção de aviões de papel para o ensino de conceitos fundamentais de testes de software. 
+Especificamente, busca-se identificar e adaptar uma prática de ensino da área de Engenharia 
+de Software ao contexto particular de Teste de Software, aplicá-la em um ambiente real de 
+sala de aula com alunos de um curso de graduação e, por fim, avaliar a percepção desses 
+alunos quanto à efetividade da atividade como ferramenta de aprendizagem. 
+ 
+2 METODOLOGIA 
+ 
+A pesquisa foi organizada em cinco etapas sequenciais para assegurar o 
+desenvolvimento e avaliação da prática didática. Inicialmente, realizou-se uma revisão 
+bibliográfica para identificar práticas ativas consolidadas no ensino de engenharia de 
+software, constatando-se que a dinâmica do “avião de papel” é amplamente utilizada para 
+ilustrar modelos de ciclo de vida (Frydenberg e Yates, 2018), servindo como base para 
+adaptação. A prática original foi redesenhada com foco nos processos de teste, simulando 
+cinco tipos (Compatibilidade, Linha de Execução, Performance, Carga e Robustez) em uma 
+progressão cumulativa que reflete testes incrementais em projetos de software. Para avaliar a 
+proposta, aplicou-se um teste piloto com grupo reduzido, coletando feedbacks orais sobre 
+viabilidade e engajamento, o que levou à reformulação de práticas e aprimoramento das 
+regras. A dinâmica foi então aplicada à turma do primeiro semestre de Engenharia de 
+Software da Universidade Federal do Ceará – Campus Quixadá, dividida em 8 equipes de 6 
+integrantes, sendo conduzida até que uma equipe completasse todos os testes ou durante 30 
+minutos, vencendo aquela com maior número de testes bem-sucedidos. Ao final, os dados 
+foram coletados via questionário eletrônico acessado por QR Code, com cinco questões em 
+escala Likert (de 1 – muito insatisfeito a 5 – muito satisfeito), avaliando aspectos como 
+organização da dinâmica e distribuição de materiais. 
+ 
+3 REFERENCIAL TEÓRICO 
+ 
+3.1 Testes de Software  
+ 
+Na Engenharia de Software, o Teste de Software é um processo essencial que 
+ 
+3 
+consiste em executar um programa para identificar falhas e verificar se ele atende aos 
+requisitos (Myers, Sandler e Badgett, 2011). Esses testes avaliam confiabilidade e 
+desempenho antes da liberação ao usuário. Entre os principais tipos estão: teste de 
+performance, que mede tempo de resposta e uso de recursos; teste de carga, que analisa o 
+comportamento sob muitos usuários; teste de robustez, que verifica a resistência a falhas e 
+condições extremas; e teste de compatibilidade, que avalia a funcionalidade em diferentes 
+ambientes e plataformas (Bolanowski, Ćmil e Starzec, 2024). 
+ 
+3.2 Práticas Ativas no Ensino de Engenharia de Software 
+ 
+O ensino de Engenharia de Software enfrenta o desafio de integrar teoria e prática. 
+Prikladnicki et al. (2009) apontam que aulas tradicionais, centradas no professor, raramente 
+atendem às necessidades da área, enquanto métodos centrados no aluno promovem maior 
+motivação e aplicação dos conceitos. Nesse cenário, o ensino evolui de um modelo expositivo 
+para abordagens ativas, com o aluno como protagonista. 
+Entre essas abordagens está a Aprendizagem Baseada em Problemas (PBL), na 
+qual, segundo Wood (2003), grupos de alunos usam um problema como ponto de partida para 
+definir objetivos de aprendizado, estimulando autonomia e colaboração. Outra estratégia é a 
+Gamificação, definida por Deterding et al. (2011) como o uso de elementos de jogos em 
+contextos não lúdicos para aumentar o engajamento. Na educação, essa técnica visa motivar 
+os alunos e tornar conceitos abstratos mais acessíveis. 
+ 
+3.3 O Ensino de Teste de Software com Jogos 
+ ​
+ 
+A natureza abstrata dos conceitos de teste de software apresenta um desafio 
+pedagógico. Elgrably e Oliveira (2018) apontam que, embora o uso de jogos seja eficaz para 
+aumentar a motivação, sua implementação requer um planejamento cuidadoso para equilibrar 
+o engajamento e o aprendizado. Elementos como pontuação e avatares são recorrentes e 
+podem aumentar a imersão, mas um foco excessivo em competição, por meio de rankings, 
+pode reduzir a motivação intrínseca de alguns alunos. Abordagens que transcendem a aula 
+expositiva, como o uso de jogos e atividades lúdicas, surgem como uma estratégia eficaz para 
+traduzir ideias como cobertura de código e casos de teste para um formato de fácil 
+assimilação. Essas práticas permitem que os alunos vivenciem um processo de descoberta, 
+erro e correção de forma controlada e engajadora, internalizando o ciclo de teste de maneira 
+mais intuitiva. 
+ 
+3.4 A Analogia dos Aviões de Papel em Processos de Software 
+  
+O uso de simulações físicas para ensinar gestão é uma estratégia pedagógica 
+reconhecida em áreas como administração e construção civil (Sánchez et al., 2023). Nesse 
+cenário, a produção de aviões de papel funciona como metáfora eficaz e acessível para 
+simular sistemas produtivos complexos. 
+Na tecnologia da informação, essa analogia é usada para ensinar e comparar 
+metodologias de desenvolvimento de software. Frydenberg e Yates (2018) mostram como a 
+atividade evidencia as diferenças entre os modelos Waterfall e Ágil. No Waterfall, há 
+organização em silos, comunicação limitada e fluxo sequencial. Já no Ágil, as equipes atuam 
+colaborativamente em ciclos curtos (sprints), com feedback constante e melhorias contínuas. 
+A dinâmica concretiza conceitos como “fluxo de trabalho”, “entrega de valor”, “iteração” e 
+“gargalos”, facilitando a compreensão prática dos modelos. 
+ 
+ 
+4 
+4 RESULTADOS 
+ 
+ 
+4.1 A Prática “Laboratório de Voos” 
+ 
+A prática consiste em uma dinâmica de grupo que simula o processo de teste de 
+um produto (o avião de papel). Para a sua aplicação, são necessários materiais de baixo custo 
+como cartolina, folhas A4, encartes de jornal, clipes de papel, canetas e um conjunto de 
+“cartas de teste”. O procedimento inicia-se com a divisão da turma em equipes (sugere-se 8 
+equipes de 6 integrantes) e a disposição dos materiais em uma mesa central, permitindo que 
+cada grupo escolha seus “recursos”. As equipes têm um tempo determinado para selecionar o 
+tipo de papel e um modelo de avião a ser construído. Em paralelo, um espaço de teste é 
+delimitado, simulando uma pista de pouso com alvos. Cada equipe conta com um mediador, 
+que gerencia os materiais e a distribuição das cartas. A essência da dinâmica reside na 
+implementação de testes progressivos e cumulativos, simulando o conceito de testes 
+incrementais. Uma nova carta, contendo o próximo desafio, só é entregue pelo mediador após 
+a equipe comprovar que seu avião passou com sucesso no teste anterior, sem invalidar os 
+critérios dos testes já superados. O Apêndice A apresenta detalhadamente a estrutura da 
+dinâmica, incluindo os objetivos pedagógicos, os materiais necessários, as regras do jogo e a 
+descrição das cinco etapas de teste (Compatibilidade, Linha de Execução, Performance, Carga 
+e Robustez), permitindo sua replicação por outros docentes. 
+ 
+4.2 Resultado da Avaliação 
+ 
+A prática “Laboratório de Voos” mostrou-se uma alternativa de baixo custo e 
+elevada efetividade, proporcionando uma abordagem lúdica que aproxima a teoria da 
+realidade dos discentes. A análise dos resultados quantitativos apresentados no Gráfico 1 
+evidencia uma ampla aceitação da metodologia aplicada. As médias obtidas nos quesitos 
+avaliados – Satisfação, Organização, Instruções, Interação e Materiais – variaram entre 4,98 e 
+5,00, indicando um nível de excelência na percepção dos participantes. Destaca-se que 95% 
+dos alunos atribuíram notas iguais ou superiores a 4 à clareza das instruções, reforçando a 
+efetividade comunicacional da dinâmica. Esses resultados demonstram o potencial da prática 
+como uma estratégia inovadora e eficaz no processo de ensino-aprendizagem em disciplinas 
+de Testes de Software, especialmente por promover engajamento, organização e qualidade nos 
+recursos utilizados. 
+ 
+Gráfico 1 – Notas de avaliação da prática de ensino de 
+Testes de Software Usando Aviões de Papel 
+ 
+Fonte: elaborado pelos autores. 
+ 
+5 
+ 
+5 CONCLUSÃO 
+ 
+Este estudo desenvolveu e avaliou o método ativo "Laboratório de Voos" para o 
+ensino de Teste de Software, usando aviões de papel como ferramenta lúdica, acessível e 
+eficaz. A prática engajou os alunos e facilitou a compreensão de conceitos como performance, 
+carga e robustez, aproximando teoria e prática. Além de oferecer aos educadores uma 
+abordagem concreta e replicável, o trabalho reforça o valor das metodologias ativas e da 
+gamificação no ensino técnico. Sua principal contribuição é a formalização de uma dinâmica 
+adaptada ao contexto de testes, validada positivamente e com potencial de aplicação em 
+turmas maiores e diferentes instituições. Futuras pesquisas podem explorar sua adaptação para 
+outros tópicos de qualidade de software ou ambientes corporativos. 
+ 
+REFERÊNCIAS 
+ 
+BRITTO, Nathalino P; ALBUQUERQUE, Adriano B; FURTADO, Elizabeth S; et al. Potencializando 
+o Engajamento no Ensino de Engenharia de Software e Requisitos: Relatos de Experiências com a 
+Dinâmica Fábrica de Aviões. Anais do Workshop de Informática na Escola (WIE), v. 30, p. 
+91–100, 2024. 
+ 
+FRYDENBERG, Mark; YATES, David J ;  KUKESH, Julie S. Sprint, Then Fly: Teaching Agile 
+Methodologies with Paper Airplanes. Information Systems Education Journal, v. 16, n. 5, p. 22–36, 
+2018. 
+ 
+PRIKLADNICKI, Rafael. Ensino de Engenharia de Software: Desafios, Estratégias de Ensino e 
+Lições Aprendidas. FEES-Fórum de Educação em Engenharia de Software. 
+SÁNCHEZ, Omar; REVUELTA, María P.; GÓMEZ-CABRERA, Adriana; et al. Paper Planes for 
+Teaching Construction Production Systems Based on Lean Tools: Continuous Improvement Cells and 
+5S. Buildings, v. 13, n. 2, p. 558, 2023. 
+ 
+WOOD, D. ABC of Learning and Teaching in medicine: Problem Based Learning. BMJ, v. 326, n. 
+7384, p. 328–330, 2003. 
+ 
+SILVA, Gabriel Afonso Pantoja da; OLIVEIRA, Sandro Ronaldo Bezerra; SOUZA ELGRABLY, 
+Isaac. Ensino e Aprendizagem de Testes de Software a partir do uso de Jogos: Uma Revisão 
+Sistemática da Literatura. In: XXXIII Workshop sobre Educação em Computação (WEI 2025), 20 
+jul. 2025. Anais do XXXIII Workshop sobre Educação em Computação (WEI 2025). p. 1-13. 
+ 
+MYERS, Glenford J; SANDLER, Corey ; BADGETT, Tom. The Art of Software Testing. 3. ed. 
+Hoboken, N.J.: John Wiley & Sons, 2011. 
+ 
+BOLANOWSKI, Marek; ĆMIL, Michał ;  STARZEC, Adrian. New Model for Defining and 
+Implementing Performance Tests. Future Internet, v. 16, n. 10, p. 366, 2024. 
+ 
+APÊNDICE A – APRESENTAÇÃO DA DINÂMICA PARA O ENSINO DE TESTE DE 
+SOFTWARE 
+ 
+Disponível em: https://doi.org/10.5281/zenodo.17393705 
+ 

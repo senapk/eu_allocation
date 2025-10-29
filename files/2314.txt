@@ -1,0 +1,193 @@
+O DESIGN PUNITIVO E RECOMPENSADOR DE DARK SOULS
+Clidenor Lopes Martins Filho*
+Pedro Altino Oliveira Mesquita**
+Marcelo Martins***
+RESUMO
+O jogo Dark Souls (2011) é amplamente conhecido por seu design punitivo, o que pode parecer
+contraditório, uma vez que proporciona uma experiência recompensadora ao jogador. Este artigo
+tem como objetivo investigar como as mecânicas de punição dentro do jogo se transformam em
+recompensas na experiência do jogador, por meio de uma análise fundamentada em conceitos
+de game design e nas teorias psicológicas do Fluxo e da Autodeterminação. A investigação
+considera elementos como os sistemas de Checkpoints e o design de chefes. Os resultados
+indicam que a punição desempenha um papel essencial no engajamento do jogador, atuando
+como um mecanismo de aprendizado e satisfação. Essa relação entre desafio e recompensa
+explica parte do sucesso do jogo e seu impacto na indústria. O estudo evidencia como teorias de
+áreas distintas podem ser aplicadas ao game design, fortalecendo a ponte entre teoria e prática na
+análise de jogos digitais.
+Palavras-chave: Dark Souls; Game Design; Teoria do Fluxo; Autodeterminação; Dificuldade.
+ODS: 4 - Educação de qualidade.
+ABSTRACT
+The game Dark Souls (2011) is widely known for its punishing design, which may seem
+contradictory, as it provides a rewarding experience for the player. This article aims to investigate
+how punishment mechanics within the game transform into rewards in the player’s experience,
+through an analysis based on game design concepts and the psychological theories of Flow and
+Self-Determination. The investigation considers elements such as checkpoints systems and boss
+design. The results indicate that punishment plays an essential role in player engagement, acting
+as a mechanism for learning and satisfaction. This relationship between challenge and reward
+explains part of the game’s success and its impact on the industry. The study highlights how
+theories from different areas can be applied to game design, strengthening the bridge between
+theory and practice in digital game analysis.
+Keywords: Dark Souls; Game Design; Flow Theory; Self-Determination; Difficulty.
+SDG: 4 - Quality Education.
+1 INTRODUÇÃO
+No ano de 2011, a indústria dos jogos foi influenciada pela publicação de Dark
+Souls. O jogo da FromSoftware aprimorou as mecânicas do seu antecessor, Demon’s Souls, e
+se consolidou com um game design punitivo e marcante. Desafiando as convenções da época,
+*clidenorlopesmartinsfilho@gmail.com
+**pedroalt@alu.ufc.br
+***martins2016eng@gmail.com
+2
+seu estilo de jogo força o jogador a morrer constantemente, perder suas "souls"(almas), que são
+recursos utilizados como moeda de troca, e refazer todo o caminho a partir do último ponto de
+controle.
+A partir disso, surgem as questões centrais: como um jogo projetado sobre a falha do
+jogador alcançou tanto sucesso e se tornou um marco de inspiração para a indústria? E de que
+maneira ele consegue transformar essa frustração em uma profunda sensação de recompensa?
+Com base nessas perguntas, este artigo analisará os fatores que permitem que as
+mecânicas punitivas de Dark Souls resultem em uma experiência recompensadora, explicando
+seu consequente sucesso. Para argumentar essa tese, o artigo aprofundará conceitos de game
+design, como sistemas de Checkpoints e o design de chefes, além da psicologia, investigando
+como as punições geram um sentimento de satisfação no jogador.
+2 DESENVOLVIMENTO
+Em uma entrevista realizada pela Sony em 2011, Hidetaka Miyazaki, diretor do jogo,
+é questionado por Sid Shuman sobre como tornar o jogo difícil sem ser punitivo e sem levar o
+jogador a desistir devido à frustração. Ele responde que a intenção da equipe, quando um jogador
+morre, é que isso o faça pensar na possibilidade de utilizar uma estratégia diferente para cumprir
+seu objetivo. “Não criamos um jogo em que os jogadores que reagem rapidamente ou apertam
+botões rapidamente sejam melhores do que os outros”, finaliza o diretor.
+Então, o jogo foi elaborado de maneira a oferecer aos jogadores diferentes formas
+de solucionar um problema, tanto pela variedade de opções de combate quanto, principalmente,
+pelas suas mecânicas e pela maneira como o jogador as utilizará.
+2.1 Mecânicas
+Ao contrário de jogos que utilizam checkpoints automáticos, Dark Souls opera de
+outra forma: a utilização de checkpoints manuais. Ao longo do jogo, o jogador pode encontrar
+fogueiras espalhadas pelos mapas, que servem como um refúgio do mundo hostil que cerca o
+seu personagem. Ao descansar nessas fogueiras, o item de cura principal, o "Frasco de Estus",
+é reabastecido e seu ponto de retorno após a morte é movido para a última fogueira na qual
+descansou, com as seguintes desvantagens: os inimigos comuns que ele possa ter derrotado até
+sentar-se na fogueira são restaurados e ele não pode descansar na fogueira com inimigos muito
+próximos. Então, caso o jogador busque um momento para se tranquilizar e pensar, ou queira
+evitar uma grande perda de progresso causada por uma morte, ele deve considerar os riscos antes
+de explorar o mapa, o que o induz a planejar seus movimentos.
+Além disso, uma vez que Dark Souls opera como um jogo de ação-RPG (Role-
+Playing Game, ou "jogo de interpretação de papéis"), ele pauta a evolução do personagem
+por meio do aumento de seu nível. Para isso, são utilizadas souls coletadas dos inimigos
+enfrentados durante o jogo, podendo também ser utilizadas para a compra de itens de alguns
+vendedores, constituindo o sistema monetário do jogo. Caso o personagem morra, as souls
+que ele possuía ficam caídas no lugar em que isso aconteceu, oferecendo uma oportunidade
+ao jogador de conseguir recuperar o seu progresso; porém, se ele morrer mais uma vez sem
+coletá-las, elas são perdidas para sempre. Além disso, a cada nível que o jogador aumenta, o
+número de souls necessárias para evoluir também aumenta, induzindo-o a pensar melhor antes
+de executar sua jornada. Assim, cabe ao jogador executar da melhor forma aquilo que planejou,
+recompensando-se com o sucesso de seu objetivo.
+3
+2.2 A Psicologia Da Recompensa: A Teoria Do Fluxo E A Autodeterminação
+Para compreender como um jogo de mecânicas punitivas como Dark Souls consegue
+manter o jogador profundamente absorto, é fundamental analisar a experiência por meio da
+Teoria do Fluxo (Flow Theory). Proposta pelo psicólogo Mihaly Csikszentmihalyi (CSIKS-
+ZENTMIHALYI, 1990), esta teoria descreve o "fluxo"como um estado de imersão total e foco
+energizado em uma atividade. Para que esse estado seja alcançado em um jogo, certas condições
+são necessárias. Dentre elas, este trabalho focará na análise de quatro componentes essenciais:
+uma atividade desafiadora que exige habilidade, a clareza dos objetivos, o feedback direto e a
+sensação de controle.
+Para complementar essa análise, recorreremos também à Teoria da Autodetermi-
+nação (TAD), dos psicólogos Edward Deci e Richard Ryan (RYAN; DECI, 2000). Esta teoria
+aprofunda o entendimento da motivação humana, explicando que o engajamento e a satisfa-
+ção (sentimentos presentes no estado de fluxo) surgem quando três necessidades psicológicas
+universais são atendidas:
+1. Competência: A necessidade de sentir-se eficaz e capaz de superar desafios.
+2. Autonomia: A necessidade de sentir que suas ações são voluntárias e que se tem controle
+sobre as próprias escolhas.
+3. Relacionamento: A necessidade de sentir-se conectado a outros.
+A partir da TAD, podemos classificar a motivação em extrínseca (quando uma
+atividade é realizada em troca de uma recompensa externa, como um item no jogo) e intrínseca
+(quando a atividade é realizada pelo puro prazer que ela proporciona, como a alegria da desco-
+berta). Dark Souls, como será argumentado, é mestre em satisfazer as três necessidades básicas e
+em equilibrar os dois tipos de motivação, criando uma experiência psicologicamente poderosa.
+2.3 A Atividade Desafiadora Que Exige Habilidade
+Dark Souls ensina deliberadamente apenas o básico ao jogador, uma filosofia de
+design resumida pelo diretor Hidetaka Miyazaki em uma entrevista (PLAYSTATION, 2011):
+"Não queremos que os jogadores aprendam passo a passo; queremos apenas que eles passem do
+primeiro passo."Esta frase representa a essência do jogo, projetado para ser um desafio severo,
+no qual o jogador é deixado por conta própria, sendo incentivado a seguir seus instintos para
+decidir qual caminho tomar. Ao descobrir uma nova área, ele deve explorá-la e desvendar seus
+mistérios com o mínimo possível de auxílio.
+As principais atividades desafiadoras são diversas: explorar vastas áreas sem nenhum
+tipo de guia, o que frequentemente faz com que o jogador se sinta perdido; aprender os movesets
+únicos de cada chefe, exigindo uma nova abordagem a cada batalha; enfrentar inimigos localiza-
+dos de formas estratégicas, tornando a simples travessia do mapa, por vezes, mais desafiadora
+do que enfrentar um chefe; e até mesmo lidar com maldições que reduzem a vida máxima do
+jogador pela metade por longos períodos.
+Todos esses desafios exigem uma habilidade proporcional por parte do jogador, o
+que faz com que Dark Souls cumpra o primeiro e fundamental requisito da Teoria do Fluxo
+(CSIKSZENTMIHALYI, 1990).
+4
+2.4 O Feedback Direto
+Uma atividade desafiadora, por si só, não é suficiente para manter o jogador engajado;
+se Dark Souls oferecesse apenas dificuldade, a experiência seria meramente frustrante. O que
+completa o ciclo e o torna cativante é o segundo componente essencial da Teoria do Fluxo: o
+feedback direto (CSIKSZENTMIHALYI, 1990). Para cada desafio superado, o jogo oferece
+uma recompensa clara e imediata que valida o esforço do jogador.
+Essas recompensas se manifestam de várias formas: a descoberta de um atalho que
+facilita a progressão, a segurança de uma nova fogueira ou a obtenção de itens, armas e equipa-
+mentos raros que representam um ganho de poder. Esse sistema de feedback constante desperta
+a determinação, motivando o jogador por duas vias: pelo prazer intrínseco da exploração e da
+superação, e pela antecipação do prazer extrínseco que a recompensa material irá proporcionar
+(RYAN; DECI, 2000).
+2.5 A Sensação De Controle Em Dark Souls
+O jogo oferece diversas ferramentas ao jogador com o intuito de adequar soluções
+diferentes a cada tipo de experiência, sempre passando pelas mecânicas mais básicas do ciclo
+de jogatina. Exemplos disso são a disposição de itens facilitadores, como resinas mágicas que
+aumentam o dano, a oportunidade de atacar a longa distância (utilizando arco e flecha ou magias),
+ou até mesmo a invocação de fantasmas auxiliares em batalhas (sejam eles "NPCs"ou jogadores
+reais).
+Cada uma dessas funcionalidades permite ao jogador personalizar sua experiência
+e a dificuldade de forma não intrusiva, priorizando a imersão. Porém, um elemento continua
+sempre presente: a dificuldade, que pode se adequar ao jogador, mas nunca é removida. A
+sensação de controle, dessa maneira, é implementada como um princípio fundamental do game
+design que sustenta a experiência do fluxo (CSIKSZENTMIHALYI, 1990; CHEN, 2007).
+2.6 Clareza Dos Objetivos
+A exploração de cenários é um dos principais pontos de Dark Souls, e ela é instigada
+com base no que o jogador consegue enxergar enquanto percorre seu caminho. Tudo aquilo
+que está visível é importante para esse aspecto e apresenta os possíveis caminhos que ele, o
+jogador, pode tomar. A fim de destacar os objetivos que ele deve cumprir, o jogo utiliza meios
+que o guiam até o final do mapa, como a presença de itens colocados em posições estratégicas,
+as fogueiras e a presença de grandes estruturas, tais como igrejas, castelos ou até mesmo uma
+pintura.
+Isso tudo cumpre não só a função de incentivar a exploração, como também serve
+ao propósito de mostrar ao jogador por onde ele deve seguir para chegar ao final de cada mapa,
+proporcionando, assim, clareza sobre os objetivos de cada mapa, tal como explica a Teoria do
+Fluxo (CSIKSZENTMIHALYI, 1990; CHEN, 2007), de maneira que não seja necessário utilizar
+diálogos ou textos de ajuda, oferecendo uma forma mínima de auxílio.
+3 CONSIDERAÇÕES FINAIS
+A análise de Dark Souls, fundamentada na Teoria do Fluxo e da Autodeterminação
+(CSIKSZENTMIHALYI, 1990; RYAN; DECI, 2000), revela a lógica por trás do design punitivo
+do jogo. Fica demonstrado que, por trás de toda a frustração causada, existe um objetivo claro:
+cativar os jogadores, transformando esse ciclo de punição em um aprendizado de competência e
+maestria, por meio dos métodos discutidos neste artigo.
+5
+Fica nítido, com base no estudo deste artigo, que a sensação de recompensa produzida
+pelo design punitivo de Dark Souls não é acidental, mas sim causada por técnicas de design
+aplicadas intencionalmente pelos desenvolvedores, como os princípios da Teoria do Fluxo e da
+Autodeterminação. Isso demonstra que a construção do jogo envolveu um estudo aprofundado
+sobre quais métodos utilizar para que, além de penalizar o jogador por seus erros, estimulasse
+uma profunda sensação de satisfação.
+Com isso, o artigo cumpre a função de fundamentar as escolhas de design por trás de
+um produto altamente popular como Dark Souls, evidenciando como teorias de áreas diferentes,
+a exemplo da Teoria do Fluxo, podem ser aplicadas à análise de jogos digitais. Isso permite
+um maior entendimento sobre as decisões que um jogador executa enquanto joga, além de
+possibilitar uma explicação sobre as decisões criativas do objeto de análise, estabelecendo, assim,
+uma conexão entre a esfera teórica e a prática no estudo do game design.
+REFERÊNCIAS
+CHEN, Jenova. Flow in Games. [S. l.]: University of Southern California, 2007. Acesso em: 06
+out. 2025. Disponível em
+https://www.jenovachen.com/flowingames/Flow_in_games_final.pdf.
+CSIKSZENTMIHALYI, Mihaly. Flow: The Psychology of Optimal Experience. Nova Iorque:
+Harper & Row, 1990.
+PLAYSTATION. Dark Souls Q&A: Variety is the Spice of Death. [S. l.: s. n.], 2011. Acesso
+em: 06 out. 2025. Disponível em
+https://blog.playstation.com/2011/02/04/dark-souls-qa-variety--
+is-the-spice-of-death/.
+RYAN, Richard M.; DECI, Edward L. Self-Determination Theory and the Facilitation of
+Intrinsic Motivation, Social Development, and Well-Being. American Psychologist, v. 55, n. 1,
+p. 68–78, 2000.

@@ -1,0 +1,175 @@
+ACESSIBILIDAY: TECNOLOGIA E INCLUSÃO NO CAMPUS DA UFC QUIXADÁ
+Samuel Costa do Nascimento*
+Fábio Rodrigues Borges Filho**
+Antônio Sávio do Nascimento Pinheiro***
+Marcelo Martins da Silva†
+Paulo Armando Cavalcante Aguilar‡
+RESUMO
+O Acessibiliday configura-se como um espaço de diálogo e experimentação dedicado à acessibi-
+lidade digital e à inclusão social. A iniciativa articula debates teóricos com práticas interativas,
+aproximando comunidade acadêmica, profissionais e sociedade em torno da construção de solu-
+ções tecnológicas mais humanas e igualitárias. Por meio de atividades como palestras, oficinas
+e desafios de inovação, promove-se a sensibilização quanto ao papel da tecnologia assistiva,
+da Libras e da audiodescrição na superação de barreiras comunicacionais e pedagógicas. Essa
+experiência coletiva evidencia que a promoção da acessibilidade não se limita à aplicação de re-
+cursos técnicos, mas envolve também processos de engajamento comunitário e de transformação
+social.
+Palavras-chave: Acessibilidade. Inclusão digital. Tecnologia assistiva.
+ODS: ODS 10 – Redução das Desigualdades.
+ABSTRACT
+The Acessibiliday stands out as a space for dialogue and experimentation focused on digital
+accessibility and social inclusion. The initiative brings together theoretical discussions and inte-
+ractive practices, connecting the academic community, professionals, and society in the pursuit of
+more human-centered and equitable technological solutions. Through activities such as lectures,
+workshops, and innovation challenges, it raises awareness of the role of assistive technologies,
+Brazilian Sign Language (Libras), and audio description in overcoming communicational and
+pedagogical barriers. This collective experience shows that the promotion of accessibility goes
+beyond the application of technical resources, involving community engagement and social
+transformation.
+Keywords: Accessibility. Digital inclusion. Assistive technology.
+SDG: SDG 10 – Reducing Inequalities.
+1 INTRODUÇÃO
+Apesar dos avanços legais, como a instituição da Lei Brasileira de Inclusão (LBI),
+a acessibilidade digital representa um desafio persistente no cenário da educação superior no
+*samuelc@email.com
+**fabiorbfilho@email.com
+***savio2407@email.com
+†martins2016eng@email.com
+‡pauloaguilar@ufc.br
+2
+Brasil, e representa, hoje, um dos maiores desafios na construção de uma sociedade mais justa
+e inclusiva. Em um mundo cada vez mais mediado pela tecnologia, a disparidade entre a
+legislação e a prática cotidiana nos ambientes universitários cria barreiras que limitam o acesso
+à informação e às oportunidades de aprendizado. É neste contexto de lacuna de aplicação,
+observado especificamente no campus da UFC Quixadá, que a necessidade de ações proativas se
+torna evidente.
+Nesse contexto, o Acessibiliday surge como uma iniciativa que une reflexão, prática e
+inovação, buscando despertar o olhar crítico para a acessibilidade como um princípio fundamental,
+e não apenas como um recurso complementar. O evento se consolidou como um espaço de
+encontro entre comunidade acadêmica, profissionais e sociedade civil, e atua diretamente na raiz
+do problema: a falta de conscientização e a capacitação, permitindo que diferentes experiências
+se somassem em torno de um objetivo comum, repensar a forma como nos relacionamos com a
+tecnologia e com o outro. Este artigo tem como objetivo principal analisar e relatar a experiência
+da primeira edição do Acessibiliday na UFC Quixadá, destacando sua metodologia, práticas e os
+impactos observados a partir da participação de diferentes públicos.
+2 TRABALHOS RELACIONADOS
+A literatura evidencia a importância da acessibilidade digital no ensino superior
+brasileiro, ressaltando a necessidade de políticas institucionais e práticas pedagógicas inclusivas.
+Freire, Paiva e Fortes (2020) apontam que, mesmo com o avanço das tecnologias digitais
+durante a pandemia da COVID-19, persistem barreiras significativas nos ambientes virtuais de
+aprendizagem. De forma complementar, Alves (2022) destacam a carência de formação docente
+voltada à acessibilidade e defendem o desenvolvimento de competências digitais inclusivas.
+Além dos aspectos tecnológicos, Lima e Carmo (2023) enfatizam que a inclusão
+envolve também dimensões atitudinais e institucionais, exigindo políticas de apoio continuado.
+Nesse sentido, Toso et al. (2018) demonstram como a tecnologia assistiva pode atuar como
+ferramenta pedagógica que favorece tanto a aprendizagem quanto a conscientização sobre a
+diversidade.
+Em síntese, os estudos convergem para a urgência de ações integradas que promovam
+a acessibilidade digital e a inclusão no ensino superior. Todavia, ainda são limitadas as iniciativas
+de sensibilização da comunidade acadêmica por meio de eventos e ações extensionistas, lacuna
+que o presente trabalho busca preencher ao apresentar uma experiência concreta de promoção da
+inclusão e da acessibilidade digital.
+3 METODOLOGIA
+A proposta metodológica do Acessibiliday foi construída sobre dois eixos principais:
+sensibilização e experimentação. No primeiro, foram realizadas palestras, mesas-redondas e
+rodas de conversa que abriram espaço para a troca de experiências e para o aprofundamento de
+reflexões sobre inclusão, acessibilidade digital e inovação social. Essas atividades tiveram como
+objetivo ampliar a compreensão sobre os desafios enfrentados por pessoas com deficiência e
+ressaltar a importância do uso de recursos como Libras e audiodescrição. Entre os destaques da
+programação, esteve a mesa-redonda Inclusão e Mercado de Trabalho, além de palestras com
+temas específicos, como Inclusão de Neurodivergentes no Ensino Superior e Realidade Virtual e
+Acessibilidade.
+No segundo eixo, oficinas práticas e desafios de inovação aproximaram os partici-
+pantes de tecnologias assistivas e de estratégias aplicáveis ao cotidiano. A dinâmica priorizou
+3
+a participação ativa, permitindo que os inscritos não apenas absorvessem conhecimento, mas
+também produzissem soluções colaborativas. Foram oferecidas oficinas de Audiodescrição e
+#PraCegoVer e de Libras, que capacitaram os participantes em habilidades concretas. Além
+disso, o evento promoveu um Ideathon, uma maratona de ideias que culminou na apresentação
+e premiação de soluções inovadoras para a acessibilidade. Importante destacar que todas as
+atividades foram gratuitas, abertas ao público e acompanhadas de recursos de acessibilidade,
+reafirmando o compromisso com a inclusão.
+4 RESULTADOS
+A análise das atividades realizadas durante o Acessibiliday evidencia que o evento
+foi altamente bem avaliado pelos participantes, tanto em termos de relevância quanto de organi-
+zação, reforçando o impacto das ações sobre acessibilidade e inclusão digital no campus da UFC
+Quixadá. As palestras foram consideradas altamente relevantes pela maioria dos participantes.
+A apresentação sobre Realidade Virtual e Acessibilidade, ministrada pelo Professor Rubson,
+destacou-se por sua clareza, domínio do tema e capacidade de engajar o público, sendo consi-
+derada inovadora e impactante. Já a palestra Desenvolvimento de Soluções em Acessibilidade
+(Atlântico) foi avaliada como essencial e interativa, com elogios à presença da intérprete de
+Libras e às dinâmicas realizadas, que contribuíram para a conscientização sobre práticas inclusi-
+vas. A sessão sobre Inclusão de Neurodivergentes também teve boa recepção, sendo apontada
+como relevante e interativa, embora um comentário isolado tenha sugerido maior alinhamento
+entre experiências pessoais e conteúdo teórico. Por fim, a palestra sobre Capacitismo recebeu
+comentários positivos e destacou-se pela importância social do tema, com sugestões para maior
+divulgação e novas edições.
+De modo geral, todas as palestras apresentaram boa organização e alto engajamento,
+promovendo reflexão e aprendizado sobre acessibilidade. As oficinas tiveram impacto igualmente
+positivo. A Oficina de Libras, ministrada por Aldeniza Peixoto, foi descrita como divertida,
+interativa e altamente relevante, gerando um forte desejo dos participantes por mais atividades
+do tipo. A oficina #Audiodescrição e #PraCegoVer destacou-se pelo caráter prático e educa-
+tivo, capacitando os participantes na criação de soluções acessíveis e sensibilizando-os para
+necessidades de pessoas com deficiência visual. Já a oficina de Desenvolvimento e Soluções de
+Acessibilidade Digital foi considerada uma introdução significativa ao tema dentro do Design Di-
+gital, despertando interesse acadêmico e mostrando aplicação prática dos conceitos apresentados.
+Mais informações das respostas dos formulários aplicados, estão disponíveis online6.
+Em síntese, os resultados evidenciam que o Acessibiliday cumpriu seus objetivos de
+promover sensibilização, aprendizado prático e reflexão crítica sobre acessibilidade e inclusão
+digital. As atividades foram bem recebidas, contribuindo para a formação de uma consciência
+coletiva sobre a importância de tecnologias inclusivas e práticas educativas acessíveis. O evento
+demonstrou ainda que a combinação de palestras e oficinas, unindo teoria, prática e interatividade,
+é eficaz para engajar e capacitar a comunidade acadêmica em torno do tema.
+5 DISCUSSÃO E CONCLUSÃO
+Os resultados obtidos na primeira edição do Acessibiliday evidenciam o potencial
+das ações extensionistas como instrumentos de transformação cultural e educacional dentro
+da universidade. A experiência demonstrou que, quando articuladas de forma interdisciplinar,
+6https://www.notion.so/Resultados-do-Acessibiliday-292c1ca92619801db534fe0
+0ff3220ce?source=copy_link
+4
+atividades de sensibilização e experimentação tecnológica podem gerar impactos significativos
+tanto na formação discente quanto na prática docente. A integração entre palestras, oficinas
+e desafios de inovação mostrou-se uma estratégia eficaz para promover o engajamento dos
+participantes e estimular reflexões críticas sobre o papel social da tecnologia.
+A análise das avaliações revela que a acessibilidade, muitas vezes percebida como
+um tema restrito a áreas técnicas ou normativas, pode e deve ser compreendida como um
+compromisso ético e coletivo. O envolvimento de diferentes públicos como estudantes, docentes,
+técnicos e comunidade externa, favoreceu a troca de experiências e contribuiu para a construção
+de uma visão mais ampla e empática sobre as barreiras enfrentadas por pessoas com deficiência.
+Esse processo colaborativo reforça o entendimento de que a inclusão é um desafio compartilhado,
+que exige não apenas soluções tecnológicas, mas também mudanças de atitude e políticas
+institucionais de apoio.
+Além disso, a realização gratuita e aberta do evento, com recursos de acessibilidade
+presentes em todas as atividades, reafirma a importância de práticas que traduzam, na vivência
+cotidiana, os princípios da Lei Brasileira de Inclusão (LBI) e dos Objetivos de Desenvolvimento
+Sustentável (ODS), em especial o ODS 10, que trata da redução das desigualdades. Ao aproximar
+teoria e prática, o Acessibiliday consolidou-se como uma experiência formativa e socialmente
+relevante, que contribui para o fortalecimento de uma cultura de acessibilidade no ensino superior.
+Conclui-se, portanto, que iniciativas como o Acessibiliday representam caminhos
+promissores para a construção de ambientes acadêmicos mais inclusivos e conscientes de
+sua responsabilidade social. A continuidade e ampliação dessas ações podem potencializar a
+formação cidadã e estimular o desenvolvimento de soluções tecnológicas cada vez mais humanas.
+Como perspectivas futuras, propõe-se a criação de novas edições do evento, a sistematização
+das práticas em projetos permanentes de extensão e a ampliação do diálogo entre universidades,
+poder público e sociedade civil, consolidando uma rede colaborativa em prol da acessibilidade e
+da inclusão digital.
+REFERÊNCIAS
+ALVES, Lucilene Quintiliano. Acessibilidade digital no ensino superior público brasileiro no
+ano de 2020. Revista Ibero-Americana de Humanidades, Ciências e Educação – REASE,
+v. 8, n. 11, p. 1013–1020, 2022. DOI: 10.51891/rease.v8i11.7568. Disponível em
+https://doi.org/10.51891/rease.v8i11.7568.
+FREIRE, André Pimenta; PAIVA, Débora Maria Barroso; FORTES, Renata Pontin de Mattos.
+Acessibilidade digital durante a pandemia da COVID-19: uma investigação sobre as instituições
+de ensino superior públicas brasileiras. Revista Brasileira de Informática na Educação, v. 28,
+p. 956–984, 2020. DOI: 10.5753/rbie.2020.28.0.956. Disponível em
+https://doi.org/10.5753/rbie.2020.28.0.956.
+LIMA, Aleska Trindade; CARMO, Maria Andréa Angelotti. Acessibilidade e inclusão no ensino
+superior: experiências e desafios à permanência de pessoas com deficiência. Revista Educação
+e Políticas em Debate, v. 12, n. 3, p. 1132–1150, 2023. DOI:
+10.14393/REPOD-v12n3a2023-68708. Disponível em
+https://doi.org/10.14393/REPOD-v12n3a2023-68708.
+5
+TOSO, Carmen et al. A tecnologia assistiva no ensino superior: reflexões sobre seu uso para
+alunos ouvintes e surdos. Revista on Line de Política e Gestão Educacional, v. 22, n. 3,
+p. 1065–1080, 2018. DOI: 10.22633/rpge.v22i3.11874. Disponível em
+https://doi.org/10.22633/rpge.v22i3.11874.

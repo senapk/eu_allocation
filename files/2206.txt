@@ -1,0 +1,36 @@
+APLICATIVO DE MENTORIA ESTUDANTIL: RELATO DE EXPERIÊNCIA NO 
+DESENVOLVIMENTO E NO LEVANTAMENTO DE REQUISITOS 
+ 
+Francisco Henrique Nunes da SIlva, Francisco Victor da Silva Pinheiro 
+fco.henrique@alu.ufc.br, victorpinheiro@ufc.br 
+ 
+RESUMO 
+ 
+O projeto de iniciação acadêmica desenvolvido por uma equipe de graduandos da Universidade Federal do 
+Ceará (UFC) campus de Quixadá buscou solucionar a ausência de um canal estruturado que favorecesse o 
+compartilhamento de materiais e conhecimentos entre os estudantes da  instituição. Nosso objetivo foi 
+desenvolver uma aplicação mobile que oferecesse um espaço adequado para a troca de saberes, a interação entre 
+alunos e a promoção da inclusão acadêmica. Fundamentamos o trabalho nos conceitos de mentoria educacional, 
+interação humano-computador e usabilidade, ressaltando a importância do design centrado no usuário para 
+proporcionar experiências significativas e acessíveis. O desenvolvimento foi organizado em etapas: (1) pesquisa 
+de tecnologias, em que cada bolsista investigou diferentes ferramentas para definir as que seriam adotadas no 
+projeto; (2) levantamento de requisitos, fase em que analisamos aplicações com propostas semelhantes, como 
+Google Classroom e Notion, e extraímos funcionalidades que se adequavam à realidade e aos objetivos do 
+sistema; (3) prototipação, na qual definimos estilos, tipografias, paleta de cores e telas, preparando o material 
+visual para implementação; (4) construção da Application Programming Interface (API), etapa em que 
+estruturamos o modelo de dados, tratamos as requisições, definimos o fluxo e garantimos a segurança da 
+aplicação por meio do framework FastAPI; (5) desenvolvimento da User Interface (UI), onde construímos 
+componentes, estilos e telas do aplicativo utilizando o framework Flutter; e (6) integração entre backend e 
+frontend, momento em que realizamos o consumo dos dados provenientes do backend, integrando-os à interface 
+de forma funcional e responsiva. Esperamos que o aplicativo desenvolvido auxilie alunos e monitores na 
+melhoria da comunicação, no compartilhamento eficiente de conteúdos e na consolidação de uma vida 
+acadêmica mais produtiva, contribuindo para a redução da evasão estudantil. Os resultados serão obtidos a partir 
+da aplicação do sistema em turmas da universidade, que servirão como teste, permitindo observar o engajamento 
+dos estudantes, a frequência de uso e os impactos no desempenho e na integração entre os participantes. 
+Concluímos que o desenvolvimento deste aplicativo de mentoria estudantil representa um avanço na integração 
+entre tecnologia e educação, oferecendo uma ferramenta concreta de apoio à permanência e ao sucesso 
+acadêmico. A iniciativa reforça a importância da colaboração entre alunos e monitores, promovendo uma 
+cultura de partilha e empatia no ambiente universitário. 
+ 
+Palavras-chave: Monitoria, Iniciação Acadêmica, Mobile, Interação Humano-Computador. 
+ODS: ODS 4 - Educação de Qualidade. 

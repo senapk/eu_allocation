@@ -1,0 +1,39 @@
+PLATAFORMA STUDAI: FERRAMENTA GAMIFICADA DE APOIO À
+PREPARAÇÃO PARA O ENEM
+Sávio Teixeira Pacheco, Guilherme Lopes dos Santos, Paulo Victor Costa Ferreira, Paulo
+Henrique Macedo de Araújo
+steixeirapacheco@outlook.com, {guilhermelopess, paulovictorcosta}@alu.ufc.br,
+phmacedoaraujo@ufc.br
+RESUMO
+O Exame Nacional do Ensino Médio (ENEM) representa uma das principais oportunidades
+de acesso ao ensino superior no Brasil, sendo também um dos maiores desafios enfrentados
+por milhões de estudantes anualmente. Apesar da ampla disponibilidade de materiais de es-
+tudo, muitos candidatos encontram dificuldades em identificar áreas que necessitam de maior
+atenção e como organizar uma rotina de estudos eficaz. Nesse contexto, recursos digitais se
+mostram uma alternativa promissora para tornar o aprendizado mais acessível e direcionado às
+necessidades individuais. O objetivo deste trabalho é desenvolver a plataforma StudAI, uma
+ferramenta interativa fundamentada em gamificação e aprendizado adaptativo. A gamificação
+refere-se à aplicação de mecânicas de jogos em contextos não lúdicos, aumentando o engaja-
+mento através de recursos como pontuação, níveis, desafios e recompensas.
+O aprendizado
+adaptativo caracteriza-se pela personalização do conteúdo conforme o desempenho individual,
+diferenciando-se do ensino uniforme tradicional. A plataforma permite que estudantes mon-
+tem listas personalizadas de questões e recebam feedback detalhado sobre seu desempenho,
+identificando automaticamente conteúdos que necessitam reforço e promovendo autonomia no
+processo de aprendizagem. A metodologia consistiu em pesquisa exploratória dividida em três
+etapas: embasamento teórico sobre tecnologias de refinamento e treinamento de IAs, análise de
+viabilidade técnica e financeira, coleta de dados de banco de questões e investigação de técnicas
+de gamificação aplicadas à educação. Utilizou-se Trello para gerenciamento do projeto e Figma
+para desenvolvimento do protótipo. Os resultados serão obtidos mediante testes de usabilidade
+com alunos do IFCE campus Quixadá, empregando métodos qualitativos e quantitativos para
+mensurar experiência do usuário, eficácia pedagógica e capacidade de personalização. Serão
+analisados engajamento, desempenho acadêmico, satisfação e adaptabilidade da plataforma,
+além de questionários pós-teste. A análise validará a proposta e identificará otimizações ne-
+cessárias. O desenvolvimento da StudAI representa contribuição significativa para a tecnologia
+educacional voltada ao ENEM, integrando gamificação e aprendizado adaptativo. Espera-se
+confirmar a eficácia da gamificação como ferramenta motivacional e o potencial da persona-
+lização para melhorar o desempenho acadêmico, contribuindo para democratizar o acesso a
+ferramentas de qualidade e reduzir desigualdades educacionais.
+Palavras-chave: Gamificação. Aprendizado Adaptativo. Tecnologia Educacional. ENEM.
+Plataforma Digital.
+ODS: 4 - Educação de Qualidade.

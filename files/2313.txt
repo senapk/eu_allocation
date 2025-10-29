@@ -1,0 +1,39 @@
+IMPLEMENTAÇÃO DE METODOLOGIAS ATIVAS NO ENSINO DE PROGRAMAÇÃO PARA 
+ESTUDANTES DE DESIGN DIGITAL 
+ 
+Victor Farias da Silva, David Sena Oliveira 
+{victor.farias, sena}@alu.ufc.br, @ufc.br 
+ 
+RESUMO 
+ 
+A monitoria nas disciplinas de Introdução à Programação para Design e Programação para Design 
+na UFC Quixadá constitui experiência desafiante no contexto da formação acadêmica dos discentes 
+do curso de Design Digital. O principal desafio observado foi a dificuldade dos estudantes em 
+assimilar fundamentos abstratos de programação e engajá-los durante as disciplinas. Especialmente 
+quando se considera que muitos estudantes ingressam no curso com perfis mais orientados à 
+criatividade visual do que ao raciocínio lógico-matemático tradicionalmente associado à 
+programação. Essa deficiência torna-se evidente em disciplinas subsequentes como Programação 
+Orientada a Objetos, que demanda base conceitual sólida. O objetivo geral é formar uma base 
+técnica sólida para os estudantes, promovendo autonomia no desenvolvimento de habilidades de 
+programação, capacitando-os para atuar em projetos reais. O ensino de programação para designers 
+requer abordagem pedagógica diferenciada por eles não possuir tanto interesse direto no campo da 
+programação. As disciplinas costumam ser deixadas de lado tanto por falta de cobrança da maioria 
+dos docentes e pela carga horária curta de 64h. Além disso, no início do curso, muitos discentes são 
+dependentes dos computadores disponibilizados pela instituição, limitando significativamente as 
+oportunidades de prática extraclasse e aprofundamento autônomo. Diante do cenário identificado, o 
+docente responsável, em conjunto com os monitores, implementou estratégias pedagógicas 
+incluindo: aulas dedicadas integralmente à prática onde os monitores estavam ativamente ajudando 
+os estudantes, avaliações escritas semanais para consolidação de conceitos e para criar ritmo 
+constante de estudo, sessões de monitoria com acompanhamento individualizado dos estudantes.  A 
+metodologia resultou em aulas rápidas, com muita prática em sala, resultando em alta retenção de 
+conteúdo. A implementação de metodologias ativas e práticas constantes demonstrou maior 
+engajamento e melhor compreensão dos conceitos fundamentais de programação pelos estudantes, 
+do que utilizar aulas extensas e focadas na teoria, pois os discentes se desgastam e em sua maioria 
+demoram para praticar o que foi visto em aula. Ao longo do tempo, esses discentes tendem a 
+assimilar gradualmente a importância das competências de programação para sua formação 
+profissional, reconhecendo-as como diferencial competitivo relevante no mercado de trabalho cada 
+vez mais orientado pela transformação digital e pela necessidade de profissionais híbridos capazes 
+de transitar entre criatividade e tecnologia.  
+ 
+Palavras-chave: aprendizagem prática. engajamento estudantil. monitoria 
+ODS: educação de qualidade 

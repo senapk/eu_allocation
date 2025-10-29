@@ -1,0 +1,35 @@
+MODELO B2B E B2G PARA DEMOCRATIZAÇÃO DE TECNOLOGIAS
+EDUCACIONAIS BASEADAS EM INTELIGÊNCIA ARTIFICIAL: ANÁLISE DO
+CASO STUDAI
+Lafuente Paulino da Silva¹, Sávio Teixeira Pacheco², Guilherme Lopes dos Santos², Évila Maria
+Vasconcelos de Araújo², Paulo Victor Costa Ferreira², Paulo Henrique Macedo de Araújo³
+{lafuentepaulino, evilavasconcelos, paulovictorcosta}@alu.ufc.br, guilhermelopess698@gmail.com,
+steixeirapacheco@outlook.com, phmacedoaraujo@ufc.br
+RESUMO
+O acesso à educação de qualidade no Brasil permanece um desafio estrutural, sobretudo na prepara-
+ção para o ENEM, principal porta de entrada para o ensino superior. Estudantes de escolas públicas e
+privadas frequentemente carecem de recursos personalizados que identifiquem lacunas de aprendizagem,
+revisem conteúdos e otimizem o desempenho. Este estudo analisa o modelo de negócios B2B e B2G
+da startup StudAI, plataforma que utiliza Inteligência Artificial para fornecer feedback individualizado
+em simulados, avaliando sua viabilidade econômica, impacto social e estratégias de implementação em
+instituições de ensino. As EdTechs unem tecnologia e pedagogia para democratizar o aprendizado, e
+os modelos B2B e B2G promovem escalabilidade por meio de parcerias institucionais, em que docentes
+atuam como mediadores entre a ferramenta tecnológica e os estudantes. A monetização por licenciamento
+institucional reduz custos individuais e amplia o alcance da solução. A StudAI incorpora gamificação para
+aumentar o engajamento e aplica técnicas de IA, como fine-tuning e geração aumentada por recuperação
+(RAG), para classificar automaticamente questões por dificuldade e área do conhecimento, otimizando
+o processo de correção e recomendação de estudos. A pesquisa adota abordagem mista, combinando
+análise do modelo pelo Business Model Canvas, mapeamento do público-alvo no Ceará e projeção fi-
+nanceira com base em custos operacionais e precificação diferenciada para os segmentos B2B e B2G. Os
+resultados indicam que o modelo é economicamente sustentável, reduz barreiras de acesso a ferramentas
+educacionais avançadas e fortalece práticas pedagógicas, ao mesmo tempo em que potencializa a moti-
+vação estudantil. A escalabilidade do modelo permite impacto social significativo, sobretudo em regiões
+com infraestrutura educacional limitada, contribuindo para mitigar desigualdades e ampliar o acesso ao
+ensino superior. Como perspectivas futuras, destacam-se a expansão para outros estados e a integração
+com políticas públicas de educação digital, reforçando o papel transformador das EdTechs na construção
+de um ecossistema educacional mais inclusivo e eficiente no Brasil.
+Palavras-chave: EdTech, Modelo de Negócios, Inteligência Artificial, ENEM, Tecnologia Educacional
+ODS: 4 - Educação de Qualidade; 10 - Redução das Desigualdades
+¹ Autor principal
+² Coautor(es)
+³ Orientador(a)

@@ -1,0 +1,38 @@
+MONITORIA EM DESENVOLVIMENTO DE SOFTWARE PARA WEB E
+PARA DISPOSITIVOS MÓVEIS
+Luis Felippe Morais de Lima, André Luis Carvalho da Silva, Sidartha Azevedo Lobo de
+Carvalho
+luisfelippem@alu.ufc.br, andreluis90@alu.ufc.br, sidartha@ufc.br
+RESUMO
+Durante a graduação, muitos alunos têm seu primeiro contato com disciplinas voltadas ao de-
+senvolvimento de software para web e para dispositivos móveis, áreas que exigem não apenas o
+domínio da lógica de programação, mas também a capacidade de aplicar esse conhecimento em
+soluções voltadas ao mercado de trabalho. Esse início costuma gerar dúvidas, principalmente
+porque as disciplinas envolvem a construção de sistemas completos e que exigem o uso de dife-
+rentes tecnologias, o que torna essencial a existência de um acompanhamento próximo. Nesse
+contexto, a monitoria em desenvolvimento de software baseado em sistemas web e em dispositi-
+vos móveis tem como objetivo principal oferecer suporte didático aos estudantes que encontram
+dificuldades na realização de exercícios, trabalhos e na compreensão de conceitos, apoiando di-
+retamente o aprendizado em disciplinas como Projeto Integrado Web (PIW), Projeto Integrado
+2 e 3 (PI2 e PI3), Desenvolvimento de Software para Dispositivos Móveis e Desenvolvimento de
+Software para Web, entre outras. O desenvolvimento nessas áreas envolve desde a aplicação da
+lógica de programação até o uso de interfaces visuais, componentes reutilizáveis e princípios de
+usabilidade e experiência do usuário, que são pontos centrais para a criação de soluções digitais
+funcionais. A metodologia adotada concentrou-se, em grande parte, em encontros presenciais e,
+no primeiro semestre de 2025, também em encontros virtuais, realizados no âmbito da univer-
+sidade. Esses momentos foram dedicados ao esclarecimento de dúvidas, à revisão de conceitos
+e ao apoio na realização de atividades práticas, garantindo que os estudantes tivessem acesso
+a um acompanhamento constante. No desenvolvimento web, destacaram-se tecnologias como
+JavaScript, TypeScript, React.js e CSS, enquanto no desenvolvimento mobile foram utilizados
+o Android Studio, a linguagem Kotlin, o Jetpack Compose e arquivos XML para criação de
+interfaces. Com essa iniciativa, espera-se que os alunos apresentem melhor desempenho acadê-
+mico, demonstrado pelo aumento das notas, pelo maior engajamento nas atividades propostas
+e pela capacidade de elaborar soluções digitais mais completas. Para alcançar esses resultados,
+o acompanhamento frequente ao longo da semana tem se mostrado essencial, permitindo proxi-
+midade entre monitor e discentes e favorecendo a participação ativa dos alunos. De modo geral,
+a monitoria contribui de forma significativa para o processo de ensino-aprendizagem, reforçando
+a importância da prática no desenvolvimento de competências técnicas, ampliando o interesse
+dos estudantes pela área, oferecendo bases sólidas para sua futura inserção no setor tecnológico
+e contribuindo para uma educação mais inclusiva e acessível no âmbito universitário.
+Palavras-chave: Desenvolvimento Web. Desenvolvimento Mobile. Monitoria. Ensino-aprendizagem.
+ODS: 4 - Educação de Qualidade.

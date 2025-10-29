@@ -1,0 +1,246 @@
+ 
+ 
+ 
+CONDUÇÃO DE PLAYTESTS E PERFIS DE JOGADORES:  
+Um Estudo com Base no Modelo HybridGamePX para os Anais do SBGAMES 2025 
+ 
+Mariana Hofer1 
+Guilherme Gamal2 
+Paulyne Jucá3 
+ 
+ 
+RESUMO 
+ 
+A avaliação da experiência do jogador tem se destacado nas pesquisas em design de jogos, 
+especialmente no contexto dos jogos híbridos - que combinam elementos físicos e digitais. 
+Nesse cenário, o modelo HybridGamePX tem se consolidado como referência para avaliação 
+da experiência do jogador em jogos híbridos. Este artigo é um resumo do artigo apresentado 
+no SBGAMES 2025. Esse estudo investiga a relação entre perfis de jogadores, abordagens 
+científicas de playtest e os domínios avaliativos do HybridGamePX, com base em dois anos 
+de registros documentais de testes com jogos híbridos. Os dados foram organizados em três 
+eixos: (i) abordagem científica, (ii) perfil do jogador e (iii) domínio do jogo. A análise revelou 
+que a combinação entre perfil e metodologia impacta diretamente a profundidade dos dados. 
+A triangulação entre domínio, perfil e conduta mostrou-se útil para aprimorar práticas 
+avaliativas em jogos híbridos. 
+ 
+Palavras-chave: Jogos híbridos. HybridGamePX. Experiência do jogador. Playtest, Perfis de 
+usuários. 
+ODS: Industria, Inovação e Infraestrutura 
+ 
+ABSTRACT 
+ 
+Player experience evaluation has gained prominence in game design research, especially in 
+the context of hybrid games — which combine physical and digital elements. In this scenario, 
+the HybridGamePX model has established itself as a reference for player experience in hybrid 
+games. This paper is a summary of the paper presented at SBGAMES 2025. This study 
+investigates the relationship between player profiles, scientific playtesting approaches, and the 
+evaluative domains of HybridGamePX, based on two years of documented hybrid game 
+playtests. Data were organized along three axes: (i) scientific approach, (ii) player profile, and 
+(iii) game domain. The analysis revealed that the combination of profile and methodology 
+directly impacts the depth of the collected data. The triangulation of domain, profile, and 
+approach proved effective for refining evaluation practices in hybrid games.. 
+ 
+Keywords: Hybrid games. HybridGamePX. Player experience. Playtest. 
+SDG: Industry, Innovation and Infrastructure 
+ 
+ 
+3 paulyne@ufc.br 
+2gamalsouzaguilherme@gmail.com 
+1 marianahofer@alu.ufc.br 
+ 
+2 
+ 
+1 INTRODUÇÃO 
+ 
+“Existem diferentes visões na literatura sobre o significado de “experiência do 
+jogador”, sobre quais dimensões fazem parte desse termo e consequentemente que 
+características humanas devem ser consideradas e como medi-las” (Darin et al., 2023). A 
+análise da qualidade de um jogo não se resume à opinião dos jogadores sobre sua experiência, 
+mas requer a consideração de critérios técnicos e elementos humanos, o que torna essencial a 
+adoção de métodos estruturados para realizar essa avaliação de forma adequada (Darin et al., 
+2023).Na produção de jogos, identificar os perfis e desejos dos jogadores é importante para 
+formular estratégias para atender os consumidores (Souza et al., 2021). 
+Uma maneira de entender a aceitação do público com um jogo é a realização de 
+playtests. O playtest é um método pode ser conduzido durante todo o processo de design do 
+jogo através de observações individuais (um-a-um) ou em grupo, combinadas com a aplicação 
+de questionários e/ou entrevista (Fullerton, 2008). 
+O HybridGamePX é um modelo proposto para auxiliar o planejamento de 
+playtests de jogos híbridos (Jucá; Souza Filho; Silva, 2023). Ele é composto de perspectivas e 
+perguntas-guia que ajudam a escolher o que testar e definir pontos de observação e perguntas 
+de entrevistas e questionários. A Marmota Factory realizou a avaliação da experiência dos 
+diversos jogos híbridos usando o HybridGamePX (Marinho; Gama; Jucá, 2024). Em 2024, a 
+experiência coletada a partir da avaliação dos jogos híbridos deu um conjunto preliminar 
+sugestões de abordagens para a condução de playtests para pesquisadores levando em 
+consideração o público-alvo selecionado e o jogo híbrido a ser avaliado (Gama; Jucá, 2024). 
+Este artigo apresenta o resumo do estudo realizado e apresentado no SBGAMES 
+2025 que avança com a proposta preliminar de abordagens de condução de playtests, 
+apresentando considerações sobre a relação destas abordagens de condução de playtests com 
+as perspectivas do HybridGamePx (Jucá; Souza Filho; Silva, 2023). O objetivo é apontar 
+sugestões de perfis de usuários e abordagem de condução de playtests para cada uma dessas 
+perspectivas. 
+ 
+2 TRABALHOS RELACIONADOS 
+ 
+(Gama; Jucá, 2024) apresentam um conjunto preliminar de sugestões de 
+abordagens de condução de playtests para pesquisadores levando em consideração o 
+público-alvo selecionado e o jogo híbrido a ser avaliado. O trabalho foi realizado a partir da 
+organização de dados coletados a partir de diferentes avaliações de jogos híbridos e reconhece 
+diferentes abordagens de pesquisa para a condução de playtests, que devem oferecer 
+diferentes formas de interação e postura na relação entre pesquisador e jogador durante a 
+avaliação, detalhando a condução do playtest e percepções captadas. O estudo também discute 
+como essas abordagens relacionam-se com diferentes perfis de jogadores e os desafios 
+metodológicos encontrados na pesquisa de jogos híbridos. 
+Ele define 3 tipos de abordagens. Na abordagem de abstenção, a equipe de 
+pesquisa opta por manter um distanciamento total em relação ao jogador durante o playtest. O 
+usuário interage com o jogo sem qualquer mediação ou influência direta dos pesquisadores, 
+sendo deixado completamente livre para explorar a experiência por conta própria. 
+A abordagem mediadora se caracteriza por um contato moderado entre a equipe 
+de pesquisa e o usuário, variando de baixo a médio, dependendo da fluidez do playtest. O 
+papel da equipe é mais de suporte passivo, garantindo que o jogador consiga realizar o teste 
+sem grandes obstáculos, mas sem conduzir diretamente sua experiência. 
+ 
+ 
+3 
+ 
+3  METODOLOGIA 
+ 
+Uma série de jogos foi avaliada qualitativamente pelo grupo de pesquisa Marmota 
+Factory, com foco na aplicação do modelo HybridGamePX (Jucá; Souza Filho; Silva, 2023) 
+para análise de jogos híbrido (Marinho; Gama; Jucá, 2024; Silva, 2025; Lima, 2025; Queiroz, 
+2024; Souza, 2024; Hofer; Lima et al., 2025; Hofer; Marinho; Jucá, 2025). Tais jogos, por 
+integrarem componentes digitais e analógicos, permitiram um exame aprofundado das 
+dinâmicas interativas que caracterizam grande parte das experiências lúdicas contemporâneas. 
+Os dados iniciais, posteriormente organizados em (Gama; Jucá, 2024), resultaram em uma 
+proposta preliminar de categorização das abordagens de condução de playtest, associadas a 
+diferentes perfis de usuários. 
+Com o objetivo de ampliar essa sistematização e propor uma síntese consolidada, 
+o presente trabalho realizou uma revisão documental dos playtests documentados durante 2 
+anos de pesquisa. A organização dos dados seguiu três eixos principais: (i) a abordagem 
+metodológica adotada para realizar a avaliação de experiência do jogador, (ii) o perfil dos 
+participantes envolvidos nos testes, e (iii) o domínio de aplicação dos jogos híbridos 
+analisados. A partir desta estrutura, foram identificados padrões recorrentes entre as decisões 
+metodológicas e os perfis de jogadores selecionados. 
+ 
+4  PERFIS DE JOGADORES X PERSPECTIVAS HYBRIDGAMEPX 
+ 
+A partir da análise dos domínios extraídos da indústria de jogos por (Rogerson; 
+Sparrow; Gibbs, 2021) e reinterpretados sob as perspectivas avaliativas propostas por (Jucá; 
+Souza Filho; Silva, 2023), selecionamos os oito domínios mais recorrentes na base de dados 
+consultada e mais frequentemente explorados pela linha de pesquisa em questão. Com base 
+nessa seleção, buscamos correlacioná-los aos perfis de jogadores identificados nos estudos e 
+aos jogos híbridos analisados e documentados. Para isso, consideramos também os conceitos 
+preliminares de abordagem de pesquisa sistematizados por (Gama; Jucá, 2024), que orientam 
+a condução dos playtests descritos. Nesse sentido, o cruzamento destes dados se evidencia a 
+seguir. 
+➢​ Tempo (Timing): Jogador experiente → Abordagem: Abstenção; Jogador casual ou 
+iniciante → Abordagem: Mediadora. 
+➢​ Aleatoriedade (Randomising): Jogadores competitivos que buscam padrões → 
+Abordagem: Abstenção; Jogadores que gostam de explorar → Abordagem: 
+Mediadora. 
+➢​ Governança (Housekeeping): Jogadores com alto nível de atenção às mecânicas → 
+Abordagem: Abstenção; Jogadores com pouca familiaridade com mecânicas → 
+Abordagem: Mediadora. 
+➢​ Informação (Informing): Ambos jogadores → Abordagem: Mediadora. 
+➢​ Narrativa (Storytelling): Jogadores interpretativos → Abordagem: Envolvida; 
+Jogadores sensíveis à ambientação narrativa → Abordagem: Mediadora. 
+➢​ Ensino (Teaching): Ambos jogadores → Abordagem: Abstenção. 
+➢​ Personalização: Jogadores com familiaridade prévia do jogo → Abordagem: 
+Abstenção; Jogadores que nunca jogaram o jogo, mas têm familiaridade com similares 
+→ Abordagem: Mediadora. 
+Os dados evidenciam um padrão recorrente nas bases de dados analisadas pelo grupo 
+de pesquisa: a proposital dualidade entre dois tipos de perfis durante os playtests - o 
+especialista, ou seja, o jogador familiarizado com a proposta lúdica e mecânica do jogo, e o 
+ 
+4 
+usuário não especializado, que se aproxima da experiência com pouco ou nenhum 
+conhecimento prévio. 
+Essa escolha metodológica é justificada pelo propósito claro de contrastar a 
+experiência consolidada e técnica do especialista com a espontaneidade, insegurança e 
+sensibilidade interpretativa do público leigo. Dessa forma, é possível extrair não apenas falhas 
+mecânicas e estruturais do jogo, mas também identificar pontos de entrada e barreiras 
+cognitivas que um novo jogador enfrentaria. 
+Nesse cenário, todas as abordagens do Playtest Público Aberto são classificadas como 
+Mediadoras. Essa constância não é arbitrária pois, ao contrário do especialista - que opera 
+com autonomia técnica - o jogador leigo demanda uma postura de apoio por parte dos 
+observadores da experiência caso seja necessário. Como esse jogador pode, a qualquer 
+momento, perder o fio condutor da narrativa ou das regras interativas, a função mediadora se 
+adequa como ponte entre o design intencional e a recepção prática da obra. 
+Além disso, a mediação garante que o jogador inexperiente tenha uma introdução 
+gradual e significativa ao jogo, sem comprometer os objetivos avaliativos da sessão. Isso se 
+alinha aos objetivos do modelo HybridGamePX dispostas em (Jucá; Souza Filho; Silva, 
+2023), que busca não apenas validar mecânicas, mas compreender como diferentes perfis 
+experienciam o jogo. 
+ 
+5 CONCLUSÃO E TRABALHOS FUTUROS 
+ 
+Os resultados apresentados neste trabalho demonstram que a escolha consciente 
+do perfil de jogador, associada a uma abordagem científica coerente, pode potencializar a 
+captação de dados significativos durante as sessões de playtest. A análise dos registros, 
+filtrados a partir da perspectiva HybridGamePX, evidenciou padrões de decisão e 
+comportamento alinhados aos domínios específicos do jogo, o que permite direcionar 
+estímulos e interações mais eficazes, com alto potencial de replicabilidade científica e 
+aplicabilidade prática. 
+Constatou-se que certos perfis de jogadores - como os jogadores que tem mais 
+facilidade com interpretação ou jogadores mais introspectivos - respondem melhor a domínios 
+como narrativa e privacidade, especialmente quando acompanhados de abordagens mais 
+envolvidas. Por outro lado, jogadores iniciantes ou pouco familiarizados com o jogo 
+requerem, por consequência, abordagens mediadoras. Esse mapeamento sugere que a 
+triangulação entre domínio do jogo, perfil de usuário e conduta metodológica pode servir 
+como um guia confiável para a condução de futuros playtests, bem como devem estar 
+alinhados previamente antes de um playtest. 
+Projeta-se para trabalhos futuros a construção de um protocolo formal e integrado 
+ao modelo HybridGamePX, capaz de comportar de maneira sistemática as decisões 
+metodológicas à escolha dos perfis de jogadores. 
+ 
+AGRADECIMENTOS 
+ 
+Esse trabalho é fruto de um projeto PIBIC com bolsas financiadas pela Funcap e 
+pela Universidade Federal do Ceará. Os autores agradecem à FUNCAP e UFC pelo apoio 
+financeiro concedido. Os autores agradecem também a todos os integrantes do grupo de 
+pesquisa Marmota Factory 
+ 
+ 
+ 
+ 
+ 
+5 
+ 
+ 
+REFERÊNCIAS 
+ 
+DARIN, Ticianne et al. Challenges in evaluating players’ interaction with digital games. In: 
+SANTOS, Rodrigo Pereira dos; HOUNSELL, Marcelo da Silva (ed.). Grand research 
+challenges in games and entertainment computing in Brazil – GranDGamesBR 2020–2030. 
+Cham: Springer Nature Switzerland, 2023. p. 1–24. ISBN 978-3-031-27639-2. 
+FULLERTON, T. Game design workshop: a playcentric approach to creating innovative 
+games. [S. l.]: Taylor & Francis, 2008. ISBN 9780240809748. 
+GAMA; JUCÁ. Classificando abordagens de pesquisa na análise de experiência do jogador 
+em jogos híbridos: uma versão preliminar. In: ENCONTROS Universitários da UFC 2024: 
+Campus da UFC em Quixadá. Quixadá, CE: EU2024, 2024. 
+HOFER, Mariana; LIMA, Diego D. de et al. Avaliando experiência do usuário em jogos 
+híbridos de storytelling usando HybridGamePX. In: Simpósio Brasileiro de Jogos e 
+Entretenimento Digital. Salvador, BA: SBC, 2025. Aceito para publicação. 
+HOFER, Mariana; MARINHO, Breno; JUCÁ, Paulyne Matthews. Avaliando a experiência do 
+jogador no jogo híbrido Chronicles of Crime usando HybridGamePX. In: Simpósio Brasileiro 
+de Jogos e Entretenimento Digital. Salvador, BA: SBC, 2025. Aceito para publicação. 
+JUCÁ, Paulyne Matthews; SOUZA FILHO, José Cezar de; SILVA, José Olinda da. 
+HybridGamePX: uma proposta de modelo para a avaliação da experiência do jogador no uso 
+de jogos híbridos. In: SBC. Anais Estendidos do XXII Simpósio Brasileiro de Jogos e 
+Entretenimento Digital. [S. l.]: [s. n.], 2023. p. 213–223. 
+LIMA, Diego Damasceno. Explorando a narrativa em Forgotten Waters: avaliação da 
+experiência do jogador com o método HybridGamePX. Quixadá, 2025. 
+MARINHO, Breno; GAMA, Mariana; JUCÁ, Paulyne. Avaliando a experiência do jogador 
+em jogos híbridos usando HybridGamePX. In: Anais Estendidos do XXIII Simpósio Brasileiro 
+de Jogos e Entretenimento Digital. Manaus, AM: SBC, 2024. 
+QUEIROZ, Cleiton Santos. Avaliação da experiência de jogadores no jogo híbrido Pokémon 
+Go. [S. l.], 2024. 
+ROGERSON, Melissa J.; SPARROW, Lucy A.; GIBBS, Martin R. More than a gimmick – 
+digital tools for boardgame play. Proceedings of the ACM on Human-Computer Interaction, 
+New York, NY: ACM, v. 5, CHI PLAY, p. 1–23, 2021. 
+SILVA, Weslley Itallo Vieira da. Avaliação da experiência do jogador no jogo Codenames: 
+comparação entre as versões analógica, híbrida e digital. Quixadá, 2025. 
+SOUZA, Bergson Serafim de. Análise da experiência dos jogadores sobre o jogo híbrido 
+Unlock! Quixadá, 2024. 
+SOUZA, Lucas et al. Os grupos de gamers: segmentação de mercado dos jogadores de jogos 
+eletrônicos. Brazilian Business Review, SciELO Brasil, v. 18, p. 177–195, 2021. 
+ 

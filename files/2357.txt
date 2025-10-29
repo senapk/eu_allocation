@@ -1,0 +1,220 @@
+ 
+ 
+ 
+DA SALA DE AULA AO AMBIENTE VIRTUAL: RELEITURAS ARTÍSTICAS E 
+MAQUETE DIGITAL DO MUSEU HISTÓRICO JACINTO DE SOUSA 
+ 
+Rhian Batista Martins Castro1 
+Tarcísio Bezerra Martins Filho2 
+João Vilnei de Oliveira Filho3 
+ 
+RESUMO 
+ 
+Esse artigo apresenta a experiência pedagógica que foi desenvolvida durante o Programa de 
+Iniciação à Docência na disciplina de Modelagem Tridimensional. O objetivo é criar uma 
+maquete digital do Museu Histórico Jacinto de Sousa (MHJS) e integrar ao modelo releituras 
+artísticas produzidas pelos estudantes do curso de Design Digital da UFC. A iniciativa busca 
+garantir a preservação e a continuidade desse material no ambiente virtual, criando um acervo 
+permanente da produção dos alunos. O software livre Blender é utilizado tanto para a 
+modelagem da estrutura arquitetônica do museu quanto para a incorporação das releituras dos 
+alunos. O processo também prevê a expansão do acervo por meio da inclusão de trabalhos de 
+turmas subsequentes, estabelecendo uma linha de continuidade dentro da disciplina. O projeto 
+espera promover um maior engajamento estudantil, uma vez que cada releitura passa a 
+integrar uma narrativa coletiva em construção. Conclui-se que a preservação digital de 
+produções acadêmicas poderá valorizar tanto o patrimônio histórico quanto a criação de um 
+recurso didático de longo prazo. 
+ 
+Palavras-chave: Modelagem 3D. Museus virtuais. Preservação digital. Educação. 
+ODS: 4 – Educação de Qualidade. 
+ 
+ABSTRACT 
+ 
+This article discusses a pedagogical experience developed during the Teaching Initiation 
+Program in the 3D Modeling course. The project aimed to create a digital model of the Jacinto 
+de Sousa Historical Museum and incorporate artistic reinterpretations produced by students 
+from the Digital Design program at UFC. The initiative seeks to preserve and maintain this 
+material in a virtual environment, resulting in a permanent digital collection. Blender, an 
+open-source software, was used for modeling the museum's architectural structure and 
+integrating the students’ reinterpretations. This process also allows for the collection's 
+expansion by including works from future classes, establishing a continuous academic 
+practice. The project aims to enhance student engagement, as each reinterpretation contributes 
+to a developing collective narrative. In conclusion, the digital preservation of academic 
+productions enriches both historical heritage and the creation of a long-term educational 
+resource. 
+ 
+Keywords: 3D Modeling. Virtual Museums. Digital Preservation. Education. 
+SDG: 4 – Quality Education 
+3 joaovilnei@gmail.com 
+2 tarcisiobmf@gmail.com 
+1 castro.png@alu.ufc.br 
+ 
+2 
+ 
+1 INTRODUÇÃO 
+ 
+O Museu Histórico Jacinto de Sousa (MHJS), localizado em Quixadá, Ceará, é 
+um dos principais espaços dedicados à preservação da memória e da identidade cultural do 
+município. Fundado em 27 de outubro de 1984, inicialmente com o nome de Museu Histórico 
+de Quixadá, recebeu sua atual denominação em 2000 em homenagem ao artista local Jacinto 
+de Sousa (GUIA DAS ARTES, 2024). O museu funciona em um edifício construído em 1922 
+por Raimundo Franklin, que é reconhecido como patrimônio histórico da cidade. Seu acervo 
+diversificado inclui objetos, documentos, fotografias, maquetes, fósseis e peças de arte sacra, 
+desempenhando um papel social, cultural e educativo (WIKIPÉDIA, 2024). Além das 
+exposições permanentes e temporárias, o espaço oferece atividades pedagógicas, visitas 
+guiadas e ações de valorização da cultura local, consolidando-se como uma referência na 
+preservação e difusão da história quixadaense (VISITE MUSEUS, 2024). 
+No curso de Design Digital da Universidade Federal do Ceará (UFC), a disciplina 
+de Modelagem Tridimensional desenvolveu um projeto em que os alunos selecionaram obras 
+do acervo do MHJS e criaram releituras digitais em três dimensões. A estrutura arquitetônica 
+do museu foi modelada pelos monitores da disciplina, visando criar um espaço virtual que 
+integrasse as produções dos estudantes. Nesse contexto, esse artigo tem como objetivo relatar 
+a experiência pedagógica vivenciada no Programa de Iniciação à Docência, destacando tanto 
+o processo de construção da maquete digital do museu quanto a incorporação das releituras 
+artísticas, que juntas irão formar um acervo permanente em meio digital. 
+A justificativa para essa iniciativa está na necessidade de garantir a continuidade 
+pedagógica e cultural das produções acadêmicas, que muitas vezes se perdem após suas 
+apresentações em sala de aula. Ao integrar as releituras a um ambiente virtual dinâmico e 
+acessível, o projeto pretende preservar a memória acadêmica, estimular o engajamento dos 
+estudantes e promover a construção de uma narrativa coletiva que poderá ser ampliada por 
+turmas subsequentes, fortalecendo a conexão entre ensino, cultura e preservação digital. 
+ 
+ 
+2 FUNDAMENTAÇÃO TEÓRICA 
+ 
+A preservação digital tem se consolidado como uma prática essencial para 
+garantir a continuidade de informações e produções acadêmicas em ambientes virtuais. 
+Segundo Cunha e Lima (2007), essa preservação envolve estratégias que asseguram que 
+arquivos, documentos e conteúdos permaneçam acessíveis e utilizáveis, mesmo diante da 
+rápida evolução tecnológica. No contexto do patrimônio cultural, a digitalização desempenha 
+um papel estratégico, permitindo que bens arquitetônicos, artísticos e acadêmicos sejam 
+preservados de forma segura e acessível. Canuto, de Moura e Salgado (2016) ressaltam que a 
+aplicação de tecnologias digitais à preservação do patrimônio arquitetônico possibilita não 
+apenas o registro detalhado das estruturas, mas também a criação de modelos manipuláveis 
+em ambientes virtuais, garantindo a continuidade do conhecimento. 
+Nesse cenário, os museus virtuais emergem como ambientes digitais que 
+reproduzem ou ampliam a experiência dos museus tradicionais. De acordo com Vasconcelos 
+(2014), essas plataformas desempenham um papel educativo significativo, pois permitem que 
+os visitantes interajam com acervos e informações de maneira flexível e personalizada. A 
+autora destaca que as práticas digitais nos museus criam oportunidades de aprendizagem que 
+ultrapassam as limitações físicas do espaço, democratizando o acesso à cultura e ao 
+conhecimento. No caso do projeto desenvolvido no MHJS, a maquete digital funciona como 
+ 
+3 
+uma extensão da sala de aula, integrando a aprendizagem de modelagem tridimensional à 
+exploração do patrimônio cultural local e oferecendo aos estudantes um ambiente virtual. 
+Segundo Correa (2023), o uso do software open-source Blender no ensino 
+superior facilita o aprendizado de modelagem 3D para alunos de graduação. Essa tecnologia 
+contribui significativamente para a visualização e compreensão de projetos, pois permite a 
+representação tridimensional de formas e espaços. Essa prática aprimora a percepção espacial, 
+possibilitando que o observador compreenda de maneira mais precisa as relações entre 
+volumes, proporções e dimensões no ambiente virtual. Além disso, ao envolver os alunos no 
+processo de criação de uma imagem, desenvolve a capacidade de análise, reflexão e crítica. 
+Essa habilidade crítica é essencial, já que a releitura artística exige transformação, 
+interpretação e criação a partir de um referencial. No projeto em questão, a modelagem 3D da 
+estrutura arquitetônica do museu e a produção das releituras artísticas possibilitaram aos 
+alunos experimentar técnicas de representação digital, além de contribuir para o registro e a 
+preservação das produções acadêmicas. 
+As releituras artísticas, como prática pedagógica, constituem um importante 
+recurso para o desenvolvimento da criatividade e da interpretação crítica. Barbosa (2022) 
+enfatiza que a releitura de obras de arte possibilita aos alunos expressarem suas próprias 
+visões a partir de referências existentes, promovendo a construção de significados pessoais e 
+coletivos. Complementando essa perspectiva, Rangel (com base em Pillar, 2003) argumenta 
+que a releitura não deve ser entendida como uma simples cópia, mas como um exercício 
+crítico que contribui para a formação artística e cultural do estudante. 
+Assim, a fundamentação teórica evidencia como a preservação digital, os museus 
+virtuais, a modelagem 3D e as releituras artísticas se articulam para criar um ambiente de 
+aprendizado duradouro. Cada um desses elementos favorece o registro e a valorização das 
+produções acadêmicas, promovendo uma experiência educativa integrada e contínua. 
+ 
+ 
+3 METODOLOGIA 
+ 
+O projeto foi desenvolvido utilizando o software livre Blender. Por ser um 
+software open-source garante a continuidade do projeto sem a necessidade de licenças 
+proprietárias. 
+Como parte do processo de desenvolvimento, os monitores estão realizando a 
+modelagem digital do edifício do MHJS. Até o momento, foi realizada uma visita técnica ao 
+museu para coletar referências visuais detalhadas, como fotografias do teto, das portas, dos 
+móveis e de elementos arquitetônicos. Em seguida, utilizou-se a planta baixa do museu como 
+guia para construir as paredes e delimitar os espaços internos, que garantiram maior fidelidade 
+entre o modelo digital e a estrutura física original. 
+Paralelamente, os alunos foram incentivados a desenvolver uma atividade 
+avaliativa relacionada à disciplina. A atividade foi estruturada em duas etapas 
+complementares. Na primeira, os alunos realizaram uma visita ao museu, onde escolheram um 
+artefato para sua releitura artística. Com base nessa escolha, elaboraram um relatório 
+justificando a seleção do objeto e descrevendo o conceito da releitura que iriam desenvolver. 
+Além do texto, os estudantes produziram representações bidimensionais com três vistas 
+(frontal, lateral e superior) da releitura, além de um protótipo físico, construído com materiais 
+disponíveis, como massinha ou outros elementos de escultura, simulando a obra em escala 
+reduzida. Essas produções foram fotografadas e documentadas, servindo como base para a 
+segunda etapa da atividade. 
+Na segunda etapa, os alunos transformaram suas releituras em modelos digitais 
+usando o Blender. Cada modelo tridimensional foi criado a partir do protótipo físico e das 
+ 
+4 
+representações 2D. Além da modelagem, os estudantes criaram pequenas animações com suas 
+releituras, explorando movimentos, rotações e mudanças de perspectiva. 
+Por fim, a metodologia prevê a continuidade do projeto em turmas futuras, que 
+poderão integrar seus trabalhos e ampliar o acervo digital com novas releituras dos artefatos 
+do museu. O modelo 3D do edifício está sendo desenvolvido como uma base permanente, 
+capaz de abrigar futuras releituras, com o objetivo de expandir o museu virtual e consolidar 
+um processo pedagógico contínuo que integra design, memória e tecnologia. 
+ 
+ 
+ 
+4 CONCLUSÃO 
+ 
+O projeto em desenvolvimento na monitoria da disciplina de Modelagem 
+Tridimensional frisa a importância da criação de um acervo digital como forma de preservar e 
+valorizar o patrimônio acadêmico e cultural. A criação da maquete virtual do MHJS, junto às 
+releituras artísticas dos alunos, não só irá resultar em um registro digital das produções, mas 
+também permitirá que os estudantes apliquem seus conhecimentos na prática, transformando 
+ideias em modelos tridimensionais. 
+A preservação digital garante que criações que, normalmente, seriam temporárias 
+e limitadas ao ambiente da sala de aula permaneçam acessíveis ao longo do tempo. Essas 
+obras servirão como referência e inspiração para turmas futuras, que poderão expandir e 
+enriquecer gradualmente o acervo virtual. Assim, o projeto consolida uma prática pedagógica 
+contínua, promovendo a integração entre criação, tecnologia e ensino, ao mesmo tempo em 
+que valoriza a memória cultural e acadêmica. 
+ 
+ 
+REFERÊNCIAS 
+ 
+BARBOSA, Franciele Kiefer. A releitura de obras de arte como forma de expressão de 
+alunos da Educação de Jovens e Adultos. Artefactum – Revista de Estudos 
+Interdisciplinares, v. 21, n. 1, 2022. 
+ 
+CANUTO, Cristiane Lopes; DE MOURA, Larissa Ribeiro; SALGADO, Mônica Santos. 
+Tecnologias digitais e preservação do patrimônio arquitetônico: explorando alternativas. 
+PARC Pesquisa em Arquitetura e Construção, v. 7, n. 4, p. 252-264, 2016. 
+ 
+CORREA, Beatriz Pinheiro. Introdução à modelagem 3D com Blender: um estudo de caso 
+aplicado para a facilitação do aprendizado de criação de objetos 3D, voltado para alunos de 
+graduação. 2023. 
+ 
+CUNHA, Jacqueline de Araújo; LIMA, Marcos Galindo. Preservação digital: o estado da 
+arte. 2007. 
+GUIA DAS ARTES. Museu Histórico Jacinto de Sousa. Disponível em: 
+https://www.guiadasartes.com.br/ceara/quixada/museu-historico-jacinto-de-sousa. Acesso em: 
+4 out. 2025. 
+ 
+RANGEL, Valeska Bernardo. Releitura não é cópia: refletindo uma das possibilidades do 
+fazer artístico. Revista Nupeart, v. 3, n. 1, p. 33-60, 2004. 
+ 
+ 
+5 
+VASCONCELOS, Karla Colares. As práticas educativas digitais nos museus virtuais. 
+2014. 130f. – Dissertação (Mestrado) – Universidade Federal do Ceará, Programa de 
+Pós-graduação em Educação Brasileira, Fortaleza (CE), 2014. 
+ 
+WIKIPÉDIA. Museu Histórico Jacinto de Sousa. Disponível em: 
+https://pt.wikipedia.org/wiki/Museu_Histórico_Jacinto_de_Sousa. Acesso em: 4 out. 2025. 
+ 
+VISITE MUSEUS. Museu Histórico Jacinto de Sousa. Disponível em: 
+https://visite.museus.gov.br/instituicoes/museu-historico-jacinto-de-sousa. Acesso em: 4 out. 
+2025. 
+ 
+ 
+ 
+ 
+ 

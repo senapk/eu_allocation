@@ -1,0 +1,53 @@
+DETECÇÃO DE ATAQUES DE INUNDAÇÃO DE INTERESSE EM REDES ORIENTADAS A 
+CONTEÚDO 
+ 
+Mateus Sousa Dodó, Jonathan Alves da Silva, Jeandro de Mesquita Bezerra 
+mtsdodo@alu.ufc.br, jonathan.silva51@alu.ufc.br 
+ 
+RESUMO 
+ 
+Uma Rede de Dados Nomeados (do inglês, Named Data Network (NDN)) é uma arquitetura 
+de rede centrada na informação, onde os consumidores solicitam dados pelo seu nome em 
+vez de um endereço de hospedeiro. Nesse paradigma, a Tabela de Interesse Pendente 
+(PIT) é um componente ativo. Ela registra cada solicitação (Interest) recebida, armazenando 
+o nome do dado e a interface de origem de onde o pedido chegou. Quando um dado 
+correspondente retorna, o roteador consulta a PIT para encaminhá-lo de volta ao solicitante 
+e, então, remove a entrada. Esse estado temporário é a chave para um ataque de 
+inundação: um agente malicioso envia um volume massivo de Interests para nomes 
+não-existentes ou inexistentes. Cada um desses pedidos cria uma entrada na PIT do 
+roteador, que não é removida até que o dado seja retornado ou a entrada expire. Ao saturar 
+a capacidade da PIT, o atacante esgota a memória do roteador, impedindo-o de processar 
+solicitações legítimas e causando uma negação de serviço. Entre eles, o Interest Flooding 
+Attack (Inundação de Interesses) explora o envio excessivo de requisições de conteúdo, 
+sobrecarregando os roteadores dessa rede, saturando suas tabelas de encaminhamento 
+(PIT) e degradando o desempenho global, prejudicando usuários legítimos. O objetivo deste 
+trabalho é implementar e analisar o comportamento de um ataque de Inundação de 
+Interesses (Interest Flooding) em um ambiente NDN. Simultaneamente, também será 
+avaliada a eficácia da estratégia de defesa já conhecida como limitação de taxa por prefixo 
+(per-prefix rate limiting) que permite observar as mudanças nas métricas de taxa de 
+transferência efetiva (throughput), o atraso, perda de pacotes e saturação da PIT. A 
+avaliação será conduzida utilizando o simulador ns-3 com a extensão ndnSIM, que permite 
+reproduzir cenários experimentais de forma segura e controlada, fornecendo flexibilidade 
+para configurar topologias variadas, parâmetros de tráfego e comportamento de nós. O 
+ndnSIM possibilita acompanhar detalhadamente o impacto do ataque sobre consumidores 
+(usuários que solicitam conteúdos), produtores (nós responsáveis pela disponibilização dos 
+conteúdos) e roteadores, além de gerar logs que facilitam a análise de métricas de 
+desempenho. O tráfego legítimo será gerado por consumidores enviando Interesses em 
+frequência moderada (entre 0,5 e 1 por segundo), enquanto o nó atacante enviará 
+Interesses maliciosos em taxas elevadas, que se definem por taxas elevadas de envio de 
+Interests, variando entre 50 e 200 Interests por segundo, representando um volume anormal 
+com capacidade de saturar a Pending Interest Table (PIT) dos roteadores e impactar a 
+entrega de conteúdo legítimo. Espera-se identificar comportamentos anômalos de tráfego e 
+avaliar a eficácia da contramedida aplicada, sendo por meio da limitação de taxa por 
+prefixo, consistindo em estabelecer um limite máximo de Interests aceitos por prefixo em um 
+determinado período de tempo. Quando esse limite é excedido, os novos Interests 
+provenientes daquele prefixo são descartados ou retardados, reduzindo o impacto de fluxos 
+maliciosos sem afetar significativamente os usuários legítimos. Este estudo contribui para a 
+compreensão prática dos impactos do Ataque de Inundação de Interesses (Interest 
+Flooding), fornecendo subsídios para futuras pesquisas e implementações em redes 
+baseadas em conteúdo, e reforçando o papel do ndnSIM como ferramenta educacional e de 
+validação de cenários de segurança em NDN, permitindo analisar de forma segura e 
+reproduzível diferentes condições de ataque e defesa. 
+ 
+Palavras-chave: ndn, interest flooding attack, segurança, ns-3, detecção 
+ODS: indústria, inovação e infraestrutura (ODS 9) 

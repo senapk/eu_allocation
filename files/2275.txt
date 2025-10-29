@@ -1,0 +1,206 @@
+ANÁLISE DO FUNCIONAMENTO E SENSIBILIDADE DE UM ELETROSCÓPIO DE
+FOLHAS
+André Alves de Freitas*
+Maryana Moraes Sousa**
+Maria Eduarda Santana Marques***
+Luis Rodolfo Rebouças Coutinho†
+Thiago Werlley Bandeira da Silva‡
+RESUMO
+Este artigo apresenta a análise do funcionamento, sensibilidade e processo de construção de um
+eletroscópio de folhas caseiro. O objetivo foi desenvolver e testar um dispositivo de baixo custo
+para a detecção de cargas elétricas, demonstrando sua eficácia para a visualização de fenômenos
+eletrostáticos. A metodologia envolveu a construção do protótipo utilizando materiais simples,
+como um pote de vidro, um fio de arame condutor e finas folhas de alumínio. Foram conduzidos
+ensaios experimentais para verificar a sensibilidade do dispositivo, testando diferentes materiais
+previamente eletrizados por fricção, como réguas de plástico, pentes, tecidos e fita de PVC. Os
+resultados indicaram que o eletroscópio foi capaz de detectar com sucesso a presença de cargas.
+Observou-se que materiais como a fita de PVC e o pente de plástico provocaram as maiores
+separações das folhas (até 5,0 cm e 4,2 cm, respectivamente) , enquanto papel e cartão geraram
+uma resposta mínima. Conclui-se que o eletroscópio construído é uma ferramenta funcional e
+eficaz para o ensino de conceitos básicos de eletrostática.
+Palavras-chave: Eletrostática. Eletroscópio. Ensino de Física.
+ODS: Educação de Qualidade.
+ABSTRACT
+This article presents the analysis of the operation, sensitivity, and construction process of a
+homemade leaf electroscope. The objective was to develop and test a low-cost device for
+detecting electric charges, demonstrating its effectiveness in visualizing electrostatic phenomena.
+The methodology involved constructing the prototype using simple materials, such as a glass jar,
+a conductive wire, and thin aluminum leaves. Experimental tests were conducted to verify the
+device’s sensitivity by testing different materials previously electrified by friction, such as plastic
+rulers, combs, fabrics, and PVC tape. The results indicated that the electroscope successfully
+detected the presence of charges. It was observed that materials like PVC tape and plastic combs
+caused the largest separations of the leaves (up to 5.0 cm and 4.2 cm, respectively) , while paper
+and cardboard generated a minimal response. It is concluded that the constructed electroscope is
+a functional and effective tool for teaching basic concepts of electrostatics.
+Keywords: Electrostatics. Electroscope. Physics Education.
+SDG: Quality Education.
+*freitasalvesandre16@alu.ufc.br
+**maryanamoraes@alu.ufc.br
+***eduardamarques@alu.ufc.br
+†rodolforbcoutinho@ufc.br
+‡thiagowerlley@ufc.br
+2
+1 INTRODUÇÃO
+O eletroscópio de folhas é um dispositivo clássico utilizado em experimentos de
+eletrostática para detectar a presença de cargas elétricas (Liu; Deng, 2000).Ao longo dos séculos,
+diversos cientistas contribuíram para a evolução desses instrumentos, cada um acrescentando
+avanços significativos. Em 1787, Abraham Bennet desenvolveu o eletroscópio de folhas de
+ouro, um dos instrumentos mais sensíveis da época para a detecção de eletricidade, permitindo
+medições mais precisas e reforçando a importância desses dispositivos nos estudos de eletrostática
+e sua grande importância na indústria (Zhang et al., 2019). Este instrumento opera com base
+na repulsão eletrostática, onde, ao aproximar um corpo eletrizado da esfera condutora do
+eletroscópio, as cargas induzidas provocam o afastamento das folhas.
+No estudo (Educação, 2024), foi realizada uma análise experimental do comporta-
+mento de um eletroscópio de folhas, testando diferentes materiais eletrizados, Esse fenômeno
+de repulsão entre cargas de mesmo sinal é uma manifestação direta da Lei de Coulomb, ampla-
+mente estudada no campo da eletrostática.(Jiang et al., 2008) O eletroscópio, embora seja uma
+ferramenta simples, tem desempenhado um papel importante no ensino de conceitos básicos de
+física, especialmente no que diz respeito à natureza das cargas elétricas e suas interações. No
+contexto educacional, seu uso facilita a visualização prática de fenômenos que, de outra forma,
+seriam abstrações teóricas difíceis de compreender.
+Além disso, experimentos com o eletroscópio ilustram o princípio de conservação
+de carga e as propriedades dos condutores e isolantes. Este artigo tem como objetivo fornecer
+uma visão sobre a construção de um eletroscópio, apresentando uma fundamentação teórica com
+enfoque especialmente relacionando a Lei de Coulomb com a distribuição de cargas ao longo
+das lâminas , após essa introdução , onde serão discutidos os conceitos e aplicações .Em seguida,
+serão detalhados os processos de construção do protótipo. Por fim, na seção de Resultados
+e Interpretações dos Dados , serão apresentados os dados obtidos durante os experimentos,
+acompanhados da análise desses resultados.
+2 DESENVOLVIMENTO
+2.1 Componentes Do Projeto
+O eletroscópio de folhas é composto por componentes simples que desempenham
+papéis essenciais em seu funcionamento. Esses componentes foram escolhidos por sua facilidade
+de obtenção e baixo custo, sem comprometer a precisão da detecção de cargas elétricas.
+O pote de vidro usado como invólucro para o eletroscópio, permitiu a observação do
+comportamento das folhas sem interferências externas, foi sobreposto por um isopor que serve
+como tampa e selado ao pote de vidro com fita adesiva para garantir que o eletroscópio fique
+selado, como é exposto na figura 1. A bola de papel alumínio foi sustentada um fio de arame (ou
+de cobre) que conduz a carga elétrica da esfera até as folhas metálicas que reagem à presença de
+carga elétrica, afastando-se umas das outras, permitindo a separação das folhas ao detectar uma
+carga. isolando o sistema (Precision-curidão-sensibilidade, 2011).
+2.2 Processo De Construção Do Eletroscópio
+O eletroscópio de folhas foi construído utilizando um pote de vidro que foi lavado e
+completamente seco antes da montagem, para garantir que não haja presença de umidade que
+possa interferir nos experimentos eletrostáticos. (Recôncavo da Bahia (UFRB), 2024)O pote
+também deve ser manuseado cuidadosamente para evitar qualquer contaminação externa, um
+fio de arame de 15 cm é inserido no orifício da tampa, com a extremidade interna dobrada em
+3
+Figura 1 — Eletroscópio
+Fonte: Elaborado pelos autores
+90 graus para suportar as folhas de alumínio, enquanto a parte externa é usada para carregar o
+eletroscópio com objetos eletrizados, como régua ou caneta, folhas de papel alumínio e isopor.
+A precisão no processo de construção é crucial para garantir o funcionamento adequado do
+dispositivo.(Jiang et al., 2008).
+Fixação do papel de alumínio seguiu da seguinte forma, duas folhas de alumínio,
+com dimensões aproximadas de 4 cm por 2 cm, são cortadas cuidadosamente. As folhas são
+fixadas à extremidade interna do fio de arame, de forma que fiquem penduradas paralelamente
+uma à outra. Outro pedaço de alumínio é retirado para fazer uma esfera de alumínio que será
+colocado na parte externa do fio de arame.
+2.3 Resultados
+Os resultados dos experimentos realizados com o eletroscópio de folhas foram
+satisfatórios, mostrando a eficácia do dispositivo na detecção de diferentes níveis de eletrificação.
+(Nogi; Kuwahara; Ushimoto, 2019)A tabela abaixo apresenta os dados coletados durante os
+experimentos, onde foram comparados materiais distintos quanto à capacidade de gerar e
+armazenar carga estática.
+Material Eletrizado
+Separação das Folhas (cm)
+Ângulo de Abertura (graus)
+Régua de Plástico
+3,5 cm
+35°
+Caneta Esferográfica
+2,0 cm
+20°
+Pente de Plástico
+4,2 cm
+42°
+Folha de Papel
+0,5 cm
+5°
+Fita de PVC
+5,0 cm
+50°
+Tecido
+4,0 cm
+40°
+Plástico Celofane
+2,8 cm
+28°
+Cartão
+1,0 cm
+10°
+Tabela 1 — Resultados da Separação das Folhas com Diferentes Materiais Eletrizados e Correspondente Ângulo de
+Abertura
+4
+Essa diferença pode ser explicada pela capacidade de cada material de armazenar
+e transferir carga estática. Materiais plásticos, como a régua, tendem a acumular mais carga
+quando friccionados com papel ou tecidos, enquanto a caneta esferográfica, feita de diferentes
+tipos de plástico, pode ter propriedades distintas de eletrização.
+A intensidade da separação das folhas é um indicativo da quantidade de carga
+acumulada. Quanto maior a carga, maior será a separação das folhas. Os resultados esperados
+incluem o afastamento das folhas do eletroscópio.
+Após cada teste, tocar na esfera do eletroscópio com a mão ou com um objeto
+condutor para descarregar o eletroscópio, verificar se as folhas retornam à posição inicial
+(fechadas).
+2.4 Comparação Com Resultados Teóricos
+A análise dos dados revela que os materiais plásticos, como a régua, o pente e a
+fita de PVC, tendem a acumular maior quantidade de carga estática, resultando em uma maior
+separação das folhas (Brasil, 2024).Isso está de acordo com a Lei de Coulomb, que prevê maior
+força de repulsão entre as folhas à medida que a quantidade de carga aumenta.
+Por outro lado, materiais como o papel e o cartão, que são menos propensos a
+armazenar carga estática, geraram pouca ou nenhuma separação, o que também está de acordo
+com as previsões teóricas.(Rio Grande do Sul (UFRGS), 2024).
+Os resultados são consistentes com o comportamento eletrostático esperado, con-
+firmando a eficácia do eletroscópio na detecção de diferentes níveis de eletrificação ((ANSI),
+1997).
+3 CONSIDERAÇÕES FINAIS
+Neste artigo, com base nos resultados obtidos, foi possível demonstrar a eficácia
+do eletroscópio de folhas como um dispositivo simples e funcional para a detecção de cargas
+estáticas. A capacidade de o eletroscópio detectar diferentes níveis de eletrificação, conforme os
+materiais testados, confirma seu valor como ferramenta educacional e experimental no estudo da
+eletrostática.
+Os experimentos realizados mostraram que materiais como a régua de plástico e a
+fita de PVC apresentam uma maior separação das folhas, devido à sua elevada capacidade de
+acumular carga estática. Por outro lado, materiais como papel e cartão mostraram uma separação
+mínima, confirmando que são menos propensos a armazenar carga.
+Para estudos futuros, recomenda-se explorar outras variáveis que possam influenciar
+a eficiência do eletroscópio, como o impacto de diferentes tipos de eletrodos e modificações
+no formato das folhas metálicas. Além disso, seria interessante investigar o comportamento do
+eletroscópio em ambientes controlados, como salas de diferentes níveis de umidade e temperatura,
+que podem influenciar na dissipação das cargas estáticas.
+Essas perspectivas abrem oportunidades para o aprimoramento do design do ele-
+troscópio, possibilitando seu uso em aplicações mais sofisticadas, como a medição precisa de
+pequenas variações de carga em estudos avançados de eletrostática.
+REFERÊNCIAS
+(ANSI), American National Standard Institute. American National Standard Inspection, Test,
+Construction, and Performance Requirements for Direct Reading
+Electrostatic/Electroscope Type Dosimeters. [S. l.: s. n.], 1997.
+5
+BRASIL, SciELO. RBEF - Revista Brasileira de Ensino de Física. [S. l.: s. n.], 2024. RBEF -
+Revista Brasileira de Ensino de Física, acessado em: 26 setembro 2024.
+EDUCAÇÃO, Mundo. Eletroscopia. [S. l.: s. n.], 2024. Mundo Educação, acessado em: 26
+setembro 2024.
+JIANG, T. et al. Study on Anti-interference of High Voltage Ultraviolet Electroscope. In: 2008
+World Automation Congress. Hawaii, HI: [s. n.], 2008. p. 1–4.
+LIU, D.; DENG, S. The Study of Metal Meshes on Electromagnetic Interference Shielding
+Effectiveness. In: PROCEEDINGS. Asia-Pacific Conference on Environmental
+Electromagnetics, CEEM’2000. Shanghai, China: [s. n.], 2000. p. 326–332.
+NOGI, Y.; KUWAHARA, T.; USHIMOTO, T. Projeto de detecção sem contato de um condutor
+carregado e sistema de visualização. In: WORKSHOP Internacional de 2019 sobre
+Eletromagnética: Aplicações e Concurso de Inovação Estudantil (iWEM). Qingdao, China:
+[s. n.], 2019. p. 1–2.
+PRECISION-CURIDÃO-SENSIBILIDADE. Trabalho de Charles Augustin Coulomb em
+Eletrostática. In: 14º Simpósio Internacional sobre Electrets. Montpellier, França: [s. n.], 2011.
+p. 1–2.
+RECÔNCAVO DA BAHIA (UFRB), Universidade Federal do. Roteiro de Eletroscópio.
+[S. l.: s. n.], 2024. Acessado em: 26 setembro 2024.
+RIO GRANDE DO SUL (UFRGS), Universidade Federal do. Produção de Eletroscópios.
+[S. l.: s. n.], 2024. Acessado em: 26 setembro 2024.
+ZHANG, X. et al. Research on Non-contact Voltage Measurement Technology. In: 2019 IEEE
+2nd International Conference on Automation, Electronics and Electrical Engineering (AUTEEE).
+Shenyang, China: [s. n.], 2019. p. 534–537.
+AGRADECIMENTOS
+Agradecemos ao professor da disciplina de Análise de Circuitos, da Universidade Federal do
+Ceará (UFC) - Campus Quixadá, pela orientação, incentivo e pelo desafio proposto que culminou
+neste trabalho. Agradecemos também aos colegas de equipe pela colaboração e dedicação
+durante a construção e análise experimental do eletroscópio.

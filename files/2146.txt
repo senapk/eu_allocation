@@ -1,0 +1,36 @@
+MONITORIA DE DESENVOLVIMENTO DE SOFTWARE PARA WEB E
+DESENVOLVIMENTO DE SOFTWARE PARA DISPOSITIVOS MÓVEIS
+André Luis Carvalho da Silva, Luis Felippe Morais de Lima, Sidartha Azevedo Lobo de
+Carvalho
+andreluis90@alu.ufc.br, luisfelippem@alu.ufc.br, sidartha@ufc.br
+RESUMO
+A monitoria das disciplinas de Desenvolvimento de Software para Web e Desenvolvimento de
+Software para Dispositivos Móveis foi estabelecida como uma maneira de fornecer apoio peda-
+gógico destinado a auxiliar os estudantes que apresentassem dificuldades de aprendizagem, com
+destaque para os momentos práticos dessas disciplinas, que possuem um papel de grande im-
+portância na formação acadêmica e profissional dos estudantes que estarão se preparando para
+se tornarem desenvolvedores. O objetivo desta iniciativa foi oferecer suporte complementar à
+sala de aula, possibilitando a retirada de dúvidas recorrentes, a superação de obstáculos técni-
+cos e a consolidação de competências necessárias ao exercício da prática em programação. A
+fundamentação do projeto parte do princípio de que conteúdos complexos de desenvolvimento
+de software, quando trabalhados apenas de forma teórica, tendem a gerar lacunas de compre-
+ensão, e que o suporte direto durante a execução das atividades ajuda a melhorar a assimilação
+dos conceitos. A metodologia adotada contemplou atendimentos presenciais, em sala reservada,
+com horários previamente definidos, nos quais o monitor realizava orientações individuais ou
+em pequenos grupos, estimulando o aprendizado colaborativo e a troca de experiências. Nes-
+sas sessões, foram priorizados o esclarecimento de dúvidas, a revisão de conteúdos-chave que
+foram dados em sala de aula a pedido dos próprios alunos em demanda de suas necessidades,
+a orientação para o entendimento das linguagens exigidas e os aprendizados em sala de aula,
+bem como a mediação na resolução de problemas de implementação, servindo como uma guia
+para o aprendizado do conteúdo passado em classe. Espera-se como resultados não apenas a
+redução significativa das dificuldades e dúvidas mais frequentes, mas também o aumento da
+qualidade dos projetos desenvolvidos pelos estudantes, a elevação das taxas de aprovação e a
+maior motivação dos discentes para com as referidas disciplinas como forma de evitar eventu-
+ais desistências no decorrer da disciplina. Dessa forma, é possível concluir que a monitoria se
+configura como um projeto de grande importância no ambiente acadêmico, para o processo de
+ensino e aprendizagem, promovendo a autonomia estudantil, fortalecendo uma base de conhe-
+cimento para os futuros profissionais e contribuindo diretamente para uma educação inclusiva,
+equitativa e de qualidade para todos os estudantes.
+Palavras-chave: Monitoria. Desenvolvimento Web. Desenvolvimento para Dispositivos Mó-
+veis. Aprendizagem Prática. Suporte Pedagógico.
+ODS: 4 - Educação de Qualidade.

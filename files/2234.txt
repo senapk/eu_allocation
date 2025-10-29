@@ -1,0 +1,205 @@
+A PERÍCIA DIGITAL NO COMBATE AOS CRIMES CIBERNÉTICOS: MÉTODOS,
+FERRAMENTAS E PERSPECTIVAS PROFISSIONAIS
+Iago de Oliveira Lô*
+David Sena Oliveira**
+RESUMO
+A crescente onda de cibercriminalidade exige uma resposta especializada da justiça. Este artigo
+tem como objetivo apresentar um panorama da perícia forense digital, abordando seus métodos,
+as principais ferramentas tecnológicas e as perspectivas profissionais da área. A metodologia
+adotada foi a revisão bibliográfica e documental de artigos acadêmicos, guias de mercado e
+documentos oficiais. Como resultados, o estudo detalha o processo metodológico da perícia
+(coleta, análise e laudo) e o arsenal de ferramentas (comerciais, open source e hardware). A
+análise do mercado de trabalho revelou um paradoxo: uma alta demanda por profissionais,
+comprovada por um déficit de milhares de peritos e por altos salários no setor público, que
+coexiste com uma severa escassez de pessoal qualificado. Conclui-se que essa lacuna é justificada
+pela alta complexidade da área — marcada pelo volume massivo de dados e pela onipresença da
+criptografia. O estudo demonstra que o mercado valoriza não meros operadores de software, mas
+profissionais com fundamentos sólidos em computação e capacidade de aprendizado contínuo.
+Palavras-chave: perícia forense computacional. crimes cibernéticos. ferramentas forenses.
+mercado de trabalho.
+ODS: Paz, Justiça e Instituições Eficazes
+ABSTRACT
+The rising wave of cybercrime demands a specialized response from the justice system. This
+article aims to present an overview of digital forensics, addressing its methods, key technological
+tools, and the professional prospects of the field. The methodology adopted was a bibliographic
+and documentary review of academic articles, market guides, and official documents. As results,
+the study details the methodological forensic process (collection, analysis, and reporting) and
+the arsenal of tools (commercial, open source, and hardware). The analysis of the job market
+revealed a paradox: a high demand for professionals, evidenced by a deficit of thousands of
+experts and high public sector salaries, coexists with a severe shortage of qualified personnel. It
+is concluded that this gap is justified by the high complexity of the field—marked by massive
+data volumes and the omnipresence of encryption. The study demonstrates that the market
+values not mere software operators, but professionals with solid foundations in computing and a
+capacity for continuous learning.
+Keywords: digital forensics. cybercrime. forensic tools. job market.
+SDG: Peace, Justice and Strong Institutions
+*iagooliveiralo070@gmail.com
+**sena@ufc.br
+2
+1 INTRODUÇÃO
+Com a chegada da era da informação, a tecnologia tornou-se cada vez mais presente
+no cotidiano. Atividades como comunicação e comércio migraram para o ambiente digital,
+tornando-se indispensáveis. No entanto, esse mesmo avanço proporcionou novas oportunidades
+para a criminalidade, que passou a explorar os meios digitais tanto como instrumento quanto
+como alvo, revelando uma nova dimensão do crime na sociedade contemporânea.
+Diante dessa realidade, destaca-se a perícia digital, área interdisciplinar que une
+conhecimentos de tecnologia da informação, direito e segurança cibernética para identificar,
+preservar, analisar e interpretar vestígios digitais de forma técnica e juridicamente válida, desem-
+penhando um papel fundamental na elucidação de crimes virtuais.
+Este artigo tem como objetivo apresentar um panorama sobre a perícia forense
+computacional, abordando seus métodos, ferramentas e perspectivas profissionais. Para alcançar
+tais objetivos, o estudo adota uma abordagem de natureza bibliográfica, fundamentada na análise
+de artigos acadêmicos, relatórios técnicos e documentos oficiais que evidenciam o cenário atual
+da cibercriminalidade e o papel do perito digital.
+2 O CENÁRIO DA CIBERCRIMINALIDADE
+A rápida digitalização da sociedade transformou a comunicação e o comércio, mas
+também criou novas arenas para a atividade criminal. Crimes tradicionais ganharam novas
+modalidades e escalas, enquanto novas infrações, inexistentes há algumas décadas, tornaram-se
+comuns, gerando impactos sociais e financeiros significativos. Essa nova realidade exigiu uma
+adaptação e intensificação das forças de segurança para combater as ameaças no ambiente virtual.
+A escala dessa resposta é evidente nos dados da Diretoria de Combate a Crimes Cibernéticos
+da Polícia Federal: somente no ano de 2024, foram cumpridos 1.609 mandados de busca e
+apreensão, que resultaram em 388 prisões em flagrante e no resgate de 99 vítimas (Brasil. Polícia
+Federal, 2025). Estes números não apenas ilustram o volume das operações, mas também
+revelam o impacto humano real por trás da cibercriminalidade.
+As ações da cibercriminalidade são diversas, abrangendo desde infrações financeiras
+até crimes contra a dignidade humana. Conforme Andrade (Andrade, 2024), essas ações
+podem ser classificadas em duas categorias principais: ataques sofisticados, que requerem
+conhecimento especializado e tecnologias avançadas; e crimes habilitados pela tecnologia, que
+são crimes tradicionais potencializados pelo ambiente digital e que nem sempre exigem grande
+habilidade técnica. Entre as modalidades mais comuns estão os golpes envolvendo o sistema
+PIX e a disseminação de malware, além de crimes de maior gravidade como a produção e o
+compartilhamento de material de abuso e exploração sexual infantojuvenil, configurando-se
+como um dos principais alvos das operações de polícia judiciária.
+3 FUNDAMENTOS E METODOLOGIAS DA PERÍCIA DIGITAL
+A função do perito forense consiste em realizar um exame técnico e imparcial em
+busca de evidências para elucidar a autoria e a materialidade de um delito. Conforme os artigos
+158 a 160 do Código de Processo Penal (Brasil, 1941), o exame de corpo de delito é indispensável
+quando a infração deixa vestígios, devendo ser conduzido por peritos oficiais que elaborarão um
+laudo detalhado. No contexto digital, essa análise se aplica a qualquer dispositivo tecnológico
+capaz de armazenar informações.
+3
+O processo investigativo na computação forense ocorre por meio de uma sequência
+de etapas (Souza, Paulo Francisco Cruz de, 2015; Gonçalves et al., 2012). A primeira é a Coleta,
+que consiste na preservação das fontes de evidência seguindo uma rigorosa Cadeia de Custódia,
+pois a perda ou alteração de dados pode invalidar processos judiciais (NEUKAMP, 2007, p.
+26 apud GONÇALVES et al., 2012). Segue-se a Extração (ou Exame), onde os dados são
+filtrados e processados para se tornarem visíveis e pesquisáveis. Na fase de Análise, o perito
+busca por padrões, estabelece linhas do tempo e testa hipóteses para transformar os dados brutos
+em informação útil ao processo. Por fim, na Apresentação, os resultados são consolidados em
+um laudo técnico, imparcial e idealmente reproduzível, que é o resultado tangível de toda a
+investigação.
+4 FERRAMENTAS E TECNOLOGIAS DO PERITO DIGITAL
+Para executar as etapas da computação forense com precisão, o perito utiliza softwa-
+res especializados e hardware específico. As ferramentas de software, essenciais para a análise,
+dividem-se em soluções de código fechado (comerciais) e de código aberto (open source).
+As ferramentas comerciais requerem licenciamento pago e são amplamente utilizadas
+por órgãos públicos e no setor privado por sua robustez e aceitação nos tribunais. No campo
+da perícia em computadores, as suítes mais reconhecidas são o EnCase Forensic e o Forensic
+Toolkit (FTK). Já para dispositivos móveis, a empresa israelense Cellebrite é a líder global com
+sua plataforma UFED (Universal Forensic Extraction Device) (IPOG, s.d.). Em paralelo, as
+ferramentas de código aberto são gratuitas e possuem seu código-fonte acessível, o que permite
+transparência e validade científica ao processo. Um destaque no cenário nacional é o IPED,
+desenvolvido pela Polícia Federal e utilizado em grandes operações como a Lava Jato. No cenário
+internacional, a principal alternativa é o conjunto formado pelo The Sleuth Kit e sua interface
+gráfica, o Autopsy (IPOG, s.d.; Brasil. Polícia Federal. Serviço de Perícias em Informática, s.d.).
+O hardware especializado é indispensável para garantir a integridade da evidência
+durante a coleta, um pilar da cadeia de custódia. O dispositivo mais importante é o bloqueador
+de escrita (write blocker), que impede qualquer operação de escrita na evidência original ao
+permitir apenas o acesso em modo leitura. Protegida por ele, o passo seguinte é criar uma
+imagem forense — uma cópia exata, bit a bit, do dispositivo original — sobre a qual toda a
+análise é realizada. Esse processo pode ser otimizado com duplicadores forenses de hardware,
+equipamentos autônomos que integram a função de bloqueio e cópia de forma rápida e eficiente
+(Academia de Forense Digital, s.d.; Magnet Forensics, 2022).
+5 PERSPECTIVAS PROFISSIONAIS E DESAFIOS
+O aumento dos casos de cibercriminalidade causou um paradoxo no mundo digital:
+há muita procura por profissionais que possam atuar nessas situações, mas há poucos qualifica-
+dos. De acordo com a Associação Brasileira de Criminalística (ABC), as instituições periciais
+estaduais contam com um déficit de mais de 30 mil profissionais (ABC apud Academia de
+Forense Digital, 2021)(Academia de Forense Digital, 2021).
+Tal escassez de profissionais se deu pelos diversos desafios que precisam ser enfren-
+tados. De acordo com Padilha et al. (Padilha et al., 2021), uma análise forense que antes se
+limitava a poucas fontes de informações hoje precisa lidar com um volume massivo de dados,
+provenientes, na maior parte das vezes, de redes sociais. Os autores exemplificam esse ponto ao
+citar a explosão ocorrida em Beirute, um único evento que gerou cerca de 150 milhões de tweets e
+17 mil vídeos e imagens. Soma-se a este desafio de volume a onipresença da criptografia. Embora
+4
+seja uma medida de segurança essencial para a proteção de dados dos usuários, ela representa
+um obstáculo técnico significativo quando essas informações precisam ser investigadas. O perito,
+portanto, deve possuir habilidades avançadas para lidar com essa barreira, seja gerenciando o
+grande volume de dados ou analisando ambientes criptografados.
+Essa combinação de alta demanda e alta complexidade técnica comprova a valoriza-
+ção do profissional dessa área. Tal fato pode ser observado no edital do último concurso para
+Perito Criminal Federal na área de Informática Forense. Segundo o edital da Polícia Federal de
+2025 (Ministério da Justiça e Segurança Pública (MJSP) and Polícia Federal, 2025), para o cargo
+de perito (área 3), a remuneração é de R$ 26.800,00. Esse salário reflete as altas exigências de
+habilidades e competências que um perito deve possuir. Isso se confirma quando, nesse mesmo
+edital, são requisitados diplomas em cursos de base, como Engenharia da Computação, Ciências
+da Computação e Análise de Sistemas (Ministério da Justiça e Segurança Pública (MJSP) and
+Polícia Federal, 2025). Essa exigência de formação fundamental, em detrimento de certificações
+em ferramentas específicas, leva à seguinte conclusão: o mercado não busca apenas ’operadores
+de ferramentas’, mas sim profissionais que possuam habilidades de raciocínio analítico, com
+fundamentos sólidos em computação e, o mais importante, curiosidade e capacidade para um
+aprendizado contínuo, pois as tecnologias evoluem constantemente e o perito deve se adequar na
+mesma proporção.
+6 CONSIDERAÇÕES FINAIS
+Este artigo apresentou um panorama da perícia digital, uma disciplina crucial no
+combate à crescente onda de cibercrimes. Foi demonstrado que sua atuação se baseia em
+uma metodologia rigorosa, suportada por um arsenal de ferramentas de software e hardware
+especializados. A análise do mercado revelou o paradoxo que define a área: a demanda por
+profissionais é alta, mas o número de profissionais devidamente qualificados é baixo. Tal escassez
+é uma consequência da alta complexidade da área, marcada pelos desafios de um volume massivo
+de dados e pela onipresença da criptografia.
+Portanto, o artigo demonstra que o profissional mais valorizado não é o mero "ope-
+rador de ferramentas". O verdadeiro diferencial é o profissional que possui um entendimento
+profundo dos fundamentos do processo e consegue lidar com diferentes situações, mesmo sem
+dispor de uma ferramenta especializada. Assim, profissionais com sólida base computacional,
+raciocínio analítico e capacidade de aprendizado contínuo são os mais requisitados pelo mercado,
+pois, assim como as tecnologias evoluem, o perito deve se adequar na mesma proporção.
+REFERÊNCIAS
+ACADEMIA DE FORENSE DIGITAL. Hardware Forense. [S. l.: s. n.].
+https://academiadeforensedigital.com.br/hardware-forense/. Acesso
+em: 17 out. 2025.
+ACADEMIA DE FORENSE DIGITAL. Perícia Forense: A profissão de Perito Digital está
+crescendo! [S. l.: s. n.], out. 2021.
+https://academiadeforensedigital.com.br/pericia-forense-a-
+profissao-de-perito-digital-esta-crescendo/. Publicado em: 29 out. 2021.
+Acesso em: 18 out. 2025.
+5
+ANDRADE, Ingrid Lima de. Forense digital aplicada ao combate de crimes cibernéticos: uma
+revisão. Revista Foco, v. 17, n. 7, e152, 2024. DOI:
+10.54751/revistafoco.v17n7-152.
+BRASIL. Decreto-Lei nº 3.689, de 3 de outubro de 1941. Código de Processo Penal.
+[S. l.: s. n.], 1941. Diário Oficial da União, Brasília, DF, 13 out. 1941. Disponível em:
+http://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm.
+Acesso em: 9 out. 2025.
+BRASIL. POLÍCIA FEDERAL. Dados Estatísticos de Combate a Crimes Cibernéticos.
+[S. l.: s. n.], jun. 2025. https://www.gov.br/pf/pt-br/acesso-a-
+informacao/estatisticas/diretoria-de-combate-a-crimes-
+ciberneticos-dciber/dados-estatisticos-de-combate-a-crimes-
+ciberneticos. Publicado em: 03 jun. 2025. Acesso em: 18 out. 2025.
+BRASIL. POLÍCIA FEDERAL. SERVIÇO DE PERÍCIAS EM INFORMÁTICA. IPED
+(Indexador e Processador de Evidências Digitais) - Repositório Oficial. [S. l.: s. n.].
+https://github.com/sepinf-inc/IPED. Acesso em: 17 out. 2025.
+GONÇALVES, Márcio et al. PERÍCIA FORENSE COMPUTACIONAL: METODOLOGIAS,
+TÉCNICAS E FERRAMENTAS. Revista Científica Eletrônica de Ciências Sociais Aplicadas
+da Eduvale, v. 5, n. 7, 2012. ISSN 1806-6283.
+IPOG. Principais ferramentas utilizadas na investigação forense computacional. [S. l.: s. n.].
+https://blog.ipog.edu.br/tecnologia/principais-ferramentas-
+utilizadas-na-investigacao-forense-computacional/. Acesso em: 18 out.
+2025.
+MAGNET FORENSICS. Write Blocker vs. Imaging Device. [S. l.: s. n.], mar. 2022.
+https://www.magnetforensics.com/blog/write-blocker-vs-imaging-
+device/. Publicado em: 7 mar. 2022. Acesso em: 18 out. 2025.
+MINISTÉRIO DA JUSTIÇA E SEGURANÇA PÚBLICA (MJSP) AND POLÍCIA FEDERAL.
+EDITAL Nº 1 – PF – POLICIAL, DE 20 DE MAIO DE 2025. [S. l.: s. n.], maio 2025.
+https://cdn.cebraspe.org.br/concursos/pf_25/arquivos/Ed_1_PF_
+25_Abertura.pdf. Concurso público para provimento de vagas. Acesso em: 18 out. 2025.
+PADILHA, Rafael et al. A Inteligência Artificial e os desafios da Ciência Forense Digital no
+século XXI. Estudos Avançados, v. 35, n. 101, p. 111–136, 2021. DOI:
+10.1590/s0103-4014.2021.35101.008.
+SOUZA, PAULO FRANCISCO CRUZ DE. Perícia forense computacional: procedimentos,
+ferramentas disponíveis e estudo de caso. 2015. Trabalho de Conclusão de Curso (Tecnologia
+em Redes de Computadores) – Universidade Federal de Santa Maria (UFSM), Santa Maria, RS.
+100 f. Disponível em https://repositorio.ufsm.br/handle/1/9008. Acesso em:
+18 out. 2025.

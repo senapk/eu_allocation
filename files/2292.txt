@@ -1,0 +1,38 @@
+MONITORIAS EXTRAS NA CADEIRA DE FUNDAMENTOS DE PROGRAMAÇÃO PARA DESIGN 
+DIGITAL 
+ 
+Ana Beatriz Martins Santiago, David Sena Oliveira 
+anasantiago@alu.ufc.br, sena@ufc.br 
+ 
+RESUMO 
+ 
+A disciplina de Fundamentos de Programação (FUP) é essencial para o desenvolvimento do 
+raciocínio lógico e a compreensão dos princípios básicos da programação, especialmente nos cursos 
+de graduação da área de Tecnologia da Informação (TI). No entanto, por se tratar de um campo 
+amplo e diversificado, é comum que alguns estudantes se interessem por subáreas que, à primeira 
+vista, não parecem estar diretamente relacionadas à programação. Um exemplo é o curso de Design 
+Digital (DD), em que muitos calouros se surpreendem com a necessidade de aprender programação 
+e a obrigatoriedade da disciplina de FUP e acabam encontrando dificuldades para assimilar o 
+conteúdo. Sabemos que  a prática possui suma importância para o processo de aprendizagem, pois 
+guia a fixação e aplicação do conteúdo. Diante disso, foram adotadas medidas para os alunos 
+poderem praticar mais. Como muitos alunos tem dificuldade de praticar sozinhos, foram montadas 
+monitorias extras visando amenizar a problemática e incentivar os alunos a praticarem mais e 
+consequentemente, aprenderem. É esperado que com as práticas e apoio dos monitores, os alunos 
+consigam absorver o conteúdo de lógica de programação, bem como sua aplicação para resolver 
+desde os problemas simples até os mais complexos. Os resultados serão observados a partir das 
+apresentações e notas dos alunos. Essas se deram principalmente por monitorias extras realizadas 
+em um horário combinado com a turma e em um laboratório do campus, para que todos pudessem 
+ter acesso à internet. Durante a monitoria, os estudantes traziam dúvidas com relação ao conteúdo 
+da disciplina, além de possuírem exercícios bonificados atribuídos pelo professor para que 
+resolvessem e/ou buscassem ajuda dos monitores e colegas. É importante ressaltar que os alunos 
+de Design não costumam participar das monitorias coletivas ofertadas para todos os cursos, no caso 
+a monitoria diária do ACC (Almoço com código). Mesmo com alto percentual de aprovação no 
+semestre de 2025.1 para FUP de Design, o professor de programação do semestre 2025.2 relata que 
+os alunos chegaram com relevante defasagem técnica. É necessário investigações futuras para 
+descobrir o que pode ter ocasionado isso, se foi falha no processo de ensino ou de avaliação do 
+semestre anterior. Por isso, nessa disciplina, o professor está, juntamente com os monitores, se 
+mobilizando para sanar essa realidade através do ajuste da carga de atividades práticas e de testes 
+escritos (papel e caneta) semanais.  
+ 
+Palavras-chave: monitoria extra. prática. aprendizado. 
+ODS: Educação de qualidade. 

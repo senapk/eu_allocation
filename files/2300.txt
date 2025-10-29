@@ -1,0 +1,170 @@
+A CONTRIBUIÇÃO DO PET-TI NA ORGANIZAÇÃO DO BRACIS E SBBD 2025
+Maria Eduarda Lima Mota*
+Alberth Arujo da Silva coautor**
+Paulo Armando Cavalcante Aguilar orientador***
+RESUMO
+O trabalho apresenta um relato de experiência do Programa de Educação Tutorial em Tecnologia
+da Informação (PET-TI), da UFC Quixadá, na organização da 35ª edição do BRACIS e da 40ª
+edição do SBBD em Fortaleza, 2025. O PET-TI foi responsável pela criação da Identidade
+Visual (baseada no conceito "Terra da Luz"do Ceará) e pela gestão técnica e logística do evento.
+O sucesso na execução operacional e na entrega dos produtos demonstrou a capacidade de
+adaptação e trabalho sob pressão do grupo. A experiência foi crucial para o desenvolvimento de
+bolsistas mais autodidatas, autônomos e com habilidades aprimoradas em gestão e resolução ágil
+de problemas
+Palavras-chave: PET-TI. BRACIS e SBBD. Organização.
+ODS: Indústria, Inovação e Infraestrutura.
+ABSTRACT
+The work presents an experience report of the Tutorial Education Program in Information
+Technology (PET-TI) of UFC Quixadá, regarding the organization of the 35th edition of BRACIS
+and the 40th edition of SBBD in Fortaleza, 20251. PET-TI was responsible for creating the
+Visual Identity (based on Ceará’s "Land of Light"concept)23 and for the technical and logistical
+management of the event24. The successful operational execution and delivery of the products
+demonstrated the group’s capacity for adaptation and work under pressure45. The experience was
+crucial for the development of more self-taught, autonomous scholarship holders with enhanced
+skills in management and agile problem-solving.
+Keywords: PET-TI. BRACIS and SBBD. Organization.
+SDG: Industry, Inovation and Infraestructure.
+1 INTRODUÇÃO
+O Programa de Educação Tutorial em Tecnologia da Informação, PET-TI, é um
+programa que funciona na Universidade Federal do Ceará, no Campus de Quixadá, desde 2010.
+O projeto busca desenvolver atividades que abrangem os três pilares essenciais da formação
+universitária: ensino, pesquisa e extensão. O projeto tem como objetivos poder contribuir
+no ensino da graduação, no desenvolvimento da formação acadêmica ampla nos alunos, a
+interdisciplinaridade e a atuação coletiva. O PET-TI conta com atualmente 14 alunos bolsistas e
+voluntários, sob a orientação de um professor tutor, desenvolvem ações e eventos relacionados a
+*eduarda05@alu.ufc.br
+**alberth@alu.ufc.br
+***pauloaguilar@ufc.br
+2
+área de TI, como o InfoGirl, que é um evento que celebra a atuação de mulheres na tecnologia,
+entre outras atuações envolvendo computação.
+Hoje em dia a sociedade está passando por mais período marcante na história de
+seu desenvolvimento: o crescimento exponencial da Inteligência artificial(Soni et al., 2020).
+Embora seja uma "descoberta"de quase um século atrás, o momento atual do mercado está
+sendo marcado por avanços técnológicos significativos, com a IA sendo reconhecida como
+o coração do desempenho aprimorado de todas a outras tecnologias e fundamental para a
+evolução da quarta revolução industrial, com a Ciência de Dados atuando como uma das
+tecnologias ascendentes(Lampropoulos, 2023). Empresas tradicionais, que possuem canais
+online e presença física (brick and mortar), estão cada vez mais recorrendo à ciência de dados e à
+IA para tomar melhores decisões e aprimorar suas operações (Popescu, 2018). Nesse cenário de
+transformação digital e crescente demanda por conhecimento especializado, eventos científicos
+que se posicionam como palcos essenciais para a discussão, a difusão e o avanço das fronteiras
+da pesquisa em sistemas inteligentes e bases de dados no Brasil.
+A Conferência brasileira sobre sistemas inteligentes (BRACIS) é um dos eventos
+mais importantes para pesquisadores interessados na áres de inteligência artificial e inteligência
+computacional. Ele é promovido anualmente pela sociedade brasileira de computação, a SBC, e
+busca incentivar a troca entre pesquisadores, profissionais, cientistas e a indústria. O Simpósio
+Brasileiro de Banco de Dados é o principal evento de Ciência de Dados e Big Data da América
+Latina, organizado também pela SBC, o congresso integra alunos, professores e pesquisadores
+nacionais e intenacionais para apresentar e discutir trabalhos e pesquisas na área de Banco
+de Dados. Em 2025, esses dois eventos aconteceram em Fortaleza, Ceará, ao mesmo tempo,
+juntamente com outros eventos importantes na área de Inteligência artificial, aprendizado de
+máquina e ciência de dados.
+Com esse dois eventos tão importantes acontecendo no Ceará, e os responsáveis pela
+organização sendo professores da Universidade Federal do Ceará, o PET-TI foi convidado a fazer
+parte do comitê de organização, juntamente com outros bolsistas e organizações da UFC, como a
+InsightLab. O artigo veio apresentar como foi a experiência de planejar e organizar um evento
+tão grande e relevante como foi o BRACIS e o SBBD 2025.
+2 METODOLOGIA
+O presente trabalho configura-se como um relato de experiência de natureza descri-
+tiva e qualitativa, com foco na análise dos procedimentos e desafios da equipe PET na organização
+dos eventos BRACIS (35ª edição) e SBBD (40ª edição) em Fortaleza, Ceará, em setembro de
+2025. As informações que fundamentam o relato provêm da observação participante do autor ao
+longo do processo e da análise de documentos e registros internos do projeto.
+No primeiro semestre de 2025, o grupo PET foi encarregado da criação da identidade
+visual, do desenvolvimento técnico e visual do site, e da gestão da comunicação e interação nas
+redes sociais dos eventos. A execução das tarefas foi marcada por desafios iniciais significativos,
+como a baixa expertise da maioria dos bolsistas em design e na plataforma WordPress, escolhida
+para o desenvolvimento do site. Tais obstáculos exigiram o envolvimento de ex-bolsistas e
+impuseram uma curva de aprendizado autodidata acelerada para a equipe.
+A organização foi conduzida por uma divisão de tarefas baseada na expertise e
+na gestão eficiente de prioridades, dada a necessidade de conciliar a preparação dos eventos
+com outros projetos do PET em andamento. A complexidade do trabalho aumentou com a
+necessidade de atualização constante do site, alinhando o novo design à implementação de novas
+páginas. Esta fase inicial de organização e superação foi crucial para o desenvolvimento de novas
+3
+habilidades no grupo. A descrição detalhada da execução das atividades, dos resultados finais
+alcançados e a análise das lições aprendidas serão apresentadas na seção de Resultados a seguir.
+3 RESULTADOS
+Nesta seção será apresentado os produtos finais feitos pelo PET na fase do pré evento
+e, principalmente, a execução das atividades e a logística operacional vivenciada durante a
+realização do BRACIS e SBBD 2025.
+3.1 Indentidade Visual
+O primeiro resultado do trabalho foi a criação da Identidade Visual, desenvolvida sob
+o conceito central da ’Terra da Luz’. Esta identidade buscou incorporar elementos marcantes do
+Ceará. A paleta de cores, por exemplo, não foi aleatória: tons de amarelo-alaranjado remetiam
+ao sol e ao calor do Nordeste, enquanto o azul profundo e azul claro simbolizavam o mar e a
+presença das rendeiras, conferindo um equilíbrio entre a tecnologia dos eventos (BRACIS/SBBD)
+e a riqueza cultural do local. Esses elementos gráficos, ricos em referências locais, se tornaram a
+base de todos os materiais do evento.
+Figura 1 — Logo do evento
+No local do evento, o Hotel Gran Mareiro, a identidade visual foi aplicada estrate-
+gicamente para guiar e engajar os participantes. Diversos pontos de sinalização, como totens
+informativos e placas direcionais, foram customizados com o novo design, facilitando a navega-
+ção. O destaque foi a criação de um Ponto de Registro Fotográfico. Este ambiente cenográfico
+composto por um painel com a logo do BRACIS e SBBD e cubos de madeira personalizados e o
+nome dos eventos que aconteciam juntos com os eventos principais, foi projetado para incentivar
+o engajamento social, permitindo aos participantes registrar sua presença em um local temático
+e, assim, aumentar a visibilidade do evento nas redes sociais.
+Figura 2 — área de registro fotográfico
+4
+A experiência de marca se estendeu aos materiais distribuídos no credenciamento.
+Cada inscrito recebeu um kit composto por uma ecobag – sustentável e prática, um bloco de
+notas e uma pasta, todos personalizados com a estampa e o logotipo. O crachá, item central, foi
+desenhado com o novo visual e as cores do evento, garantindo a fácil identificação do nome e
+instituição dos participantes. Toda essa linha de materiais reforçou o tema ’Ceará’ e assegurou
+que o participante tivesse uma lembrança funcional e visualmente coesa do BRACIS e SBBD
+2025.
+Figura 3 — Ecobag, bloco de notas e crachá da organização
+3.2 Organização Operacional E Logística
+Após longos meses de planejamento, enfim o grande dia chegou e a equipe concentrou-
+se na execução das operações durante os quatro dias do evento em setembro. A atuação dos
+bolsistas mudou do desenvolvimento para o suporte operacional e logístico, garantindo a fluidez
+da conferência.
+Houve uma nova divisão de tarefas, focadas em pontos de contato com o público e
+os palestrantes: credenciamento, suporte técnico nas sessões, logística e resolução de problemas.
+O apoio ao credenciamento era responsável por auxiliar no check-in, na distribuição dos crachás
+e kits e na orientação inicial dos participantes, atuando como o primeiro ponto de contato físico.
+Já a ajuda na sessão técnica a equipe foi responsável por garantir o funcionamento contínuo dos
+painéis e apresentações. Outros membros ficaram responsáveis pela mobilidade da informação e
+solução de imprevistos.
+Em resumo, a atuação do grupo PET abrangeu desde a criação da Identidade Visual,
+que deu "cara e cor"ao evento com referências locais, até a execução operacional e logística
+durante os quatro dias de conferência.O sucesso se deu pela capacidade de adaptação e de
+trabalho sob pressão do grupo, especialmente considerando que muitos dos bolsistas estavam
+atuando pela primeira vez em um evento dessa magnitude. Os resultados demonstram que,
+mesmo com os desafios iniciais de expertise e a conciliação de projetos, a experiência foi
+fundamental para o desenvolvimento de habilidades de gestão, organização e, principalmente,
+de resolução rápida de problemas em um ambiente de alta complexidade. As reflexões finais
+sobre o impacto dessa vivência na formação dos bolsistas e as principais lições aprendidas são
+apresentadas a seguir na conclusão.
+5
+4 CONCLUSÃO
+O presente trabalho buscou relatar a experiência do grupo PET na organização do
+BRACIS e do SBBD 2025, superando os desafios iniciais de produção e de na organização do
+evento em si. Os resultados demonstraram o sucesso na entrega dos produtos finais, como a
+Identidade Visual temática do Ceará e a ambientação do local, e a eficácia na gestão operacional
+da conferência, que exigiu um grande esforço da equipe ao longo dos quatro dias.
+Para a equipe toda da organização foi uma experiência que representou um ganho
+significativo na formação profissional e pessoal. As complicações do começo serviram para
+formar um grupo mais autodidata e autonômo, superando obstáculos por meio da colaboração
+e da busca ativa por conhecimento. Além disso, a experiência também trouxe habilidades de
+comunicação e resolução de problemas de maneira ágil em um ambiente sob pressão, capacidades
+essenciais para profissionais de tecnologia da informação e organização de eventos de grande
+porte.
+Em termos de contribuição, esse relato serve como um estudo de casos para outros
+programas de Educação e Tutorial ou estudantes envolvidos na organização de eventos científicos
+destacando que a flexibilidade na alocação de recursos humanos e a capacidade de aprender
+rapidamente são mais importantes do que a expertise prévia em um ambiente de projeto dinâmico.
+Por fim, a participação do PET-TI na organização do BRACIS e SBBD foi bastante enriquecedora,
+cumprindo seu papel de promover o conhecimento científico e o desenvolvimento de seus
+membros.
+REFERÊNCIAS
+LAMPROPOULOS, Georgios. Artificial intelligence, big data, and machine learning in industry
+4.0. In: ENCYCLOPEDIA of data science and machine learning. [S. l.]: IGI Global, 2023.
+p. 2101–2109.
+POPESCU, Cristian-Constantin. Improvements in business operations and customer experience
+through data science and Artificial Intelligence. In: SCIENDO, 1. PROCEEDINGS of the
+International Conference on Business Excellence. [S. l.: s. n.], 2018. v. 12, p. 804–815.
+SONI, Neha et al. Artificial intelligence in business: from research and innovation to market
+deployment. Procedia Computer Science, Elsevier, v. 167, p. 2200–2210, 2020.

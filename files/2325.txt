@@ -1,0 +1,255 @@
+ 
+ 
+ 
+AVALIAÇÃO DA METACOMUNICAÇÃO NO APLICATIVO REVISE!: UMA 
+APLICAÇÃO DO MÉTODO DE INSPEÇÃO SEMIÓTICA(MIS) 
+ 
+Emanoela Maciel de Souza1 
+Vinícius Soares Lima2 
+Antonio Rafael Braga3 
+ 
+RESUMO 
+ 
+Este estudo aplicou o Método de Inspeção Semiótica (MIS) para avaliar a comunicabilidade 
+do aplicativo “Revise!4”, destinado a apicultores. A análise identificou que, embora os signos 
+dinâmicos e metalinguísticos comuniquem eficazmente as intenções do designer e forneçam 
+bom feedback, os signos estáticos (ícones) apresentam falhas críticas. Problemas de clareza, 
+padronização, contraste e a similaridade entre ícones de funções distintas criam rupturas na 
+comunicação, sobrecarregando as outras camadas de signos e comprometendo a experiência 
+do usuário. Conclui-se que um re-projeto dos elementos visuais, focado em usabilidade e 
+acessibilidade, é essencial para que o aplicativo se torne um preposto eficaz do designer no 
+contexto desafiador do manejo de colmeias. 
+ 
+Palavras-chave: Comunicabilidade; Engenharia Semiótica; Design de Interface; Usabilidade. 
+ODS: Indústria, inovação e infraestrutura  
+ 
+ABSTRACT 
+ 
+This study applied the Semiotic Inspection Method (SIM) to evaluate the communicability of 
+the "Revise!" application, designed for beekeepers. The analysis revealed that, although 
+dynamic and metalinguistic signs effectively communicate the designer's intentions and 
+provide good feedback, static signs (icons) have critical flaws. Issues with clarity, 
+standardization, contrast, and the similarity between icons for different functions create 
+communication breakdowns, overloading the other layers of signs and compromising the user 
+experience. It is concluded that a redesign of the visual elements, focused on usability and 
+accessibility, is essential for the application to become an effective proxy for the designer in 
+the challenging context of hive management. 
+ 
+Keywords: Communicability; Semiotic Engineering; Interface Design; Usability. 
+SDG: Industry, Innovation, and Infrastructure. 
+ 
+1 INTRODUÇÃO 
+ 
+A imagem de um sistema interativo é formada no processo de design onde o 
+designer idealiza o sistema a partir de informações que ele tem do usuário e de seus objetivos, 
+limitações, contexto e preferências. Para garantir que o usuário tenha o uso próximo ao 
+4 https://colonymon.quixada.ufc.br/?page_id=682 
+3 rafaelbraga@ufc.br. 
+2 viniciussoares@alu.ufc.br 
+1 emanuelesouza@alu.ufc.br 
+ 
+2 
+idealizado em relação a interação com produto desenvolvido, é necessário que o designer do 
+sistema garanta um boa comunicação com usuário sobre suas suas concepções e intenções por 
+meio do sistema interativo (BARBOSA et al., 2021). 
+A construção de uma boa comunicabilidade é, portanto, fundamental para o 
+sucesso de um sistema. Quando essa comunicação é eficaz, o usuário compreende mais 
+facilmente como utilizar o produto, o que reduz a curva de aprendizado e a ocorrência de 
+erros. Isso não apenas previne a frustração, mas também capacita o usuário, permitindo que 
+ele explore as funcionalidades do sistema com mais autonomia e confiança, impactando 
+diretamente a qualidade da sua experiência (BARBOSA et al., 2021). 
+O conceito de comunicabilidade foi proposto pela engenharia semiótica, teoria 
+derivada de IHC. A comunicabilidade se trata dessa capacidade da interface se comunicar 
+com o usuário, as intenções do designer e os princípios de interação resultantes das decisões 
+tomadas durante todo o processo de design (BARBOSA et al., 2021). 
+Durante a interação, o designer não está fisicamente presente, mas se manifesta 
+por meio de um "preposto": a própria interface. Essa comunicação ocorre através de signos, 
+que podem se apresentar de três formas distintas e que podem se complementar: signos 
+metalinguísticos se referem a outros signos da interface, sendo usados pelos designers para 
+explicitamente comunicar aos usuários os significados codificados no sistema e como podem 
+utilizá-los; signos dinâmicos representam o comportamento do sistema e só podem ser 
+percebidos através da interação com o sistema como ação disparada por um botão; e os signos 
+estáticos são aqueles que expressam o estado do sistema como estado dos botões, opções 
+selecionadas (FORTUNATO, 2023). 
+A Engenharia Semiótica oferece o Método de Inspeção Semiótica (MIS) como 
+uma ferramenta crucial para avaliar a comunicabilidade de sistemas, focando em revelar a 
+metamensagem do designer e identificar rupturas de comunicação (PUC-RIO, 2015). No 
+contexto do aplicativo “Revise!”, desenvolvido para apicultores, a aplicação do MIS torna-se 
+fundamental para assegurar que a interface comunique suas intenções de forma clara e não 
+ambígua. Este método permite uma análise sistemática dos signos da interface, garantindo que 
+o discurso do designer seja eficientemente transmitido ao usuário final. 
+A necessidade do MIS no “Revise!” é acentuada pelo seu contexto de uso 
+específico e desafiador, onde o apicultor interage com o dispositivo móvel utilizando 
+equipamentos de proteção. A inspeção dos signos dinâmicos, estáticos e metalinguísticos 
+possibilita identificar pontos de falha comunicativa que poderiam levar a erros no manejo das 
+colmeias ou à frustração do usuário. O método avalia como o os signos atuam na aplicação, 
+com isso o designer obtém maior consciência do que deve ser feito para otimizar o produto 
+com base nos seus objetivos. 
+Portanto, a aplicação do MIS no “Revise!” é indispensável para alinhar a 
+comunicabilidade do aplicativo com seus objetivos de design, transformando-o em um 
+preposto confiável que auxilia o apicultor de forma simples e eficaz. Esta avaliação não 
+apenas previne rupturas de comunicação, mas também eleva a qualidade da experiência do 
+usuário, contribuindo diretamente para o sucesso do sistema no apoio à apicultura de precisão. 
+ 
+ 
+2 METODOLOGIA 
+ 
+Escolhemos fluxos específicos e essenciais durante o uso do aplicativo e 
+construímos um cenário de uso embasado em uma persona que reflete o usuário alvo da 
+aplicação. Com base na persona avaliamos o fluxo repetidamente focando em cada classe de 
+signo e verificando como se comportam e se comunicam na interface. 
+ 
+ 
+3 
+A aplicação do MIS seguiu quatro etapas: 
+I.​
+Preparação: Foram identificados o aplicativo, os avaliadores e o contexto de uso. Foi 
+construído um cenário de uso baseado em uma persona (João Silva, apicultor de 45 
+anos com experiência média em tecnologia, utilizando o aplicativo durante o manejo 
+das colmeias com equipamento de proteção) para embasar a análise de fluxos de 
+interação essenciais. 
+II.​
+Análises Segmentadas: Os fluxos definidos foram avaliados repetidamente, com foco 
+sequencial em cada classe de signo (metalinguísticos, estáticos e dinâmicos), para 
+verificar como cada um comunica as intenções do designer. 
+III.​
+Alinhamento e Comparação: As análises segmentadas foram integradas para 
+identificar inconsistências, redundâncias, lacunas e avaliar a distribuição do conteúdo 
+comunicativo entre as três camadas de signos. 
+IV.​
+Conclusão: Foi elaborada uma síntese final da comunicabilidade do app, listando 
+pontos fortes, problemas e recomendações. 
+ 
+3 RESULTADOS E DISCUSSÃO 
+ 
+3.1 Análises dos Signos 
+ 
+3.1.1 Análise dos Signos Metalinguísticos 
+ 
+No 
+aplicativo 
+analisado, 
+os 
+signos 
+metalinguísticos 
+comportam-se 
+predominantemente de forma pragmática e funcional, atuando para identificar funções, 
+intitular formulários, etiquetar botões e exibir mensagens de aviso ou confirmação. A única 
+exceção a essa linguagem utilitária ocorre na tela inicial, onde uma mensagem textual 
+receptiva ("cuidar para colher") busca estabelecer proximidade e intimidade com os objetivos 
+do usuário. Fora esse momento, a comunicação é essencialmente técnica, focada em guiar a 
+execução de tarefas. 
+Embora a comunicação seja geralmente clara e eficaz, pontos de melhoria foram 
+identificados em múltiplas telas. Problemas de contraste nas cores dos signos são uma 
+constante, o que pode comprometer a acessibilidade. Além disso, nas telas que envolvem 
+interação com mapas, há uma ausência de elementos guia, criando uma potencial ruptura na 
+experiência do usuário. 
+ 
+3.1.2 Análise dos Signos Estáticos 
+ 
+Os signos estáticos no aplicativo demonstram uma forte preocupação com a 
+usabilidade em condições de campo, principalmente através de áreas de toque generosas que 
+superam barreiras como o uso de luvas. Na tela inicial, eles destacam claramente as 
+funcionalidades principais, e em telas críticas como "Adicionar Colmeia" e "Revisão", 
+comunicam suas funções de maneira eficaz, usando inclusive um sistema de cores 
+semafóricas que simplifica a tomada de decisão. 
+No entanto, o comportamento dos signos estáticos é inconsistente em alguns 
+pontos cruciais. Há uma significativa semelhança entre os ícones de funções diferentes (como 
+"Adicionar Colmeia", "Listar Revisão" e "Confirmar Informações"), o que pode confundir o 
+usuário. Problemas de contraste e a falta de clareza na relação de suas formas com suas 
+funções, comprometem a clareza visual e a experiência geral, indicando uma necessidade de 
+padronização e reforço na comunicação visual, além do ajuste de cores. 
+ 
+4 
+ 
+3.1.3 Análise dos Signos Dinâmicos 
+ 
+De modo geral, os signos dinâmicos no aplicativo cumprem com eficácia sua 
+principal função de fornecer feedback claro e imediato ao usuário. A mudança de cor em 
+botões e elementos ao serem clicados, presente em telas como a home e a de adicionar 
+colmeias, é um exemplo direto que confirma visualmente a seleção ou ação realizada. Essas 
+respostas visuais são fundamentais para guiar o apicultor, indicando que o sistema reconheceu 
+seu comando. 
+Essa eficácia é ainda mais evidente nas telas de revisão, onde a usabilidade é 
+reforçada por uma combinação de elementos dinâmicos. A barra de progresso, os menus 
+interativos com símbolos de confirmação e o calendário de navegação fluida trabalham em 
+conjunto para criar uma experiência intuitiva. Para finalizar, as mensagens de confirmação 
+explícitas (como "Revisão finalizada com sucesso") eliminam qualquer ambiguidade, 
+comunicando de forma transparente o resultado das ações realizadas e garantindo ao usuário 
+que a tarefa foi concluída com sucesso​
+ 
+3.2 Alinhamento e Comparação 
+ 
+Com base na análise integrada das três camadas de metacomunicação, a etapa de 
+Alinhamento e Comparação revela que, embora o aplicativo demonstra uma intenção clara de 
+ser funcional e acessível, existem lacunas e inconsistências significativas no modelo de 
+comunicação do designer com o usuário. A estratégia central parece equilibrar uma identidade 
+visual única com as demandas de usabilidade em campo, mas essa fusão não foi totalmente 
+bem-sucedida, resultando em pontos de ruptura na experiência. 
+Uma falha identificada no template de comunicação é a deficiência na camada 
+icônica. Enquanto as mensagens textuais são geralmente claras e os feedbacks dinâmicos são 
+eficazes, os signos estáticos, os ícones, falham em comunicar suas funções de forma intuitiva 
+e universal. A similaridade entre ícones de funções distintas (como "Cancelar revisão" e 
+"Início") e o design que prioriza a originalidade em detrimento da clareza criam uma barreira 
+de interpretação. O usuário fica dependente dos rótulos textuais, pois os ícones, sozinhos, não 
+conseguem transmitir a mensagem de forma autossuficiente, fragilizando a comunicação. 
+A análise também detectou inconsistências internas na linguagem do designer. A 
+redundância em alguns momentos, como em pop-ups que apresentam múltiplos botões para a 
+mesma ação de fechar. A inconsistência no uso das cores, com problemas de contraste que 
+persistem em várias telas, contradiz a preocupação com a acessibilidade. 
+A distribuição do conteúdo entre as camadas de signos é desequilibrada. A 
+camada dinâmica é eficiente, fornecendo feedback imediato e confirmações claras. Já a 
+camada estática, que deveria ser a base da orientação e da identidade visual, é problemática, 
+com ícones pouco claros e problemas de contraste. A camada metalinguística, por sua vez, é 
+sobretudo utilitária. Essa distribuição sobrecarrega os signos dinâmicos e textuais para 
+compensar as falhas dos signos estáticos, tornando a comunicação menos eficiente. 
+Por fim, conclui-se que a estratégia de comunicação do designer é clara em sua 
+intenção, mas inconsistente em sua execução. A estratégia pode ser definida como uma 
+tentativa de criar uma experiência pragmática e afetiva para o apicultor, combinando 
+linguagem técnica com um toque de identidade própria. No entanto, a falta de padronização 
+visual, a falha na comunicação icônica e os problemas de acessibilidade nas cores impedem 
+que essa estratégia atinja plenamente seu objetivo. 
+. 
+ 
+ 
+5 
+4 CONCLUSÃO E CONSIDERAÇÕES FINAIS 
+ 
+A aplicação do Método de Inspeção Semiótica (MIS) no aplicativo “Revise!” 
+permitiu concluir que, embora o sistema possua uma intenção de design clara e funcional, 
+inconsistências na execução comprometem sua comunicabilidade. A análise revelou que os 
+signos dinâmicos e metalinguísticos são eficazes em fornecer feedback e guiar ações, porém, 
+os signos estáticos, especialmente os ícones, apresentam falhas críticas de clareza, 
+padronização e contraste. Essas rupturas na comunicação visual sobrecarregam as outras 
+camadas de signos e fragilizam a experiência do usuário, particularmente no contexto 
+desafiador de uso no campo, impedindo que o aplicativo se torne um "preposto" totalmente 
+eficaz do designer. 
+Para trabalhos futuros, recomenda-se prioritariamente o re-projeto e validação dos 
+signos estáticos com usuários reais, seguido de um estudo focado em acessibilidade e 
+contraste. Essas ações devem ser validadas por testes de usabilidade em contexto real de 
+manejo, complementando a inspeção especializada. Por fim, uma análise comparativa 
+aplicando o MIS em uma versão melhorada do aplicativo permitiria medir objetivamente a 
+evolução da qualidade comunicativa, fechando o ciclo de refinamento baseado em evidências. 
+ 
+REFERÊNCIAS 
+​
+ 
+BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da; SILVEIRA, Milene Selbach; 
+GASPARINI, Isabela; DARIN, Ticianne; BARBOSA, Gabriel Diniz Junqueira. Interação 
+humano-computador e experiência do usuário. 1. ed. Rio de Janeiro: Autopublicação, 2021. 
+ISBN 978-65-00-19677-1. 
+ 
+FORTUNATO, Caique. IHC & Engenharia Semiótica: Entendendo a comunicação entre 
+usuário e sistema. Medium, 2023. Disponível em: 
+https://medium.com/caiquefortunato/ihc-engenharia-semi%C3%B3tica-92efa8de84e2. Acesso 
+em: Acesso em: 11 out. 2025. 
+​
+PUC-RIO. Departamento de Informática. About Semiotic Engineering — Videoaula MIS 
+(PTG-BR). 2015. Disponível em: 
+https://www.serg.inf.puc-rio.br/HistoricalSERG/?About_Semiotic_Engineering___Videoaula
+_MIS_%28PTG-BR%29. Acesso em: 11 out. 2025. 
+ 
+ 
+ 
+ 
+ 

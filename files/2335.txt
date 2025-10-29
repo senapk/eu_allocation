@@ -1,0 +1,162 @@
+USO DO VIRTUAL PROGRAMMING LAB (VPL)
+COMO FERRAMENTA DE APOIO AO ENSINO DE SQL
+Stefany Torres Batista*
+Rubens Rabelo Soares**
+Lívia Almada Cruz***
+RESUMO
+Este artigo apresenta a utilização do Virtual Programming Lab (VPL) no contexto do ensino
+de Banco de Dados, com foco em sua aplicação prática na plataforma Moodle da Universidade
+Federal do Ceará, Campus Quixadá. O estudo tem como objetivos descrever o ambiente de uso
+do VPL e analisar a aderência dos alunos às atividades práticas de consultas SQL, observando a
+frequência e a regularidade das submissões realizadas. Busca-se, assim, compreender como o
+VPL se integra às dinâmicas de ensino da disciplina e de que forma pode contribuir para incentivar
+a participação e o acompanhamento contínuo das práticas pelos estudantes. A metodologia
+baseou-se na observação e análise de dados coletados no ambiente virtual, considerando o
+desempenho e a participação dos estudantes em atividades práticas desenvolvidas ao longo do
+semestre. Foram analisadas turmas da disciplina que utilizaram o VPL para a execução de sete
+atividades programadas, permitindo a coleta de informações sobre frequência de submissões e
+continuidade de participação. Os resultados indicam que o VPL favorece o engajamento dos
+alunos, especialmente pela possibilidade de testar múltiplas vezes suas consultas e obter feedback
+imediato, o que estimula a correção de erros e a aprendizagem ativa.
+Palavras-chave: vpl. moodle. banco de dados. sql.
+ODS: Educação de Qualidade (4)
+ABSTRACT
+This article presents the use of the Virtual Programming Lab (VPL) in the context of Database te-
+aching, focusing on its practical application within the Moodle platform at the Federal University
+of Ceará, Quixadá campus. The study aims to describe the VPL usage environment and analyze
+students’ adherence to practical SQL query activities, observing the frequency and regularity of
+submissions. It seeks to understand how VPL integrates into the teaching dynamics of the course
+and how it can contribute to encouraging participation and continuous engagement in practical
+exercises. The methodology was based on the observation and analysis of data collected in the
+virtual environment, considering students’ performance and participation in practical activities
+developed throughout the semester. Classes that used VPL for the execution of seven planned
+activities were analyzed, allowing the collection of information on submission frequency and
+continuity of participation. The results indicate that VPL promotes student engagement, especi-
+ally due to the possibility of testing queries multiple times and receiving immediate feedback,
+which encourages error correction and active learning.
+Keywords: vpl. moodle. database. sql.
+SDG: Quality Education (4)
+*stefanytorres@alu.ufc.br
+**rubensrabelo@alu.ufc.br
+***livia.almada@ufc.br
+2
+1 INTRODUÇÃO
+O ensino de Banco de Dados, em especial o aprendizado da linguagem SQL, exige a
+prática constante de exercícios que envolvem a construção, manipulação e consulta de dados
+em ambientes simulados. No contexto do ensino superior, um dos grandes desafios enfrentados
+pelos professores é oferecer atividades que permitam ao aluno desenvolver essas habilidades de
+forma independente, garantindo ao mesmo tempo uma correção rápida e precisa. Nesse cenário,
+o Moodle apresenta recursos que permitem facilitar o ensino de conteúdos escolares, tornando o
+processo de aprendizagem menos cansativo e mais dinâmico, além de favorecer uma construção
+significativa do conhecimento mediada pela tecnologia (Silva; Almeida; Veloso, 2021).
+Integrado à plataforma Moodle (Ceará, 2025), o Virtual Programming Lab (VPL, s.d.)
+surge como uma alternativa eficiente para promover maior interação com os conteúdos abordados
+em aula, automatizar a avaliação de códigos e, como consequência, reduzir o tempo de correção
+das atividades propostas. Trata-se de uma ferramenta de código aberto que permite a gestão
+de práticas de programação em um ambiente virtual de ensino-aprendizagem, proporcionando
+ao aluno um espaço para testar, submeter e corrigir seus próprios códigos (Rodríguez del Pino;
+Rubio Royo; Hernández Figueroa, 2010).
+Dessa forma, o presente estudo propõe analisar a contribuição do VPL no processo
+de ensino-aprendizagem de SQL, no contexto da disciplina de Banco de Dados ministrada no
+Campus Quixadá da Universidade Federal do Ceará. Especificamente, busca-se descrever o fluxo
+de submissão e correção das atividades práticas, bem como identificar os ganhos observados
+durante a utilização da ferramenta.
+2 METODOLOGIA
+Nesta seção, descreve-se o ambiente no qual o aluno realiza as atividades, o fluxo de
+submissão e correção por meio do VPL e o nível de engajamento dos discentes.
+2.1 Ambiente E Fluxo De Submissão No VPL
+Ao acessar a plataforma e abrir a atividade, o estudante visualiza a descrição do
+problema, o esquema relacional e as tabelas com os valores cadastrados. Além disso, encontra um
+exemplo de saída que representa o resultado esperado quando a consulta é executada corretamente.
+A atividade aceita a inserção do comando SQL diretamente em um editor de texto ou o envio
+de arquivo com extensão .sql, conforme configuração do docente. O VPL executa o script do
+estudante em um ambiente de teste previamente populado com os dados de referência e retorna
+mensagem de feedback com o status da execução (aprovado/reprovado) e, quando configurado,
+com comparativo entre saída esperada e saída obtida por meio de um arquivo nomeado solver.txt.
+Como exemplo, a Figura 1 apresenta uma tela de uma atividade visualizada pelo
+estudante no Moodle, contendo o enunciado, o esquema relacional e o exemplo de saída esperada.
+Essa questão foi adaptada de um problema originalmente disponível na plataforma Beecrowd
+(Beecrowd, s.d.), utilizada como base para a criação de algumas atividades.
+Já a Figura 2 apresenta um exemplo de tela exibida ao estudante quando a consulta
+SQL submetida passa com sucesso em todos os testes definidos pelo docente no VPL. Nesse
+momento, o sistema indica a aprovação da submissão, evidenciando a correção automática e o
+feedback imediato oferecidos pela ferramenta.
+3
+Figura 1 — Exemplo de tela da atividade com enunciado, esquema e exemplo de saída
+Fonte: Moodle (2025)
+Figura 2 — Exemplo de tela quando a resolução submetida passa nos testes
+Fonte: Moodle (2025)
+2.2 Coleta E Análise Dos Dados
+A pesquisa foi conduzida em duas turmas da disciplina de Fundamentos de Banco
+de Dados, ofertadas no semestre 2025.1. Os dados foram extraídos diretamente do sistema do
+Moodle e organizados em planilhas eletrônicas, cada uma representando uma turma, contendo
+informações sobre a realização das atividades avaliativas no ambiente.
+A análise foi realizada com base nos registros de submissões das atividades realizadas
+pelos estudantes cadastrados nas turmas. As atividades avaliadas foram desenvolvidas e aplicadas
+por meio do Virtual Programming Lab e o conjunto de dados utilizado foi extraído de modo
+4
+que fornecesse o identificador anônimo de cada aluno e as informações referentes ao envio dos
+laboratórios propostos ao longo do semestre.
+Com base nas informações reunidas, foi calculado o percentual de alunos que
+efetuaram a submissão de cada atividade em relação ao total de matriculados, representando
+o índice de participação ao longo do semestre. Os dados foram consolidados em um gráfico
+de linha (Figura 3), que ilustra o desempenho por atividade nas duas turmas. Essa abordagem
+permitiu visualizar de forma comparativa o padrão de engajamento e a evolução na quantidade
+de entregas da primeira atividade à última.
+Figura 3 — Gráfico com o percentual de entregas por turma
+Fonte: Elaborado pelos autores (2025)
+3 RESULTADOS
+A análise dos resultados obtidos a partir da observação do ambiente Moodle, em
+que o VPL está integrado, demonstra que os estudantes interagiram de forma facilitada com
+as atividades práticas da disciplina de banco de dados. A possibilidade de testar suas próprias
+consultas SQL e receber feedback imediato contribuiu significativamente para o engajamento e a
+autonomia no processo de aprendizagem.
+Como já foi visto, a Figura 3 apresenta o desempenho dos alunos das turmas 03A e
+04A em relação às sete atividades práticas realizadas no VPL. Observa-se que, embora ambas as
+turmas mantenham certa estabilidade no percentual de entregas ao longo do semestre, a turma
+04A demonstra indíces mais elevados e consistentes de participação, oscilando entre 54% e
+62%. Já a turma 03A apresenta percentuais mais baixos de entrega, especialmente nas primeiras
+atividades, variando entre 32% a 48%.
+Essa diferença pode estar relacionada à desistência de parte dos alunos ao longo da
+disciplina, o que impactou diretamente os indíces de submissão. Ainda assim, nota-se que, entre
+os alunos que se mantiveram ativos até o final do semestre, o desempenho foi constante, indicando
+que o VPL favorece a continuidade do aprendizado e o comprometimento dos estudantes que
+participam regularmente.
+De modo geral, a observação sugere que o uso do Virtual Programming Lab po-
+5
+tencializa o aprendizado de SQL, ao integrar as práticas. O recurso não promove apenas a
+correção automática de respostas, mas também um ciclo de aprendizado no qual o estudante
+aprende com os seus próprios erros, revisa o código e reflete sobre as lógicas das consultas. Essa
+característica torna o VPL uma ferramenta eficaz para o ensino de disciplinas que demandam
+práticas frequentes e autonomia do aprendiz.
+4 CONSIDERAÇÕES FINAIS
+Este trabalho analisou a utilização do Virtual Programming Lab (VPL) integrado
+à plataforma Moodle, buscando compreender de que forma o recurso contribui para a prática
+e o desempenho dos estudantes. A observação do ambiente permitiu verificar que o VPL se
+configura como uma ferramenta eficaz para o desenvolvimento das habilidades práticas exigidas
+na disciplina de Banco de Dados.
+O feedback imediato fornecido pelo sistema favorece a identificação e correção de
+erros, transformando o processo de avaliação em uma oportunidade de aprendizado. Além disso,
+a redução do tempo de correção e a padronização dos critérios de avaliação contribuíram para
+uma experiência mais justa e dinâmica, tanto para alunos quanto para o docente.
+Conclui-se, portanto, que o uso do VPL representa uma alternativa para o ensino
+de conteúdos práticos em disciplinas que envolvem programação. A integração entre teoria e
+prática, possibilitada pela ferramenta, amplia as oportunidades de obter conhecimento e promove
+um ambiente mais interativo e motivador.
+REFERÊNCIAS
+BEECROWD. Ferramenta para aprender programação. [S.l.: s.n.].
+https://beecrowd.com/. Acesso em: 7 out. 2025.
+CEARÁ, Universidade Federal do. Plataforma Moodle — Campus Quixadá. [S.l.: s.n.], 2025.
+https://moodle2.quixada.ufc.br/login/index.php. Acesso em: 7 out. 2025.
+RODRÍGUEZ DEL PINO, Juan Carlos; RUBIO ROYO, Enrique;
+HERNÁNDEZ FIGUEROA, Zenón José. VPL: laboratorio virtual de programación para
+Moodle. Asociación de Enseñantes Universitarios de la Informática (AENUI), 2010.
+SILVA, Leonilda do Nascimento da; ALMEIDA, Cassia Patricia Muniz de;
+VELOSO, Maria Sônia Silva Oliveira. PLATAFORMA MOODLE NO ENSINO: UMA
+PROPOSTA DE APRENDIZAGEM NA FORMAÇÃO DE CONCEITOS DE CIÊNCIAS.
+Revista Valore, v. 6, p. 1185–1199, 2021.
+VPL. Virtual Programming Lab (VPL). [S.l.: s.n.].
+https://vpl.dis.ulpgc.es/index.php/en/. Acesso em: 7 out. 2025.
+AGRADECIMENTOS
+Esse trabalho foi desenvolvido com o apoio do Programa de Iniciação à Docência
+(PID) da Universidade Federal do Ceará (UFC).

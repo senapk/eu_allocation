@@ -1,0 +1,39 @@
+DA SALA DE AULA AO REPOSITÓRIO DIGITAL: UMA EXPERIÊNCIA 
+INTEGRADA DE MONITORIA EM PROGRAMAÇÃO 
+George Felipe Placido Nogueira, David Sena Oliveira 
+georgefelipe@alu.ufc.br, sena@ufc.br 
+ 
+RESUMO 
+ 
+O papel que desempenhamos como monitores na área de Programação Integrada visa desmistificar 
+e aprofundar o aprendizado dos pilares conceituais da ciência da computação, como Fundamentos 
+da Programação, Programação Orientada a Objetos e Estrutura de Dados. Nosso propósito é 
+oferecer assistência teórica e prática, dentro e fora do horário de aula, para os alunos que encontram 
+dificuldades, de modo a fortalecer suas habilidades essenciais. Ao promover um ambiente de 
+aprendizado colaborativo e acessível, almejamos assegurar que os conceitos ministrados em sala 
+sejam efetivamente compreendidos. Sendo a programação a base para a criação de qualquer 
+software, sua prática se fundamenta na lógica e na resolução de problemas complexos. Dominar 
+essa competência é crucial, pois ela fornece o alicerce técnico para que o estudante possa 
+corresponder às expectativas do percurso universitário e do mercado de trabalho na área de 
+tecnologia. Para atender a essa necessidade e atingir os objetivos propostos, a metodologia foi 
+executada em duas frentes complementares: primeiramente, com um suporte presencial e síncrono 
+em sala de aula na disciplina de Fundamentos de Programação, onde auxiliamos os alunos na 
+resolução de atividades práticas e na superação de dificuldades conceituais básicas. Em um 
+segundo momento, na disciplina de Programação Orientada a Objetos, implementamos um 
+repositório digital na plataforma GitHub, contendo desafios de programação baseados em cenários 
+reais. Para este repositório, produzimos um total de 16 recursos educacionais digitais em formato de 
+vídeo, disponibilizados no canal QX Code, explicando o contexto dos problemas e, em casos 
+específicos, demonstrando a codificação completa da solução utilizando tecnologias como a 
+linguagem Java e VS Code. Como principais resultados, observamos um engajamento discente 
+significativo com os materiais assíncronos, evidenciado pelo expressivo número de acessos aos 
+vídeos — com destaque para o vídeo sobre Toalha, o item mais útil do mundo, que acumulou 360 
+visualizações —, o que valida a utilidade do recurso como ferramenta de apoio. Adicionalmente, a 
+experiência proporcionou ao monitor o aprofundamento em conceitos avançados como SOLID, 
+Design Patterns e Object Calisthenics, e o desenvolvimento de competências em ferramentas como 
+Git/GitHub e em didática. Concluímos que a monitoria integrada é uma ferramenta essencial que não 
+apenas supre uma demanda de suporte individualizado que o docente sozinho não consegue suprir, 
+mas também enriquece a formação do próprio monitor. A metodologia integrada que aplicamos se 
+mostrou eficaz e servirá como um modelo para a contínua evolução do programa, guiando a futura 
+criação de conteúdos sobre temas mais avançados. 
+Palavras-chave: Programação Orientada a Objetos. Recursos Educacionais Digitais. 
+ODS: 4 - Educação de Qualidade 

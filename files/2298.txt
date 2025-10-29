@@ -1,0 +1,188 @@
+FIGMALAB: MINICURSO DE INTRODUÇÃO AO UI DESIGN E PROTOTIPAGEM
+NO FIGMA
+Danilo dos Santos Gomes*
+Lucas Anthony Soares de Sousa**
+Vitória Rabelo Santiago***
+Francisca Tatiely de Lima Nobre†
+Mariana Oliveira Felipe‡
+Rainara Maia Carvalho¶
+RESUMO
+O presente trabalho apresenta a realização do FigmaLab, um minicurso introdutório
+promovido pelo Programa de Educação Tutorial - Sistemas de Informação (PET-SI) da Universi-
+dade Federal do Ceará, campus Quixadá. O projeto teve como objetivo integrar conhecimentos
+de UI Design e prototipagem digital ao ambiente acadêmico, utilizando a ferramenta Figma como
+principal recurso didático. A metodologia adotada combinou momentos teóricos e práticos, com
+atividades semanais que abordaram princípios de usabilidade, hierarquia visual, cores, tipografia
+e construção de interfaces interativas. Foram aplicados dois formulários para coleta de dados:
+um de inscrição e outro de feedback, cujos resultados indicaram alta satisfação dos participantes
+e aumento na confiança quanto ao uso da ferramenta. O FigmaLab demonstrou-se uma ação
+eficaz para o desenvolvimento de competências em design digital, consolidando-se como uma
+estratégia de ensino complementar no curso de Sistemas de Informação.
+Palavras-chave: Minicurso. UI Design. Figma. Prototipagem. Educação.
+ODS: Educação de Qualidade
+ABSTRACT
+This paper presents the realization of FigmaLab, an introductory workshop promoted
+by the Tutorial Education Program - Information Systems (PET-SI) at the Federal University
+of Ceará, Quixadá campus. The project aimed to integrate UI Design and digital prototyping
+knowledge into the academic environment, using Figma as the main educational tool. The
+methodology combined theoretical and practical moments through weekly sessions addressing
+usability principles, visual hierarchy, color theory, typography, and interface construction. Two
+forms were used for data collection: one for registration and another for feedback. The results
+indicated high participant satisfaction and increased confidence in using the tool. FigmaLab has
+shown to be an effective initiative for developing digital design skills, consolidating itself as a
+complementary educational strategy in the Information Systems program.
+Keywords: Mini-course. UI Design. Figma. Prototyping. Education.
+SDG: Quality education
+*danilogomes@alu.ufc.br
+**lucasanthony@alu.ufc.br
+***vitoriarabelosantiago@alu.ufc.br
+†tatielylima@alu.ufc.br
+‡marianaoliveirafelipe@alu.ufc.br
+¶rainara@ufc.br
+2
+1 INTRODUÇÃO
+Conforme as Diretrizes Curriculares Nacionais para os cursos de graduação na área
+de computação, o projeto pedagógico dos cursos deve promover a formação de profissionais
+capazes de compreender as necessidades de atualização contínua de suas competências, atuar em
+um mercado globalizado e adotar uma visão interdisciplinar voltada à resolução de problemas
+complexos (Ministério da Educação, 2016). Nesse contexto, torna-se essencial que os discentes
+desenvolvam tanto habilidades técnicas quanto competências voltadas ao design, à usabilidade e
+à comunicação visual, especialmente na construção de interfaces digitais.
+Com o intuito de atender a essa demanda, o projeto pedagógico do curso de Sistemas
+de Informação do Campus da UFC-Quixadá integra em sua estrutura curricular disciplinas que
+envolvem o desenvolvimento de sistemas e interfaces, como Interação Humano-Computador,
+Desenvolvimento de Software para Web e Projeto Integrado (Universidade Federal do Ceará,
+2018). Essas disciplinas frequentemente exigem dos estudantes a criação de protótipos de
+interfaces digitais, o que requer domínio de ferramentas de design e uma compreensão prática
+dos princípios de usabilidade e estética.
+Visando complementar esse processo formativo, o Programa de Educação Tutorial -
+Sistemas de Informação (PET-SI) desenvolveu o FigmaLab, um minicurso introdutório sobre
+design de Interfaces do Usuário (UI), com foco no uso da ferramenta Figma 7. A iniciativa tem
+como propósito auxiliar os estudantes da UFC-Quixadá no desenvolvimento de competências
+em design digital, prototipagem e comunicação visual, preenchendo lacunas de conhecimento
+prático que frequentemente dificultam a integração entre as etapas de design e desenvolvimento
+de software.
+O objetivo deste artigo é relatar o processo de concepção, desenvolvimento e avalia-
+ção do minicurso FigmaLab, que teve como propósito integrar o conhecimento sobre UI Design
+ao ambiente acadêmico, introduzindo conceitos fundamentais de design de interfaces e práticas
+de prototipagem digital utilizando a ferramenta Figma.
+2 TRABALHOS RELACIONADOS
+O Programa de Educação Tutorial - Sistemas de Informação (PET-SI) do campus da
+UFC em Quixadá tem desenvolvido diversas iniciativas voltadas à formação prática e comple-
+mentar dos estudantes. Entre elas, destaca-se o projeto (Vasconcelos et al., 2023), desenvolvido
+em 2024, que promoveu oficinas sobre montagem e manutenção de computadores, utilizando
+componentes reais e simuladores digitais como o PC Building Simulator.
+O PET-Hardware teve como objetivo expandir os conhecimentos da disciplina de
+Arquitetura de Computadores, oferecendo aos participantes uma abordagem prática sobre os
+principais componentes físicos de um computador. A metodologia adotada combinou momentos
+teóricos e práticos, com dinâmicas interativas e sorteios para incentivar a assiduidade. Os
+resultados indicaram alto nível de satisfação dos participantes e efetividade na aprendizagem dos
+conteúdos propostos.
+Assim como o PET-Hardware, o FigmaLab se insere no contexto de ações com-
+plementares que visam preencher lacunas práticas na formação dos estudantes. Enquanto o
+PET-Hardware foca na compreensão física dos sistemas computacionais, o FigmaLab atua na
+construção visual e interativa de interfaces digitais. Ambos os projetos compartilham a proposta
+de integrar teoria e prática, promovendo o desenvolvimento de competências técnicas e criativas
+essenciais para o profissional de Sistemas de Informação.
+7https://www.figma.com/
+3
+3 METODOLOGIA
+A metodologia adotada neste trabalho tem como objetivo descrever o processo de
+execução do minicurso FigmaLab. A abordagem metodológica foi delineada de forma a garantir
+uma experiência de aprendizagem alinhada às boas práticas do design centrado no usuário. A
+seguir, são apresentados os aspectos relacionados ao planejamento, estrutura e cronograma dos
+encontros ao longo do projeto.
+3.1 Planejamento
+O planejamento do FigmaLab iniciou-se com a definição dos conteúdos e materiais
+didáticos, visando proporcionar uma experiência de aprendizado estruturada e prática. As ativi-
+dades foram organizadas de modo a equilibrar teoria e aplicação, com momentos de explanação,
+exercícios e prototipagem direta na ferramenta.
+Os conteúdos foram selecionados a partir de referências consolidadas na área, inclu-
+indo os livros Design Centrado no Usuário (Lowdermilk, 2013) e Introdução a Boas Práticas
+de UX Design (Teixeira, 2014), além dos minicursos Introdução ao UI Design e UI Design
+Avançado da plataforma Origamid (Origamid, 2024b,a). Essa seleção garantiu uma abordagem
+atualizada e alinhada às boas práticas do design digital, permitindo que os estudantes aplicassem
+os conceitos de forma gradual e significativa.
+3.2 Estrutura
+O FigmaLab foi realizado presencialmente no Laboratório 2 do Bloco 1 do campus
+da UFC-Quixadá, durante o período letivo de 2025.1. As atividades ocorreram semanalmente, às
+quintas-feiras, com duração média de duas horas por encontro, totalizando oito semanas. Essa
+organização buscou equilibrar teoria e prática, oferecendo aos participantes tempo adequado
+para consolidar os conteúdos.
+A comunicação com os participantes foi mantida por meio de um grupo no WhatsApp,
+utilizado para compartilhamento de materiais e avisos. Os slides foram disponibilizados no
+Google Drive8, enquanto as atividades práticas foram publicadas na comunidade do Figma,
+garantindo acesso contínuo após o minicurso.
+A divulgação ocorreu pelas redes sociais do PET-SI, como Instagram e grupos de
+WhatsApp. As inscrições foram feitas por meio de um formulário no Google Forms. Para
+incentivar a assiduidade, foi realizada uma rifa ao final do curso, em que cada presença conta-
+bilizava um número. O prêmio sorteado foi o livro Design Centrado no Usuário, reforçando
+o aprendizado e a motivação. Ao final, os participantes que concluíram ao menos 60% dos
+encontros e apresentaram o projeto final receberam certificados emitidos pelo PET-SI.
+3.3 Encontros
+O minicurso foi dividido em oito encontros. O primeiro apresentou os conceitos
+básicos de UX, UI e prototipagem, além da interface do Figma. Para tornar o momento interativo,
+foi aplicado um quiz no Kahoot, reforçando os conteúdos iniciais.
+Os encontros seguintes abordaram temas como espaçamento, hierarquia visual, uso
+de grids, cores, tipografia e elementos de interface. A partir do sexto encontro, o foco foi
+o desenvolvimento de interfaces completas, incluindo menus, botões, navegação e princípios
+de Design System. As duas últimas semanas foram dedicadas ao projeto final, no qual os
+8Link Google Drive: https://bit.ly/47aPdux
+4
+participantes aplicaram os conhecimentos adquiridos para construir um protótipo funcional. O
+encerramento contou com apresentações, feedback coletivo e o sorteio do livro.
+4 RESULTADOS
+A seção de resultados apresenta os dados obtidos ao longo da realização do FigmaLab,
+com foco na análise do perfil dos participantes e na avaliação da experiência proporcionada
+pelo minicurso. A seguir, são detalhados os principais achados decorrentes dos formulários de
+inscrição e de feedback.
+4.1 Coleta De Dados
+A coleta de dados foi realizada por meio de dois formulários no Google Forms. O
+primeiro9 , destinado à inscrição, teve como objetivo permitir que os interessados se registrassem
+para o minicurso e identificar o perfil dos participantes. O formulário recebeu 29 inscrições, das
+quais 25 compareceram efetivamente às aulas do Figmalab. Observou-se que a maioria dos alunos
+não possuía experiência prévia em UI Design ou no uso do Figma, pois aproximadamente 40%
+nunca haviam utilizado a ferramenta, 35% relataram contato limitado e apenas 25% declararam
+possuir alguma experiência anterior. Esses dados confirmam que o minicurso conseguiu atingir
+seu público-alvo, oferecendo uma introdução ao Figma e UI Design para estudantes com pouca
+ou nenhuma familiaridade prévia com a ferramenta e conteúdos.
+O segundo formulário 10, de feedback, contou com oito respondentes. Os resultados
+indicaram elevada satisfação: 87,5% avaliaram positivamente a organização e o conteúdo; 62,5%
+afirmaram sentir-se confiantes no uso do Figma após o minicurso; e todos os participantes
+declararam que recomendariam o Figmalab. Destacou-se também a didática clara e a abordagem
+prática, que proporcionaram aprendizado efetivo, como evidenciado em comentários como
+“Gostei da metodologia utilizada, de ver um conteúdo e exercitar depois” e “A parte de praticar
+mesmo foi muito boa”. Ademais, os participantes manifestaram grande interesse na continuidade
+do projeto, sugerindo novas edições e projetos mais aprofundados, o que reforça o valor e a
+relevância do Figmalab. Assim, o Figmalab se consolida como uma experiência enriquecedora,
+que alia teoria e prática de forma dinâmica, gerando impacto direto no desenvolvimento dos
+estudantes da UFC-Quixadá.
+5 CONCLUSÃO E CONSIDERAÇÕES FINAIS
+O FigmaLab foi desenvolvido como uma atividade complementar voltada à introdu-
+ção prática de conceitos de UI Design e aprendizado da ferramenta Figma. A proposta atendeu
+aos critérios de formação acadêmica, oferecendo aos participantes uma oportunidade de contato
+direto com ferramentas e metodologias utilizadas no mercado.
+A estrutura adotada permitiu o acompanhamento do progresso dos estudantes ao
+longo dos encontros, e os dados coletados indicam que os objetivos foram alcançados. A
+avaliação positiva dos participantes confirma a efetividade da abordagem utilizada e sugere a
+realização de uma nova edição do FigmaLab com conteúdos avançados, além da aplicação da
+metodologia em outros contextos acadêmicos.
+9Link Formulário de inscrição: https://forms.gle/6M6215ynfogm9mCY9
+10Link Formulário de feedback: https://forms.gle/mMHK9AiCC8UkGtE1A
+5
+REFERÊNCIAS
+LOWDERMILK, Travis. Design Centrado no Usuário: Um guia para o desenvolvimento de
+aplicativos amigáveis. São Paulo: Novatec, 2013. ISBN 9788575223666.
+MINISTÉRIO DA EDUCAÇÃO. Resolução n.º 5, de 16 de novembro de 2016. Disponível em:
+https://www.gov.br/mec/pt-br. Acesso em: 16 out. 2025. 2016.
+ORIGAMID. Curso de UI Design Avançado. Disponível em:
+https://www.origamid.com/. Acesso em: 16 out. 2025. 2024.
+ORIGAMID. Cursos de Introdução ao UI Design. Disponível em:
+https://www.origamid.com/. Acesso em: 16 out. 2025. 2024.
+TEIXEIRA, Fabricio. Introdução e Boas Práticas em UX Design. São Paulo: Casa do Código,
+2014. ISBN 9788555191299.
+UNIVERSIDADE FEDERAL DO CEARÁ. Projeto Pedagógico de Curso: Curso de Sistemas
+de Informação – Modalidade Bacharelado. Quixadá, 2018.
+VASCONCELOS, Franciel Silveira P. de et al. PET-HARDWARE: uma célula sobre o ensino
+de montagem de computadores na UFC-Quixadá. Disponível em:
+https://eventos.ufc.br/eu2023. Acesso em: 16 out. 2025. 2023.

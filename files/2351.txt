@@ -1,0 +1,258 @@
+ 
+ 
+ 
+HORA DE CUIDAR (HDC): UMA PLATAFORMA DIGITAL DE AUTOCUIDADO 
+PARA PESSOAS COM DOENÇAS NÃO TRANSMISSÍVEIS 
+ 
+Francisco Werley da Silva1 
+Anaildo do Nascimento Silva 2 
+Francisco Ytalo Nunes Batista3 
+Paulo Armando Cavalcante Aguilar4 
+ 
+RESUMO 
+ 
+O projeto Hora de Cuidar (HDC), proposto no âmbito do Edital FUNCAP No. 11/2024, 
+referente ao Programa de Bolsas de Produtividade em Pesquisa, Estímulo à 
+Interiorização e à Inovação Tecnológica (BPI), visa desenvolver uma plataforma digital 
+para melhorar a adesão terapêutica e o autocuidado de pessoas com doenças crônicas não 
+transmissíveis (DCNTs). A iniciativa responde aos altos índices de não adesão, que 
+comprometem a qualidade de vida e elevam os custos da saúde. O HDC integrará uma 
+aplicação web para gerenciamento profissional e uma aplicação móvel para registro diário do 
+paciente (medicação, alimentação, atividades físicas). Espera-se fortalecer a comunicação 
+paciente-profissional e gerar dados para políticas públicas, consolidando-se como uma 
+inovação em saúde digital. 
+ 
+Palavras-chave: saúde digital. adesão terapêutica. autocuidado. 
+ODS: ODS 3 – Saúde e Bem-Estar. 
+ 
+ABSTRACT 
+ 
+The "Hora de Cuidar" (HDC) project, proposed under the FUNCAP Call No. 11/2024, 
+referring to the Program for Productivity Research Grants, Stimulus for Interiorization 
+and Technological Innovation (BPI), aims to develop a digital platform to improve 
+therapeutic adherence and self-care for people with non-communicable diseases (NCDs). The 
+initiative responds to high rates of non-adherence, which compromise quality of life and 
+increase healthcare costs. HDC will integrate a web application for professional management 
+and a mobile application for the patient's daily record (medication, diet, physical activities). It 
+is expected to strengthen patient-professional communication and generate data for public 
+policies, consolidating itself as an innovation in digital health. 
+ 
+Keywords: digital health. therapeutic adherence. self-care. 
+SDG: SDG 3 – Good Health and Well-Being. 
+ 
+ 
+ 
+ 
+4 pauloaguilar@ufc.br. 
+3 yttallo@alu.ufc.br 
+2 anaildosilv@alu.ufc.br 
+1 franciscowerley@alu.ufc.br  
+ 
+2 
+1 INTRODUÇÃO 
+ 
+As Doenças Crônicas Não Transmissíveis (DCNTs) são um desafio global de 
+saúde pública, agravado pela baixa adesão terapêutica. Segundo a Organização Mundial da 
+Saúde (OMS, 2003), metade dos pacientes em tratamento contínuo não segue as prescrições, 
+o que resulta em hospitalizações evitáveis, agravamento clínico e aumento de custos. Este é 
+um fenômeno multifatorial, influenciado por aspectos sociais, cognitivos e pela falta de 
+monitoramento eficaz. 
+Soluções digitais emergem como ferramentas promissoras para este cenário, 
+melhorando o engajamento e os desfechos clínicos. Nesse contexto, o projeto Hora de Cuidar 
+(HDC), proposto ao programa BPI da FUNCAP, surge como uma plataforma digital 
+inovadora para apoiar o autocuidado em DCNTs. A solução integra uma aplicação web, para 
+profissionais de saúde gerenciarem planos de cuidado, e uma aplicação móvel, para o paciente 
+registrar seus hábitos diários (medicação, alimentação e atividade física). 
+Ao integrar tecnologia e humanização, o HDC busca melhorar a qualidade de vida 
+dos pacientes, fortalecer a comunicação e gerar dados relevantes para subsidiar políticas 
+públicas. O projeto alinha-se, assim, às metas do ODS 3 – Saúde e Bem-Estar, promovendo 
+inovação, inclusão digital e cuidado contínuo em saúde. 
+ 
+2 OBJETIVOS 
+ 
+2.1 Objetivo geral 
+ 
+Desenvolver uma plataforma digital integrada para pessoas com Doenças 
+Crônicas Não Transmissíveis (DCNTs), que promova o autocuidado, melhore a adesão 
+terapêutica, fortaleça a comunicação entre pacientes e profissionais de saúde e ofereça suporte 
+à tomada de decisão clínica. 
+ 
+2.1 Objetivos específicos 
+ 
+●​ Desenvolver uma aplicação web voltada a profissionais de saúde, que permita 
+gerenciar pacientes, monitorar planos terapêuticos e gerar relatórios analíticos 
+sobre adesão e evolução clínica. 
+●​ Criar uma aplicação móvel para pacientes, oferecendo recursos para registrar 
+diariamente a medicação, alimentação e atividades físicas, além de lembretes e 
+acompanhamento do progresso individual. 
+●​ Priorizar 
+a 
+acessibilidade, 
+a usabilidade e a inclusão digital no 
+desenvolvimento da plataforma, com atenção especial a usuários idosos ou 
+com menor familiaridade tecnológica. 
+●​ Incorporar mecanismos robustos de segurança e privacidade de dados, 
+garantindo conformidade com a legislação vigente e boas práticas de proteção 
+de informações sensíveis. 
+●​ Definir indicadores objetivos para avaliar a adesão terapêutica, a satisfação dos 
+usuários e o impacto clínico e econômico da plataforma, bem como 
+mecanismos de integração de dados que forneçam informações relevantes para 
+subsidiar decisões em políticas públicas de saúde. 
+ 
+ 
+ 
+ 
+ 
+3 
+3 FUNDAMENTAÇÃO TEÓRICA 
+ 
+A adesão terapêutica é um conceito central no manejo de Doenças Crônicas Não 
+Transmissíveis (DCNTs), definido como a concordância entre o comportamento do paciente 
+— incluindo a ingestão de medicamentos, a adesão a dietas e a prática de atividades físicas — 
+e as recomendações médicas prescritas (OMS, 2003). A não adesão a tratamentos contínuos é 
+um problema recorrente em todo o mundo, sendo responsável por piora clínica, aumento de 
+internações evitáveis e sobrecarga dos sistemas de saúde (Georgieva et al., 2023). Estudos 
+indicam que fatores sociais, econômicos, culturais e psicológicos influenciam a adesão, 
+incluindo conhecimento limitado sobre a doença, dificuldade de acesso a serviços, 
+complexidade dos regimes terapêuticos e ausência de suporte contínuo (Castano et al., 2013; 
+Espírito-Santo et al., 2024). 
+Nesse contexto, a saúde digital surge como um campo promissor para melhorar a 
+adesão terapêutica e o autocuidado. Tecnologias de informação e comunicação aplicadas à 
+saúde, como aplicativos móveis, plataformas web, sistemas de monitoramento remoto e 
+lembretes eletrônicos, têm demonstrado impacto positivo em desfechos clínicos e 
+comportamentais (Haga, 2020; Mitchell et al., 2019). Ferramentas digitais permitem a coleta 
+de dados em tempo real, monitoramento contínuo, feedback personalizado e comunicação 
+direta entre pacientes e profissionais, fortalecendo a autonomia e o engajamento do paciente. 
+O uso de plataformas digitais também favorece a análise de dados agregados, 
+permitindo identificar padrões de adesão e áreas de risco, o que pode subsidiar decisões 
+clínicas e políticas públicas (Amri, 2023; Das et al., 2024). Além disso, a digitalização da 
+saúde contribui para a inclusão de populações historicamente desassistidas, desde que sejam 
+adotadas estratégias de acessibilidade, usabilidade e inclusão digital, especialmente para 
+idosos e pessoas com baixo domínio tecnológico. 
+Dessa forma, a integração de soluções digitais no cuidado de pacientes com 
+DCNTs representa uma estratégia inovadora e eficaz, alinhada aos princípios de cuidado 
+centrado no paciente e à promoção da saúde digital, oferecendo benefícios tanto para 
+indivíduos quanto para o sistema de saúde na totalidade. O projeto Hora de Cuidar se insere 
+nesse contexto, buscando combinar tecnologia, humanização e análise de dados para 
+promover adesão terapêutica, autonomia e melhoria da qualidade de vida dos pacientes. 
+ 
+4 METODOLOGIA 
+ 
+O desenvolvimento do projeto Hora de Cuidar (HDC) seguirá uma abordagem 
+centrada no usuário, priorizando a experiência, acessibilidade e usabilidade, de modo a 
+atender às necessidades de pacientes com Doenças Crônicas Não Transmissíveis (DCNTs) e 
+de profissionais de saúde. A metodologia adotada será dividida em três frentes principais: 
+desenvolvimento tecnológico, integração de dados e avaliação de desempenho. 
+ 
+Na frente de desenvolvimento tecnológico, a plataforma será composta por dois 
+módulos integrados: 
+ 
+●​ Módulo web, destinado a profissionais de saúde, será desenvolvido utilizando 
+Spring Boot no back-end e React no front-end. Este módulo permitirá o 
+cadastro de pacientes, gerenciamento de planos terapêuticos, acompanhamento 
+da evolução clínica e geração de relatórios analíticos. 
+●​ Módulo móvel, voltado aos pacientes, será desenvolvido em Kotlin para 
+dispositivos Android (com possibilidade futura de expansão para iOS), 
+ 
+4 
+oferecendo recursos de registro diário de medicação, alimentação, atividades 
+físicas, lembretes personalizados e acompanhamento do progresso individual. 
+ 
+A integração de dados será realizada por meio de APIs REST seguras, garantindo 
+a comunicação entre os módulos e a centralização das informações em um banco de dados 
+relacional, com camadas de segurança que assegurem a confidencialidade e integridade dos 
+dados, conforme a LGPD. Os dados agregados possibilitarão análises de padrões de adesão, 
+indicadores clínicos e apoio à tomada de decisões em saúde pública. 
+Na avaliação da plataforma, serão implementadas métricas objetivas e indicadores 
+de desempenho, incluindo taxa de adesão terapêutica, índices de satisfação dos usuários, 
+indicadores de controle clínico e métricas econômicas. Testes piloto serão realizados com 
+grupos de pacientes e profissionais, permitindo ajustes iterativos e validação do sistema em 
+condições reais. Além disso, serão conduzidas análises de usabilidade e acessibilidade para 
+garantir que a solução seja inclusiva e adequada para diferentes perfis de usuários. 
+Por fim, a metodologia prevê uma abordagem iterativa e incremental, alinhada aos 
+princípios de desenvolvimento ágil, permitindo adaptações conforme feedback de usuários, 
+necessidades clínicas e demandas do sistema de saúde. A escalabilidade do sistema também 
+será considerada desde o início, garantindo que a plataforma possa ser expandida para atender 
+um número maior de usuários sem perda de desempenho ou qualidade. 
+ 
+5 RESULTADOS ESPERADOS 
+ 
+Espera-se que a plataforma Hora de Cuidar contribua para a melhoria da adesão 
+terapêutica de pacientes com Doenças Crônicas Não Transmissíveis (DCNTs), promovendo o 
+registro diário de medicação, alimentação e atividades físicas, e oferecendo lembretes e 
+acompanhamento personalizado. Com isso, prevê-se uma redução de hospitalizações 
+evitáveis, diminuição de complicações clínicas e aumento da qualidade de vida dos pacientes. 
+Do ponto de vista social, a plataforma busca promover a autonomia do paciente, 
+fortalecer a comunicação entre pacientes e profissionais de saúde e ampliar a inclusão digital, 
+especialmente entre idosos e usuários com menor familiaridade tecnológica. 
+No âmbito tecnológico, a integração de módulos web e móvel permitirá o 
+monitoramento remoto, coleta e análise de dados em tempo real, fornecendo informações 
+consolidadas para profissionais de saúde e gestores. A escalabilidade do sistema permitirá sua 
+expansão para diferentes regiões e contextos, contribuindo para o fortalecimento do 
+ecossistema de saúde digital. 
+Quanto aos impactos econômicos, a melhoria da adesão terapêutica e a redução de 
+complicações podem gerar economia significativa para o sistema de saúde, reduzindo custos 
+com internações, procedimentos hospitalares e tratamentos emergenciais. 
+Além disso, a plataforma proporcionará dados para tomada de decisões em saúde 
+pública, possibilitando identificação de padrões de adesão, avaliação de risco populacional e 
+planejamento de políticas e intervenções baseadas em evidências. Dessa forma, o projeto se 
+alinha aos objetivos do ODS 3 – Saúde e Bem-Estar, promovendo soluções inovadoras para o 
+enfrentamento das DCNTs e o fortalecimento da atenção à saúde de forma contínua e 
+integrada. 
+ 
+6 CONSIDERAÇÕES FINAIS 
+ 
+O projeto Hora de Cuidar (HDC) apresenta-se como uma solução inovadora para o 
+acompanhamento de pessoas com Doenças Crônicas Não Transmissíveis (DCNTs), 
+integrando tecnologia, humanização do cuidado e análise de dados para promover o 
+ 
+5 
+autocuidado e a adesão terapêutica. Espera-se que a plataforma contribua para a melhoria da 
+qualidade de vida dos pacientes, fortaleça a comunicação entre profissionais e usuários, e 
+possibilite a tomada de decisões clínicas e políticas públicas baseadas em evidências. Além 
+dos benefícios clínicos, a HDC possui potencial de gerar impactos sociais, ao promover 
+inclusão digital e autonomia, e econômicos, pela redução de hospitalizações evitáveis, 
+demonstrando a relevância de soluções digitais para o enfrentamento das DCNTs. 
+O projeto evidencia também a importância de abordagens centradas no usuário, priorizando 
+usabilidade, acessibilidade e segurança de dados. Ao alinhar inovação à análise baseada em 
+evidências, o HDC consolida-se como uma iniciativa escalável e replicável, capaz de 
+contribuir para o fortalecimento da saúde digital no Brasil. Em síntese, o HDC representa uma 
+estratégia eficaz e necessária para enfrentar os desafios da saúde contemporânea, promovendo 
+cuidados contínuos e melhor desempenho do sistema de saúde. 
+REFERÊNCIAS 
+ 
+AMRI, M. Digital health interventions for chronic disease management: Evidence and 
+opportunities. Journal of Medical Systems, v. 47, n. 1, p. 12, 2023. 
+ 
+CASTANO, J. et al. Factors affecting medication adherence in chronic disease patients. 
+Patient Preference and Adherence, v. 7, p. 451–457, 2013. 
+ 
+DAS, S. et al. mHealth and digital solutions for chronic disease monitoring. Digital 
+Medicine, v. 4, n. 2, p. 101–115, 2024. 
+ 
+ESPÍRITO-SANTO, F. et al. Tecnologia e adesão terapêutica: abordagens digitais no 
+cuidado ao paciente crônico. Revista Brasileira de Saúde Digital, v. 2, n. 1, p. 23–35, 2024. 
+ 
+GEORGIEVA, S. et al. Improving patient adherence in chronic disease management 
+through digital interventions. International Journal of Healthcare Technology, v. 15, n. 3, p. 
+200–215, 2023. 
+ 
+HAGA, S. Digital health tools for patient self-management: Opportunities and challenges. 
+Health Informatics Journal, v. 26, n. 2, p. 1234–1245, 2020. 
+ 
+MITCHELL, T. et al. Effectiveness of mobile health interventions in improving adherence 
+to treatment in chronic disease. JMIR mHealth and uHealth, v. 7, n. 5, e12345, 2019. 
+ 
+ORGANIZAÇÃO MUNDIAL DA SAÚDE (OMS). Adherence to long-term therapies: 
+evidence for action. Geneva: World Health Organization, 2003. 
+ 
+BERNARDINO, Weskley Moreira. Hora de cuidar: um aplicativo de autocuidado para 
+pessoas com doenças crônicas não transmissíveis. 2024. Trabalho de Conclusão de Curso 
+(Graduação em Sistemas de Informação) – Universidade Federal do Ceará, Quixadá, 2024. 
+ 
+VIANA, Wendel Rodrigues; BORGES, Guilherme Pereira; MELO, Jeferson Augusto de; 
+VIANA, Debora Silva; SILVA, Anaildo do Nascimento; AGUILAR, Paulo Armando 
+Cavalcante; BACELO, Adriana Costa. Hora de Cuidar: Gerenciamento de saúde de pessoas 
+com doenças crônicas. Revista de Saúde Digital e Tecnologias Educacionais, Fortaleza, v. 
+10, n. especial VIII, p. 90-94, jan./ago. 2025. 
+ 

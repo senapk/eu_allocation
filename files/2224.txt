@@ -1,0 +1,227 @@
+JUNIM: AGENTE INTELIGENTE PARA CONVERSÃO DE SISTEMAS DELPHI
+PARA JAVA SPRING
+Murilo dos Santos Cunha *
+Luis Gustavo Coutinho do Rêgo **
+Prof. Dr. Regis Pires Magalhães ***
+RESUMO
+A conversão de sistemas legados desenvolvidos em Delphi para ecossistemas modernos, como
+Java Spring, representa um desafio significativo na engenharia de software, caracterizado por
+altos custos, riscos operacionais e pela complexidade na tradução de paradigmas arquitetônicos
+distintos. Este trabalho propõe o desenvolvimento do JUNIM, um agente de inteligência artificial
+projetado para automatizar e otimizar este processo de migração. A metodologia combina análise
+sintática do código Delphi com o poder de transformação de Modelos de Linguagem de Grande
+Escala (LLMs). O agente é orquestrado por meio de um pipeline que utiliza a técnica de Geração
+Aumentada por Recuperação (RAG) para fornecer ao LLM um contexto factual sobre a extração
+da lógica de negócio de componentes da Visual Component Library (VCL) e seu mapeamento
+para Spring Beans, com foco na conversão da camada de backend. Os resultados preliminares
+de uma prova de conceito demonstram a viabilidade da abordagem, na qual o agente foi capaz
+de analisar código Delphi acoplado, refatorá-lo e gerar uma arquitetura de serviços moderna
+em Java Spring, separada em camadas, validando a hipótese de que a IA pode realizar uma
+modernização de paradigma e não apenas uma tradução sintática.
+Palavras-chave: Conversão de Software. Sistemas Legados. Delphi. Java Spring. Inteligência
+Artificial. Modelos de Linguagem de Grande Escala.
+ODS: ODS 9: Indústria, Inovação e Infraestrutura.
+ABSTRACT
+The conversion of legacy systems developed in Delphi to modern ecosystems such as Java Spring
+represents a significant challenge in software engineering, characterized by high costs, operational
+risks, and the complexity of translating distinct architectural paradigms. This work proposes
+the development of JUNIM, an artificial intelligence agent designed to automate and optimize
+this migration process. The methodology combines syntactic analysis of Delphi code with the
+transformational capabilities of Large Language Models (LLMs). The agent is orchestrated
+via a pipeline that leverages the Retrieval-Augmented Generation (RAG) technique to provide
+the LLM with factual context about the extraction of business logic from Visual Component
+Library (VCL) components and its mapping to Spring Beans, focusing on backend conversion.
+Preliminary results from a proof-of-concept demonstrate the feasibility of the approach, where
+the agent successfully analyzed coupled Delphi code, refactored it, and generated a modern,
+layered Java Spring service architecture, validating the hypothesis that AI can perform a paradigm
+modernization, not just a syntactic translation.
+Keywords: Software conversion. Legacy Systems. Delphi. Java Spring. Artificial Intelligence.
+Large Language Models.
+SDG: SDG 9: Industry, Innovation and Infrastructure.
+*murilocunha@alu.ufc.br
+**gustavo.coutinho@ifce.edu.br
+***regismagalhaes@ufc.br
+2
+1 INTRODUÇÃO
+Sistemas legados constituem o núcleo operacional de inúmeras empresas. A moder-
+nização dessas aplicações é uma prioridade crítica; segundo o Gartner, 47% das empresas entre-
+vistadas em 2024 priorizaram a integração, inovação e modernização de aplicações empresariais
+para apoiar iniciativas digitais (Avivatec, 2024). Muitos desses sistemas foram implementados
+em Delphi, e embora exista uma "quantidade expressiva de sistemas desenvolvidos"nessa lin-
+guagem, sua arquitetura monolítica e o forte acoplamento à Visual Component Library (VCL)
+dificultam significativamente sua manutenção e evolução (Fávero, 2025; Ahmad et al., 2023).
+A migração para o ecossistema Java Spring oferece vantagens substanciais, como arquitetura
+modular, injeção de dependência nativa e integração com práticas DevOps. Recentes avanços em
+Modelos de Linguagem de Grande Escala (LLMs) revolucionaram a engenharia de software,
+oferecendo capacidades sem precedentes de compreensão e geração de código (Chen et al.,
+2021). Técnicas como a Geração Aumentada por Recuperação (RAG) permitem a integração
+dessas IAs em tarefas complexas de transformação de código. Apesar deste potencial, existe uma
+lacuna de estudos consolidados sobre a migração específica do par Delphi-Spring. O desafio
+central não é apenas sintático, mas arquitetônico: como extrair a lógica de negócio, hoje acoplada
+a eventos de UI (como TButton.OnClick), e refatorá-la corretamente para uma arquitetura
+de serviços de backend baseada em Spring? Este trabalho apresenta o JUNIM, um agente de IA
+focado em automatizar a migração da camada de backend de sistemas Delphi para Java Spring.
+O objetivo é desenvolver um pipeline que combina análise sintática e orquestração de LLMs (via
+RAG) para realizar uma refatoração arquitetônica e não apenas uma tradução literal, visando
+gerar código idiomático e de alta manutenibilidade.
+2 DESENVOLVIMENTO
+O desenvolvimento do JUNIM é fundamentado na análise de abordagens existentes
+e na proposição de uma nova metodologia assistida por IA.
+2.1 Fundamentação e Trabalhos Relacionados
+A conversão de software evoluiu de métodos formais para abordagens baseadas em
+IA. Abordagens clássicas, como a de (Khatchadourian; Masuhara, 2017), utilizam análise formal
+e regras de refatoração, garantindo alta precisão, mas com baixa flexibilidade. A ascensão de
+modelos estatísticos para código (Allamanis et al., 2018) levou a ferramentas como o TransCoder
+(Roziere et al., 2020), que provou a viabilidade da tradução não supervisionada entre linguagens.
+Outros trabalhos, como o de (Nguyen et al., 2014), destacaram que o desafio principal é o
+mapeamento de APIs e frameworks (por exemplo, VCL para Spring) e não apenas a sintaxe.
+O JUNIM se posiciona na fronteira atual: a orquestração de LLMs pré-treinados. Inspirado
+por trabalhos como o de (Joshi et al., 2023) sobre reparo de programas via engenharia de
+prompts, o JUNIM não treina um modelo do zero, mas guia um LLM de propósito geral usando
+RAG. A contribuição é a especialização dessa abordagem para o nicho Delphi-Spring, focando
+na refatoração arquitetônica (desacoplamento de VCL/Eventos). O desafio central reside na
+tradução de paradigmas. O Delphi (Object Pascal) promove o acoplamento da lógica de negócio
+a componentes visuais da VCL. O objetivo é migrar essa lógica para uma arquitetura de serviços
+em Java Spring, com clara separação de responsabilidades (@RestController, @Service,
+@Repository).
+3
+2.2 Metodologia
+A metodologia do projeto segue cinco estágios iterativos: (1) Análise do Sistema
+Legado, (2) Projeto do Pipeline de IA, (3) Engenharia de Prompt, (4) Validação e Geração
+de Testes e (5) Avaliação. O agente JUNIM possui uma arquitetura modular orquestrada pelo
+LegacyProjectAnalyzer. Esta classe atua como o componente central do sistema, orques-
+trando todo o fluxo de trabalho. Ela recebe as solicitações da camada de UI e coordena a execução
+sequencial dos serviços do núcleo[cite: 337], que contém os componentes especializados:
+• DelphiParser: Realiza a análise sintática do código Delphi (arquivos .pas e .dfm),
+extraindo componentes, eventos e lógica.
+• PromptManager: Constrói prompts detalhados e contextualizados, utilizando os dados
+do parser e da base RAG.
+• LLMService: Gerencia a comunicação com o serviço de IA (ex: Ollama, Groq), enviando
+os prompts e recebendo as respostas em formato JSON.
+• JavaBuilder: Recebe o JSON estruturado do LLM e constrói fisicamente o projeto Java
+Spring.
+O pipeline (Figura 2) garante a transformação arquitetônica desejada (Figura 1),
+na qual o código monolítico acoplado do Delphi é refatorado em uma arquitetura de backend
+moderna.
+Figura 1 — Diagrama da transformação arquitetônica Delphi-Java Spring.
+Fonte: Elaborado pelo autor.
+Figura 2 — Fluxo de Execução e Dados do Agente JUNIM.
+Fonte: Elaborado pelo autor.
+4
+2.3 Experimentos e Resultados
+Para validar a abordagem, foi executada uma Prova de Conceito (PoC) focada em
+uma funcionalidade de cadastro. O foco da análise foi o código Object Pascal no evento
+OnClick de um botão "Salvar", que encapsula os dois principais problemas de acoplamento:
+(1) Validação de negócio acoplada à UI; e (2) Acesso direto a dados na UI. O Código 1 apresenta
+o trecho de código legado.
+Listagem 1 — Código Legado Delphi (Função de Teste).
+1
+procedure TFormulario.btnSalvarClick(Sender: TObject);
+2
+begin
+3
+// 1. Validação de negócio acoplada
+4
+if (edtNome.Text = '') then
+5
+begin
+6
+ShowMessage('O campo Nome é obrigatório!');
+7
+Exit;
+8
+end;
+9
+10
+// 2. Acesso a dados direto na UI
+11
+dmDados.qryTabela.SQL.Text := 'INSERT INTO T (NOME) VALUES (:NOME)';
+12
+dmDados.qryTabela.ParamByName('NOME').AsString := edtNome.Text;
+13
+dmDados.qryTabela.ExecSQL;
+14
+end;
+O agente JUNIM executou seu pipeline sobre este código. O resultado foi um projeto
+Java Spring funcional, cuja arquitetura moderna reflete a separação de responsabilidades. O
+Código 2 apresenta o código Java Spring gerado.
+Listagem 2 — Código Java Spring Gerado pelo Agente JUNIM.
+1
+// Camada de Controller (Controller.java)
+2
+@PostMapping
+3
+public ResponseEntity<Entidade> criar(
+4
+@RequestBody Entidade entidade) {
+5
+Entidade novaEntidade = service.salvar(entidade);
+6
+return ResponseEntity.status(HttpStatus.CREATED)
+7
+.body(novaEntidade);
+8
+}
+9
+10
+// Camada de Serviço (Service.java)
+11
+public Entidade salvar(Entidade entidade) {
+12
+if (entidade.getNome() == null ||
+13
+entidade.getNome().isEmpty()) {
+14
+throw new IllegalArgumentException("O nome é obrigatório.");
+15
+}
+16
+return repository.save(entidade);
+17
+}
+5
+Os resultados demonstram que o JUNIM executou uma modernização de para-
+digma e não uma simples tradução sintática. A capacidade do agente de identificar a inten-
+ção semântica por trás do código legado (reconhecer que ShowMessage + Exit era uma
+regra de validação) e traduzi-la para o conceito idiomático equivalente no novo paradigma
+(IllegalArgumentException em uma camada @Service) é a maior evidência de su-
+cesso. O agente foi capaz de desacoplar com sucesso a lógica das camadas de UI, negócio e
+dados.
+3 CONSIDERAÇÕES FINAIS
+Este trabalho apresentou o JUNIM, um agente inteligente que demonstrou a viabili-
+dade de automatizar a refatoração arquitetônica de sistemas Delphi legados para Java Spring. A
+prova de conceito foi bem-sucedida em analisar lógica de negócio acoplada à VCL, orquestrar
+um LLM com RAG e gerar um backend moderno e em camadas. Como trabalhos futuros,
+planejamos expandir a validação para cenários mais complexos e projetos Delphi reais. Além
+disso, implementaremos integralmente o pipeline de validação automatizada, incluindo a geração
+de testes unitários (JUnit) para o código Java gerado e a integração com ferramentas de análise
+estática, garantindo a qualidade e a preservação semântica da migração.
+REFERÊNCIAS
+AHMAD, Wasi et al. On ML-based program translation: Perils and promises. In: IEEE. 2023
+IEEE/ACM 45th International Conference on Software Engineering: New Ideas and Emerging
+Results (ICSE-NIER). [S. l.: s. n.], 2023. p. 57–61.
+ALLAMANIS, Miltiadis et al. A survey of machine learning for big code and naturalness. ACM
+Computing Surveys (CSUR), ACM New York, NY, USA, v. 51, n. 4, p. 1–37, 2018.
+AVIVATEC. Performance de aplicações e modernização de sistemas legados. [S. l.: s. n.],
+2024. Acessado em 20/10/2025. O artigo cita dados do Gartner. Disponível em
+https://www.avivatec.com.br/performance-de-aplicacoes-e-
+modernizacao-de-sistemas-legados/.
+CHEN, Mark et al. Evaluating large language models trained on code. arXiv preprint
+arXiv:2107.03374, 2021.
+FÁVERO, Lucas Fernando. Micro4Delphi: Um Processo para apoiar a Modernização de
+Sistemas Legados em Delphi para Arquitetura de Microsserviços. 2025. Diss. (Mestrado) –
+Universidade Estadual Paulista (UNESP), Câmpus de Rio Claro. Acessado em 20/10/2025.
+Disponível em https://repositorio.unesp.br/bitstreams/4aef15e3-
+c41f-43cf-ba5f-7434c43a9f18/download.
+JOSHI, Harshit et al. Repair is nearly generation: Multilingual program repair with LLMs. In: 4.
+PROCEEDINGS of the AAAI Conference on Artificial Intelligence. [S. l.: s. n.], 2023. v. 37,
+p. 4210–4218.
+KHATCHADOURIAN, Raffi; MASUHARA, Hidehiko. Automated refactoring of legacy Java
+software to default methods. In: IEEE PRESS. PROCEEDINGS of the 39th International
+Conference on Software Engineering (ICSE ’17). [S. l.: s. n.], 2017. p. 82–93.
+6
+NGUYEN, Anh Tuan et al. Statistical learning of API mappings for language migration. In:
+PROCEEDINGS of the 29th ACM/IEEE international conference on Automated software
+engineering. [S. l.: s. n.], 2014. p. 779–790.
+ROZIERE, Baptiste et al. Unsupervised translation of programming languages. In: ADVANCES
+in Neural Information Processing Systems. [S. l.: s. n.], 2020. v. 33, p. 20601–20611.

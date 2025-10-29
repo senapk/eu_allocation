@@ -1,0 +1,134 @@
+A REVOLUÇÃO DOS BITBOARDS NO XADREZ COMPUTACIONAL
+Kauan Pablo de Sousa Silva*
+Paulo Henrique Macêdo**
+RESUMO
+Este artigo apresenta um estudo de caso sobre o tema principal da otimização de algoritmos no
+xadrez computacional. O objetivo é detalhar o conceito e impacto dos bitboards como a mudança
+de paradigma que permitiu o salto de desempenho na geração de movimentos do xadrez. O
+método empregado consiste em uma análise conceitual da tecnologia, contextualizando sua
+relevância ao contrastar sua eficiência com as limitações de abordagens anteriores. Os resultados
+demonstram que o uso de operações de bits (bitwise) possibilita um ganho de performance
+substancial, o que permitiu o desenvolvimento de técnicas avançadas como Rotated e Magic
+Bitboards, e a validação rigorosa da correção do código via teste "perft". A conclusão do estudo
+aponta que o bitboard não é apenas um feito histórico, mas uma fundação tecnológica que
+proporcionou o equilíbrio fundamental entre eficiência e compreensibilidade nos motores de
+xadrez modernos.
+Palavras-chave: bitboards. xadrez computacional. eficiência algorítmica. geração de movimen-
+tos.
+ODS: ODS 9: Indústria, Inovação e Infraestrutura.
+ABSTRACT
+This paper presents a case study on the central theme of algorithm optimization in computer
+chess. The objective is to detail the concept and impact of bitboards as the paradigm shift that
+enabled the leap in performance in chess move generation. The method employed consists of a
+conceptual analysis of the technology, contextualizing its relevance by contrasting its efficiency
+with the limitations of previous approaches. The results demonstrate that the use of bit operations
+(bitwise) enables substantial performance gains, which has enabled the development of advanced
+techniques such as Rotated and Magic Bitboards, and rigorous validation of code correctness
+through "perft"testing. The study’s conclusion indicates that the bitboard is not just a historical
+achievement but a technological foundation that provided the fundamental balance between
+efficiency and comprehensibility in modern chess engines.
+Keywords: bitboards. computer chess. algorithmic efficiency. move generation.
+SDG: SDG 9: Industry, Innovation and Infrastructure.
+1 INTRODUÇÃO
+O xadrez é um campo de estudo recorrente da Inteligência Artificial. O principal
+desafio vem da sua complexidade computacional, um problema que foi abordado pelo pai da
+teoria da informação Claude E. Shannon em seu trabalho intitulado Programming a Computer
+for Playing Chess (Shannon, 1950), no qual ele demonstrou que devido ao enorme número na
+*kauanpablo089@gmail.com
+**phmacedoaraujo@ufc.br
+2
+variação de jogadas possíveis, na ordem de 10120, a tentativa de analisar todas as variações pelo
+método da força bruta era computacionalmente impraticável.
+A superação desse problema, que durante décadas fomentou a crença de que má-
+quinas jamais superariam o intelecto humano, exigiu mudanças fundamentais na forma como o
+tabuleiro de xadrez era representado na memória do computador. Inicialmente, eram utilizadas
+implementações com arrays simples como a "Mailbox". Como foi descrito na tese Chess Move
+Generation Using Bitboards (Columbia, 2023), embora a representação com array simples
+fosse logicamente mais intuitiva, ela criava um problema de desempenho significativo, pois a
+geração de movimentos dependia de muitas verificações condicionais e loops, não permitindo
+uma geração de movimentos eficiente.
+A transição para a estrutura de dados BitBoard marcou uma revolução na eficiência
+da geração de movimentos no xadrez, tornando o xadrez computacional viável na sua forma
+moderna. O objetivo deste trabalho é detalhar o conceito e o impacto dos bitboards, demonstrando
+sua otimização e apresentando as técnicas avançadas e métodos de validação que solidificam
+essa estrutura como a base dos motores de xadrez de classe mundial.
+2 BITBOARD E O XADREZ COMPUTACIONAL
+Um Bitboard representa o estado de ocupação do tabuleiro (seja por um tipo especí-
+fico de peça ou por todas as peças) como um único inteiro de 64 bits.
+Figura 1 — Ilustração do mapeamento de um tabuleiro de xadrez para vários bitboards
+Fonte: https://www.chessprogramming.org/Bitboard_Board-Definition
+2.1 A Vantagem Arquitetural Dos 64 Bits
+Como aponta (Buchner, 2025), um dos fatores que definem o desempenho do
+Bitboard é o alinhamento perfeito entre as 64 casas do tabuleiro de xadrez e a capacidade de
+processamentos dos processadores modernos de 64 bits, permitindo que cada uma das casas
+seja mapeada para um bit do inteiro. A eficiência, segundo o autor, é alcançada por meio de
+3
+operações lógicas binárias (bitwise operations), como AND, OR, e shifts (deslocamentos), que
+são executadas pela Unidade Lógica Aritmética do processador em apenas um ciclo. O autor
+reforça que isso permite o processamento de todas as casas do tabuleiro de forma paralela,
+resultando em ganhos de velocidades exponenciais em comparação com iterações em arrays.
+Um exemplo onde essa eficiência pode ser demonstrada é na movimentação de
+peças não-deslizantes como os peões. Como detalhado tanto por (Columbia, 2023) quanto por
+(Buchner, 2025), o avanço de todos os peões brancos pode ser obtido simultaneamente com
+uma operação de deslocamentos de bits (um shift de 8 bits para a frente, ignorando bloqueios
+temporariamente). A velocidade proporcionada por essas operações permitiu que programadores
+focassem na geração estrita de movimentos legais (que garantem a segurança do Rei e consideram
+cravadas), eliminando a ineficiência de gerar e descartar lances "pseudo-legais", um processo
+que, segundo (Columbia, 2023), "aumenta muito o tempo de execução"dos algoritmos de busca.
+2.2 Rotated Bitboards E Os Desafios Das Peças Deslizantes
+As peças deslizantes (Torres, Bispos e Rainhas) apresentam desafios mais complexos
+em comparação com as peças não deslizantes que se beneficiam amplamente da representação
+direta do Bitboard. O principal problema é que, para movimentos diagonais e verticais, os bits
+que representam o caminho de ataque da peça estão espalhados ao longo do inteiro de 64 bits,
+o que dificulta cálculos rápidos. Para resolver essa ineficiência, uma das primeiras técnicas
+popularizadas por pioneiros como Robert Hyatt era a de Bitboards Rotacionados (Rotated
+Bitboards), conforme aponta (Buchner, 2025). A ideia consiste em armazenar o estado de
+ocupação do tabuleiro não apenas no formato padrão, mas também em formatos que permitem
+caminhos verticais e diagonais sejam representados de forma horizontal nesses novos Bitboards
+auxiliares.
+Apesar da melhoria na eficiência da lógica de geração de raios de ataque (ray
+generation) e na detecção de bloqueios para todas as direções, que se tornou quase tão eficiente
+quando para peças não-deslizantes, conforme documentado pelo (Chess Programming Wiki, s.d.),
+os Bitboards Rotacionados foram superados em perfomance por uma técnica posterior, os Magic
+Bitboards. Essa abordagem utiliza uma multiplicação com um "número mágico"previamente
+calculado para rapidamente encontrar, em uma tabela, o conjunto exato de movimentos de uma
+peça deslizante, considerando todas as peças que bloqueiam seu caminho. Isso só foi possível
+ao explorar a velocidade da multiplicação de 64 bits nos processadores modernos, tornando a
+técnica o padrão para a maior parte dos motores de xadrez de alto desempenho.
+2.3 Validação Rigorosa E O Teste Perft
+Para que um motor de xadrez seja confiável, não basta apenas analisar a velocidade
+de seu gerador de movimentos, ele precisa ser 100% preciso. A ferramenta utilizada para garantir
+isso é um teste chamado "perft", conforme detalhado por (Columbia, 2023). O cálculo pode ser
+entendido com uma anologia simples: a partir de uma posição inicial, o computador simula todas
+as sequências de movimentos possíveis até uma profundidade previamente definida, por exemplo,
+3 lances. Ao final é contado quantas posições finais únicas foram alcançadas. O resultado é um
+único número, como "8902". Esse número é comparado com um valor já conhecido de referência
+e validado pela comunidade de xadrez computacional. Se os números baterem perfeitamente,
+significa que o gerador de movimentos está correto, sem esquecer nenhum lance legal ou criar
+nenhum lance ilegal.
+4
+3 CONCLUSÃO
+A evolução do xadrez computacional ensina uma lição fundamental na Inteligência
+Artificial: a genialidade de um algoritmo é inseparável da eficiência de sua implementação. Este
+artigo demonstrou como o desafio teórico da complexidade do xadrez, formalizado por (Shannon,
+1950), foi superado não só por algoritmos de busca mais inteligentes, mas por uma inovação na
+estrutura de dados que representa o tabuleiro. A transição das abordagem que se baseiam em
+arrays para a representação por bitboards foi a mudança de paradigma que forneceu o salto de
+desempenho necessário para a criação dos motores de xadrez modernos.
+Essa nova base computacional, que foi construída sobre a velocidade das operações
+de bits, fez mais do que apenas acelerar cálculos. Olhando para o futuro, essa implementação
+continua sendo crucial para a próxima fronteira da IA no xadrez. O trabalho de (Buchner, 2025),
+por exemplo, destaca que a velocidade dos bitboards serve como o alicerce que permite que novas
+abordagens de Aprendizado por Reforço, inspiradas pela revolução do Alpha Zero, melhorem a
+capacidade de aprender com menos jogos. Como foi argumentado por (Columbia, 2023), essa
+inovação trouxe o "equilíbrio desejável entre eficiência e compreensibilidade".
+REFERÊNCIAS
+BUCHNER, Johannes. Rotated Bitboards and Reinforcement Learning in Computer Chess and
+Beyond. In: ENVIROINFO 2025. [S. l.: s. n.], 2025.
+CHESS PROGRAMMING WIKI. Bitboards. [S. l.: s. n.].
+https://www.chessprogramming.org/Bitboards. Acessado em: 17 de out. de
+2025.
+COLUMBIA, Sophie Elyse. Chess Move Generation Using Bitboards. 2023. Diss. (Mestrado)
+– Appalachian State University.
+SHANNON, Claude E. Programming a Computer for Playing Chess. Philosophical Magazine,
+v. 41, n. 314, p. 256–275, 1950.

@@ -1,0 +1,202 @@
+ 
+ 
+MetaClassroom: Uma plataforma de Ensino Imersiva Baseada em Metaverso 
+ 
+Ramon Laucius N. dos Santos1 
+Emilly dos A. Marinho2 
+ Marcos Devaner do Nascimento3 
+ 
+RESUMO 
+ 
+O metaverso vem conquistando cada vez mais espaço em áreas como saúde, entretenimento 
+e, mais recentemente, a educação, consolidando-se uma nova fronteira tecnológica voltada a 
+experiências imersivas. Embora o metaverso apresente grande potencial para promover 
+espaços de interação e aprendizado, seu uso na área estudantil ainda se encontra em fase 
+introdutória. Este trabalho, portanto, tem como objetivo apresentar o MetaClassroom,  um 
+espaço virtual tridimensional que se propõe a simular uma sala de aula, na construção de 
+ambientes educacionais virtuais. Ademais, é proposta uma metodologia para realização de 
+estudos futuros, envolvendo alunos e professores para verificação de aspectos relacionados à 
+usabilidade, motivação e carga cognitiva proporcionada por ambientes 3D, tendo como 
+estudo de caso o MetaClassroom. Espera-se, com esse estudo, verificar os impactos que 
+ambientes educacionais baseados em metaverso podem ter sobre o ensino e aprendizagem 
+remoto.  
+ 
+Palavras-chave: Metaverso, Educação imersiva, Ensino remoto. 
+ 
+ODS 4: Educação de Qualidade. 
+ 
+ABSTRACT 
+ 
+The metaverse has been gaining increasing ground in areas such as healthcare, 
+entertainment, and, more recently, education, establishing itself as a new technological 
+frontier focused on immersive experiences. Although the metaverse holds great potential for 
+fostering spaces of interaction and learning, its use in the educational field is still in an 
+introductory phase. Therefore, this work aims to present MetaClassroom, a three-dimensional 
+virtual space designed to simulate a classroom environment for the construction of virtual 
+educational settings. Furthermore, a methodology is proposed for conducting future studies 
+involving students and teachers to examine aspects related to usability, motivation, and 
+cognitive load provided by 3D environments, using MetaClassroom as a case study. This 
+study aims to assess the impacts that metaverse-based educational environments may have on 
+remote teaching and learning. 
+ 
+Keywords: Metaverse, Immersive Education, Remote teaching 
+SDG 4: Quality Education 
+3marcosdevaner@ufc.br 
+ 
+2emillyanjos@alu.ufc.br 
+1lauciusramon@alu.ufc.br 
+1 
+ 
+ 
+1. INTRODUÇÃO 
+O metaverso é uma rede de mundos virtuais que podem ou não replicar a realidade, com foco 
+em conexões sociais e experiências imersivas, utilizando realidade virtual, aumentada, som e 
+imagem. O termo surgiu no romance Snow Crash (1992), de Neal Stephenson, no qual os 
+personagens acessam um mundo virtual chamado metaverso. Atualmente, mesmo quando 
+acessado por dispositivos móveis sem imersão completa, o metaverso influencia o 
+desenvolvimento de novas tecnologias (Michaud, 2017). 
+Embora seja comumente associado a jogos, o metaverso também se expande para a educação, 
+possibilitando debates sociais, o ensino de ciências e experiências imersivas em sala de aula 
+(Zackary et al., 2023; Cristyanne, 2023). Diferentemente de plataformas tradicionais, como 
+Moodle e Google Classroom, que possuem interação limitada, o metaverso favorece o 
+aprendizado colaborativo e o engajamento por meio de metáforas do mundo real e de 
+conteúdo digitalizado (Silva et al., 2023; Sin & Zackary, 2023). 
+Este trabalho tem como objetivo apresentar o MetaClassroom, uma plataforma educacional 
+imersiva e colaborativa que incorpora realidade virtual, interação social e gamificação, com a 
+finalidade de superar os modelos convencionais de EaD baseados em vídeos e textos 
+(Galdino et al., 2024). Além disso, é apresentada uma metodologia para pesquisas futuras, 
+incluindo estudos de caso com alunos e professores, a fim de analisar aspectos de usabilidade, 
+motivação e carga cognitiva no uso do MetaClassroom. 
+O presente artigo está estruturado da seguinte forma: inicialmente, apresenta-se o referencial 
+teórico, com conceitos e discussões a respeito dos metaversos e do uso dessas plataformas em 
+contextos educacionais. Em seguida, são listados os trabalhos relacionados. Posteriormente, o 
+MetaClassroom é descrito com suas principais funcionalidades. Por fim, são expostas a 
+metodologia de pesquisa proposta e as conclusões sobre os temas abordados. 
+2. Referencial Teórico 
+Nesta seção serão abordados os principais conceitos teóricos que fundamentam o 
+estudo com ênfase na noção de metaverso e aprendizagem imersiva. Busca-se compreender 
+como a integração entre tecnologias tridimensionais e princípios pedagógicos construtivistas 
+pode favorecer a criação de experiências significativas de ensino e aprendizagem.  
+ 
+  2.1 O que são Metaversos 
+O termo metaverso refere-se a um ambiente virtual tridimensional e interconectado, 
+um ecossistema tridimensional e imersivo, no qual usuários, representados por avatares, 
+interagem entre si e com objetos virtuais em tempo real, rompendo as barreiras físicas da 
+comunicação e da aprendizagem (Damasceno;Silva; Barros; Oliveira, 2024). Atualmente, o 
+termo designa como uma convergência de tecnologias como realidade virtual(VR), realidade 
+ 
+ 
+aumentada(AR). Segundo Lévy e Zapata Ros (2023), o metaverso pode ser entendido como 
+uma extensão do espaço de aprendizagem digital, capaz de integrar o corpo, ambiente e a 
+interação social como elementos essenciais do processo educativo.  
+No entanto, o desenvolvimento dessas plataformas ainda apresenta desafios 
+significativos, como limitações técnicas, altos custos de implementação, questões de 
+acessibilidade e baixa familiaridade dos usuários com tecnologias imersivas (Galdino et al., 
+2024). Também, há a necessidade de modelos pedagógicos adequados, que garantam que o 
+uso dessas tecnologias não substituem, mas complementam as práticas de ensino 
+convencionais e que auxiliem os usuários na usabilidade do ambiente virtual. 
+2.2. Metaverso e educação  
+O metaverso se torna um ambiente acolhedor para os usuários que, utilizando-se de 
+avatares virtuais personalizados, podem interagir entre si e com o espaço, fora a comunicação 
+por voz e texto. No artigo publicado de Patricia Ortiz (2023) um dos principais desafios 
+enfrentados durante o ensino na pandemia foram: a exclusão educacional, dificuldade de 
+engajamento e falta de formação e recursos tecnológicos.  
+Portanto, ambientes educacionais baseados em metaverso metaverso representam uma 
+nova solução tecnológica voltada à criação de ambientes interativos e de aprendizagem, em 
+que a imersão e a colaboração são elementos centrais. Seu potencial educativo depende não 
+apenas da sofisticação técnica, mas também da integração entre design instrucional, 
+usabilidade e pedagogia, assegurando experiências cognitivamente equilibradas e 
+pedagogicamente eficazes. 
+De acordo com Sin et al.(2023), o metaverso não deve ser visto apenas como uma 
+réplica digital do mundo físico, mas como um ambiente de conhecimento interconectado, 
+capaz de complementar atividades educacionais e ampliar o acesso ao aprendizado. Neste 
+contexto, o MetaClassrom surge como uma ferramenta que simula um ambiente educacional. 
+O uso de metáforas educacionais permite que alunos tenham familiaridade com a plataforma. 
+Ela fornece um espaço de convívio e oportunidades de aprendizado com a possibilidade de 
+interação entre alunos e professores. 
+2.3 Apresentando o MetaClassroom  
+O MetaClassroom é uma plataforma educacional baseada em metaverso. Seu objetivo 
+é oferecer uma experiência de aprendizagem imersiva e colaborativa, superando as limitações 
+das plataformas tradicionais de EaD (Galdino et al., 2024). Em sua primeira versão, o 
+ambiente operava em modo single player (único jogador), permitindo ao estudante explorar 
+objetos de aprendizagem em um espaço virtual. Posteriormente, evoluiu para o modo 
+multiplayer (múltiplos jogadores), possibilitando a interação em tempo real entre alunos e 
+professores, com comunicação via chat de voz e texto, aumentando o senso de presença e 
+colaboração. 
+ 
+ 
+ 
+ ​
+​
+Fonte: Adaptado de Galdino et al. (2024). 
+ 
+O MetaClassroom incorpora elementos de gamificação, recursos multimídia e design 
+instrucional voltado à imersão e engajamento, buscando aproximar a EaD da experiência 
+presencial. Um estudo inicial de usabilidade, realizado por Galdino et al. (2024), apontou que  
+o MetaClassroom  teve uma boa avaliação de usabilidade, embora alguns problemas ainda 
+precisam ser resolvidos. O estudo também evidencia a necessidade de estudos mais 
+aprofundados sobre a sua aplicabilidade e um contexto educacional.  
+3. Trabalhos Relacionados  
+Diversos estudos investigam o potencial do metaverso na educação, enfatizando seu 
+papel na promoção da aprendizagem ativa e colaborativa. Sin et al. (2023) propuseram o 
+Edu-Metaverse, um modelo construtivista baseado em grafos de conhecimento, que utiliza 
+realidade virtual e aumentada para incentivar a autonomia do estudante. Damasceno et al. 
+(2024) apresentaram a DALverse, um ambiente metaverso inclusivo que usa tecnologia 
+assistiva e avatares acessíveis para promover a integração entre alunos surdos e ouvintes na 
+educação a distância. A plataforma VoRtex, concebida por Jovanović e Milosavljević (2022), 
+foi desenvolvida com o propósito de facilitar o aprendizado colaborativo por meio de um 
+ambiente virtual que incorpora conceitos contemporâneos de pilha tecnológica e metaverso. 
+Esse ambiente educacional virtual oferece um sistema de controle de acesso para gerenciar a 
+identidade dos usuários, além de agentes inteligentes que apoiam os educadores durante as 
+atividades de ensino. 
+4. Metodologia 
+A metodologia de pesquisa a ser adotada em estudos futuros deve abordar análises  
+quantitativas e qualitativas para avaliar a experiência de alunos e professores em um 
+ambiente educacional baseado em metaverso (MetaClassroom). O estudo terá como 
+finalidade identificar percepções sobre usabilidade, imersão, motivação, carga cognitiva e 
+utilidade pedagógica do ambiente. Devem participar da investigação alunos e docentes de 
+cursos de graduação, que utilizam o ambiente durante atividades reais de ensino. Os dados 
+serão coletados por meio de questionários pré e pós-uso, entrevistas semiestruturadas e 
+observação das interações. 
+Os dados quantitativos são analisados por estatísticas descritivas e comparativas 
+(médias, desvios-padrão, testes t/ANOVA), enquanto as entrevistas são submetidas à análise 
+de conteúdo. A triangulação dos resultados permite compreender o impacto do metaverso na 
+aprendizagem e subsidiar recomendações para o design de ambientes educacionais 
+tridimensionais. 
+ 
+ 
+6. Conclusões  
+Este trabalho apresentou conceitos fundamentais e discussões sobre ambientes 
+virtuais baseados em metaverso em geral e aqueles voltados para educação, principalmente 
+no ensino remoto. Além disso, é apresentado o MetaclassRoom e, também,  uma proposta 
+metodológica para trabalhos futuros aplicados à plataforma, onde serão avaliados aspectos de 
+usabilidade, engajamento, motivação, carga cognitiva, usabilidade e aceitação.  
+7. Referências 
+MICHAUD, T. De la science-fiction à l’innovation technoscientifique: le cas des casques de 
+réalité virtuelle. Innovations, De Boeck Université, v. 0, n. 1, p. 43–61, 2017. 
+ZACKARY, A. et al. Towards an Edu-Metaverse of Knowledge: Immersive Exploration of 
+University Courses. IEEE Transactions on Learning Technologies, v. 16, n. 6, p. 1096–1110, 
+dez. 2023. 
+CRISTYANNE, M.; PASSOS, M. M.; DE S. O ensino da Química Quântica: um 
+levantamento bibliográfico na base de dados Web of Science. Research, Society and 
+Development, v. 12, n. 7, p. e8312736153, 18 jul. 2023. 
+SILVA, L.; BARROS, E.; OLIVEIRA, F. Vista do MetaClassroom: evolução para um 
+ambiente de aprendizagem multiplayer no metaverso. Máxima – Revista de Divulgação 
+Científica em Educação e Cultura, v. 15, n. 1, p. 1–18, 2024. 
+GALDINO, L.; NASCIMENTO, M.; CAVALCANTE, L.; SILVEIRA, V.; XAVIER, I.; 
+FORTIER, C.; SERRA, A. MetaClassroom: A caminho de uma plataforma educativa 3D 
+baseada em metaverso. In: Simpósio Brasileiro de Informática na Educação (SBIE 2024), 
+Rio de Janeiro, RJ. Sociedade Brasileira de Computação, 2024. DOI: 
+10.5753/sbie.2024.241915 
+DAMASCENO, A.; SILVA, L.; BARROS, E.; OLIVEIRA, F. DALverse: assistive 
+technology for inclusion of people with disabilities in distance education through a 
+metaverse-based environment. In: IEEE International Conference on Advanced Learning 
+Technologies (ICALT 2024). IEEE, 2024. DOI: 10.1109/ICALT61570.2024.00047. 
+LÉVY, P.; ZAPATA ROS, M. Visiones de espacios de trabajo tridimensionales o virtuales, 
+metaversos, y educación. Revista de Educación a Distancia (RED), v. 23, n. 73, 2023. 
+MONTEIRO, P. O.; FERNANDES, W. C. T. A profissão docente e o ensino superior durante 
+a pandemia de Covid-19: relatos e discussões. Educação On-line, Rio de Janeiro, v. 18, n. 
+44, p. e18234403, 2023. 
+JOVANOVIĆ, A.; MILOSAVLJEVIĆ, A. VoRtex: Metaverse platform for gamified 
+collaborative learning. Electronics, v. 11, n. 3, p. 317, 2022. 
+ 

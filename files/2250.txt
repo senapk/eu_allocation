@@ -1,0 +1,225 @@
+ 
+ 
+ 
+MAPEAMENTO PRELIMINAR PARA O DESENVOLVIMENTO DO PROJETO 
+“BIBLIODIVERSIDADE GRÁFICA EM DADOS” (2025-2026) 
+ 
+Thayna de Oliveira Cavalcante1 
+Tarcísio Bezerra Martins Filho2 
+ 
+RESUMO 
+ 
+Este resumo apresenta um mapeamento preliminar do projeto PIBIC “Bibliodiversidade 
+Gráfica em Dados: Análise da produção editorial independente a partir da Coleção Feira 
+Miolo(s) da Biblioteca Mário de Andrade”, que terá a duração de 1 ano. O estudo pretende 
+focar na análise documental e exploratória dos dados bibliométricos e metadados da coleção 
+Feira Miolo(s), por meio do filtro do acervo em questão na plataforma digital da Biblioteca 
+Mário de Andrade no padrão MARC21 (do inglês, Machine-Readable Cataloging. No 
+português, Catalogação Legível por Máquinas). Na fase exploratória inicial, os resultados 
+preliminares coletados garantiram um entendimento prévio da natureza dos impressos, esta 
+que será analisada com mais profundidade no decorrer do projeto. O intuito deste estudo, ao 
+trabalhar essa área pouco explorada, não se limita em apenas produzir uma base sólida para 
+análises futuras, mas se interessa também em ampliar a visibilidade de produções inventivas e 
+de indiscutível relevância política.  
+ 
+Palavras-chave: Bibliodiversidade. Cultura da impressão. Editorial independente.  
+ODS: 4 Educação de Qualidade 
+ 
+ABSTRACT 
+This abstract presents a preliminary mapping of the PIBIC project “Graphic Bibliodiversity in 
+Data: Analysis of independent publishing based on the Feira Miolo(s)’s collection of the 
+Biblioteca Mário de Andrade”, which will last for 1 year. The study intends to focus on the 
+documentary and exploratory analysis of bibliometric data and metadata from the Feira 
+Miolo(s)’s collection, by filtering the collection in question on the Biblioteca Mário de 
+Andrade’s digital platform in the MARC21 (from english, Machine-Readable Cataloging. In 
+portuguese, Catalogação Legível por Máquinas) standard. In the initial exploratory phase, the 
+preliminary results collected provided an initial understanding of the printed materials’s 
+nature, which will be analyzed in greater depth during the project. The study’s purpose, by 
+working with this underexplored area, is not limited to just making a solid base for future 
+analyses, but is also interested in increasing the visibility of the inventive and indisputable 
+political relevance productions. 
+Palavras-chave: Bibliodiversity. Printing Culture. Independent Publishing.  
+SDG: 4: Quality education. 
+2 tarcisiobmf@ufc.br 
+1 thaynaocavalcante@gmail.com 
+ 
+2 
+1 INTRODUÇÃO 
+Este trabalho apresenta o projeto de pesquisa submetido ao edital do PIBIC 
+(2025-2026). Trata-se, portanto, de um planejamento da proposta de pesquisa a ser 
+desenvolvida no período da edição do programa de iniciação científica. O projeto surge da 
+carência de uma expansão da compreensão de cultura da impressão, conceito debatido por 
+autores como Farias e Braga (2018), com o foco no campo de publicações editoriais 
+independentes. Diante desse cenário, os livros passam a ser enxergados não apenas como um 
+objeto, mas também uma prática resultante de escolhas dos seus publicadores. Essas escolhas 
+entram em foco nesta pesquisa, uma vez que podem revelar muito mais que o conteúdo dos 
+impressos, colocam em pauta – após uma análise ampla e sensível – práticas editoriais, 
+posturas políticas e vínculos comunitários, que facilmente passam despercebidos em análises 
+mais tradicionais. 
+Como objetivo geral, o projeto se compromete em explorar a bibliodiversidade gráfica 
+da produção editorial independente brasileira contemporânea, através dos dados coletados da 
+coleção Feira Miolo(s), visando compreender como essas informações revelam estratégias 
+gráficas, modos de produção e características culturais desse meio editorial.  
+Enquanto os objetivos específicos serão: (1) mapear os metadados e dados 
+bibliométricos presentes na coleção Feira Miolo(s), identificando os campos que mais se 
+associam a materialidade dos livros; (2) organizar os dados coletados em categorias, 
+garantindo que sejam percebidos padrões, recorrências e singularidades nas publicações; (3) 
+interpretar como as escolhas de design conversam com a bibliodiversidade e com as 
+estratégias de resistência ou inovação; (4) investigar a relação entre o processo de catalogação 
+feito pelos bibliotecários da Biblioteca Mário de Andrade (BMA) e o reconhecimento 
+institucional gráfico de determinados livros como parte de um patrimônio gráfico e cultural 
+diferenciado; (5) contribuir para a valorização das práticas editoriais independentes ao realizar 
+uma abordagem crítica e fundamentada acerca da sua produção, contribuindo para que sejam 
+inseridas em debates acadêmicos envolvendo design gráfico, cultura material e história do 
+livro. 
+2 FUNDAMENTAÇÃO TEÓRICA 
+Priscila Farias e Marcos Braga (2018) abordam o conceito de print culture, do inglês, 
+e suas diferenças nas traduções para o português, como “cultura impressa” e “cultura da 
+impressão”. Apontam que a segunda abrange um compreendimento mais amplo quando se 
+trata da maneira como se compreende o livro. Isto é, em estudos iniciais, Elizabeth Eisenstein 
+(1983) apresenta a cultura impressa os manuscritos como meios de passagem de informações 
+de uma geração para a seguinte, ainda que os materiais fossem pouco duráveis, resistentes, e 
+consequentemente não fossem acessíveis ao público. Com as impressões, passaram a ser 
+democratizados diante da facilidade em duplicação de um mesmo conteúdo, tanto se tratando 
+de esforços físicos quanto em relação aos materiais, que antes eram mais caros e escassos.  
+A cultura da impressão apresentada por Priscila e Braga (2018) entende os impressos 
+não apenas por seu conteúdo a ser passado entre gerações, mas tudo que o envolve. Assim, 
+para os autores, são consideradas as práticas gráficas, os materiais e tecnologias que são 
+ 
+3 
+empregadas e os meios de circulação, fatores que estabelecem a cultura material e simbólica 
+do livro. Com essa perspectiva, saem de foco os aspectos técnicos e formais dos impressos, 
+passando a serem enxergados como peças pertencentes à história, moldadas por um contexto 
+de espaço, tempo e cultura, e que diante dos modelos convencionais dos livros comerciais, 
+acabam por ser invisibilizadas. 
+Susan Hawthorne (2024) em seu livro “Bibliodiversidade: um manifesto pelas edições 
+independentes” discorre sobre um importante conceito para esta pesquisa, a bibliodiversidade. 
+Antes de aprofundar na temática principal, a autora aborda um  breve contexto do mercado 
+editorial, explicitando a dominação das megacorporações diante de editores independentes e 
+pequenos editores. Nesse viés, as grandes empresas mantêm seu foco apenas em publicações 
+que retornem capital e, consequentemente, atendam aos interesses das organizações que 
+destinam recursos financeiros, reduzindo tais produções a números. 
+Os editores independentes, mencionados anteriormente, foram definidos pela Aliança 
+Internacional dos Editores Independentes (2014, p. 4) como “editores de criação”. Tal 
+designação se deve à automação e soberania que, ao contrário das grandes corporações, eles 
+têm. Hawthorne (2024, p. 13) completa que “essa definição não significa que os editores 
+independentes estejam impedidos de receber algum subsídio, mas seu programa editorial não 
+pode ser determinado pela entidade que concede os recursos”. Ambos os estudos se colocam 
+em oposição à padronização e às práticas predatórias impostas por essas companhias.  
+Diante desse cenário de mercado editorial, Susan Hawthorne (2024) apresenta o 
+conceito de biodiversidade, sendo este um sistema capaz de se sustentar que abrange as 
+variedades genéticas, de espécies e ecossistemas. Ainda acrescenta a multidiversidade como 
+uma abordagem de conhecimento que considera a localização e o contexto de quem está em 
+contato com ela, não precisando se adequar ao meio convencional. Com ambos os conceitos, a 
+autora coloca a bibliodiversidade como um sistema complexo e detentor da capacidade de se 
+autossustentar, no qual os escritores e produtores assumem o papel de ocupantes do 
+ecossistema em questão. Desse modo, o fortalecimento do “equilíbrio dinâmico”, pautado por 
+Hawthorne, é o fato de diversas vozes poderem ser ouvidas sem que uma se sobressaia à 
+outra, como ocorre no mercado que tem como base o capital.  
+Assim, esse grupo de editores utilizam da “cultura impressa”, do modo apresentado 
+pela historiadora Eisenstein (1983), como um meio de deixar registrado uma gama de pontos 
+de vista para a atual e as futuras gerações, com o acréscimo do olhar direcionado às 
+experimentações gráficas e meios de circulação, como reforçado por Priscila e Marcos (2018).  
+As feiras de livros entram em cena como um dos meios de propagação das produções 
+editoriais independentes, um exemplo nacional e principal a ser estudado neste projeto é a 
+Feira Miolo(s). A primeira edição da feira aconteceu dia 1º de novembro de 2014, no interior 
+da BMA. Na organização do evento, estão a editora Lote 42, liderada por João Varella, Thiago 
+Blumenthal e Cecília Arbolave, e a equipe da BMA. Conforme Martins Filho (2024, p. 95), 
+ 
+A Feira Miolo(s) é um evento literário dedicado à publicação independente e às artes 
+gráficas que reúne editores, autores, artistas gráficos e coletivos que produzem 
+livros, zines, revistas e outros materiais impressos de maneira artesanal ou em 
+pequenas tiragens.  
+ 
+O interesse deste projeto se constitui a partir da coleção de produções editoriais da 
+ 
+4 
+Feira de Miolo(s), composta por doações de publicações independentes, que são sugeridas aos 
+expositores desde a primeira edição do evento, mantendo o acervo em  constante atualização. 
+Portanto, a formação do conteúdo a ser explorado parte do que a editora argentina Cecília 
+Arbolave explica em entrevista à pesquisadora Mélodi Ferrari (2023, p. 113): 
+ 
+Então, é interessante de saber que ali na Biblioteca Mário de Andrade tem um 
+acervo que, se alguém quiser saber o que foi publicado em 2016, vai poder consultar. 
+Claro, como esse acervo é aberto, a doação é aberta, não existe ali uma limitação, 
+outros editores vão doando e se forma esse acervo. [...] Tem coisas que vão para a 
+coleção geral, outras que vão para a sessão de artes, mas nos foi explicado que tudo 
+tem uma tag chamada Miolo(s), então dá para achar o acervo completo.  
+3 METODOLOGIA 
+A estratégia da pesquisa será desenvolvida por meio de uma análise documental de 
+caráter exploratório para a investigação dos dados bibliométricos e catalográficos referentes à 
+produção editorial independente presente na Coleção Feira Miolo(s), a qual pode ser 
+encontrada no setor de Obras Raras e Periódicos da Biblioteca Mário de Andrade (BMA). 
+O acervo poderá ser acessado através do filtro “Coleção Feira Miolo(s)” diretamente 
+na plataforma digital da BMA, organizado com um sistema de catalogação estruturado 
+conforme o padrão MARC21 (do inglês, Machine-Readable Cataloging), o qual permite a 
+adição e recuperação de dados. Esses dados serão analisados com o foco nos metadados, de 
+modo que seja possível a identificação daqueles que são importantes para a pesquisa, como 
+tamanho, acabamentos gráficos, tiragem, presença ou ausência de ilustrações. 
+Diante do volume considerável de registros, seria inviável realizar a pesquisa durante 
+o período de 1 ano de duração do projeto, então será fundamental a colaboração de um 
+especialista em mineração de dados, para que estes possam ser extraídos e convertidos da 
+plataforma para uma planilha estruturada. Na planilha em questão, cada linha corresponderá a 
+uma obra, enquanto cada coluna, um prefixo de catalogação.  
+Visando evitar possíveis inconsistências ou despadronização nos registros 
+catalográficos, serão realizadas revisões e tratamentos manuais, corrigindo o que foi 
+identificado na fase exploratória e incluindo observações adicionais, como colofões ou 
+acabamentos, de modo a completar as fichas de catalogação tradicionais. 
+Os dados serão sistematizados e estruturados em uma planilha padronizada, 
+garantindo que o resultado sirva de apoio para futuras pesquisas em consequência da estrutura 
+coerente dos aspectos editoriais da coleção. Por fim, o que foi desenvolvido passará por uma 
+validação e preparação para futuras análises mais aprofundadas, que tenham o foco nas 
+publicações independentes da Feira Miolo(s). 
+4 RESULTADOS ESPERADOS 
+Na pesquisa exploratória inicial, foi possível identificar os resultados apresentados por 
+Martins Filho (2024) na sua tese de doutorado “Livro, o fruto da feira: materialidade e cultura 
+da impressão entre publicadores independentes”. O autor aponta que, conforme os dados 
+coletados até junho de 2023, a coleção é composta por 1.219 livros catalogados. Porém, com a 
+ 
+5 
+realização de novas edições da feira, o número em questão poderá ser ampliado, visto que a 
+coleção permanece em constante atualização. Além disso, também foram identificadas obras 
+sem ISBN, o que permite concluir serem de natureza independente e muitas vezes publicações 
+efêmeras. A faixa etária predominante dos autores foi de idade entre 31 e 40 anos, 
+caracterizando um perfil de publicadores maduros. 
+Nos aspectos gráficos, a pesquisa apresentou a forte presença de ilustrações coloridas, 
+formatos variados e pequenas tiragens, que permitem concluir a natureza experimental da 
+publicação. Esses dados preliminares obtidos contribuem para a identificação de tendências 
+no design gráfico e nas práticas editoriais.   
+5 CONSIDERAÇÕES 
+O estudo em questão está sendo realizado com o intuito de contribuir para 
+investigações mais aprofundadas das discussões acerca de cultura da impressão, design 
+editorial e história do design gráfico no Brasil. Além disso, o projeto deve ser visto como um 
+espaço de formação para os discentes de graduação que tenham interesse em temáticas ligadas 
+à produção editorial, à cultura visual e experimentações gráficas.  
+REFERÊNCIAS 
+ALIANÇA 
+INTERNACIONAL 
+DOS 
+EDITORES 
+INDEPENDENTE. 
+Declaração 
+internacional dos editores e editoras independentes 2014, para manter viva e fortalecer 
+juntos a bibliodiversidade. Cidade do Cabo, África do Sul: Aliança internacional dos 
+editores 
+independentes, 
+2014. 
+Disponível 
+em: 
+https://www.alliance-editeurs.org/IMG/pdf/declaracao_internacional_dos_editores_e_editoras
+_independentes_2014_brazil.pdf. Acesso em: 11 out. 2025. 
+EISENSTEIN, Elizabeth L. The Printing Revolution in Early Modern Europe. Cambridge, 
+Inglaterra: Cambridge University Press, 1983. 
+FARIAS, Priscila; BRAGA, Marcos. O que é Memória Gráfica?. In: DEZ ENSAIOS 
+SOBRE MEMÓRIA GRÁFICA. São Paulo: Blucher, 2018. 
+FERRARI, Mélodi. As feiras de arte impressa no Brasil. 2023. Dissertação (Mestrado em 
+Estética e História da Arte) - Universidade de São Paulo, São Paulo, 2023. Disponível em: 
+https://www.teses.usp.br/teses/disponiveis/93/93131/tde-22052023-105135/. Acesso em: 13 
+out. 2025. 
+HAWTHORNE, Susan. Bibliodiversidade: um manifesto pelas edições independentes. 
+Belo Horizonte: LABED; LED, 2024.  
+MARTINS FILHO, Tarcísio Bezerra. Livro, o fruto da feira: materialidade e cultura da 
+impressão entre publicadores independentes. 2024. 253 f. Tese (Doutorado em Design) - 
+Escola Superior de Desenho Industrial, Universidade do Estado do Rio de Janeiro, Rio de 
+janeiro, 2024. 
+ 

@@ -1,0 +1,176 @@
+APLICAÇÃO DE RETRIEVAL-AUGMENTED GENERATION PARA PERGUNTAS
+FREQUENTES DO BANCO CENTRAL DO BRASIL
+Francisco Jerônimo da Silva Júnior*
+Paulo Henrique Macêdo de Araujo**
+RESUMO
+O atendimento de suporte ao usuário realizado por agentes humanos pode resultar em longos
+períodos de espera, a depender da complexidade da consulta e de fatores operacionais. Nesse
+contexto, as páginas de perguntas frequentes representam uma camada inicial de atendimento
+voltada à redução do volume de solicitações recorrentes. Por serem respostas predefinidas e
+estáticas, essas soluções ainda se mostram limitadas na compreensão e na adaptação às diversas
+formas de consulta dos usuários. Com o intuito de aprimorar esse processo, este trabalho
+realiza a implementação de uma arquitetura baseada em Retrieval-Augmented Generation
+(RAG), que integra modelos de linguagem de grande porte a mecanismos de recuperação
+de informação, possibilitando sua posterior integração a chatbots e sistemas de resposta em
+linguagem natural baseados em perguntas frequentes. Como estudo de caso, a proposta é
+aplicada ao contexto das perguntas frequentes relacionadas aos serviços do Banco Central do
+Brasil, explorando o potencial da abordagem para aprimorar o acesso e a compreensão das
+informações disponibilizadas pela instituição.
+Palavras-chave:
+grande modelo de linguagem. retrieval-augmented generation. perguntas
+frequentes.
+ODS: 9 – Indústria, Inovação e Infraestrutura.
+ABSTRACT
+User support provided by human agents can lead to long waiting times, depending on the com-
+plexity of the query and operational factors. In this context, Frequently Asked Questions (FAQ)
+pages serve as an initial layer of support aimed at reducing the volume of recurring requests.
+However, because they provide predefined and static responses, these solutions remain limited
+in their ability to understand and adapt to the diverse ways users formulate their inquiries. To
+enhance this process, this work implements an architecture based on Retrieval-Augmented Gene-
+ration (RAG), which integrates large language models with information retrieval mechanisms,
+enabling their subsequent integration into chatbots and natural language response systems based
+on frequently asked questions. As a case study, the proposed approach is applied to the context
+of FAQs related to the services of the Central Bank of Brazil, exploring its potential to improve
+access to and understanding of the information provided by the institution.
+Keywords: large language model. retrieval-augmented generation. frequently asked questions.
+SDG: 9 – Industry, Innovation and Infrastructure.
+*franciscojeronimo@alu.ufc.br
+**phmacedoaraujo@ufc.br
+2
+1 INTRODUÇÃO
+As Perguntas Frequentes, também conhecidas como FAQs (do inglês, Frequently
+Asked Questions) visam solucionar dúvidas mais recorrentes dos usuários sobre diferentes áreas
+de uma instituição. São seções textuais que buscam agilizar o atendimento, reduzir o contato
+direto com o suporte humano e evitar sobrecarga da equipe de apoio, atuando como uma primeira
+camada de interação com o usuário. Como as FAQs são estruturadas é um fator determinante
+para a eficiência na busca por informações e para o fortalecimento da relação de confiança entre
+a instituição e o público atendido.
+Contudo, usuários ainda recorrem a outros canais de comunicação para esclarecer
+dúvidas, contribuindo para a sobrecarga das equipes de suporte. A adoção de chatbots constitui
+uma estratégia eficaz para otimizar e reduzir a demanda por atendimento humano, devido à sua
+facilidade de acesso, eficiência, disponibilidade contínua e capacidade de escalabilidade.
+Os grandes modelos de linguagem (LLMs) não possuem acesso direto a dados
+recentes nem a fontes externas às quais não foram expostos durante o treinamento. Essa limitação
+dificulta seu uso direto em contextos que exigem informações atualizadas ou específicas, podendo
+levar à ocorrência de alucinações, isto é, à geração de respostas incorretas ou imprecisas (Iusztin
+et al., 2024).
+A arquitetura RAG (Retrieval-Augmented Generation) surge como uma solução para
+esse problema, ao combinar a capacidade generativa das LLMs com informações recuperadas de
+fontes externas ou internas, que não estavam disponíveis durante o treinamento do modelo. Dessa
+forma, o uso da RAG amplia a precisão e a relevância das respostas, integrando a capacidade
+generativa das LLMs com dados atualizados e contextuais.
+Entre as principais vantagens da arquitetura RAG destacam-se a redução de custos,
+o acesso a dados privados e a preservação da privacidade (Rothman, 2024).
+Em contraste ao fine-tuning, que demanda grande volume de dados e alto custo
+computacional, a aplicação de RAG permite incorporar novas informações sem a necessidade de
+retreinamento do modelo. Além disso, a abordagem possibilita integrar bases de conhecimento
+internas e seguras, mantendo os dados sensíveis sob controle da própria organização.
+2 DESENVOLVIMENTO
+Foi desenvolvida uma aplicação com arquitetura que utiliza a abordagem de Retrieval-
+Augmented Generation (RAG) com o propósito de responder automaticamente às perguntas
+frequentes (FAQs) de usuários. Nesse contexto, a aplicação foi direcionada às FAQs disponibili-
+zadas pelo Banco Central do Brasil, de modo a explorar um caso real e relevante de atendimento
+automatizado. A RAG integra mecanismos de recuperação de informações provenientes de um
+repositório externo previamente indexado à capacidade generativa de modelos de linguagem de
+grande escala (LLMs), permitindo a produção de respostas em linguagem natural com maior
+precisão semântica e aderência contextual ao conteúdo recuperado.
+2.1 Conjunto De Dados
+O conjunto de perguntas e respostas utilizado neste trabalho foi obtido por meio da
+API(Application Programming Interface) de perguntas e respostas do Banco Central do Brasil,
+denominada OpenAPI FAQ BCB1 . Esse conjunto reúne os tópicos mais recorrentes identificados
+nos canais oficiais de comunicação da instituição, abrangendo diversas áreas de interesse técnico
+e operacional.
+1https://www.bcb.gov.br/conteudo/dadosabertos/BCBDeinf/elements_faq.html
+3
+Ao todo foram coletados 1.172 registros, cada registro contendo os seguintes atribu-
+tos:
+• "id": Identificador único da pergunta.
+• "modified": Data e hora da última modificação da pergunta.
+• "idSubcategoria": Identificador da subcategoria associada à pergunta.
+• "pergunta": Texto da pergunta.
+• "resposta": Resposta à pergunta em formato de texto, com tags html. Pode conter links ou
+referências a vídeos.
+• "urlPaginaBCB": URL da página no portal do Banco Central do Brasil da FAQ com mais
+informações sobre a pergunta.
+Esses dados representam um panorama abrangente das dúvidas mais frequentes do
+público em relação aos serviços e às políticas do Banco Central.
+Na Tabela 1, são apresentados exemplos de pares de perguntas e respostas extraídas
+do conjunto de dados, ilustrando a natureza e a estrutura das informações utilizadas na pesquisa.
+Tabela 1 — Amostra de perguntas e respostas obtidas da OpenAPI FAQ BCB.
+Pergunta
+Resposta
+O banco ou instituição pode cobrar tarifa
+se eu emitir uma TED?
+Sim. Pode haver cobrança de tarifa do remetente
+da TED.
+Qual o prazo mínimo para aplicação e res-
+gate de CDB e RDB?
+O prazo mínimo varia, dependendo do tipo de
+remuneração contratada.
+Podem ser cobradas tarifas pelo forneci-
+mento de cartão de débito?
+Não. O cartão de débito é considerado um ser-
+viço essencial. Assim, não pode ser cobrada
+tarifa.
+Fonte: Elaboração própria com base em informações do Banco Central do Brasil.
+2.2 Arquitetura
+Para o desenvolvimento da arquitetura da RAG foi construída uma pipeline separada
+em 3 módulos: módulo de Ingestão, módulo de Recuperação e módulo de Geração.
+Na Figura 1 é demonstrado como os módulos se interagem e como o fluxo de dados
+é construído.
+4
+Figura 1 — Arquitetura RAG
+Fonte: Elaborado Pelo autor
+2.2.1 Ingestão
+O módulo de ingestão é responsável pelo processamento e armazenamento dos pares
+de perguntas e respostas no banco de dados vetorial. Inicialmente, os dados brutos são lidos
+e submetidos a um pipeline de pré-processamento, que inclui a remoção de ruídos textuais e
+o chunking, processo em que os textos são segmentados em porções menores para otimizar a
+representação semântica.
+Cada fragmento é vetorizado, convertido em um vetor numérico por meio do modelo
+de embeddings pré-treinado gemini-embedding-001, capaz de capturar relações semânticas entre
+as palavras. Os vetores resultantes são armazenados no banco de dados vetorial ChromaDB,
+que organiza e indexa as representações semânticas, permitindo que sejam posteriormente
+recuperadas eficientemente durante a etapa de recuperação.
+2.2.2 Recuperação
+A busca é realizada sobre o mesmo banco vetorial ChromaDB, que retorna os vetores
+mais semelhantes à consulta, possibilitando a recuperação dos registros mais relevantes em
+relação à consulta em linguagem natural feita pelo usuário. A entrada textual é primeiramente
+convertida em um vetor numérico utilizando o mesmo modelo de embeddings pré-treinado
+empregado na fase de ingestão, garantindo a consistência entre as representações vetoriais. O
+sistema realiza uma busca vetorial no banco, retornando os k vetores mais semelhantes à consulta
+do usuário, de acordo com uma métrica de similaridade definida.
+5
+2.2.3 Geração
+Na etapa de geração, a entrada do usuário é combinada aos dados recuperados na
+fase de recuperação, que passam a compor o contexto da consulta.
+A entrada do usuário, o contexto recuperado e o prompt contendo instruções pré-
+definidas são integradas em uma única estrutura. O prompt tem a função de orientar o compor-
+tamento da LLM, fornecendo diretrizes para aprimorar a qualidade, coerência e relevância da
+resposta gerada. A estrutura é enviada a LLM, que produz uma resposta textual contextualizada
+com base nas informações disponíveis.
+A LLM empregada neste trabalho corresponde ao modelo multimodal Gemini 2.5
+Flash2, disponibilizado pela Google e acessado via API.
+3 CONCLUSÃO
+Com base no que foi exposto, este trabalho apresentou a aplicação de uma arquitetura
+Retrieval-Augmented Generation (RAG) voltada para o atendimento automatizado das perguntas
+frequentes do Banco Central do Brasil.
+A abordagem proposta combina técnicas de recuperação de informações com a
+geração de texto em linguagem natural, visando aumentar a precisão e a relevância das respostas
+fornecidas. A implementação demonstrou o potencial da RAG como ferramenta de suporte ao
+acesso a informações institucionais, servindo como base para futuras melhorias e ampliações do
+sistema.
+4 TRABALHOS FUTUROS
+Pretende-se integrar a arquitetura RAG a uma interface visual, tornando o sistema
+acessível e facilitando a interação dos usuários com as FAQs do Banco Central do Brasil.
+Além disso, propõe-se o uso de metadados, como os links contidos no conjunto de dados, para
+aprimorar a precisão e a confiabilidade das respostas geradas.
+REFERÊNCIAS
+IUSZTIN, P. et al. LLM Engineer’s Handbook: Master the art of engineering large
+language models from concept to production. [S. l.]: Packt Publishing, 2024. ISBN
+9781836200062.
+ROTHMAN, D. RAG-Driven Generative AI: Build Custom Retrieval Augmented
+Generation Pipelines with LlamaIndex, Deep Lake, and Pinecone. [S. l.]: Packt Publishing,
+Limited, 2024. ISBN 9781836200918.
+2https://cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/2-5-f
+lash?hl=pt-br

@@ -1,0 +1,36 @@
+RELATO DE EXPERIÊNCIA: MONITORIA EM PRÁTICAS E TÉCNICAS DE REDES DE 
+COMPUTADORES EM SISTEMAS DISTRIBUÍDOS 
+ 
+Gabriel Brito da Cruz, Antonio Rafael Braga 
+{gabrieldevsec, rafaelbraga}@alu.ufc.br, @ufc.br 
+ 
+RESUMO 
+ 
+A universidade é a base para muitas das inovações e novas tecnologias existentes. Mesmo com o 
+surgimento de novas ferramentas e paradigmas, os fundamentos permanecem os mesmos, 
+especialmente no caso dos sistemas distribuídos, cujos conceitos fundamentais, como comunicação 
+entre processos, consistência de dados e coordenação de tarefas em múltiplos nós, continuam 
+essenciais para compreender e desenvolver essas tecnologias. Durante a monitoria, tive como 
+objetivo tornar a disciplina mais envolvente e despertar o interesse dos alunos pelos conceitos 
+apresentados em sala de aula. O principal desafio foi criar novos laboratórios que integrassem 
+tecnologias e metodologias atuais sem comprometer o conteúdo teórico. Para alcançar esse objetivo, 
+utilizei recursos e conhecimentos adquiridos em disciplinas anteriores, além de experiências 
+profissionais, aplicando frameworks como FastAPI e Spring Boot, e explorando tecnologias menos 
+abordadas na universidade, como PHP. Aliado à parte prática, ao longo do período da monitoria 130 
+questões foram adicionadas a um banco de exercícios, no qual, ao final da apresentação do 
+conteúdo, eram criados questionários com o objetivo de aprimorar o treinamento teórico. Essas 
+questões foram selecionadas a partir de concursos de diferentes anos e bancas, visando solidificar o 
+conteúdo e apresentá-lo em um contexto real. Como resultado, no semestre anterior, de um total de 
+56 alunos matriculados, 46 foram aprovados, um indicativo do impacto positivo dessa metodologia na 
+compreensão e fixação dos conteúdos. Os resultados esperados incluem o aumento do engajamento 
+dos alunos, a consolidação dos conceitos fundamentais da disciplina e o desenvolvimento de uma 
+compreensão mais prática e aplicada dos temas abordados. Acredita-se que a adoção de 
+metodologias mais dinâmicas e tecnológicas contribua para o aprendizado ativo e para a formação 
+de profissionais mais preparados para lidar com desafios reais. Por fim, vivenciar o Programa de 
+Monitoria à Docência e a experiência de atuar como “um professor” fizeram-me cogitar a 
+possibilidade de realizar um mestrado, algo que, antes de me tornar participante, jamais havia 
+passado pela minha mente. Essa vivência reforçou minha admiração pelo ensino e pela pesquisa, 
+além de consolidar a importância da integração entre teoria e prática no ambiente acadêmico. 
+ 
+Palavras-chave: Educação de qualidade, sistemas distribuídos, docência. 
+ 

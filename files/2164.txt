@@ -1,0 +1,172 @@
+Induc¸˜ao por Pulso: Construindo um Detector de Metais
+Jo˜ao Pedro Holanda Amoriml1, Jean Morais da Silva2
+1Universidade Federal do Cear´a (UFC-Quixad´a)
+CEP – 63900 000 – Quixad´a – CE – Brasil
+2Universidade Federal do Cear´a (Ufc) – Quixad´a, CE – Brasil
+joaopedroholandaamorim@alu.ufc.br, jean.morais33@alu.ufc.br
+Resumo. Este Resumo tem como objetivo principal a explicac¸˜ao no ˆambito
+f´ısico do funcionamento base dos detectores de metais que existem atualmente
+no mercado, que ´e a induc¸˜ao por pulso, PI. Portanto, ser´a demonstrado a
+construc¸˜ao de um detector de metais simples para demonstrar que muitos dos
+detectores comercializados seguem essa premissa.
+A PI possui sua carac-
+ter´ıstica em cima do campo magn´etico gerado pela bobina e as correntes de
+Foucault.
+1. Introduc¸˜ao
+Com o avanc¸o das tecnologias e os estudos sobre a f´ısica, dentre as diversas ´areas da
+f´ısica, o eletromagnetismo contribuiu para diversos avanc¸os em diferentes espac¸os soci-
+ais, como por exemplo motores el´etricos, ressonˆancia magn´etica na medicina, e dentre
+elas aparece ent˜ao a detecc¸˜ao de metais. O primeiro detector de metais foi criado por Ale-
+xander Graham Bell, tamb´em criador do telefone, em 1881. Alexander tentou detectar e
+localizar uma bala que estava no corpo do presidente dos EUA, James Garfield. Por´em,
+n˜ao teve sucesso devido a interferˆencia das molas da cama onde o presidente estava. Con-
+tudo, esse foi o in´ıcio da detecc¸˜ao de metais. Com os aprimoramentos ao longo dos
+anos, essa se expandiu para diversas utilidades, como controle de qualidade, arqueologia
+e detecc¸˜ao de metais preciosos, o ouro. Por´em o principal foi a aplicac¸˜ao na seguranc¸a,
+em aeroportos por exemplo. Atualmente se tornou uma forma de lazer de muitas pessoas,
+sair por praias e outros terrenos em busca de encontrar objetos met´alicos perdidos, devido
+isso muitos n˜ao sabem como essa detecc¸˜ao est´a ocorrendo. Portanto, o objetivo deste
+artigo ´e apresentar sobre a induc¸˜ao por pulso.
+2. INDUC¸ ˜AO POR PULSO
+A id´eia superficial da induc¸˜ao por pulso de um detector de metais ´e o envio de pulsos de
+corrente para a bobina de cobre para a gerac¸˜ao de um campo eletromagn´etico, o campo
+induz uma corrente no metal a ser detectado que ent˜ao gera um campo dependendo do
+tipo de metal, assim sendo detectado pela bobina.
+Se aprofundando um pouco mais, as correntes “parasitas” (tamb´em chamadas de
+correntes de Foucault) ´e o nome dado para os “loops” de corrente el´etrica induzida den-
+tro dos condutores por uma mudanc¸a no campo magn´etico no condutor, devido a Lei da
+induc¸˜ao de Faraday. A Lei de Faraday ´e tamb´em conhecida como lei da induc¸˜ao ele-
+tromagn´etica. Esta lei foi estabelecida pelo f´ısico e qu´ımico britˆanico Michael Faraday
+(1791-1867) a qual afirma que a variac¸˜ao no fluxo de campo magn´etico atrav´es de mate-
+riais condutores induz o surgimento de uma corrente el´etrica.
+Em 1834, Heinrich Lenz, verificou que a direc¸˜ao do fluxo de corrente induzida
+em um objeto ser´a de modo que seu campo magn´etico se oponha `a mudanc¸a de campo
+que causou o fluxo atual (Lei de Lenz). O f´ısico francˆes L´eon Foucault (1819-1868) ´e
+creditado por ter descoberto as correntes parasitas.
+Al´em disso, os diferentes tipos de metais reagem com um campo magn´etico es-
+pec´ıfico ao receber contato com um campo magn´etico externo e a correnteparasita gerada,
+materiais como os Paramagn´eticos, por possu´ırem el´etrons desemparelhados, ao entrar
+com o campo externo da bobina ele gera um campo no mesmo sentido da bobina, as-
+sim gerando um leve aumento da tens˜ao, indutˆancia e campo da bobina, por exemplo o
+alum´ınio.
+J´a os materiais Diamagn´eticos, por possu´ırem el´etrons desemparelhados, ao entrar
+com o campo externo da bobina ele gera um campo no sentido contr´ario da bobina, as-
+sim gerando uma leve queda da tens˜ao, indutˆancia e campo da bobina, por exemplo prata
+e cobre. E os materiais Ferromagn´eticos, tˆem caracter´ısticas diferentes dos anteriores,
+ao entrar com o campo externo da bobina ele se imanta fortemente gerando um campo
+intenso no mesmo sentido da bobina, assim gerando uma elevac¸˜ao maior da tens˜ao, in-
+dutˆancia e campo da bobina. Essas mudanc¸as s˜ao detectadas pela bobina e ´e gerada uma
+resposta no circuito na qual est´a envolvida.
+Figura 1. Passos do processo de aproximac¸ ˜ao da bobina com o objeto
+Na figura 1 vemos como ´e o processo da detecc¸˜ao de metais e a ac¸˜ao das correntes
+parasitas. Na figura A temos o pulso da corrente ip(t) pela bobina na qual gera um campo
+magn´etico p(t) no momento que se aproxima da superf´ıcie na figura B, o campo p(t), entra
+em contato com a superf´ıcie, induz a corrente parasita ie(t). No momento que o pulso ´e
+cessado na figura C, o campo do material s(t) entra em ac¸˜ao, e na figura D vemos a sua
+interferˆencia na bobina gerando uma corrente ipi(t) contr´aria `a que tinha.
+2.1. Vantagens e desvantagens de uso
+O m´etodo PI ´e muito utilizado pelas vantagens que oferece. Apresenta uma alta profun-
+didade de captura, desde que sejam bem constru´ıdos. Apresenta um bom desempenho
+em solos mineralizados como: Magn´etica e rochas quentes magn´eticas, praias de ´agua
+salgada, oceanos de ´aguas baixas, areia seca, areia preta e ´umida e ´areas de prospecc¸˜ao
+de ouro, possu´ı menos ru´ıdo. Facilidade de configurac¸˜ao.
+As desvantagens observadas s˜ao a m´a discriminac¸˜ao de metais, dado que ele sofre
+apenas a resposta dos campos magn´eticos ele n˜ao consegue distinguir que material ´e. Tem
+menor sensibilidade a objetos muito pequenos, em grandes profundidades podem n˜ao ser
+detectados.
+3. Metodologia
+Para demonstrarmos o funcionamento da induc¸˜ao por pulso, foi decidido criar um detector
+de metais simples com arduino. Seguimos como base o passo a passo de um projeto j´a
+criado pelo pessoal do canal Arduino Maker.
+3.1. Construc¸˜ao do detector
+Para a montagem do detector foi necess´ario um Ardu´ıno Uno, esse servindo de gerador
+de frequˆencia para a bobina, al´em de alimentac¸˜ao de tens˜ao, 3 resistores de 220 Ohms,
+1 led vermelho, 1 led verde, 1 diodo 1N4148, 1 buzzer, 1 capacitor cerˆamico de 100nF,
+protoboard e jumpers para conex˜ao. O circuito ´e montado como apresentado na figura 1.
+Os detectores de metais de induc¸˜ao por pulso apresentam diversas maneiras de se
+utilizar, a mais comum ´e a utilizac¸˜ao de apenas uma ´unica bobina tanto de envio do pulso
+como de receptor, que ´e a que utilizamos. Mas podem ser utilizadas duas bobinas de
+mesmo tamanho e dispostas uma lado da outra com uma intersecc¸˜ao no meio, sendo uma
+para transmitir e outra para receber, conhecida com DD, e outra configurac¸˜ao comum ´e a
+disposic¸˜ao de duas bobinas, uma menor que a outra, e a menor(receptor) colocada dentro
+da maior(transmissor). A nossa bobina teve de ser feita com 9 cm de diˆametro e 25 espiras
+feita com um fio de cobre AWG 25, com 0,45 mm de diˆametro. Dado que o c´alculo da
+´area de uma espira se d´a por A = (pi)r , (pi) = 3,14159 e que r = 4,5 * 0,10m , temos ent˜ao
+A = 6,36 * 0,010m², e que l = 4 * 0,010m, sabendo que a porta do ardu´ıno fornece 40mA,
+sabendo que o c´alculo da indutˆancia de uma bobina, ´e a mesma que a de um solen´oide se
+d´a por:
+Aplicando todos os dados da nossa bobina e considerando u = u0 = 4(pi) * 1/10
+constante do v´acuo, j´a que temos um n´ucleo de ar na equac¸˜ao 1, temos na nossa bobina
+uma indutˆancia de L = 12,48mH. Para sabermos quanto de campo magn´etico est´a sendo
+gerado aplicamos:
+Aplicando todos os dados da nossa bobina e considerando u = u0 = 4(pi) * 1/10
+constante do v´acuo, j´a que temos um n´ucleo de ar na equac¸˜ao 2,estamos gerando na nossa
+bobina um campo magn´etico de B = 314uT. ´E um campo bastante pequeno devido a nossa
+corrente dispon´ıvel pelo ardu´ıno, mas ´e o suficiente para demonstrar o funcionamento.
+Figura 2. Circuito do detector de metais
+Utilizando das portas anal´ogicas A0 e A1 do ardu´ıno, conseguimos gerar uma
+frequˆencia, ou seja, uma tens˜ao alternada para a bobina, atrav´es da porta A0, fio branco.
+Como observado na figura 2 a frequˆencia tem sua tens˜ao reduzida atrav´es do resistor de
+220 Ohms, assim aumentando a sensibilidade do efeito gerado pelos metais ao aproximar-
+se da bobina. O capacitor 100nF ligado em paralelo com a bobina desempenha o papel de
+armazenar a energia descarregada pela bobina, ap´os a reduc¸˜ao da indutˆancia da bobina, e
+assim retornar a poss´ıvel variac¸˜ao de tens˜ao para leitura na porta A1 do ardu´ıno, o diodo
+est´a atenuando a frequˆencia de retorno. Esses pulsos s˜ao realizados a cada 104 microse-
+gundos, quando detectado ele realiza comparac¸˜oes para saber se as correntes parasitas do
+objeto detectado aumentaram a tens˜ao ou reduziram a tens˜ao, assim identificando os tipos
+de metais comentados no t´opico anterior. Caso seja um material Diamagn´etico, causando
+a queda de tens˜ao, ent˜ao se acende o led vermelho, caso seja ou Paramagn´etico ou Ferro-
+magn´etico ´e percebido pelo led verde. A alimentac¸˜ao do circuito se d´a por uma bateria de
+9 volts.
+Figura 3. Circuito do detector montado
+3.2. Testes do detector
+Tentamos adquirir diversos materiais de diferentes tipos de metais para testar e validar
+o circuito, o circuito funcionou perfeitamente como esperado. Como esperado, objetos
+maiores s˜ao prop´ıcios a detecc¸˜ao a uma distˆancia maior, enquanto objetos menores a uma
+distˆancia menor. Quanto mais pr´oximo da bobina maior ´e a variac¸˜ao devido ao campo
+magn´etico gerado pelo objeto ap´os a induc¸˜ao de corrente no objeto.
+Por imagem n˜ao ´e percept´ıvel, por´em no teste da figura 4 a cada moeda acrescen-
+tada no meio da bobina aumentava a velocidade que o led piscava e a velocidade que o
+Figura 4. Teste do detector com 3 moedas
+buzzer apitava, assim comprovando que o campo magn´etico estava aumentando e assim
+elevando a interferˆencia na bobina.
+4. Conclus˜ao
+Portanto, conseguimos demonstrar a ideia base que ´e aplicada aos detectores de metais,
+vimos que n˜ao ´e complexo o seu funcionamento e que ´e poss´ıvel desenvolver um detector
+simples que consegue funcionar como muitos comercialmente dispon´ıveis. A induc¸˜ao por
+pulso consegue se destacar muito bem perante a outras tecnologias dispon´ıveis no mer-
+cado como a comparac¸˜ao de frequˆencia, que necessitam de duas bobinas para realizar a
+comparac¸˜ao de frequˆencias distintas, esse ´e bom para determinar exatamente qual o mate-
+rial do objeto lido. As frequˆencias s˜ao muito importantes para determinar as distˆancias de
+leitura dos detectores, ´e um dos fatores, bem como a qualidade, vimos que na induc¸˜ao por
+pulso ´e melhor configurado para ter uma leitura longa de objetos grandes e uma leitura
+curta de objetos menores.
+5. Referencia
+HALLIDAY, D.; WALKER, J.; RESNICK, R. Fundamentos de F´ısica. 12. ed. Rio de
+Janeiro: LTC, 12.ª edic¸˜ao, [s.d.].
+BRASILESCOLA. Como funciona o detector de metais. Brasil Escola, [s.l.],
+[2025?]. Dispon´ıvel em: ¡https://brasilescola.uol.com.br/fisica/como-funciona-detector-
+metais.htm¿. Acesso em: 23 jul. 2025
+BRASILESCOLA.
+Materiais
+paramagn´eticos,
+diamagn´eticos
+e
+ferromagn´eticos.
+Brasil
+Escola,
+[s.l.],
+[2025?].
+Dispon´ıvel
+em:
+¡https://brasilescola.uol.com.br/fisica/materiais-paramagneticos-diamagneticos-ferro
+magneticos.htm¿. Acesso em: 23 jul. 2025.
+CORRENTES DE FOUCAULT: aspectos b´asicos.
+Semantics Scholar (PDF),
+[s.l.], [s.d.]. Dispon´ıvel em: ¡https://pdfs.semanticscholar.org/.../dbe5/...˙pdf¿. Acesso em:
+23 jul. 2025.
+[Arduino Maker]. COMO FAZER UM DETECTOR DE METAIS COM AR-
+DUINO [com poucos componentes - passo a passo]. YouTube, 2020, 11 min 41s. Dis-
+pon´ıvel em: ¡https://www.youtube.com/watch?v=feF3XryJO38¿.
+Acesso em: 15 jul.
+2025.

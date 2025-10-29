@@ -1,0 +1,198 @@
+MINHA FEIRA: UMA PROPOSTA DE SOLUÇÃO PARA MODERNIZAÇÃO DAS
+FEIRAS DE QUIXADÁ
+Daniel Andrade Siqueira*
+Maria Camila Santos Sousa**
+Nayra Kethillyn da Costa Dantas***
+Ariel Andrade Lima†
+Pedro Victor Lima Queiroz‡
+Rainara Maia Carvalho¶
+RESUMO
+Esse artigo apresenta um projeto desenvolvido por estudantes do curso de Engenharia de Software
+na cadeira Interação Humano-Computador (IHC) no contexto da extensão universitária. A partir
+de uma investigação junto à comunidade de Feirantes da cidade de Quixadá, foram identificadas
+adversidades recorrentes à esses trabalhadores. Buscou-se, portanto, uma forma de mitigar
+tais problemáticas por meio de uma solução tecnológica fundamentada em conceitos como
+Usabilidade, Acessibilidade e Design com foco no usuário. Como resultado, foi elaborado
+o protótipo do aplicativo "Minha Feira" desenvolvido, testado e avaliado de acordo com as
+necessidades do público-alvo. O projeto evidencia a importância da aplicação dos conceitos de
+IHC no desenvolvimento de tecnologias focadas em comunidades locais.
+Palavras-chave: Feirantes. Usabilidade. Design. Clientes. Protótipo.
+ODS: Trabalho descente e Crescimento Econômico.
+ABSTRACT
+This paper presents a project developed by Software Engineering students within the Human-
+Computer Interaction (HCI) course in the context of university extension. Based on an inves-
+tigation carried out with street vendors in the city of Quixadá, recurring challenges faced by
+these workers were identified. Therefore, the project sought to mitigate such issues through a
+technological solution grounded in concepts such as usability, accessibility, and user-centered
+design. As a result, the prototype of the mobile application "Minha Feira" (My Market) was
+developed, tested, and evaluated according to the needs of the target audience. The project
+highlights the importance of applying the principles of HCI in the development of technologies
+focused on local communities.
+Keywords: Street vendors. Usability. Design. Customers. Prototype.
+SDG: Decent Work and Economic Growth.
+*danielandrade07@alu.ufc.br
+**camilasantoss1302@alu.ufc.br
+***naykethillyn@alu.ufc.br
+†arielandrade@alu.ufc.br
+‡pedrovictorqueiroz@alu.ufc.br
+¶rainara@ufc.br
+2
+1 INTRODUÇÃO
+Com o objetivo de atender às novas diretrizes de curricularização da extensão univer-
+sitária, a disciplina Interação Humano-Computador, do curso de Engenharia de Software, propôs
+como tema de seu trabalho prático o desenvolvimento de ações que utilizem a tecnologia como
+instrumento de transformação social na vida dos moradores da cidade de Quixadá. O trabalho
+deu origem ao protótipo "Minha Feira", pensado para atender as demandas dos feirantes da
+cidade, que foram coletadas através de entrevistas e questionários, realizados pela equipe de
+alunos. O público-alvo foi escolhido levando em consideração a importância cultural, social
+e econômica desses trabalhadores, bem como a necessidade de intervenções pensadas para
+eles. Tais desafios motivaram a equipe a buscar uma solução acessível e adaptada ao público.
+Esse artigo tem como objetivo apresentar o desenvolvimento da proposta de solução, que foi
+estruturada por conceitos de design centrado no usuário, adotando práticas visando à Usabilidade
+e Acessibilidade de um sistema intuitivo e funcional. Além disso, o protótipo do aplicativo
+"Minha Feira" é apresentado, destacando suas funcionalidades e como os princípios de IHC
+foram aplicados na criação de uma solução voltada às demandas reais dos feirantes de Quixadá.
+2 FUNDAMENTAÇÃO TEÓRICA
+A Extensão universitária na UFC têm como objetivo promover uma relação mu-
+tuamente transformadora entre a universidade e a sociedade, articulando ensino, pesquisa e
+extensão 7. Nesse sentido, a Resolução CNE/CES nº 7/2018, estabeleceu que, no mínimo, 10%
+da carga horária dos cursos de graduação fosse destinada a atividades extensionistas integradas
+ao currículo (BRASIL, s.d.).
+No contexto da Engenharia de Software, a curricularização da extensão amplia o
+alcance formativo do curso ao promover o uso da tecnologia como meio de transformação social.
+Em particular, a disciplina Interação Humano-Computador (IHC) se apresenta como um espaço
+oportuno para essa integração pois esta é uma área que estuda como funciona a relação entre o
+ser humano e sistemas computacionais, buscando tornar essa relação mais eficiente, agradável
+e acessível. Segundo (Barbosa; Silva, 2010), IHC é uma área multidisciplinar envolvendo
+conceitos do design, psicologia e computação, buscando entender as necessidades e expectativas
+dos usuários ao usar sistemas computacionais. Essa área propõe que o desenvolvimento de um
+sistema não se preocupe somente em funcionar bem, mas que também ofereça uma experiência
+agradável ao usuário e que seja verdadeiramente útil ao público-alvo. Dessa forma, a disciplina
+materializa os princípios da extensão universitária, unindo teoria e prática no desenvolvimento
+de soluções digitais relevantes, ao propor um trabalho voltado à comunidade quixadaense.
+Barbosa et al (2010) destacam que um dos pontos principais de uma boa interação
+entre usuários e sistema é a usabilidade, que refere-se ao grau de facilidade de uso de um recurso
+tecnológico para atingir seus objetivos de maneira satisfatória e eficaz. Um sistema com boa
+usabilidade deve ser coerente, intuitivo e adaptado ao público-alvo. A acessibilidade, por sua vez,
+está relacionada à capacidade do sistema ser utilizado pelo mais diverso público com diferentes
+limitações, garantindo igualdade de acesso e uso. Segundo (Rogers; Sharp; Preece, 2013), o
+DCU (Design Centrado no Usuário) é um modo de desenvolvimento de sistemas a partir das
+necessidades e objetivos dos usuários. Essa metodologia propõe um processo iterativo, onde as
+soluções podem ser continuamente aprimoradas atendendo a avaliações obtidas diretamente dos
+usuários. No projeto "Minha Feira", o DCU foi aplicado como base metodológica principal,
+orientando cada fase do desenvolvimento do protótipo.
+7https://prex.ufc.br/pt/sobre/apresentacao/
+3
+3 METODOLOGIA
+A metodologia adotada neste estudo seguiu o processo de design de Barbosa (Bar-
+bosa; Silva, 2010), compreendendo três fases: coleta e análise de dados, intervenção e avaliação.
+3.1 Coleta E Análise De Dados
+O levantamento de dados consistiu na execução de duas técnicas: Questionário,
+aplicado para os clientes das feiras, e Entrevista, aplicada aos feirantes. O questionário foi
+realizado através do Google Forms 8, ferramenta ideal para a coleta de informações diretas e de
+natureza quantitativa. A estratégia de divulgação focou no compartilhamento em redes sociais,
+tendo em vista a quantidade de frequentadores das feiras. Como resultado, foram obtidas 77
+respostas. A análise das respostas dos clientes indicou demandas voltadas à entrega domiciliar e
+à falta de um catálogo de produtos e preços, buscando maior agilidade no processo de compra.
+Essa demanda por informações é resumida por um cliente, que sugeriu: “As barracas poderiam
+ter um catálogo com todos os seus produtos e respectivos preços para que não seja preciso ficar
+perguntando ao feirante”.
+A entrevista com os feirantes teve o objetivo de aprofundar a análise de suas
+adversidades. Para investigar o cotidiano da feira, optou-se pela entrevista semiestruturada com
+o público-alvo, ferramenta ideal para a coleta de informações subjetivas e de natureza qualitativa,
+conduzida presencialmente por uma equipe de dois integrantes por vendedor. Durante a aplicação,
+um membro solicitava a assinatura do termo de consentimento e guiava as perguntas, enquanto
+o outro registrava observações e gravava o áudio. Foram entrevistados quatro feirantes. O
+roteiro da pesquisa concentrou-se na identificação das dificuldades diárias desses trabalhadores,
+incluindo questões específicas como: "Existem dificuldades no registro de seus ganhos?". A
+análise dos dados revelou dois perfis principais, ambos moradores locais, destacando dificuldades
+relacionadas ao uso de tecnologia, à divulgação ineficaz e aos desafios logísticos no transporte
+dos produtos — geralmente realizado por lotação —, além da predominância de pagamentos em
+dinheiro e Pix. Tais dificuldades são urgentes. Um vendedor revelou ter dificuldades em fazer
+Pix e conta com o auxílio da neta nas vendas. Outra lamentou que faz a entrega a pé, não tendo
+condições de lucrar com entrega com veículos.
+Por fim, o processo de análise de dados permitiu identificahttps://bit.ly/4nZQUSNr
+padrões e necessidades centrais da feira de Quixadá. Esses resultados orientaram a elaboração
+dos artefatos do design centrado no usuário: Perfis de Usuário, Personas e Cenários de Uso9.
+Tais artefatos orientaram a prototipagem: a persona dos feirantes concentra pro-
+blemas logísticos e tecnológicos, enquanto a dos clientes evidencia a busca por praticidade,
+economia de tempo e comunicação mais eficiente com os vendedores. Os Cenários de Uso
+serviram como guias para que as funcionalidades propostas atendessem de forma direta às
+necessidades críticas de cada grupo.
+3.2 Intervenção
+Após a definição dos padrões que alinharam as funcionalidades aos requisitos co-
+letados, a equipe adotou a técnica de card sorting fechado, com o objetivo de compreender os
+modelos mentais dos usuários e estruturar a arquitetura da informação do sistema. Para isso,
+foi utilizada a plataforma KardSort, na qual foram criadas cartas virtuais que representavam
+as funcionalidades previstas no protótipo, organizadas em categorias — como, por exemplo,
+8Questionário dos Clientes: https://forms.gle/XQbUx89RfV7qCfbQA
+9Detalhamento: Perfil/Persona/Cenário: https://bit.ly/4nZQUSN
+4
+Categoria 1: Perfil. O link do experimento foi compartilhado em grupos do Facebook e do
+WhatsApp que reuniam clientes e vendedores da feira, disponibilizando conjuntos de cartas
+específicos para cada público. Como resultado, obtiveram-se agrupamentos de 64 participantes —
+sendo 28 feirantes e 36 clientes — cujas contribuições subsidiaram o início do desenvolvimento
+do protótipo, de modo a aprimorar sua estrutura e melhor atender às necessidades dos usuários.
+Com a consolidação dos padrões identificados e a análise dos dados obtidos por
+meio da técnica de card sorting, iniciou-se o processo de desenvolvimento do protótipo. Nessa
+etapa, a equipe optou pela elaboração de um wireframe — ou protótipo de baixa fidelidade —
+detalhando a posição e organização dos elementos na interface, de modo a facilitar a definição
+da estrutura e o fluxo de navegação do aplicativo. Essa abordagem teve como objetivo facilitar a
+identificação e a implementação de ajustes estruturais e funcionais ainda nas fases iniciais do
+projeto, reduzindo o retrabalho e aumentando a eficiência do desenvolvimento.
+3.3 Avaliação
+Na etapa final do projeto, foram realizados testes de usabilidade com os públicos-alvo
+para identificar inconsistências e avaliar a eficiência, eficácia e satisfação dos usuários durante
+o uso do protótipo de alta fidelidade. As tarefas simulavam situações reais — como clientes
+adicionando produtos e finalizando compras e feirantes gerenciando produtos e confirmando
+pedidos —, sendo analisadas por meio de métricas quantitativas (número de cliques e tempo
+de execução) e observações qualitativas. Os resultados permitiram propor ajustes finais que
+aprimoraram a usabilidade, o conforto e a fluidez na interação com o sistema.
+4 RESULTADO: PROPOSTA MINHA FEIRA
+Nesta seção, o protótipo de alta fidelidade do aplicativo Minha Feira elaborado a
+partir da aplicação das etapas metodológicas descritas anteriormente é apresentado. Buscou-se
+demonstrar como as soluções propostas atendem aos requisitos identificados e traduzem, de
+maneira prática, as necessidades e expectativas dos públicos-alvo do projeto.
+No ambiente do cliente, o protótipo oferece funcionalidades como a exploração de
+produtos organizados por categorias, a adição de itens à sacola e a finalização de pedidos, com
+cálculo automático do valor total. Também estão disponíveis recursos de gerenciamento de perfil,
+permitindo visualizar informações pessoais, histórico de compras e preferências de consumo.
+Para o feirante, as principais funcionalidades incluem o gerenciamento de produtos,
+possibilitando o cadastro, edição e exclusão de itens, bem como o acompanhamento e confirma-
+ção de pedidos realizados pelos clientes. Além disso, há o histórico de vendas, que facilita o
+controle de estoque e o planejamento das próximas feiras.
+Essas implementações refletem a consolidação das decisões tomadas ao longo do
+processo de desenvolvimento e validam o cumprimento dos requisitos identificados. O protótipo
+de alta fidelidade demonstra, assim, a viabilidade das soluções propostas e seu potencial para
+melhorar a experiência de interação entre feirantes e clientes no ambiente digital.
+Na Figura 1, a imagem à esquerda apresenta a tela inicial do protótipo de alta
+fidelidade voltada ao público feirante, enquanto a imagem à direita ilustra a destinada aos
+clientes. Essas interfaces foram desenvolvidas com base nos padrões definidos durante a análise
+de dados, no wireframe criado previamente e durante o teste de usabilidade, buscando garantir
+consistência visual, usabilidade e aderência aos requisitos levantados.10
+10Prótotipo de alta fidelidade: https://www.figma.com/proto/6vNl1bKSGZw76CctV9tQ34
+5
+Figura 1 — Telas iniciais do protótipo de alta fidelidade — visões do feirante e do cliente.
+Fonte: Elaboração própria da equipe, utilizando o Figma (2025).
+5 CONCLUSÃO
+A pesquisa permitiu compreender profundamente as necessidades e os desafios
+enfrentados pelos feirantes, resultando na criação de perfis, personas e cenários que resultaram
+no desenvolvimento do protótipo “Minha Feira”. Mais do que o próprio protótipo, o contato
+direto com os feirantes foi essencial para revelar expectativas e oportunidades, fortalecendo o
+entendimento sobre esse público específico. O estudo não só contribui para a modernização
+do comércio local, mas também estabelece bases sólidas para projetos futuros, orientados por
+soluções centradas no usuário e alinhadas à realidade dos feirantes.
+REFERÊNCIAS
+BARBOSA, S.; SILVA, B. Interação Humano-Computador. [S. l.]: Elsevier Brasil, 2010.
+ISBN 9788535211207. Disponível em
+https://books.google.com.br/books?id=qk0skwr_cewC.
+BRASIL. Resolução CNE/CES nº 7, de 18 de dezembro de 2018. Estabelece as Diretrizes
+para a Extensão na Educação Superior Brasileira e regulamenta a Meta 12.7 do Plano
+Nacional de Educação. [S. l.: s. n.]. Diário Oficial da União, Brasília, DF, 19 dez. 2018.
+Disponível em: https://portal.mec.gov.br/index.php?option=com_
+docman&view=download&alias=104251-rces007-
+18&category_slug=dezembro-2018-pdf&Itemid=30192. Acesso em: 13 out.
+2025.
+ROGERS, Y.; SHARP, H.; PREECE, J. Design de Interação - 3ed. [S. l.]: Bookman Editora,
+2013. ISBN 9788582600085. Disponível em
+https://books.google.com.br/books?id=d_s4AgAAQBAJ.

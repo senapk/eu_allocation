@@ -1,0 +1,41 @@
+COMUNICAÇÃO E ADOÇÃO TECNOLÓGICA: ATUAÇÃO NA INTERFACE ENTRE 
+APICULTORES E O APLICATIVO REVISE! PARA GESTÃO DE APIÁRIOS E COLETA DE DADOS 
+ 
+Rafael Santos Silva, Vinícius Macedo Freitas, Antonio Rafael Braga 
+{rafael12, viniciusmacedo}@alu.ufc.br, rafaelbraga@ufc.br 
+ 
+RESUMO 
+ 
+A apicultura no semiárido cearense enfrenta o sério problema do abandono de colônias de abelhas 
+africanizadas, com severos prejuízos anuais. Embora estudos associam a perda a fatores climáticos, 
+as variáveis que indicam o abandono de colônias são desconhecidas. O objetivo central do projeto 
+ColonyMon é identificar esses fatores, utilizando o aplicativo Revise! e monitoramento via sensores 
+para auxiliar os apicultores no gerenciamento de apiários e gerar dados de pesquisa. Nossa 
+participação teve como objetivo principal realizar a divulgação científica, o engajamento e o suporte 
+técnico aos usuários, garantindo a adoção e validação da ferramenta em campo. O sucesso da 
+coleta de dados depende da adoção tecnológica e da usabilidade, assim, a comunicação efetiva e a 
+atuação de suporte ao usuário são cruciais para que o apicultor integre a ferramenta à sua rotina, 
+garantindo assim o volume e a qualidade dos dados necessários para a pesquisa. As etapas 
+metodológicas são: (i) a divulgação da ferramenta por meio de contato de forma remota com os 
+apicultores, a fim de despertar o interesse pela adoção da tecnologia; (ii) visitas e contatos diretos 
+com os produtores, oferecendo orientações práticas sobre como utilizar o aplicativo em suas rotinas. 
+Paralelamente, foram conduzidos: (iii) casos de teste, com o objetivo de avaliar a usabilidade e a 
+funcionalidade de suas atualizações, registrar possíveis falhas e levantar sugestões de melhorias a 
+partir da experiência dos usuários. Uma etapa central de nossa atuação foi a divulgação presencial 
+do projeto na feira de agronegócio PEC Nordeste, em Fortaleza, visando a captação de novos 
+usuários, a troca de experiências com produtores e coletar feedbacks sobre a ferramenta. O conjunto 
+dessas ações permitiu um contato próximo com os apicultores e uma avaliação prática do uso do 
+aplicativo em diferentes contextos. O principal resultado obtido na experiência foi o aumento do 
+alcance e do interesse pelo aplicativo Revise! junto aos apicultores, conforme a participação na 
+feira PEC Nordeste e a resposta nas redes sociais. Esse engajamento é a primeira etapa essencial 
+para a validação da ferramenta em campo. Do ponto de vista do relato de experiência, a 
+participação proporcionou o desenvolvimento de habilidades em comunicação científica e na 
+gestão de interface entre tecnologia e público-alvo, nos qualificando para o suporte contínuo do 
+Revise! e no nosso futuro profissional. Concluímos que a atuação direta no suporte e engajamento 
+é vital para a apicultura de precisão. Essa interface de apoio é a chave para assegurar que, no futuro, 
+o projeto ColonyMon possa construir uma base de dados robusta e de alta qualidade e permitirá que 
+os apicultores possam prever o abandono de colônias, mitigando prejuízos. 
+ 
+Palavras-chave: Apicultura. Tecnologia. Aplicativo móvel. Engajamento de usuários.  
+ODS: ODS 2: Fome Zero e Agricultura Sustentável. 
+ 

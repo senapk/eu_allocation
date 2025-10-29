@@ -1,0 +1,46 @@
+PATRIMÔNIO E TECNOLOGIA: A CONSTRUÇÃO DE UM ACERVO DIGITAL PARA MUSEUS 
+ 
+Yuri Lima Gondim, Nico Rabelo Cavalcante, Mariana Siqueira, Mariana de Freitas Alves, João Vilnei 
+de Oliveira 
+yuriyu18@alu.ufc.br, nrabelocavalcante@gmail.com, marisqra@alu.ufc.br, 
+alvesmariana.fff@gmail.com,  joaovilnei@gmail.com 
+ 
+RESUMO 
+ 
+A tecnologia possui um grande potencial na preservação do patrimônio cultural e o projeto “Museus 
+Aumentados” busca explorar esse potencial ao desenvolver plataformas digitais que mantenham viva 
+a experiência cultural em ambientes virtuais. Observa-se que muitos museus ainda enfrentam 
+dificuldades para a digitalização de seus acervos, o que limita o acesso do público e a valorização 
+das obras. Esse contexto resultou na criação de um site, pensado como uma plataforma digital para 
+o acesso ao acervo de museus.O objetivo deste projeto consiste em desenvolver um site para o 
+acervo de museus que fazem parte do projeto “Museus Aumentados”, proporcionando acesso digital 
+às obras originais e também às suas releituras, buscando preservar e enriquecer a experiência 
+cultural do público. No estágio atual, essa plataforma digital tem como foco o “Museu Jacinto de 
+Souza”, a partir desta base, o site poderá ser expandido para atender outros museus parceiros, 
+ampliando o impacto da iniciativa. O Acervo Digital Museus Aumentados busca preservar o 
+patrimônio cultural presente nos museus, entendendo o patrimônio cultural como o conjunto de bens 
+materiais e imateriais que expressam a identidade, a história e os valores de um povo, assim, a 
+criação de acervos digitais torna-se uma forma de conservar e difundir essa memória coletiva. Com 
+base nesse propósito. A metodologia do projeto envolveu pesquisa teórica e desenvolvimento 
+aplicado, sendo realizado por um grupo de quatro integrantes, durante a disciplina Projeto Integrado 
+III do curso de Design Digital da Universidade Federal do Ceará (Campus Quixadá), tendo como 
+base o projeto “Museus Aumentados”. Inicialmente, foram coletadas fotografias das obras presentes 
+no acervo do Museu Jacinto de Sousa. Em seguida, foram conduzidos estudos sobre Patrimônio 
+cultural, Conservação Preventiva para Acervos Museológicos e Acessibilidade em Museus, com o 
+intuito de compreender as informações necessárias para a categorização adequada das obras em 
+um acervo digital. A partir dessas análises, o grupo aplicou os conhecimentos adquiridos ao longo do 
+curso nas áreas de design, programação e acessibilidade para o desenvolvimento do site. O projeto, 
+embora funcional, ainda encontra-se em fase de aprimoramento, necessitando de ajustes na 
+programação. Os resultados esperados envolvem a ampliação do acesso ao patrimônio cultural, de 
+modo que a plataforma funcione como um espaço de preservação digital, consulta e difusão das 
+obras presentes no acervo, permitindo que o público explore o acervo e suas releituras de forma 
+acessível e interativa. Por fim, O Acervo Digital Museus Aumentados representa uma iniciativa 
+relevante para o campo da preservação cultural, pois propõe o uso da tecnologia como meio de 
+manter viva a memória coletiva e democratizar o acesso à arte. Mesmo ainda em desenvolvimento, o 
+site apresenta potencial para expandir o alcance dos museus e promover novas formas de vivência 
+cultural, fortalecendo a relação entre o público e sua cultura, contribuindo para a valorização da 
+memória local e para a aproximação entre arte, tecnologia e educação.  
+ 
+Palavras-chave:  Museus, Acessibilidade, Plataforma digital, Digitalização, Preservação digital, 
+Acervo virtual 
+ODS: Educação de qualidade 

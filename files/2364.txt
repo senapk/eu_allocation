@@ -1,0 +1,40 @@
+ANÁLISE DE VULNERABILIDADES XSS EM DISPOSITIVOS IOT COM
+INTERFACE WEB
+Kayo Anderson Alves Silva, . . . , Jeandro de Mesquita Bezerra
+kayoanderson@.ufc.br
+RESUMO
+O avanço da Internet das Coisas (IoT) trouxe uma ampla integração entre dispositivos físicos
+e sistemas conectados, permitindo o controle e o monitoramento remoto por meio de interfaces
+web. Contudo, essa expansão também intensificou os riscos de segurança cibernética, especial-
+mente relacionados a ataques de Cross-Site Scripting (XSS), que exploram falhas em aplicações
+web para execução de códigos maliciosos. Este trabalho tem como objetivo analisar a presença
+e as características das vulnerabilidades XSS em dispositivos IoT que utilizam interfaces web,
+buscando compreender suas causas e possíveis abordagens de mitigação. A pesquisa também
+discute o papel de técnicas baseadas em Inteligência Artificial (IA) na detecção e prevenção
+dessas vulnerabilidades, destacando métodos como classificadores de payloads supervisionados,
+análise de tráfego DNS/HTTP com Machine Learning e scanners de DOM/HTML treinados
+com aprendizado de máquina. A abordagem dos principais aspectos da segurança em dispo-
+sitivos IoT com interfaces web, enfatiza que a limitação de recursos desses sistemas dificulta
+a adoção de defesas robustas. Muitos firmwares utilizam servidores HTTP simplificados, com
+validação e sanitização insuficientes - processos responsáveis por verificar e limpar os dados
+inseridos pelo usuário antes de seu processamento -, o que favorece ataques do tipo Cross-Site
+Scripting (XSS). Essa vulnerabilidade permite a injeção de scripts maliciosos capazes de captu-
+rar credenciais, executar comandos e alterar o comportamento da interface. Além disso, fatores
+como falta de atualização e ausência de políticas de conteúdo e exposição remota ampliam o
+risco de exploração. Nesse cenário, técnicas modernas de análise de vulnerabilidades - como
+fuzzing inteligente - que gera automaticamente entradas de testes para detectar falhas - e exe-
+cução concolic, que combina testes simbólicos e concretos para simular diferentes cenários de
+entrada e aumentar a cobertura e precisão de detecção, associadas a métodos de aprendizado
+de máquina, têm se mostrado promissoras na identificação e mitigação de falhas. Baseou-se na
+leitura e interpretação de artigos científicos e estudos técnicos disponíveis publicamente sobre
+XSS e firmware, na análise de datasets de repositórios abertos e na investigação de soluções
+inteligentes voltadas à proteção em IoT como a geração de payloads inteligentes. Também
+foi realizada uma comparação teórica entre abordagens tradicionais, como a análise estática
+de código, e técnicas baseadas em IA, com foco em compreender suas diferenças conceituais e
+possíveis vantagens contextuais. O estudo aponta em evidenciar a relevância da análise de vul-
+nerabilidade em IoT, enfatizando a necessidade de aprimorar mecanismos de defesa. Observa-se,
+que a pesquisa reforça a importância de tratar a segurança em IoT como um elemento essencial
+desde o desenvolvimento do firmware até o acesso via interface web.
+Palavras-chave: Sistemas Embarcados. Cross-Site Scripting(XSS). Internet das Coisas. Ci-
+bersegurança.
+ODS: Paz, Justiça e Instituições eficazes.

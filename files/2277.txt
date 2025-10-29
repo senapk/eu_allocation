@@ -1,0 +1,178 @@
+AVALIAÇÃO CONTÍNUA X ACUMULATIVA: UMA COMPARAÇÃO DAS
+METODOLOGIAS UTILIZADAS NA DISCIPLINA DE FUNDAMENTOS DE
+PROGRAMAÇÃO.
+Rodrigo Rodrigues de Sousa*
+David Sena Oliveira**
+RESUMO
+Este trabalho analisa duas metodologias de avaliação utilizadas na disciplina de Fundamentos de
+Programação: a avaliação contínua e a avaliação acumulativa. O objetivo foi compreender como
+cada modelo influencia o aprendizado e a percepção dos alunos. A pesquisa foi feita por meio de
+entrevistas com estudantes que vivenciaram as duas abordagens e com base em observações do
+autor enquanto monitor da disciplina. Os resultados mostram que a avaliação contínua estimula
+o engajamento e o estudo constante, mas pode causar sobrecarga. Já a acumulativa oferece mais
+flexibilidade, porém tende a concentrar o esforço nas vésperas das provas, o que pode prejudicar
+o aprendizado. Observou-se também que a inclusão de um trabalho final prático contribui para
+consolidar o conhecimento e integrar teoria e prática. Conclui-se que um modelo híbrido pode
+aproveitar os pontos positivos de ambos os métodos e reduzir seus efeitos negativos.
+Palavras-chave: Ensino; Metodologia; Programação; Avaliação.
+ODS: ODS 4 – Educação de Qualidade
+ABSTRACT
+This paper analyzes two assessment methodologies used in the Fundamentals of Programming
+course: continuous and accumulative evaluation. The goal was to understand how each model
+influences students’ learning and perception. The research was conducted through interviews
+with students who experienced both approaches, along with observations made by the author as a
+course teaching assistant. The results indicate that continuous evaluation promotes engagement
+and consistent study but may lead to overload. The accumulative model provides more flexibility
+but often concentrates efforts right before exams, which can hinder learning. It was also noted
+that including a practical final project helps consolidate knowledge and connect theory to practice.
+The study concludes that a hybrid model could combine the strengths of both approaches while
+minimizing their drawbacks.
+Keywords: Education; Methodology; Programming; Assessment.
+SDG: SDG 4 – Quality Education
+1 INTRODUÇÃO
+O processo de avaliação é uma parte essencial do ensino-aprendizagem, permitindo
+acompanhar o progresso dos estudantes e identificar as dificuldades encontradas ao longo da
+disciplina. O jeito que essa avaliação é conduzida pode influenciar diretamente na maneira como
+*rrodrigues@alu.ufc.com
+**sena@ufc.br
+2
+os alunos aprendem e se envolvem com o conteúdo. Por isso, a escolha do modelo de avaliação
+adotado por um professor é um aspecto importante a ser discutido.
+Cada professor utiliza uma sua metodologia de preferência, mas, em um contexto
+geral, pode-se generalizar em dois modelos diferentes de metodologia avaliativa: a avaliação de
+caráter contínuo e outra de caráter acumulativo. Cada uma dessas abordagens possui vantagens e
+desafios específicos.
+A disciplina de Fundamentos de Programação (FUP) é uma das primeiras que
+introduz o aluno à lógica e construção de algoritmos, geralmente apresentando desafios para
+estudantes iniciantes. Por isso, a forma de avaliação adotada é ainda mais importante para garantir
+a prática constante e o desenvolvimento do raciocínio lógico. Analisar como diferentes formas
+de avaliação impactam o desempenho e a percepção dos alunos pode ajudar a compreender quais
+estratégias contribuem melhor para o aprendizado em programação.
+Este estudo busca comparar as experiências dos alunos que cursaram a FUP sob os
+dois modelos avaliativos principais, por meio de entrevistas abertas. O objetivo é identificar
+quais aspectos de cada metodologia são mais eficazes e quais desafios se destacam, contribuindo
+para uma melhor compreensão do impacto dessas abordagens no aprendizado.
+2 DESENVOLVIMENTO
+Esta seção apresenta a fundamentação teórica, conceitos-base importantes para o
+decorrer da pesquisa.
+2.1 Contextualização Teórica
+Para entender melhor o tema dessa pesquisa, é importante saber o funcionamento as
+duas formas de avaliação que serão comparadas. Cada uma delas muda bastante como o aluno
+estuda, aprende e encara a disciplina. A seguir, temos a explicação de cada modelo.
+2.1.1 Avaliação Contínua:
+A avaliação contínua é baseada em várias atividades ao longo do semestre, como
+exercícios e provas menores e mais frequentes. Esse modelo busca acompanhar o progresso do
+aluno de forma gradual, permitindo que o aprendizado seja avaliado em diferentes momentos. O
+desempenho é construído aos poucos, e o aluno tem mais oportunidades de demonstrar evolução
+ao longo do tempo.
+2.1.2 Avaliação Acumulativa:
+Na avaliação acumulativa, o foco está em poucos momentos de verificação, geral-
+mente com provas de maior peso aplicadas em períodos específicos. O conteúdo é cobrado
+de forma mais concentrada, exigindo que o aluno revise e consolide o que aprendeu para um
+número menor de avaliações. Esse modelo tende a dar mais ênfase à síntese e ao resultado, com
+menos acompanhamento durante o processo de aprendizado.
+3 METODOLOGIA
+A pesquisa tem caráter qualitativo e foi realizada a partir de entrevistas com estu-
+dantes que cursaram a disciplina de Fundamentos de Programação em diferentes modelos de
+avaliação (contínuo e acumulativo). Foram selecionados alunos que vivenciaram cada formato,
+analisando suas percepções sobre o processo de ensino, as dificuldades e os resultados obtidos.
+3
+Além das entrevistas, também foram consideradas observações e percepções pessoais
+do autor, que atuou como monitor da disciplina em semestres anteriores. Essa vivência permitiu
+identificar padrões, dificuldades recorrentes e diferenças na forma como os alunos se relacionam
+com cada tipo de avaliação. As duas fontes, entrevistas e experiência prática foram analisadas de
+forma conjunta para apoiar a discussão dos resultados.
+4 RESULTADOS E DISCUSSÃO
+No total, foram realizadas 7 entrevistas, que trouxeram diferentes feedbacks sobre a
+disciplina de Fundamentos de Programação. Nesta seção, serão apresentados os resultados da
+pesquisa junto com a visão do monitor, destacando também pontos relevantes mencionados nas
+entrevistas.
+4.1 Metodologia Contínua
+4.1.1 Percepções Do Monitor
+Nessa metodologia, observa-se que os alunos são mais engajados e participativos,
+tirando dúvidas com frequência e mantendo um ritmo constante de estudo. Isso está relacionado
+à carga contínua de atividades e avaliações, que requer dedicação regular ao longo do semestre.
+Por um lado, esse formato favorece a fixação dos conteúdos de Fundamentos de Programação, já
+que o aluno pratica repetidamente a resolução de problemas de forma procedural. Por outro lado,
+o ritmo intenso pode gerar sobrecarga física e mental, especialmente para estudantes iniciantes
+que estão se adaptando à rotina acadêmica e às demais disciplinas do curso.
+4.1.2 Entrevistas
+As entrevistas indicaram que, embora a avaliação contínua contribua para um apren-
+dizado mais constante, ela também traz um nível maior de desgaste. Sobre os problemas
+enfrentados, alguns alunos relataram um tradeoff entre o tempo disponível e a quantidade de
+atividades e provas. Um deles, que fez 6 provas durante o semestre, comentou: "Foram demais,
+tanto em pontuação para passar na disciplina quanto em aprendizado. Como o tempo era curto
+entre uma prova e outra, tinha que fazer muita coisa."Outro mencionou: "Não foi um problema
+geral, mas coincidiu com provas de outras disciplinas, e aí ficou difícil."
+Entre os estudantes de semestres mais avançados, foi destacada a ausência de um
+trabalho final integrador, que gerou pequenas dificuldades em matérias posteriores. No entanto,
+eles afirmaram que, com o tempo e estudo adicional, conseguiram superar essas dificuldades
+sem maiores problemas. Um dos alunos afirmou: "Por mim, deveria ter tido um trabalho. Tive
+dificuldade para fazer aplicações maiores depois, mas com estudo dá para acompanhar tranquilo.
+Seria legal ter isso já em FUP."
+4.2 Metodologia Acumulativa
+4.2.1 Percepções Do Monitor
+Nesse modelo, a participação e o engajamento dos alunos tendem a ser menores, com
+a maioria procurando a monitoria apenas nas vésperas das provas. Como o ritmo da disciplina é
+mais espaçado, com listas de exercícios e poucas avaliações, além de um trabalho mais complexo
+ao final do semestre, muitos estudantes condensam o estudo para períodos próximos às provas ou
+adiantam as atividades para liberar tempo para outras matérias. Esse formato apresenta pontos
+positivos e negativos. Por um lado, a menor cobrança reduz o desgaste físico e mental durante o
+4
+semestre. Por outro, alunos com maiores dificuldades tendem a adotar a mesma estratégia de
+estudar somente próximo às provas, o que pode gerar lacunas de aprendizado difíceis de corrigir
+a curto prazo.
+4.2.2 Entrevistas
+As entrevistas mostraram que parte dos alunos, especialmente aqueles com mais
+dificuldades, se sentiram “enganados” pela aparente tranquilidade no início do semestre. Um
+relato comum foi: "Eu não tinha vontade de fazer as questões porque não ganhava nota. No
+começo, posterguei, mas depois que fui mal na primeira prova comecei a fazer algumas atividades.
+Ainda assim, sem muita vontade, porque não agregava na minha nota."
+Um ponto recorrente foi a presença do trabalho final: os alunos que tiveram essa
+atividade destacaram que o tempo disponível permitiu desenvolver projetos mais elaborados e
+bem feitos, tornando a experiência mais completa e integrada. Um deles comentou: "Na verdade,
+essa metodologia é o melhor tipo para FUP, justamente por ter trabalho."
+4.3 Análise De Resultados
+Com base nas entrevistas e nas observações como monitor, foi possível perceber
+diferenças claras entre os dois modelos de avaliação. Na metodologia contínua, o envolvimento
+dos alunos é maior, mas isso vem acompanhado de um desgaste maior ao longo do semestre.
+Já na metodologia acumulativa, a rotina é mais leve no início, o que traz uma
+sensação de tranquilidade e liberdade para os alunos. No entanto, essa mesma flexibilidade faz
+com que parte deles acumule conteúdo e acabe concentrando o estudo apenas perto das provas, o
+que reduz o aproveitamento.
+Essa diferença mostra que o ritmo imposto pela metodologia influencia diretamente
+o comportamento e a forma de estudar. Essa análise também mostra que nenhum dos modelos é
+completamente melhor que o outro e que ambos funcionam em contextos diferentes.
+Um ponto importante levantado em ambas as metodologias foi a importância de
+um trabalho final prático, que use os conhecimentos adquiridos na resolução de um problema
+simples (como desenvolver um jogo básico de palavras com arquivos). Esse tipo de atividade foi
+destacado como uma forma eficaz de consolidar o aprendizado, permitindo ao aluno conectar
+teoria e prática. Assim, é interessante considerar a inclusão desse elemento como parte padrão
+na disciplina de Fundamentos de Programação sempre que possível.
+5 CONSIDERAÇÕES FINAIS
+Percebe-se que a escolha da metodologia deve considerar o equilíbrio entre ritmo
+e profundidade. Uma proposta híbrida, com avaliações frequentes, mas também espaço para
+projetos práticos, poderia aproveitar o melhor dos dois modelos. Além disso, a experiência
+como monitor mostrou que o acompanhamento mais próximo dos alunos, independentemente da
+metodologia, faz grande diferença na aprendizagem e na confiança dos estudantes.
+Por fim, a pesquisa contribuiu para entender melhor como as formas de avaliação
+impactam o empenho e a motivação dos alunos em disciplinas introdutórias de programação, ser-
+vindo como conteúdo para futuras discussões sobre melhorias na condução da FUP e disciplinas
+semelhantes.
+APÊNDICE A - INSTRUMENTO DE COLETA DE DADOS
+5
+ROTEIRO DA ENTREVISTA
+As perguntas a seguir compõem o instrumento utilizado para coleta de dados na pesquisa sobre
+os modelos de avaliação na disciplina Fundamentos de Programação. As entrevistas foram
+realizadas de forma individual e teve caráter qualitativo.
+1. Qual modelo de avaliação você vivenciou em Fundamentos de Programação? (Contínuo ou
+Acumulativo)
+2. O modelo de avaliação adotado trouxe dificuldades para você? Quais?
+3. Durante a disciplina, você buscou fontes alternativas de apoio (como monitoria, internet,
+colegas, inteligência artificial, etc.)?
+4. Se pudesse sugerir melhorias na forma de avaliação, quais seriam?
+5. Houve regras ou acordos importantes estabelecidos na disciplina (por exemplo, restrições
+de uso de ferramentas como IA, limites de colaboração, prazos rígidos)? Como esses acordos
+impactaram sua experiência?
+Observação: As respostas serão utilizadas exclusivamente para fins acadêmicos, preservando a
+identidade dos participantes.

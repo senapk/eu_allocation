@@ -1,0 +1,410 @@
+ 
+ 
+ 
+PLATAFORMA VIRTUAL DE SUPORTE PARA ALFABETIZADORES: PROPOSTA 
+E AVALIAÇÃO DE USABILIDADE PARA O PROGRAMA BRASIL 
+ALFABETIZADO EM QUIXADÁ 
+ 
+Daysiane Gomes David 
+Monalisa Silva Bezerra 
+Tallyta Rodrigues da Costa 
+Vilton Paiva Lopes 
+Orientadora: Leonara de Medeiros Braz 
+ 
+RESUMO 
+O Brasil ainda enfrenta um alto índice de analfabetismo, o que motiva programas 
+como o Brasil Alfabetizado (PBA). Identifica-se a necessidade de um espaço virtual exclusivo 
+para os dez alfabetizadores do PBA em Quixadá (CE), atuando em áreas urbanas e rurais, 
+visando mitigar o isolamento profissional e a dispersão de materiais. A solução proposta é 
+uma plataforma de colaboração em ambiente virtual simples e acessível por e-mail pessoal, 
+contendo repositório de materiais, fórum de discussões e calendário integrado. O processo de 
+design foi cíclico e iterativo, buscando uma entrega de valor por meio de validações 
+periódicas. A metodologia inicial incluiu a coleta de dados por questionário online para 
+mapear o perfil dos usuários-alvo (experiência pedagógica variável, dupla ocupação, 
+oscilação na qualidade do acesso à internet e familiaridade tecnológica básica à avançada). 
+Em seguida, foi realizada a avaliação de usabilidade em um protótipo de alta fidelidade 
+(Figma), combinando a inspeção heurística e o Teste com Usuários (Avaliação por 
+Observação). A avaliação ocorreu no campo ambiente no qual o professor alfabetizador 
+realiza as suas aulas, com a execução de tarefas guiadas. Para a coleta de dados dos testes, 
+foram utilizadas gravações faciais e comportamentais, com duas câmeras e gravação de tela, 
+complementadas por uma discussão coletiva com as participantes. O trabalho reforça a 
+importância dos ciclos iterativos de testes para o refinamento contínuo do protótipo, focando 
+em melhorias de design como recomendações iniciais.  
+Palavras-chave: Interação Humano-Computador. Usabilidade. Programa Brasil Alfabetizado. 
+Plataforma de Colaboração. Educação de Jovens e Adultos. 
+ODS: Educação de qualidade (Objetivo 4). 
+ 
+ABSTRACT 
+Brazil still faces a high illiteracy rate, which motivates programs such as Brasil Alfabetizado 
+(PBA). A need was identified for a dedicated virtual space for the ten literacy instructors of 
+the PBA in Quixadá (CE), who work in both urban and rural areas, to mitigate professional 
+isolation and the dispersion of materials. The proposed solution is a simple virtual 
+collaboration platform, accessible via personal email accounts, featuring a materials 
+repository, discussion forum, and integrated calendar. The design process was iterative and 
+cyclical, aiming to deliver value through periodic validations. The initial methodology 
+ 
+ 
+included data collection via an online questionnaire to map the target users’ profiles (variable 
+teaching experience, dual occupations, fluctuating internet access quality, and technological 
+familiarity ranging from basic to advanced). Next, a usability evaluation was conducted on a 
+high-fidelity prototype (Figma), combining a heuristic evaluation and user testing 
+(observational evaluation). The evaluation took place in the field settings where the literacy 
+instructors teach, using guided tasks. Test data were collected through facial and behavioral 
+recordings (two cameras and screen capture) and were complemented by a group discussion 
+with the participants. The study underscores the importance of iterative testing cycles for 
+continuous 
+prototype 
+refinement 
+and 
+proposes 
+initial 
+design 
+improvements 
+as 
+recommendations. 
+Keywords: Human-Computer Interaction. Usability. Brazil Literate Program. Collaboration 
+Platform. Youth and Adult Education. 
+SDG: Quality education (Goal 4). 
+1. INTRODUÇÃO 
+O Programa Brasil Alfabetizado (PBA), criado em 2003, busca alfabetizar jovens e 
+adultos a partir dos 15 anos que não tiveram acesso à educação na idade apropriada. Esse 
+programa é relevante, considerando que o Brasil ainda possui 9,3 milhões de analfabetos. Em 
+Quixadá (CE), o PBA iniciou suas atividades em julho de 2025. O corpo docente é composto 
+por 10 alfabetizadores selecionados, que atuam de forma descentralizada na sede e nos 
+distritos rurais, utilizando espaços como escolas, associações e centros comunitários. 
+A estrutura descentralizada, com atuação autônoma de cada alfabetizador, gera um 
+problema central: a ausência de um canal virtual dedicado além de um grupo de WhatsApp. 
+Essa falta de um ambiente centralizado resulta em isolamento profissional, dificuldade na 
+troca organizada de materiais didáticos e desalinhamento pedagógico, o que pode 
+comprometer o desempenho coletivo e a qualidade das atividades de alfabetização. 
+Diante deste cenário, o objetivo deste trabalho é apresentar a proposta de uma 
+plataforma virtual para os alfabetizadores do PBA em Quixadá. A plataforma visa criar um 
+espaço permanente de diálogo, organizar o compartilhamento de materiais (planos de aula, 
+atividades) e informações institucionais (calendário, diretrizes), alinhando as práticas de 
+ensino e oferecendo suporte contínuo. 
+2. MÉTODO 
+O trabalho foi dividido em fases de coleta de dados e avaliação de usabilidade. 
+A coleta de dados teve como público-alvo os 10 alfabetizadores do PBA em Quixadá. 
+O método empregado foi um Questionário online estruturado com o objetivo de mapear o 
+perfil tecnológico e as expectativas dos alfabetizadores. O questionário, com perguntas de 
+múltipla escolha e abertas, abordou dados demográficos, perfil tecnológico, comunicação 
+atual, motivação e expectativas funcionais. 
+A análise dos dados revelou um perfil diversificado de usuários-alvo, predominante na 
+faixa etária adulta (25-54 anos). Seis em dez possuíam experiência pedagógica prévia, mas 
+quatro eram novatos na docência. Oito em dez atribuíram nota "4" ou "5" à importância de um 
+espaço virtual centralizado, confirmando a demanda por suporte e compartilhamento. A 
+familiaridade com tecnologia variou: metade com proficiência "intermediária" ou "avançada", 
+ 
+ 
+mas uma parcela significativa com habilidade "básica" ou "nenhuma experiência". A 
+conectividade também se mostrou oscilante, com três declarando internet rápida e estável, 
+mas três enfrentando conexões instáveis ou sem acesso regular em casa. Tais dados guiaram a 
+criação de personas e reforçaram a necessidade de uma solução mobile-first. 
+Após o entendimento do contexto e perfil dos usuários, foram realizadas atividades de 
+ideação, com criação de um protótipo de baixa e, posteriormente, de alta fidelidade, a fim de 
+validar se a solução proposta atende às necessidades dos usuários.  
+                           
+ 
+Figura 1 – Protótipo de baixa fidelidade da plataforma              Figura 2 – Protótipo de alta fidelidade (Figma) 
+Fonte: Elaborado pelos autores (2025)                                         Fonte: Elaborado pelos autores (2025) 
+ 
+2.1 Avaliação 
+Antes de realizar um teste de usabilidade com os usuários finais, a equipe do projeto 
+aplicou uma inspeção heurística no protótipo desenvolvido; a inspeção heurística é um 
+método de avaliação proposto por Nielsen, no qual especialistas em IHC analisam a interface 
+a fim de encontrar rupturas de usabilidade. A inspeção envolveu a aplicação das 10 heurísticas 
+de Nielsen ao protótipo. Os problemas identificados foram registrados e classificados por 
+severidade, variando de "cosmético" a "catastrófico". 
+Os principais problemas encontrados na fase de prototipação incluíram a 
+inconsistência no botão de fechar guia, com o uso alternado de seta e “X” (ícones), o que 
+gerou falta de padronização visual e funcional. Além disso, foram identificados menus não 
+funcionais e a ausência de uma função para remover post, limitando a autonomia do usuário. 
+Observou-se também que o feedback de confirmação era discreto e ficava oculto em 
+notificações, comprometendo a visibilidade do status do sistema. Outro ponto crítico foi a 
+ 
+ 
+falta de ajuda e documentação, dificultando a compreensão das funcionalidades. Por fim, 
+notou-se a ausência de mecanismos de correção de erros ou orientação para resolver falhas do 
+usuário, o que impacta negativamente a experiência de navegação. 
+A correção inicial priorizou a melhoria do feedback visual imediato, com foco na 
+heurística Visibilidade do status do sistema, por impactar diretamente a percepção de sucesso 
+das ações pelo usuário. 
+Após as correções identificadas na inspeção, foi realizado o Teste com Usuários. O 
+teste foi essencial para observar o fluxo de uso em um cenário real. Foi conduzido com três 
+alfabetizadoras do projeto. Esta amostra foi definida devido à limitação de acesso, visto que, 
+no momento da avaliação, o projeto contava com apenas três professoras ativas na região 
+central da cidade de Quixadá. As participantes possuíam perfis distintos de familiaridade 
+digital: uma com nível básico (acesso por smartphone), uma intermediária (usa computador e 
+celular) e uma avançada (confortável com múltiplas plataformas). 
+A avaliação foi realizada em campo, ambiente no qual o professor alfabetizador 
+realiza suas aulas, seguindo um protocolo que incluiu a execução de tarefas guiadas no 
+protótipo (como login, uso do fórum, download e preenchimento de formulário). Para a coleta 
+de dados, foram utilizadas: gravações faciais e comportamentais, o emprego de duas câmeras 
+e gravação de tela para registrar o fluxo de interação, as dúvidas e as reações das participantes 
+sem intervenção, aplicação de um questionário de satisfação ao final do teste e a realização de 
+discussões coletivas para capturar as impressões e sugestões abertas das alfabetizadoras. 
+3. RESULTADOS E DISCUSSÃO 
+ 
+A avaliação por observação mostrou resultados mistos quanto à experiência do 
+usuário. A percepção da facilidade de uso dividiu-se, com as classificações “Muito difícil” e 
+“Fácil” empatadas, ambas com 33,3% dos participantes; de forma semelhante, o nível de 
+satisfação fragmentou-se entre “Muito Satisfeito”, “Satisfeito” e “Neutro”, com 33,3% para 
+cada categoria. Essa divisão indica que o protótipo proporcionou experiências distintas para 
+os diferentes usuários, sem consenso claro sobre sua eficácia. Quanto à facilidade de 
+encontrar funcionalidades, a maioria dos participantes (69,7%) relatou que “encontrou 
+rapidamente” ferramentas como o fórum e o calendário, mas uma parcela relevante (30,3%) 
+afirmou que “demorou um pouco”, o que aponta para problemas de visibilidade e affordance. 
+A clareza do fluxo entre telas também foi instável, com a percepção dividindo-se igualmente 
+entre “Confuso”, “Claro” e “Muito Claro” (33,3% para cada). 
+ 
+A inconsistência observada nos dados quantitativos é corroborada pelos problemas 
+específicos de usabilidade identificados durante os testes por observação, que dificultaram a 
+conclusão de algumas tarefas. Foram verificados itens interativos de difícil acesso: os botões 
+superiores eram pequenos e muito próximos, o que causou dificuldade de clique e aumentou a 
+taxa de erros. Observou-se ainda baixa visibilidade de elementos: as tags na tela de 
+comentários exibiam texto ilegível, gerando confusão sobre suas funções (tags e filtros). Em 
+termos de compreensão e navegação, identificou-se a ausência de legendas nos ícones, o que 
+dificultou a identificação de suas funções, e o posicionamento do botão de escrever (para 
+adicionar novas postagens) abaixo do fórum, exigindo rolamento excessivo para que fosse 
+encontrado. 
+ 
+Com base nessa análise, foram propostas soluções de re-projeto alinhadas aos 
+problemas detectados. Para a navegação, recomenda-se atuar na barra superior, aumentando 
+ 
+ 
+os ícones e incluindo o botão de configurações do perfil. Quanto às tags e ícones, sugere-se 
+ampliar a área de clique, adotar um layout vertical para as tags e inserir legendas descritivas 
+nos ícones para melhorar a compreensão. Por fim, para aumentar a acessibilidade do botão de 
+escrever, propõe-se torná-lo flutuante e sempre visível ou, alternativamente, movê-lo para a 
+barra superior, reduzindo a necessidade de rolamento. 
+ 
+4. CONSIDERAÇÕES FINAIS 
+O projeto teve como objetivo desenvolver e avaliar um protótipo de plataforma virtual 
+voltada aos alfabetizadores do Programa Brasil Alfabetizado (PBA) em Quixadá, visando 
+oferecer um espaço digital que favorecesse a comunicação, a troca de materiais e a 
+colaboração entre os educadores. A proposta surgiu da necessidade identificada de um 
+ambiente centralizado e acessível, capaz de reduzir o isolamento profissional e apoiar as 
+práticas pedagógicas em contextos urbanos e rurais. A coleta de dados revelou um grupo 
+diverso, com diferentes níveis de experiência e familiaridade tecnológica, reforçando a 
+necessidade de uma solução simples, acessível e inclusiva, especialmente para diferentes 
+níveis de familiaridade tecnológica. A avaliação de usabilidade, por meio da Inspeção 
+Heurística e do Teste com Usuários, permitiu identificar falhas de consistência, navegação e 
+visibilidade do sistema, além de apontar melhorias no design e na organização dos elementos 
+da interface. As propostas de ajustes, como aumento de ícones, melhor posicionamento de 
+botões e legendas explicativas, visam tornar o uso mais intuitivo, principalmente para 
+usuários com pouca familiaridade tecnológica. Conclui-se que o protótipo demonstra bom 
+potencial e aceitação, destacando o valor dos testes iterativos para o aprimoramento contínuo.  
+Como trabalho futuro, pretende-se ampliar a amostra de participantes e testar a 
+plataforma em uso real, a fim de validar seu impacto na integração e no desempenho dos 
+alfabetizadores do PBA. Dessa forma, este trabalho representa um primeiro passo para o 
+desenvolvimento de uma solução tecnológica alinhada às necessidades reais dos 
+alfabetizadores do PBA. 
+REFERÊNCIAS 
+ 
+BRASIL. Ministério da Educação. Brasil Alfabetizado. Brasília, DF: MEC, [2024]. 
+Disponível em: https://www.gov.br/mec/pt-br/brasil-alfabetizado. Acesso em: 15 out. 2025.​
+​
+INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE). Coordenação de 
+Pesquisas por Amostra de Domicílios. Educação 2023: Pesquisa Nacional por Amostra de 
+Domicílios Contínua. Rio de Janeiro: IBGE, 2024. Disponível em: 
+https://biblioteca.ibge.gov.br/visualizacao/livros/liv102068_informativo.pdf. Acesso em: 15 
+out. 2025. 
+​
+NAÇÕES UNIDAS. Objetivos de Desenvolvimento Sustentável (ODS). Disponível em: 
+https://brasil.un.org/pt-br/sdgs. Acesso em: 15 out. 2025. 
+ 
+UNIVERSIDADE FEDERAL DO CEARÁ. Biblioteca Universitária. Guia de normalização 
+de trabalhos acadêmicos da Universidade Federal do Ceará. Fortaleza, 2013. 
+ 
+ 
+ 
+ 
+APÊNDICE A – INSTRUMENTO DE COLETA DE DADOS 
+ 
+ 
+ 
+QUESTIONÁRIO PARA COLETA DE DADOS DE PÚBLICO-ALVO 
+ 
+Dados Demográficos e Profissionais 
+2. Idade 
+ 
+( ) Menos de 25 anos 
+ 
+( ) 25 a 34 anos 
+ 
+( ) 35 a 44 anos 
+ 
+( ) 45 a 54 anos 
+ 
+( ) 55 anos ou mais 
+ 
+3. Nível de escolaridade 
+ 
+( ) Ensino Médio Completo 
+ 
+( ) Graduação Incompleta 
+ 
+( ) Graduação Completa 
+ 
+( ) Pós-Graduação / Mestrado / Doutorado 
+ 
+4. Tem experiência como professor? 
+ 
+( ) Não 
+ 
+( ) Sim. Menos de 1 ano 
+ 
+( ) Sim. 1 a 3 anos 
+ 
+( ) Sim. 4 a 6 anos 
+ 
+( ) Sim. Mais de 6 anos 
+ 
+5. Você exerce outra ocupação além da atuação no PBA (por exemplo, estudante, 
+comerciário, professor, etc.)? 
+ 
+( ) Sim 
+ 
+( ) Não, atuo apenas como alfabetizador no PBA 
+ 
+6. Se sim na pergunta 5, especifique área/ocupação principal: Empreendedora 
+ 
+Perfil Tecnológico 
+7. Quais dispositivos você usa regularmente para o trabalho? (pode marcar mais 
+de uma opção) 
+ 
+ 
+ 
+( ) Celular (smartphone) 
+ 
+( ) Computador (desktop ou notebook) 
+ 
+( ) Tablet 
+ 
+( ) Outro: _________________________ 
+ 
+8. Como você classificaria sua familiaridade com ferramentas online (e-mail, 
+WhatsApp, Google Drive, formulários online etc.)? 
+ 
+( ) Nenhuma experiência 
+ 
+( ) Básica (sei o essencial: enviar e-mail, baixar arquivos) 
+ 
+( ) Intermediária (crio documentos, organizo pastas, participo de grupos) 
+ 
+( ) Avançada (administro grupos, crio formulários, uso múltiplas plataformas) 
+ 
+9. Qual a qualidade do seu acesso à internet (velocidade/estabilidade)? 
+ 
+( ) Rápida e estável (uso diário sem interrupções) 
+ 
+( ) Razoável (instabilidade ocasional, mas uso para baixar/enviar arquivos) 
+ 
+( ) Lenta/intermitente (dificuldade para baixar arquivos ou videochamadas) 
+ 
+( ) Não possuo acesso regular à internet em casa (dependo de local público ou 
+apenas celular) 
+ 
+10. Você já utilizou alguma plataforma de ensino ou colaboração? 
+ 
+( ) Moodle 
+ 
+( ) Google Classroom 
+ 
+( ) Microsoft Teams 
+ 
+( ) Zoom 
+ 
+( ) Kahoot! 
+ 
+( ) Nunca utilizei 
+ 
+( ) Outro: _________________________ 
+ 
+Comunicação e Compartilhamento Atuais 
+11. Como você costuma obter orientações pedagógicas ou administrativas antes 
+do início das atividades? 
+ 
+ 
+ 
+( ) Reuniões presenciais esporádicas 
+ 
+( ) Grupos de WhatsApp ou Telegram 
+ 
+( ) E-mail institucional/pessoal 
+ 
+( ) Telefonemas diretos 
+ 
+( ) Outro: _________________________ 
+ 
+12. Com que frequência você acha necessário compartilhar dúvidas ou sugestões 
+com outros alfabetizadores? 
+ 
+( ) Várias vezes ao dia 
+ 
+( ) Uma vez ao dia 
+ 
+( ) Algumas vezes por semana 
+ 
+( ) Raramente (menos de uma vez por semana) 
+ 
+13. Em experiências profissionais passadas, como você avalia a sua facilidade em 
+manter contato com colegas para melhorar ou ajustar suas ações e planejamento? 
+ 
+( ) Muito fácil 
+ 
+( ) Fácil 
+ 
+( ) Difícil 
+ 
+( ) Muito difícil 
+ 
+( ) Nunca precisei entrar em contato 
+ 
+Expectativas e Necessidades no PBA 
+14. Descreva, em suas próprias palavras, qual é o seu principal motivo ou objetivo 
+ao atuar no Programa Brasil Alfabetizado. Ajudar e ensinar quem ainda não sabe ler e 
+escrever 
+ 
+15. Quais os principais desafios que você imagina enfrentar em seu período de 
+atuação no Programa? Ainda não começamos, então até agora, somente o desafio de iniciar as 
+atividades 
+ 
+16. Em uma escala de 1 a 5, quão importante é para você ter um espaço virtual 
+centralizado para compartilhar informações, dúvidas e dicas? 
+ 
+( ) 1 - Nada importante 
+ 
+( ) 2 - Pouco importante 
+ 
+ 
+ 
+( ) 3 - Tanto faz 
+ 
+( ) 4 - Importante 
+ 
+( ) 5 - Muito importante 
+ 
+17. Quais recursos abaixo você acredita que seriam essenciais para melhorar sua 
+rotina como alfabetizador? (Múltipla escolha, marque no máximo 2 opções) 
+ 
+( ) Fórum ou área de postagens para troca de perguntas e respostas 
+ 
+( ) Calendário compartilhado com datas de formações e prazos 
+ 
+( ) Canal de mensagens instantâneas para avisos urgentes 
+ 
+( ) Seção para postar e baixar documentos, vídeos, materiais pedagógicos, etc. 
+ 
+( ) Notificações automáticas (alertas de prazos ou eventos importantes) 
+ 
+18. Você se disponibilizaria para participar de uma entrevista presencial sobre este 
+tema? 
+ 
+( ) Sim, tenho disponibilidade 
+ 
+( ) Não, não tenho disponibilidade. 
+ 
+ 
+ 
+ 

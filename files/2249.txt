@@ -1,0 +1,181 @@
+APLICAÇÃO DE TÉCNICAS DE ALGORITMOS E ESTRUTURAS DE DADOS EM
+PROBLEMAS COMPETITIVOS
+Jose Nilson Bernardo Nunes Filho*
+David Sena Oliveira **
+Paulo Henrique de Macedo Araújo***
+RESUMO
+Este trabalho acadêmico tem como objetivo divulgar a Maratona de Programação Brasileira e
+apresentar uma questão da sua Primeira Fase, conhecida como fase regional, exemplificando
+a importância de técnicas de programação e estruturas de dados através da sua utilização na
+resolução do problema. Para essa questão, foi desenvolvido um algoritmo de Janela Deslizante
+que utiliza Árvore de Segmentos e Prefixo Acumulado e tem como complexidade O(n log2 n).
+Palavras-chave: algoritmos. maratona de programação. árvore de segmentos.
+ODS: 4 - Educação de Qualidade.
+ABSTRACT
+This academic work aims to promote the Brazilian Programming Marathon and present a problem
+from its First Phase, known as the regional round, illustrating the importance of programming
+techniques and data structures through their application in solving the problem. For this problem,
+a Sliding Window algorithm was developed using a Segment Tree and Prefix Sum, with a
+complexity of O(n log2 n).
+Keywords: algorithms. competitive programming. segment tree.
+SDG: 4 - Quality Education.
+1 INTRODUÇÃO
+(Programação, 2025)A Maratona de Programação reúne estudantes universitários de
+todo o Brasil para desenvolver habilidades de lógica, programação e colaboração, por meio da
+resolução de problemas em grupo. Participar e ter bons resultados em competições desse tipo
+são uma forma de o aluno mostrar competência e domínio de algoritmos, raciocínio lógico e
+disciplina no seu currículo. Organizada pela Sociedade Brasileira de Computação (SBC), ela
+é a principal via de acesso para estudantes brasileiros que desejam participar de competições
+internacionais, como o Mundial do ICPC (International Collegiate Programming Contest), a
+maior competição universitária de programação do mundo.
+A Primeira Fase da competição, conhecida como Fase Regional, é composta por
+treze questões de programação, rotuladas de A até M, que podem abordar qualquer conteúdo
+relacionado a técnicas de programação, estruturas de dados, geometria computacional, entre
+outros. Para exemplificar o tipo de conteúdo exigido para a solução dos problemas da maratona,
+nos tópicos seguintes, será apresentada a resolução da questão M da Fase Regional do ano
+de 2025, intitulada ‘Muralhas Reforçadas‘, bem como as estruturas de dados e técnicas de
+programação necessárias para resolvê-la.
+*nilsonde@alu.ufc.br
+**sena@ufc.br
+***phmacedoaraujo@ufc.br
+2
+2 MURALHAS REFORÇADAS
+Todos os problemas da Maratona de Programação são contextualizados. Alguns
+deles podem ser resumidos e transformados em um problema mais direto. Na questão M4, essa
+estratégia pode ser aplicada. A entrada da questão é formada por n e k ∈N com k ≤n. Logo
+em seguida, é dado n inteiros positivos. Seja a o vetor formado por esses inteiros, é possível
+fazer uma operação sobre esse vetor: é escolhida uma posição i que servirá como pivô. A partir
+dessa posição, será somado o valor k no elemento de a[i], k −1 na posição a[i −1], até que
+k = 0 ou i = 0. O objetivo da questão é encontrar o menor número do vetor que seja o maior
+possível depois de aplicar a operação em intervalos do vetor a de maneira eficiente.
+A resolução da questão ‘Muralhas Reforçadas‘ demanda o uso de duas estruturas de
+dados fundamentais: Árvore de Segmentos, Prefixo Acumulado. E uma técnica de programação,
+a Janela deslizante. Esses conteúdos não são vistos em uma grade curricular regular de cursos de
+computação. Apenas disciplinas especiais, como Tópicos especiais em Estruturas de Dados ou
+Programação Competitiva, os abordam.
+3 ESTRUTURAS DE DADOS
+Nos tópicos seguintes serão discutidas as estruturas de dados que modelam o pro-
+blema, com foco em como elas contribuem para otimizar o tempo de execução e reduzir a
+complexidade algorítmica.
+3.1 Árvore De Segmentos
+A árvore de segmentos é uma estrutura de dados eficiente para realizar operações
+sobre intervalos sobre um vetor de elementos. Seja a um vetor, ela permite que as consultas em
+um intervalo a[l...r], com 0 ≤l ≤r para soma, mínimo, máximo, xor, etc. Seu principal objetivo
+é permitir, com k sendo o tamanho do intervalo: Consultas em intervalos com complexidade
+O(log k) e atualizações de valores com complexidade O(log k).
+Nesse contexto, não será realizada a atualização de valores. A Árvore de Segmentos
+não permite adicionar ou remover elementos, sendo necessária a reconstrução, caso necessário.
+A estrutura é implementada de forma lógica, ou seja, a árvore é representada dentro de um vetor
+unidimensional, aproveitando a relação entre os índices para simular a hierarquia de nós.
+3.1.1 Construindo Uma Árvore De Segmentos
+A Árvore de Segmentos é construída em um vetor unidimensional à parte do vetor
+original. É usada a técnica de Divisão e Conquista, onde as folhas da estrutura são os elementos
+do vetor original. A operação de soma será utilizada como exemplo ilustrativo para demonstrar a
+construção da Árvore de Segmentos. Seja S o vetor da Árvore de Segmentos. No elemento S[1]
+está armazenada a soma do intervalo a[l..r], sendo ele a raiz da árvore. Em seguida, é dada a
+principal propriedade da Árvore de Segmentos.
+Propriedade 1 (Halim; Halim, 2013) Seja i uma posição do nó da estrutura. Se S[i] guarda
+a informação da soma do intervalo a[r..s] com 0 ≤r ≤s, então S[2 × i] e S[2 × i + 1]
+guardam as informações das somas dos intervalos a[r..m] e a[m + 1..s], respectivamente, com
+m = ⌊(s + r)/2⌋.
+4https://codeforces.com/gym/106073/problem/M
+3
+Primeiro, é dividido o vetor ao meio em dois intervalos. Logo após, esses intervalos
+são divididos em dois intervalos, até que r = l. Quando r = l, significa que os intervalos l e r
+representam uma folha e o processo de divisão acabou. Para o processo de conquista, é usado o
+índice v para representar os nós da árvore. Todo pai de v é o resultado da soma entre v e seu
+irmão, sendo representado por v + 1. Assim, o pai de v e v + 1 é o nó que está no índice ⌊v
+2⌋.
+O processo de consulta segue lógica análoga à construção da estrutura. A partir da
+raiz, são verificados os intervalos e calculados os intervalos dos nós seguintes. Se os intervalos
+atuais que estão sendo verificados forem incompatíveis com o intervalo requerido, o algoritmo
+retorna uma operação neutra - como o número zero, no caso da soma. Caso contrário, se o
+intervalo desejado estiver dentro do intervalo atual, o valor do nó é retornado. Dessa forma, é
+possível realizar operações mais rápidas utilizando os intervalos pré-calculados.
+3.2 Prefixo Acumulado
+Outra estrutura de dados amplamente utilizada para otimizar consultas sobre vetores
+é o Prefixo Acumulado, que realiza operações pré-computadas sobre os elementos, permitindo
+consultas subsequentes de forma eficiente. Nessa estrutura, os valores são armazenados em
+um vetor. Seja P o vetor de Prefixo Acumulado e i ≥1 uma posição, o valor que está na
+posição P[i] é o valor da operação feita com P[i −1] e a[i]. O Prefixo Acumulado é eficaz em
+operações que admitem cancelamento, como soma e multiplicação, cujos inversos - a subtração e
+a divisão, respectivamente - permitem recuperar o valor de um intervalo específico. Dessa forma,
+ao realizar uma consulta no intervalo [a, b], é necessário apenas fazer a operação inversa em P
+com P[a −1] e P[b], restando somente o resultado do intervalo requerido.
+4 SOLUÇÃO
+Para a solução, usa-se a técnica de Janela Deslizante para formar todos os intervalos
+possíveis de a. Sem a Janela Deslizante, encontrar todos os intervalos de maneira eficiente torna-
+se uma tarefa complexa. A Janela Deslizante é feita em um intervalo [l, r] em que r −l + 1 ≤k,
+onde r aumenta a janela e l diminui caso o limite seja atingido. Para cada janela, é preciso
+encontrar três valores: o menor valor de a no intervalo [0, l −1]; o menor valor no intervalo [l, r];
+o menor valor no intervalo [r + 1, n −1]. Dessa forma, será possível encontrar o menor valor
+de a e comparar com todas as outras janelas de intervalos. Encontrar o valor mínimo de a nos
+intervalos da esquerda e direita é simples, basta apenas construir um Prefixo e Sufixo Acumulado
+de mínimos, onde P[i] guardará a informação do menor elemento de [0, i] e F[i], sendo F o vetor
+de Sufixo Acumulado, a informação do menor elemento de [i, n −1]. Entretanto, no intervalo
+[l, r], a ordem das relações se altera em função das somas que ocorrem nesses elementos.
+4.1 Somando A[i] + i
+No intervalo da janela, a fim de evitar buscas lineares de tamanho r−l+1, propõe-se
+a criação de um vetor auxiliar para encontrar qual o menor elemento depois que a operação é
+feita. Ao criar um vetor auxiliar b, onde cada elemento b[i] = a[i] + i com i variando de 0 até
+n −1, é feito com que mesmo após a operação ser feita no intervalo [l, r] de a, o menor elemento
+de a está na mesma posição do menor elemento do intervalo [l, r] de b. Seja a[i] um elemento de
+a depois da operação, seu valor é dado por a[i] = a[i] + k −(r −i) = a[i] + k −r + i. Perceba
+que a[i] + i é exatamente o valor de b[i]. Como k −r é constante em todo o intervalo, a ordem
+relativa de a após aplicada a operação e b não muda.
+4
+4.2 Janelas De Intervalos
+Considerando as estruturas de dados citadas anteriormente, a solução pode ser
+estruturada da seguinte forma: para cada janela é criada, obtém-se o menor valor do vetor. A
+janela deslizante é inicializada com tamanho unitário e expandida progressivamente até o limite
+imposto por k. Como a árvore de segmentos retorna a posição do menor valor de b, que também
+é o menor valor de a após a operação, é necessário realizar o cálculo dito anteriormente de
+a[i] = k −(r −i), sendo i a posição que S retorna.
+4.3 Complexidade
+A análise de complexidade final pode ser feita considerando separadamente a com-
+plexidade da janela deslizante e das consultas realizadas sobre os dados. A janela deslizante
+possui complexidade O(n), pois percorre o vetor inteiro uma única vez, mantendo um intervalo
+de tamanho limitado por k. Isso significa que, mesmo que o tamanho da janela varie, cada
+elemento do vetor entra e sai da janela no máximo uma vez, garantindo uma eficiência linear.
+As consultas em prefixo e sufixo têm complexidade O(1), e a consulta da árvore de segmentos,
+O(log2 r −l + 1) ≤O(log2 n). Dessa forma, a complexidade do problema é O(n log2 n).
+5 DISCUSSÃO TEÓRICA E COMPARATIVA
+Do ponto de vista teórico, a Árvore de Segmentos se destaca por sua versatilidade
+em consultas sobre intervalos, sendo amplamente utilizada em problemas de programação com-
+petitiva que envolvem operações de máximos, mínimos, ou até mesmo modelagem para outros
+problemas. Outra abordagem, como Sparse Table poderia ser considerada, já que atualizações
+não foram feitas. Entretanto, ela possui limitações que vão além de mínimos e máximos, sendo
+menos flexível que a Árvore de Segmentos.
+Normalmente, Prefixo Acumulado não é usado para operações de máximos e míni-
+mos. Nesse problema, não foi necessário usar uma operação de cancelamento, que não seria
+possível já que máximos e mínimos não se cancelam. Com isso, o Prefixo Acumulado foi
+adaptado de forma que aumentasse a eficiência das consultas.
+A Janela Deslizante é uma estratégia para resolver problemas que envolvem subin-
+tervalos. Sua aplicação permite diminuir a complexidade e simplificar problemas nos quais a
+abordagem ingênua exigiria múltiplas iterações e cálculos desnecessários. Na questão resolvida,
+os intervalos eram limitados por k. Porém, mesmo que os intervalos não tivessem limitações, a
+Janela Deslizante permitiria realizar as operações de maneira eficiente, com o auxílio de outras
+estruturas de dados e técnicas de programação.
+6 CONSIDERAÇÕES FINAIS
+Há outras formas de resolver o problema, mas todas elas têm no mínimo comple-
+xidade O(n log2 n). A complexidade de espaço não foi discutida, uma vez que, em nenhum
+momento do algoritmo, a alocação de espaço era significativa no contexto do problema. A solu-
+ção5 foi submetida e aceita, com tempo de execução de 93 ms limite 500ms e uso de memória de
+100 kilobytes limite 1024 megabytes na linguaguem c++.
+Embora a programação competitiva não seja aplicada diretamente na maioria das
+funções do mercado de trabalho, seu estudo oferece ganhos significativos na formação do
+5github.com/denilsonbn/.../muralhas-reforcadas.cpp
+5
+raciocínio lógico e na capacidade de resolver problemas complexos de forma eficiente. A prática
+desenvolve domínio sobre estruturas de dados e algoritmos avançados, aprimora a análise de
+eficiência e estimula o pensamento matemático e abstrato. Além disso, fortalece a agilidade na
+tomada de decisões sob restrição de tempo e prepara o estudante para desafios técnicos mais
+sofisticados, como entrevistas em grandes empresas de tecnologia ou o desenvolvimento de
+soluções otimizadas em contextos reais.
+Podemos adicionar que bons resultados em competições são um grande diferencial
+competitivo para conseguir boas vagas de trabalho.
+REFERÊNCIAS
+HALIM, Steven; HALIM, Felix. Competitive Programming 3. 3rd. Raleigh, NC: Lulu
+Publishing, 2013.
+PROGRAMAÇÃO, Maratona SBC de. Sobre. [S. l.: s. n.], 2025. Disponível em
+https://maratona.sbc.org.br/sobre/index.html.

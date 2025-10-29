@@ -1,0 +1,56 @@
+INTEGRAÇÃO UNIVERSIDADE-COMUNIDADE: UMA EXPERIÊNCIA DE
+EXTENSÃO PARA APRESENTAÇÃO DO CURSO DE ENGENHARIA DE
+SOFTWARE DO CAMPUS QUIXADÁ DA UFC
+Pâmella Kyrla de Sousa Neco, Davi Sousa Facundo, Maria Beatriz Ribeiro de Castro,
+Lizandra Mara de Souza Pinheiro, Jeferson Kenedy Morais Vieira
+pamellakyrlatech@gmail.com, davifacundo@alu.ufc.br, becastroribeirode@gmail.com,
+lizandra.pinheiro@alu.ufc.br, jefersonkenedy@ufc.br
+RESUMO
+O projeto de extensão "Apoio à Coordenação do Curso", desenvolvido na Universidade Federal
+do Ceará (UFC), Campus Quixadá, buscou promover a interação entre o conhecimento aca-
+dêmico e a comunidade externa. Nosso objetivo principal foi concretizar o pilar da extensão
+universitária: levar o aprendizado da universidade para a comunidade. Para isso, realizamos
+uma atividade prática focada em engajar alunos ingressantes do curso de Engenharia de Soft-
+ware no processo de disseminação do conhecimento sobre o próprio curso, apresentando-o à
+sociedade. A fundamentação teórica que embasou esta atividade reside na concepção da ex-
+tensão universitária como um processo que articula a universidade com a sociedade em suas
+múltiplas dimensões. A extensão é vista não como um mero serviço prestado pela academia,
+mas como uma via de mão dupla para a construção dialógica do conhecimento, onde a uni-
+versidade aprende com a comunidade tanto quanto ensina. Para tanto, os estudantes foram
+organizados em 8 equipes, cada qual com a responsabilidade de planejar e executar uma apre-
+sentação em slides para divulgar o curso de Engenharia de Software em uma escola de ensino
+médio da cidade de Quixadá. A metodologia adotada previu etapas claras de acompanhamento
+e validação: inicialmente, cada equipe planejou sua apresentação e selecionou uma turma de
+ensino médio de uma escola local. Em seguida, cada grupo foi orientado por um dos quatro
+bolsistas do projeto em reuniões individuais para validar as ideias e garantir que estivessem
+alinhadas com os objetivos. Posteriormente, os grupos se reuniram com o professor orientador
+para refinar o planejamento, definindo detalhes como a estrutura dos slides e a divisão das
+falas. A fase final da atividade consistiu na realização das apresentações para as turmas de
+ensino médio selecionadas, seguida pela elaboração de um relatório detalhado a ser entregue
+ao professor. As apresentações abordaram temas cruciais como a estrutura da universidade,
+a grade curricular do curso, as diversas áreas de atuação profissional, projetos e iniciativas
+da UFC, além de clubes estudantis e a empresa júnior. O projeto, desenvolvido entre 30 de
+maio e 26 de junho, resultou na visita a 8 escolas. Essa iniciativa não apenas capacitou os
+alunos ingressantes a comunicarem de forma eficaz o conteúdo e as oportunidades oferecidas
+pelo curso de Engenharia de Software, mas também fortaleceu os laços entre a UFC e a co-
+munidade escolar, evidenciando o papel transformador da extensão universitária no processo
+de democratização do acesso ao conhecimento. Para os alunos ingressantes, a atividade serviu
+como um laboratório prático de desenvolvimento de habilidades essenciais que vão além do
+conteúdo técnico da Engenharia de Software: eles aprimoraram sua capacidade de comunica-
+ção, argumentação, trabalho em equipe e autogestão, competências cruciais para seu sucesso
+acadêmico e profissional futuro. A pesquisa de avaliação com os alunos revelou um impacto
+significativo: de um total de 137 respostas coletadas, 69% indicaram que a apresentação ajudou
+a entender "muito melhor"o que é Engenharia de Software, e 58% responderam que entendem
+"um pouco melhor". Apenas uma pequena parcela de 2,9% relatou ainda ter dúvidas sobre o
+curso, evidenciando o sucesso na disseminação do conhecimento. A receptividade positiva dos
+alunos avaliados, que destacaram a clareza e o engajamento das apresentações, valida o impacto
+educacional e de divulgação alcançado. Para a comunidade escolar, o projeto democratizou o
+acesso à informação sobre o ensino superior, desmistificando a universidade e inspirando jovens
+estudantes a vislumbrarem um futuro na área de tecnologia, possivelmente na própria UFC
+Quixadá. Em suma, o projeto não apenas cumpriu seu objetivo imediato de divulgar o curso,
+mas também gerou efeitos multiplicadores ao capacitar futuros profissionais para a divulgação
+científica e ao fortalecer a percepção da universidade como um agente de transformação social
+e educacional na região.
+Palavras-chave: Extensão universitária. Engenharia de Software. Divulgação científica. Co-
+munidade escolar. Formação acadêmica.
+ODS: ODS 4 - Educação de Qualidade.

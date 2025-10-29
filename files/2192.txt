@@ -1,0 +1,108 @@
+DESENVOLVIMENTO DE UM SISTEMA PARA O GERENCIAMENTO DE
+RESÍDUOS SÓLIDOS
+Maria Sofia Jeronimo de Lima*
+Carlos Igor Ramos Bandeira**
+Francisco Helder Candido dos Santos Filho***
+Paulo Armando Cavalcante Aguilar†
+RESUMO
+O presente artigo traz o desenvolvimento de uma solução para o problema do gerenciamento
+de resíduos sólidos para diferentes instituições. O objetivo desse trabalho foi mostrar um
+sistema web voltado ao controle e registro de resíduos, com funcionalidades como o cadastro,
+monitoramento e geração de relatórios. O desenvolvimento se deu a partir da coleta de requisitos
+com as instituições interessadas, visando entender as necessidades que o sistema deve cumprir.
+Atualmente, o sistema está em contínua fase de aprimoramento, com previsão de integração de
+novas funcionalidades. Espera-se que o projeto contribua para a eficiência dentro do processo de
+gerenciamento de resíduos dentro da universidade e do município de Quixadá.
+Palavras-chave:
+Gerenciamento de Resíduos. Desenvolvimento Web. Desenvolvimento
+Sustentável. Reciclagem.
+ODS: Cidades e Comunidades Sustentáveis.
+ABSTRACT
+This article presents the development of a solution to the problem of solid waste management in
+different institutions. The main objective of this work is to introduce a web-based system designed
+for the control and recording of waste, featuring functionalities such as registration, monitoring,
+and report generation. The development process was based on requirements gathering with
+the participating institutions, aiming to understand the specific needs the system should meet.
+Currently, the system is in a continuous improvement phase, with new functionalities planned
+for future integration. It is expected that the project will contribute to greater efficiency in the
+waste management process within the university and the municipality of
+Keywords: Waste Management. Web Development. Sustainable Development. Recycling.
+SDG: Sustainable Cities and Communities
+1 INTRODUÇÃO
+O gerenciamento de resíduos é um desafio presente em áreas urbanas e instituições
+públicas, com demandas para soluções inovadoras. A partir de leis como a Política Estadual de
+Resíduos Sólidos (CEARÁ, 2001) e a Política Federal de Resíduos Sólidos (BRASIL, 2010),
+surge a necessidade de aplicações tecnológicas para o gerenciamento de resíduos.
+Nesse contexto, será apresentado o projeto Smart Recycle, um projeto de extensão
+da Universidade Federal do Ceará, que busca o desenvolvimento de uma aplicação para realizar
+o gerenciamento inteligente de resíduos sólidos para diferentes instituições.
+*msofia.lima@alu.ufc.br
+**carlosigor@ufc.br
+***helderhdw@ufc.br
+†pauloaguilar@ufc.br
+2
+2 DESENVOLVIMENTO
+A partir do problema do gerenciamento de resíduos, iniciamos o desenvolvimento de
+um sistema online para a realização do gerenciamento de resíduos, com o objetivo de otimizar o
+controle e acompanhamento dos materiais coletados.
+Incialmente, as instituições consideradas para a elicitação de requisitos foram a
+Associação de Catadores de Quixadá e o Consórcio Público de Reciclagem, para entender as
+suas rotinas, necessidades e desafios, porém, no ano de 2025, incluímos a Secretaria do Meio
+Ambiente para a compreensão e desenvolvimento de novos requisitos, além da obtenção de
+feedbacks sobre as funcionalidades já desenvolvidas.
+A partir dos dados coletados, pudemos obter um melhor direcionamento para o
+desenvolvimento do sistema, garantindo um maior alinhamento com as necessidades reais dos
+stakeholders, construindo uma base sólida para as próximas fases do projeto.
+3 ARTEFATOS PRODUZIDOS E ESTADO ATUAL DO SISTEMA
+Atualmente, o sistema encontra-se hospedado na plataforma de nuvem gratuita
+Render5, com funcionalidades voltadas para o gerenciamento de resíduos, como listagem e
+controle de quantidades, além da geração de relatórios sobre os dados registrados.
+3.1 Interface Da Loja
+No momento, a interface de loja está em processo de implementação, contando
+com dados placeholder que ppermitem que o usuário possa ter uma prévia da interação, como
+é mostrado na figura 1. Futuramente, esta seção será aprimorada, permitindo buscas mais
+detalhadas e um processo de compra real, similar a outros aplicativos de marketplace.
+Figura 1 — Seção de loja
+Fonte: Elaborado pela autora
+5https://render.com/
+3
+3.2 Dashboard De Gerenciamento Do Sistema
+O sistema desenvolvido conta com um Dashboard de gerenciamento, por onde o
+usuário pode ter acesso às funcionalidades implementadas, de modo a obter uma experiência de
+uso simples e organizada.
+Figura 2 — Dashboard
+Fonte: Elaborado pela autora
+3.2.1 Tabela De Gerenciamento De Resíduos
+Para a realização do gerenciamento de resíduos, o usuário deve acessar a aba “Re-
+síduos”, disponível na página inicial do Dashboard. Nessa seção, é possível visualizar uma
+lista com todos os resíduos cadastrados, além de permitir a visualização de detalhes, edição e
+exclusão das informações registradas, como é mostrado na figura 3.
+Figura 3 — Tabela de resíduos
+Fonte: Elaborado pela autora
+4
+Com essa tabela, o usuário também terá a opção de exportar os dados para uma
+planilha do Excel, uma vez que, conforme o modelo de trabalho dos stakeholders, o uso desse
+formato tradicional mostrou-se essencial.
+3.2.2 Painel De Relatórios
+Atualmente, o sistema dispõe de um painel de relatórios simples, com gráficos que
+permitem uma melhor visualização dos dados registrados. Futuramente, esta seção deverá
+permitir uma visualização personalizada dos dados, incluindo filtros e informações detalhadas
+sobre os registros, proporcionando um acompanhamento mais aprofundado e flexível.
+Figura 4 — Relatórios
+Fonte: Elaborado pela autora
+4 CONSIDERAÇÕES FINAIS
+Atualmente, o projeto se encontra em desenvolvimento, com a previsão de novas
+funcionalidades e integrações a serem incluídas em futuras versões. Entre as funcionalidades
+planejadas, destacam-se a implementação de um processo de gamificação voltado aos compra-
+dores de resíduos, a introdução de visualizações personalizadas de dados, a inclusão de uma
+funcionalidade de chat e o aprimoramento do sistema de compra e venda de resíduos. Essas
+melhorias refletem o compromisso dos bolsistas em oferecer uma solução cada vez mais completa
+e alinhada às necessidades dos usuários e das instituições parceiras.
+5
+REFERÊNCIAS
+BRASIL. Lei Federal n. 12.305, de 2 de Agosto de 2010. [S. l.: s. n.], 2010. Disponível em:
+https://www.planalto.gov.br/ccivil_03/_ato2007-
+2010/2010/lei/l12305.html.
+CEARÁ. Lei Estadual n. 13.103, de 24 de Janeiro de 2001. [S. l.: s. n.], 2001. Disponível em:
+https://www.cidades.ce.gov.br/politica-estadual-de-residuos-
+solidos/.

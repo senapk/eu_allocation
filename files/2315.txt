@@ -1,0 +1,251 @@
+ANÁLISE EXPERIMENTAL DO CONTROLE PWM DE MOTOR BLDC E A
+INFLUÊNCIA DE CARGAS ESTÁTICAS NA CORRENTE CONSUMIDA
+Davyd Pinheiro Jacinto*
+Leandro Rodrigues da Silva Junior**
+Antonio Joel Ramiro De Castro***
+Thiago Werlley Bandeira da Silva (Orientador)†
+RESUMO
+Este trabalho estuda os motores brushless com ímãs permanentes no rotor e fluxo não senoidal, os
+chamados motores Brushless DC (BLDC). Este artigo apresenta um breve histórico sobre a des-
+coberta e os estudos desses motores, seus princípios de funcionamento, principais configurações
+e estratégias de controle. Também será abordado como o motor pode ser controlado por meio de
+um microcontrolador (BeagleBone Black), além de uma explicação das suas funcionalidades.
+Palavras-chave: BLDC. Motor Brushless. BeagleBone Black. Controle de Motor.
+ODS: Indústria, Inovação e Infraestrutura (Foco em tecnologia de motores e sistemas de
+controle).
+ABSTRACT
+This paper studies brushless motors with permanent magnets in the rotor and non-sinusoidal flux,
+known as Brushless DC (BLDC) motors. This article presents a brief history of the discovery and
+studies of these motors, their operating principles, main configurations, and control strategies. It
+will also cover how the motor can be controlled using a microcontroller (BeagleBone Black), as
+well as an explanation of its functionalities.
+Keywords: BLDC. Brushless Motor. BeagleBone Black. Motor Control.
+SDG: Industry, Innovation and Infrastructure
+1 INTRODUÇÃO
+O desenvolvimento dos motores de ímãs permanentes sem escovas (Brushless DC,
+BLDC) marcou uma transição importante na engenharia, impulsionada pela busca por maior
+eficiência, confiabilidade e durabilidade (Fracaro; Matos, 2017; Airbus, 2025). A comutação
+eletrônica elimina escovas e comutadores, reduzindo falhas de manutenção e melhorando o
+desempenho dinâmico, com menor inércia e maior densidade de fluxo magnético (Festo, 2025).
+Este trabalho apresenta o estudo teórico e prático do controle de motores BLDC de
+pequeno porte, utilizando o modelo DF0922512SEUN — típico fan de CPU — e a plataforma
+BeagleBone Black (BBB) como sistema de controle, visando consolidar os conceitos de eletro-
+magnetismo, eletrônica de potência e programação embarcada (Ervilha, 2018; Tristão; Barbosa,
+2018).
+*davyd@email.com
+**leandro@email.com
+***coautor@email.com
+†orientador@email.com
+2
+2 DESENVOLVIMENTO
+2.1 Principios Gerais Do Motor
+Motores convertem energia elétrica em energia mecânica utilizando princípios ele-
+tromagnéticos. O método de conversão é, em essência, o mesmo em todos os tipos de motores
+elétricos. A interação entre campos magnéticos gera uma força capaz de produzir movimento ro-
+tacional. Nos motores brushless, esse processo ocorre de forma mais eficiente devido à ausência
+de escovas e à utilização de ímãs permanentes no rotor, o que reduz perdas por atrito e aumenta
+a confiabilidade do sistema.
+2.1.1 Força Magnética E Regra Da Mão Direita
+Polos magnéticos geram linhas invisíveis de força que fluem do polo norte para o
+polo sul, como mostrado na Figura 1. Quando polos magnéticos opostos se aproximam, ocorre
+uma força de atração. Por outro lado, polos de mesmo tipo se repelem, gerando uma força
+repulsiva.
+(a)
+(b)
+Figura 1 — Linhas de campo magnético entre polos. (a) Atração entre polos opostos; (b) Repulsão entre polos
+iguais.
+A regra da mão direita ajuda a determinar a direção da força induzida, o procedimento
+inicia-se estendendo a mão direita com os quatro dedos e o polegar no mesmo plano, com a
+palma voltada para o polo norte do campo magnético externo e o polegar apontando na direção da
+velocidade v. Os quatro dedos apontam na direção da força eletromotriz induzida. A magnitude
+da força eletromotriz induzida é dada pela equação (1).
+E = B · L · v · sin(θ)
+(1)
+onde E é a força eletromotriz induzida (V ), B é a intensidade do campo magnético (T), L é o
+comprimento do condutor (m), v é a velocidade do condutor (m/s), e θ é o ângulo entre B e L
+(rad).
+Considerando que o motor gira com velocidade angular ω (rad/s) e que há N voltas
+na bobina, a força eletromotriz total, conforme a equação (2).
+E = 2 · B · L · v · N = 2 · B · L · ω · r · N = KE · ω
+(2)
+onde ω é a velocidade angular (rad/s), r é o raio interno do motor (m), e KE = 2 · r · B · L · N
+é a constante da força eletromotriz.
+3
+2.2 Estator
+Existem três classificações principais de motores BLDC: monofásico, bifásico e
+trifásico. Nesta discussão, assume-se que o estator de cada tipo possui o mesmo número de
+enrolamentos. Os motores monofásicos e trifásicos são os mais utilizados na prática. A Figura 2
+apresenta a seção transversal simplificada de um motor BLDC monofásico e trifásico. O rotor é
+composto por ímãs permanentes que formam dois pares de polos magnéticos e envolve o estator,
+que contém os enrolamentos.
+(a)
+(b)
+Figura 2 — Seção transversal simplificada de motores BLDC. (a) monofásico e (b) trifásico.
+Um motor monofásico possui um único enrolamento no estator — enrolado no
+sentido horário ou anti-horário ao longo de cada braço do estator — para produzir quatro polos
+magnéticos, conforme ilustrado na Figura 4(a). Em comparação, um motor trifásico possui três
+enrolamentos, como mostrado na Figura 4(b). Cada fase é energizada sequencialmente para
+promover o movimento rotacional do rotor.
+A estrutura típica de um motor BLDC é mostrada na Figura 3. A realimentação
+geralmente é obtida por meio de sensores Hall ou de um encoder rotativo acoplado ao eixo do
+rotor. Os enrolamentos do estator trabalham em conjunto com ímãs permanentes no rotor para
+gerar uma densidade de fluxo magnético quase uniforme no entreferro.
+Figura 3 — Estrutura básica de um motor Brushless DC (BLDC).
+3 METODOLOGIA
+A metodologia adotada neste trabalho é simples e direta. Para controlar o CPU-fan:
+inicializamos o sistema operacional da placa e, a partir do terminal, definimos as variáveis res-
+4
+ponsáveis pelo controle dos pinos de PWM, realizando o acionamento diretamente no ambiente
+do sistema operacional. A ponte H é utilizada para conectar o motor de 12 V do CPU fan a
+uma fonte de alimentação, permitindo o controle da velocidade do motor por meio de sinais de
+controle provenientes da BBB, sem risco de danos à placa. A Figura 4 ilustra a ponte H com a
+descrição de suas conexões entre o motor e a BBB.
+Figura 4 — Diagrama motor, ponte H e BBB
+3.1 Período E Duty Cycle No Sinal PWM
+Basicamente, em um sinal PWM (Modulação por Largura de Pulso), o período
+corresponde ao tempo total de um ciclo completo. O duty cycle é a fração do período em que o
+sinal permanece em nível alto. Variando o valor do duty cycle, podemos gerar sinais que ficam
+mais ou menos tempo em nível alto. Aplicado a um motor (como no nosso caso), essa variação
+permite controlar a velocidade de rotação, pois quanto maior o duty cycle, maior será a potência
+média entregue ao motor, aumentando sua velocidade.
+4 EXPERIMENTOS E RESULTADOS
+A Tabela 1 confirma a eficácia do controle PWM na modulação da potência, eviden-
+ciando a relação direta entre o aumento do Duty Cycle e a corrente (I) em ambas as inclinações
+(0◦e 90◦). Observa-se que o motor na posição “Em Pé” (90◦) consome mais corrente devido à
+maior carga gravitacional. Assim, a corrente mostra-se proporcional ao Duty Cycle e à influência
+trigonométrica do ângulo (θ), e inversamente proporcional ao Período (P), conforme:
+I ≈K × f(θ) × Dc
+P
+(3)
+onde as variáveis I, K, f(θ), Dc e P representam, respectivamente, a intensidade da corrente, a
+constante de proporcionalidade, a função do ângulo, o Duty Cycle e o período.
+5 CONSIDERAÇÕES FINAIS
+Conclui-se que o trabalho atingiu seu objetivo ao demonstrar o controle prático
+do motor BLDC de pequeno porte usando o sinal PWM gerado pela BeagleBone Black. Os
+experimentos confirmaram que a corrente consumida é diretamente proporcional ao Duty Cycle
+e inversamente proporcional ao Período, e é significativamente influenciada pela carga estática
+5
+Tabela 1 — Resultados da Variação de Duty Cycle e Período na Corrente do Motor em Diferentes Inclinações
+Duty Cycle (ns)
+Período (ns)
+Tensão (V)
+Corrente Final “Deitado” (0◦) (A)
+Corrente Final “Em Pé” (90◦) (A)
+200000
+1000000
+12,2
+0,06
+0,06
+400000
+1000000
+12,2
+0,11
+0,12
+600000
+1000000
+12,2
+0,16
+0,18
+800000
+1000000
+12,2
+0,20
+0,24
+1000000
+1000000
+12,2
+0,29
+0,34
+400000
+2000000
+12,2
+0,07
+0,07
+800000
+2000000
+12,2
+0,14
+0,14
+1200000
+2000000
+12,2
+0,19
+0,21
+1600000
+2000000
+12,2
+0,23
+0,26
+2000000
+2000000
+12,2
+0,29
+0,34
+400000
+4000000
+12,2
+0,05
+0,05
+800000
+4000000
+12,2
+0,09
+0,10
+1200000
+4000000
+12,2
+0,12
+0,13
+1600000
+4000000
+12,2
+0,15
+0,17
+2000000
+4000000
+12,2
+0,18
+0,20
+2400000
+4000000
+12,2
+0,21
+0,23
+2800000
+4000000
+12,2
+0,22
+0,25
+3200000
+4000000
+12,2
+0,24
+0,28
+3600000
+4000000
+12,2
+0,26
+0,30
+4000000
+4000000
+12,2
+0,28
+0,34
+imposta pela inclinação do motor (força gravitacional). Conclui-se que o projeto estabelece uma
+plataforma didática funcional para o estudo de sistemas embarcados e motores elétricos. Como
+perspectiva futura, sugere-se a implementação de um controle sensorless com sensor Hall para
+otimizar a comutação de fase e realizar análises de eficiência energética.
+REFERÊNCIAS
+AIRBUS. E-Fan X. [S. l.: s. n.], 2025.
+https://sl1nk.com/hybrid-and-electric-flight. Acesso em: 05 de jul. 2025.
+ERVILHA, M. G. Sistema embarcado para controle de motores brushless dc sensored e
+sensorless para veículos portáteis de transporte individual. 2018. Diss. (Mestrado) – Curso
+de Engenharia da Computação. Monografia apresentada como requisito parcial para conclusão.
+FESTO. Tipos de motores elétricos: Diferenças e principais usos. [S. l.: s. n.], 2025.
+https://l1nq.com/motores-eletricos. Acesso em: 05 de jul. 2025.
+FRACARO, D. P. E.; MATOS, N. B. Veículos aéreos não tripulados (vants) do tipo multirrotor:
+Abordagem teórica e ênfase no estudo do quadrirrotor. Pesquisa realizada durante o Curso de
+Mestrado em Modelagem Matemática da UNIJUÍ, 2017. Dissertação de Mestrado.
+TRISTÃO, L. G. de O.; BARBOSA, R. S. Motor brushless dc: Análise teórica e projeto de
+controlador eletrônico sem a utilização de sensores. 2018. Diss. (Mestrado) – Faculdade
+Doctum de Juiz de Fora. Monografia de Conclusão de Curso.

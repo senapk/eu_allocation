@@ -1,0 +1,44 @@
+TYPESCRIPT E JAVASCRIPT NO DESENVOLVIMENTO WEB COM
+FRAMEWORKS MODERNOS: UM ESTUDO COMPARATIVO BASEADO
+EM MÉTRICAS TÉCNICAS E PERCEPÇÃO DE DESENVOLVEDORES
+Kaynan Pereira de Sousa, Jefferson de Carvalho
+{kaynan12, jeffersoncarvalho}@alu.ufc.br, @ufc.br
+RESUMO
+O desenvolvimento Web tem ganhado crescente relevância, acompanhando a demanda por apli-
+cações acessíveis e escaláveis. Neste cenário, a escolha de tecnologias é uma etapa crítica. O
+JavaScript (JS) consolidou-se como a linguagem base da Web, enquanto o TypeScript (TS),
+sua evolução tipada, destaca-se por oferecer maior segurança e organização de código. Pa-
+ralelamente, frameworks como Vue.js e Next.js facilitam a criação de sistemas robustos, mas
+a seleção inadequada pode comprometer o desempenho e a manutenção. Diante disso, este
+trabalho apresenta um estudo comparativo. O objetivo principal é realizar uma análise apro-
+fundada comparando o uso de JavaScript e TypeScript no desenvolvimento de aplicações Web
+com os frameworks Vue.js e Next.js, investigando como essas escolhas impactam a produti-
+vidade, a manutenibilidade e o desempenho. O estudo fundamenta-se nos conceitos centrais
+dessas tecnologias: o JS opera com tipagem dinâmica, o que oferece flexibilidade, enquanto o
+TS introduz a tipagem estática opcional, que é transpilada para JS, permitindo a detecção de
+erros em tempo de desenvolvimento e melhorando a clareza do código em projetos de médio e
+grande porte. Os frameworks selecionados também diferem: Vue.js é um framework progressivo
+focado em reatividade e templates declarativos, e o Next.js, baseado em React, provê soluções
+avançadas como renderização no servidor (SSR) e geração estática (SSG). Para atingir o obje-
+tivo, adota-se uma metodologia mista. A etapa prática consiste na implementação de quatro
+versões de uma mesma aplicação Web—Vue.js com JS, Vue.js com TS, Next.js com JS e Next.js
+com TS. Esta aplicação, desenvolvida no Campus Quixadá da Universidade Federal do Ceará,
+é um dashboard que consome dados de uma API externa (COVID-19) e aplica funcionalidades
+de filtragem. Em seguida, são definidas métricas técnicas objetivas para a análise comparativa,
+incluindo facilidade de implementação, tempo de desenvolvimento, desempenho (como tempo
+de carregamento e acesso à API), manutenibilidade e legibilidade do código. Para complemen-
+tar os dados técnicos, aplica-se um survey (questionário) estruturado via Google Forms. Os
+participantes são desenvolvedores com diferentes níveis de experiência, a fim de compreender
+suas percepções sobre o uso dessas tecnologias. Os resultados preliminares já validaram a arqui-
+tetura de três camadas (Apresentação, Aplicação e Dados) e o protótipo da interface do usuário
+(UI), confirmando que todas as quatro versões são funcionalmente equivalentes no consumo da
+API e na renderização dos componentes. A análise final integrará os dados quantitativos das
+métricas técnicas com os dados qualitativos do survey, utilizando a triangulação metodológica
+para confrontar os achados. Espera-se que esta análise detalhada demonstre as vantagens e
+desvantagens de cada combinação tecnológica em um cenário prático. Conclui-se que este es-
+tudo servirá como um guia prático e fundamentado, fornecendo um conjunto de recomendações
+que auxiliam desenvolvedores, especialmente os iniciantes, a tomar decisões mais estratégicas e
+informadas na seleção de linguagens e frameworks para seus projetos Web futuros, alinhando
+a escolha aos requisitos técnicos e de produtividade do projeto.
+Palavras-chave: Comparativo de Tecnologias. JavaScript. TypeScript. Frameworks Web.
+Desenvolvimento Web.

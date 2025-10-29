@@ -1,0 +1,36 @@
+SISTEMA DE AUTOMAÇÃO DE BAIXO CUSTO PARA HORTAS FAMILIARES 
+ 
+Tiago Tito Sampaio, Débora Lohane de França Sucupira, Emily Feitosa Parente, Caio Livium Barros 
+de Sousa, Paulo Armando C. Aguilar, Ana Claudia Conceição Duran 
+{tiago.tito, debora.sucupira, emilyfeitosa, caiolivium}@alu.ufc.br 
+pauloaguilar@ufc.br , anaduran@ufc.br  
+ 
+ 
+RESUMO 
+O Verde Tech é um projeto de extensão que busca combater a escassez de recursos 
+hídricos e as dificuldades de produção na agricultura familiar em Quixadá por meio da 
+inovação tecnológica. O objetivo inicial do projeto é desenvolver e aplicar um sistema de 
+automação para hortas de baixo custo e fácil implementação, baseado em sensores, 
+irrigação automática e monitoramento remoto. Essa tecnologia visa otimizar o uso da água 
+e aumentar a eficiência e produtividade das hortas locais. A pesquisa se baseia na 
+relevância da tecnologia acessível como fator central para a aplicação prática do sistema de 
+automação nas comunidades da região, buscando garantir que agricultores familiares 
+possam adotar a solução sem a necessidade de treinamentos extensivos ou conhecimentos 
+técnicos avançados. Além disso, o projeto implementa métodos de irrigação eficientes e 
+monitoramento do solo por meio de sensores de umidade do solo e temperatura do local, 
+que permitem otimizar o uso da água e aumentar a sustentabilidade agrícola. A equipe do 
+projeto visitou a cooperativa agrícola COOPAF (Cooperativa de Agricultura Familiar e 
+Sustentabilidade do Sertão Central) a fim de entender as necessidades locais, além de 
+firmar uma parceria para a execução de futuros projetos no mesmo ramo. Em seguida, 
+validou o sistema em uma horta experimental na Universidade Federal do Ceará (UFC) - 
+campus Quixadá, ajustando-o às condições locais de solo e clima. Além disso, a equipe 
+também apresentou o projeto na semana do meio ambiente do IFCE - campus Quixadá, e 
+construiu um protótipo do sistema. Nós esperamos que a aplicação do sistema aumente a 
+produtividade e diminua os custos das hortas, dessa forma, disseminando práticas 
+sustentáveis, capacitando agricultores e leigos para que gerenciem seus próprios cultivos 
+de forma mais eficiente e autônoma. As considerações finais indicam que o projeto oferece 
+uma solução prática e replicável para os desafios da agricultura familiar, contribuindo para a 
+resiliência das comunidades locais frente às mudanças climáticas e à escassez de recursos, 
+além de fortalecer a formação acadêmica dos participantes por meio da extensão 
+universitária. 
+Palavras-chave: Horta. Automatização. Acessível. Sustentável. 

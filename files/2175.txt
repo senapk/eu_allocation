@@ -1,0 +1,259 @@
+ 
+DESAFIOS ÉTICOS DA INTELIGÊNCIA ARTIFICIAL NA EDUCAÇÃO 5.0 
+ 
+Esther Azevedo de Aguiar1 
+Júlio Mateus Morais2 
+Pedro Vittor Moreira Sampaio3 
+Sidartha Azevedo Lobo de Carvalho4 
+ 
+RESUMO 
+ 
+Este estudo investiga os desafios éticos decorrentes da integração de ferramentas de 
+Inteligência Artificial (IA) no paradigma da Educação 5.0. Por meio de uma revisão 
+bibliográfica de abordagem qualitativa, analisamos criticamente questões como privacidade e 
+segurança de dados, vieses algorítmicos, dependência tecnológica, exclusão digital e a falta de 
+regulamentação específica. Os resultados indicam que a implementação da IA na educação 
+exige uma abordagem ética fundamentada em princípios de transparência, justiça, autonomia 
+e responsabilidade. Concluímos que é urgente o desenvolvimento de diretrizes éticas, políticas 
+públicas e formação docente que garantam uma integração responsável da IA, preservando os 
+valores humanísticos da Educação 5.0. 
+Palavras-chave: Inteligência artificial. Educação 5.0. Ética.  Privacidade de Dados. Viés 
+algorítmico. 
+ODS: 4 - Educação de Qualidade 
+ 
+ABSTRACT 
+ 
+This study investigates the ethical challenges arising from the integration of Artificial 
+Intelligence (AI) tools into the Education 5.0 paradigm. Through a qualitative literature 
+review, we critically analyze issues such as data privacy and security, algorithmic bias, 
+technological dependence, digital exclusion, and the lack of specific regulation. The results 
+indicate that the implementation of AI in education requires an ethical approach grounded in 
+principles of transparency, fairness, autonomy, and accountability. We conclude that it is 
+urgent to develop ethical guidelines, public policies, and teacher training that ensure the 
+responsible integration of AI while preserving the humanistic values of Education 5.0. 
+ 
+Keywords: Artificial intelligence. Education 5.0. Ethics. Data privacy. Algorithmic bias. 
+SDG: 4 - Quality Education 
+ 
+1 INTRODUÇÃO 
+ 
+Os 
+avanços 
+tecnológicos 
+e a crescente digitalização têm provocado 
+transformações significativas na educação, como destacam Felcher e Folmer (2021). Nesse 
+contexto, surge a Educação 5.0, paradigma que combina tecnologias emergentes, como a 
+Inteligência Artificial (IA), com valores humanos essenciais, entre eles empatia, criatividade e 
+colaboração. Essa abordagem, impulsionada pela Quarta Revolução Industrial, amplia as 
+3 pedroxzs@alu.ufc.br  
+4 sidartha@ufc.br 
+2 julio.morais@alu.ufc.br 
+1 estherazevedoaguiar@alu.ufc.br 
+ 
+2 
+possibilidades de aplicação de tecnologias inteligentes no ambiente educacional (Felcher et 
+al., 2022). 
+A IA, que segundo Bates (2015) busca representar, em software, os processos 
+mentais envolvidos na aprendizagem humana, permitindo que sistemas computacionais 
+aprendam com a experiência e realizem tarefas típicas da cognição humana — como a 
+resolução de problemas e a tomada de decisões —, está no centro dessas mudanças. No 
+contexto educacional, suas ferramentas têm o potencial de transformar práticas pedagógicas e 
+administrativas, 
+promovendo 
+a 
+personalização, 
+eficiência 
+e 
+acessibilidade 
+no 
+ensino-aprendizagem. 
+Contudo, a integração da IA na educação, embora promissora, traz consigo 
+desafios que não podem ser ignorados. Estudos apontam preocupações relacionadas à 
+privacidade e segurança de dados, ao risco de dependência tecnológica que pode comprometer 
+o desenvolvimento de habilidades críticas e às dificuldades estruturais enfrentadas por 
+instituições de ensino, especialmente em áreas menos favorecidas (Brum et al., 2024). 
+Diante desse cenário, este estudo busca analisar os impactos da IA na Educação 
+5.0, com ênfase em suas limitações e implicações éticas. A relevância desta investigação 
+reside na necessidade de compreender como o uso dessas ferramentas podem ser aplicadas de 
+forma responsável, equilibrando inovação tecnológica e preservação de valores humanísticos 
+e pedagógicos. 
+ 
+2 FUNDAMENTAÇÃO TEÓRICA 
+ 
+A Educação 5.0 é um conceito recente e em constante desenvolvimento, gerando 
+tanto interesse quanto questionamentos sobre sua viabilidade e aplicação prática (Silva et al., 
+2024b). De acordo com Felcher et al. (2022), a Educação 5.0 representa uma evolução da 
+Educação 4.0 e está diretamente relacionada à Sociedade 5.0, um conceito originado no Japão. 
+Essa abordagem busca direcionar o uso das tecnologias para o benefício do ser humano, 
+colocando-o no centro da inovação e da transformação tecnológica.  Os autores destacam que 
+a Educação 5.0 se fundamenta no desenvolvimento de habilidades e competências, com 
+ênfase nas competências socioemocionais, também conhecidas como soft skills. Essas 
+habilidades, embora não sejam quantificáveis, desempenham um papel essencial no 
+crescimento pessoal e profissional, sendo cada vez mais valorizadas no mercado de trabalho. 
+Entre os principais aspectos desse conjunto de competências estão a comunicação eficaz, a 
+capacidade de resolver problemas, o gerenciamento das emoções, o trabalho em equipe, a 
+empatia e a ética. 
+Além disso, Felcher e Folmer (2021) argumentam que a Educação 5.0 não se 
+limita a uma simples atualização tecnológica, mas representa uma verdadeira mudança de 
+paradigma. Ela exige uma reflexão profunda sobre os processos de ensino e aprendizagem, o 
+papel do professor e a preparação dos alunos para as demandas atuais. Os autores ressaltam 
+que essa abordagem busca integrar as tecnologias emergentes de maneira holística e 
+humanizada, transcendendo os limites da sala de aula tradicional e redefinindo o próprio ato 
+de aprender. 
+Desse modo, a IA tem impactado diversas áreas da sociedade, revolucionando 
+setores como saúde, indústria e, especificamente, a educação. Bates (2015) explica que a 
+inteligência artificial procura reproduzir, por meio de software, aspectos dos processos 
+cognitivos humanos, de modo que sistemas possam aprender, raciocinar e tomar decisões de 
+forma autônoma. Essa tecnologia tem evoluído continuamente, tornando-se uma ferramenta 
+poderosa para apoiar práticas pedagógicas e promover a personalização do ensino. 
+No campo da educação, a aplicação da IA é conhecida como Inteligência 
+Artificial na Educação - IAED. Conforme aponta Brum et al. (2024), a IAED utiliza 
+ 
+3 
+tecnologias como sistemas de tutoria inteligente e plataformas de aprendizado adaptativo para 
+personalizar a experiência educativa, buscando um ensino mais eficiente e focado nas 
+necessidades individuais de alunos e professores. No entanto, apesar de décadas de pesquisa, 
+os resultados nem sempre foram satisfatórios devido à complexidade da aprendizagem 
+humana e à dificuldade das máquinas em lidar com a diversidade de estilos de aprendizado. 
+ 
+3 PROCEDIMENTO METODOLÓGICO 
+ 
+A pesquisa, de abordagem qualitativa e descritiva, consiste em uma revisão 
+bibliográfica realizada em 2025, focada nos desafios éticos do uso de ferramentas de IA na 
+Educação 5.0. Para isso, foram analisados artigos e publicações científicas selecionados por 
+relevância e atualidade, priorizando estudos sobre privacidade de dados, vieses algorítmicos e 
+inclusão digital. O percurso metodológico partiu do levantamento das fontes, seguido da 
+sistematização dos achados e de uma análise crítica sobre as implicações de uma 
+implementação responsável dessas tecnologias. 
+ 
+4 RESULTADOS 
+ 
+A análise da literatura permitiu identificar cinco principais categorias de desafios 
+éticos relacionados ao uso da Inteligência Artificial na Educação 5.0. Esses desafios 
+convergem em diferentes autores e apontam para a necessidade de uma reflexão crítica sobre 
+sua implementação. 
+ 
+4.1 Privacidade e segurança de dados 
+ 
+A implementação da Inteligência Artificial na educação, embora promissora, 
+enfrenta uma série de desafios técnicos, pedagógicos e éticos que precisam ser 
+cuidadosamente considerados. Um dos principais obstáculos é a privacidade e a segurança dos 
+dados. Os sistemas baseados em IA dependem da coleta e análise de grandes volumes de 
+dados dos alunos, o que gera preocupação com o uso dessas informações para fins indevidos, 
+especialmente em relação a crianças e adolescentes. Conforme destacado por Rodrigues e 
+Rodrigues (2023), questões significativas de valores são frequentemente negligenciadas no 
+processo de desenvolvimento da IA, exigindo uma análise crítica para evitar que esse controle 
+entre em colapso. Além disso, como observa Silva et al. (2024a), é fundamental que as 
+instituições de ensino adotem políticas claras e rigorosas de proteção de dados, garantindo que 
+as informações pessoais dos alunos sejam tratadas de maneira ética e segura. 
+ 
+4.2 Vieses algorítmicos 
+ 
+Outro desafio significativo é o viés algorítmico. Os sistemas de IA são treinados 
+com base em dados históricos que, por vezes, refletem preconceitos e desigualdades já 
+existentes na sociedade, especialmente quando utilizam informações enviesadas. Tais 
+algoritmos podem reforçar estereótipos e excluir determinados grupos, comprometendo a 
+equidade e a eficácia dos processos educacionais. A ausência de regulamentação específica 
+favorece a perpetuação desses problemas. Conforme apontam Rodrigues e Rodrigues (2023), 
+questões de valores e vieses são frequentemente negligenciadas no desenvolvimento da IA, o 
+que pode ampliar desigualdades e comprometer os princípios de uma educação inclusiva e 
+democrática. 
+ 
+4.3 Dependência tecnológica 
+ 
+4 
+A dependência excessiva da tecnologia na educação também pode ser motivo de 
+preocupação. Embora a IA otimize processos e personalize o aprendizado, há o risco de que 
+professores e alunos se tornem excessivamente dependentes dessas ferramentas, em 
+detrimento do desenvolvimento de habilidades essenciais, como o pensamento crítico e a 
+criatividade. Figueiredo et al. (2023) ressalta a importância de uma abordagem cautelosa na 
+exposição das crianças à tecnologia, destacando a necessidade de medidas preventivas e de 
+uma conscientização adequada para mitigar possíveis impactos neurológicos, cognitivos e 
+socioemocionais. 
+ 
+4.4 Exclusão digital e desigualdades 
+ 
+A acessibilidade e inclusão digital também são questões críticas. Nem todas as 
+instituições de ensino têm recursos para implementar tecnologias avançadas de IA, o que pode 
+ampliar a desigualdade educacional entre escolas públicas e privadas, ou entre países 
+desenvolvidos e em desenvolvimento. Conforme ressalta Silva et al. (2024b), a 
+implementação da Educação 5.0 exigirá investimentos significativos em infraestrutura, 
+incluindo capacitação docente, aquisição de equipamentos, desenvolvimento de softwares 
+educacionais e redes de internet de alta velocidade. Esses custos podem aprofundar as 
+disparidades educacionais, criando uma divisão ainda maior entre aqueles que têm acesso às 
+Tecnologias Digitais (TDs) e aqueles que não têm. Além disso, a falta de preparo técnico e 
+pedagógico dos professores para lidar com essas inovações pode limitar o potencial da IA na 
+educação, reforçando a exclusão digital e perpetuando desigualdades já existentes. 
+ 
+4.5 Ausência de regulamentação na educação 
+ 
+A utilização da IA na educação no Brasil ainda carece de regulamentação 
+específica, o que gera lacunas quanto a práticas éticas no desenvolvimento e aplicação dessas 
+tecnologias. O projeto de lei Marco Legal da Inteligência Artificial nº 2.338/2023, aprovado 
+pelo Senado e em análise na Câmara dos Deputados, representa um passo importante, mas 
+ainda não define normas aplicáveis no eixo educacional. Sem diretrizes claras nessa área, 
+surgem riscos diretos na aplicação pedagógica, como o uso indevido das ferramentas por 
+alunos e professores, a prática de plágio e o comprometimento do desenvolvimento das 
+habilidades críticas e  socioemocionais.  Diante disso, o guia da UNESCO (Miao e Holmes, 
+2023) orienta que é essencial estabelecer parâmetros que protejam os direitos de todos os 
+envolvidos, enfatizando princípios como transparência, responsabilidade e inclusão, 
+assegurando benefícios educacionais sem agravar desigualdades ou comprometer a 
+privacidade e autonomia dos estudantes. 
+Em resumo, a IA na educação traz oportunidades transformadoras, mas também 
+exige uma abordagem cuidadosa e ética. Para que seus benefícios sejam plenamente 
+realizados, é essencial enfrentar esses desafios com políticas públicas robustas, investimento 
+em infraestrutura, regulamentação clara e um diálogo constante entre educadores, 
+desenvolvedores e legisladores. 
+ 
+5 CONSIDERAÇÕES FINAIS 
+ 
+Este trabalho discutiu os principais desafios éticos relacionados ao uso da 
+Inteligência Artificial na Educação 5.0, destacando riscos como a privacidade e segurança de 
+dados, os vieses algorítmicos, a dependência tecnológica, a exclusão digital e a ausência de 
+regulamentações específicas. Nesse sentido, iniciativas institucionais recentes, como a 
+Portaria nº 39/PRPPG/UFC (2025), que regulamenta o uso de ferramentas de IA em pesquisas 
+ 
+5 
+da pós-graduação na Universidade Federal do Ceará, demonstram avanços concretos rumo a 
+uma utilização mais ética e transparente dessas tecnologias no ambiente acadêmico. 
+Embora a IA apresente grande potencial para transformar práticas pedagógicas e 
+ampliar a personalização do ensino, tais benefícios só poderão ser plenamente aproveitados se 
+houver diretrizes claras e políticas que orientem sua aplicação responsável. Nesse sentido, 
+iniciativas como a Estratégia Brasileira de Inteligência Artificial (EBIA, 2021) e as 
+recomendações da UNESCO sobre o uso de IA na educação representam passos importantes, 
+mas ainda insuficientes. Faz-se necessário que documentos dessa natureza sejam adaptados e 
+traduzidos em medidas concretas para o contexto educacional, contemplando formação 
+docente, investimentos em infraestrutura, regulamentação transparente e promoção da 
+inclusão digital. 
+Conclui-se, portanto, que a integração ética da IA na Educação 5.0 deve equilibrar 
+inovação tecnológica e valores humanísticos, garantindo que os avanços contribuam para uma 
+educação mais inclusiva e equitativa. Este estudo, ao sistematizar os desafios e apontar 
+direções, abre espaço para investigações futuras que aprofundem a elaboração de marcos 
+regulatórios e práticas pedagógicas orientadas pela ética, assegurando que a tecnologia seja 
+um meio e não um fim em si mesma. Assim, a ética torna-se não apenas um requisito técnico, 
+mas um pilar essencial para que a IA contribua de forma justa e sustentável para o futuro da 
+educação. 
+ 
+REFERÊNCIAS 
+BATES, A. W. Teaching in a Digital Age: Guidelines for Designing Teaching and Learning. 
+Vancouver BC: Tony Bates Associates Ltd, 2015. 
+BRUM, Y. K. et al. O impacto do uso da inteligência artificial nos processos de ensino e 
+aprendizagem. Revista Ilustração, v. 5, n. 5, p. 101–108, 2024. DOI: 10.46550/ilustracao.v5i5.334. 
+FELCHER, C. D. O.; BLANCO, G. S.; FOLMER, V. Education 5.0: a systematization from studies, 
+research and reflections. Research, Society and Development, v. 11, n. 13, e186111335264, 2022. 
+DOI: 10.33448/rsd-v11i13.35264.6. 
+FELCHER, C. D. O.; FOLMER, V. Educação 5.0: Reflexões e perspectivas para sua implementação. 
+Revista Tecnologias Educacionais em Rede (ReTER), v. 2, n. 3, e5/01–15, 2021. 
+FIGUEIREDO, L. de O. et al. Desafios e impactos do uso da inteligência artificial na educação. 
+Educação em Olhar, v. 18, n. 44, nov. 2023. DOI: 10.36556/eol.v18i44.1506. 
+MIAO, F.; HOLMES, W. Guia para a IA generativa na educação e na pesquisa. UNESCO, 2023. 
+Disponível em: https://www.unesco.org/. 
+RODRIGUES, O. S.; RODRIGUES, K. S. A inteligência artificial na educação: Os desafios do 
+chatgpt. Texto Livre, v. 16, p. e45997, 2023. 
+SILVA, L. A. F. D.; SIQUEIRA, N.; RODRIGUES, V. B. O uso da inteligência artificial como 
+ferramenta para educação no brasil. Revista Sociedade Científica, v. 7, n. 1, p. 3546–3568, 2024. 
+SILVA, M. J. da; FELCHER, C. D. O.; FOLMER, V. Contribuições da Educação 5.0 no processo 
+formativo dos indivíduos e da sociedade: uma revisão integrativa de literatura. Revista Educação e 
+Cultura Contemporânea, v. 21, 2024. 
+ 
+ 

@@ -1,0 +1,215 @@
+ 
+ 
+AVALIAÇÃO DE DESEMPENHO DE RECEPTORES ADS-B EM SISTEMAS DE 
+VIGILÂNCIA AÉREA BASEADOS EM SINGLE BOARD 
+ 
+Raíssa Ívyna Moreira de Oliveira1 
+Larissa da Silva Matos2 
+Marianna de Pinho Severo3 
+Arthur de Castro Callado4 
+​
+​
+​
+​
+​
+ 
+RESUMO 
+O sistema desenvolvido e avaliado experimentalmente apresenta uma solução otimizada para 
+vigilância aérea baseada em ADS-B (Matos, 2025), com arquitetura compacta composta por 
+Orange Pi, receptor e antena ADS-B. A plataforma conta com um software próprio, de código 
+aberto, responsável pela interceptação e decodificação das mensagens ADS-B. Com a 
+execução de testes de desempenho, foi possível verificar o receptor mais adequado para uso 
+no sistema. Os resultados obtidos permitiram avaliar a eficiência dos receptores quanto à 
+acurácia, tempo de resposta e utilização de recursos, oferecendo subsídios para a escolha de 
+soluções mais adequadas a sistemas de vigilância aérea de baixo custo e alta confiabilidade. 
+Palavras-chave: ADS-B. Orange Pi. Vigilância Aérea. 
+ 
+ABSTRACT 
+ 
+The system developed and experimentally evaluated presents an optimized solution for 
+ADS-B-based aerial surveillance (Matos, 2025), with a compact architecture consisting of an 
+Orange Pi, receiver, and ADS-B antenna. The platform features an open-source software 
+developed for intercepting and decoding ADS-B messages. With the performance tests 
+executed it was possible to infer the most adequate receiver to use with the system. The 
+results obtained allowed us to evaluate the receivers' efficiency in terms of security, response 
+time, and resource utilization, providing support for choosing the most appropriate solutions 
+for low-cost, highly reliable aerial surveillance systems. 
+ 
+Keywords: ADS-B. Orange Pi. Air Surveillance. 
+ 
+1 INTRODUÇÃO 
+O uso de tecnologias aéreas para monitoramento tem se destacado em áreas como segurança 
+pública, gestão ambiental e agricultura, devido à sua capacidade de coletar e analisar dados 
+em tempo real com elevada precisão (International Civil Aviation Organization, 2019). Neste 
+estudo, foram realizados experimentos e avaliações de um sistema de aquisição de dados 
+4 arthur@ufc.br 
+3 mariannapinhosevero@gmail.com 
+2 larissamatos07.lm@gmail.com 
+1 raissaivyna@alu.ufc.br 
+ 
+ 
+ADS-B embarcado, baseado na placa Orange Pi PC Plus, utilizando software modular 
+executado no sistema operacional Armbian, uma distribuição Linux otimizada para placas 
+ARM que proporciona maior desempenho e estabilidade. O sistema desenvolvido realiza a 
+aquisição e decodificação de mensagens de vigilância aérea do tipo Mode S, com ênfase no 
+Downlink Format 17, responsável pelo transporte de informações cruciais acerca da posição e 
+identificação das aeronaves. Para viabilizar a análise, processam-se as amostras In-phase e 
+Quadrature, que descrevem a amplitude e a fase do sinal captado, possibilitando o cálculo da 
+magnitude do sinal e a detecção precisa dos preâmbulos, aspectos essenciais para a 
+integridade e a confiabilidade dos dados. Essa abordagem assegura que o coletor forneça 
+informações consistentes para aplicações de monitoramento aéreo, promovendo a otimização 
+do fluxo de dados desde a recepção no receptor até o armazenamento e análise subsequente, 
+além de ampliar o alcance das operações de vigilância estratégica (Spire, 2024). 
+2 TECNOLOGIA ADS-B 
+A tecnologia Automatic Dependent Surveillance–Broadcast (ADS-B) constitui um avanço 
+significativo na vigilância do tráfego aéreo, ao integrar sistemas de posicionamento por 
+satélite (GNSS), aviônicos embarcados e infraestrutura terrestre, permitindo a transmissão 
+contínua e precisa de informações sobre a posição, velocidade e identificação das aeronaves 
+em tempo real. Essa capacidade melhora a consciência situacional, reforça a segurança 
+operacional e permite o monitoramento de áreas com cobertura limitada  (Federal Aviation 
+Administration, 2010). 
+ 2.1 Princípios de operação 
+O estudo teve como objetivo avaliar o desempenho de diferentes receptores ADS-B, 
+identificando os mais eficientes e confiáveis. Para tanto, foram realizados testes comparativos 
+com softwares proprietários desenvolvidos para o experimento, permitindo a análise 
+sistemática dos dados coletados e a elaboração de recomendações. Durante os ensaios, 
+também se avaliou o impacto do software sobre os recursos do sistema, sendo observado que 
+o coletor SDR baseado em RTL2832U/R820T2 apresentou superior eficiência computacional 
+e maior disponibilidade de memória, destacando-se como a alternativa mais adequada para 
+aplicações de vigilância aérea com recursos limitados (Matos, 2025). 
+ 
+2.1.1 Indicadores de Qualidade das Mensagens ADS-B 
+O sistema ADS-B emprega indicadores específicos para assegurar a confiabilidade das 
+informações transmitidas. O Navigation Accuracy Category for Position (NACp) avalia a 
+precisão das informações de posição, enquanto o Navigation Accuracy Category for Velocity 
+(NACv) quantifica a acurácia da velocidade (Federal Aviation Administration, 2010). O 
+Surveillance/Source Integrity Level (SIL) garante a integridade dos dados (International Civil 
+Aviation Organization, 2006)., e o System Design Assurance (SDA) evidencia a robustez do 
+sistema emissor. A combinação desses parâmetros permite a utilização segura do ADS-B em 
+ 
+ 
+distintos contextos operacionais, contribuindo para a eficiência e a confiabilidade do 
+monitoramento aéreo (Federal Aviation Administration, 2010). 
+3 TÉCNICAS DE MEDIÇÃO E ANÁLISE 
+Dispositivos SDR, como os RTL-SDR, permitem captar sinais do Automatic Dependent 
+Surveillance–Broadcast (ADS-B) em 1090 MHz com baixo custo. Contudo, sofrem com 
+limitações como instabilidade térmica e ausência de amplificação, o que pode comprometer a 
+qualidade do sinal (Kutsenko & Ostroumov, 2023). 
+A avaliação de desempenho do ADS-B pode ser feita por três métodos: monitores de 
+software, que acompanham métricas em tempo real; medidores de hardware, que analisam 
+parâmetros físicos; e logs de contabilidade, que registram uso de recursos. Monitores de 
+software são mais práticos, embora possam consumir parte da capacidade do sistema (Matos, 
+2025). Neste estudo, optou-se pelo uso de monitores de software, por aliarem fácil 
+implementação e detalhamento dos dados, mesmo com o impacto no desempenho. A seguir 
+(Quadros 1 e 2) são listadas as informações cruciais para a compreensão da implementação do 
+código do projeto desenvolvido. 
+Quadro 1 – Estrutura das mensagens ADS-B 
+BIT 
+No. de BITS 
+ABREVIAÇÃO 
+INFORMAÇÃO 
+1-5 
+5 
+DF 
+Formato downlink 
+6-8 
+3 
+CA 
+Capacidade do Transponder 
+9-32 
+24 
+ICAO 
+Endereço ICAO 
+33-88 
+56 
+ME 
+Mensagem 
+(33-37) 
+5 
+TC 
+Código de Tipo 
+89-112 
+24 
+PI 
+ID de Paridade 
+ 
+Quadro 2 – Classificação dos códigos de tipo em mensagem ADS-B 
+CÓDIGO TC 
+CONTEÚDO 
+1-4 
+Identificação da aeronave 
+5-8 
+Posição de superfície 
+9-18 
+Posição Aérea (com altitude barométrica) 
+19 
+Velocidade da aeronave 
+20-22 
+Posição aérea ( com altura GNSS) 
+23-31 
+Reservado para outros usos 
+ 
+ 
+ 
+4 CONCLUSÃO. 
+Logo, a partir das técnicas de medição de análise foi possível identificar que um dos 
+receptores, o receptor  DVB-T/DAB/FM SRD (Software Defined Hardware) baseado no chip 
+RTL2832U e no sintonizador R820T2, apresentou maior eficiência computacional, com uma 
+carga média de CPU de 0,30 e captou, em média, 155 mensagens a mais por intervalo de 15 
+segundos em comparação ao outro coletor utilizado no experimento, o coletor RTL-SDR com 
+chipset RTL2832U e sintonizador R820T2 , indicando um desempenho de captação superior 
+ao primeiro receptor mencionado.  
+Do ponto de vista técnico, o receptor foi sintonizado para 1090 MHz, frequência usada por 
+transponders ADS-B, e coletou dados com taxa de 2 milhões de amostras por segundo. Isso 
+permitiu captar com precisão os sinais mesmo em ambiente urbano. O sistema usou buffers de 
+262144 bytes para garantir que blocos de dados fossem processados sem perda de informação. 
+A lógica de operação foi otimizada para minimizar o uso de CPU, com leitura síncrona dos 
+dados e armazenamento apenas de mensagens válidas. 
+Nos experimentos, mesmo com a boa precisão dos sinais captados, foram identificadas 
+limitações, como diferenças no tamanho das antenas, obstáculos naturais, como formações 
+rochosas, condições climáticas adversas e instabilidades de conexão, que reforçam a 
+necessidade de considerar a robustez do hardware e métodos de dissipação térmica 
+adequados, como a utilização de coolers. Apesar dessas restrições, o projeto cumpriu seus 
+objetivos, oferecendo uma metodologia replicável e um software de código aberto. Futuras 
+pesquisas podem ampliar a análise com antenas idênticas, ambientes controlados e um 
+conjunto maior de receptores de baixo custo caso apareçam outros no mercado, aumentando a 
+confiabilidade e a eficiência do monitoramento ADS-B.​
+​
+ 
+ 
+ REFERÊNCIAS 
+ 
+AGÊNCIA NACIONAL DE AVIAÇÃO CIVIL (ANAC). Anuário do Transporte Aéreo 
+2023: Sumário Executivo. Brasília, DF: ANAC, 2024. Disponível em: 
+https://www.gov.br/anac/pt-br/assuntos/dados-e-estatisticas/mercado-do-transporte-aere
+o/panorama-do-mercado/anuario-transporte-aereo. Acesso em: 27 fev. 2025. 
+BERTOLETI, R. Primeiros passos - Orange Pi PC Plus H3. 2017. Disponível em: 
+https://embarcados.com.br/primeiros-passos-orange-pi-pc-plus-h3/. Acesso em: 27 fev. 
+2025. 
+FEDERAL AVIATION ADMINISTRATION (FAA). Automatic Dependent 
+Surveillance-Broadcast (ADS-B) Out Performance Requirements to Support Air Traffic 
+Control (ATC) Service. 2010. Disponível em: 
+ 
+ 
+https://www.faa.gov/documentLibrary/media/Rulemaking/ADSB_Final_Rule.pdf. 
+Acesso em: 13 nov. 2024. 
+INTERNATIONAL CIVIL AVIATION ORGANIZATION (ICAO). ICAO 
+Environmental Report 2019. Montreal: ICAO, 2019. Disponível em: 
+https://www.icao.int/environmental-protection/Documents/ICAO-ENV-Report2019-F1-
+WEB%20(1).pdf. Acesso em: 8 jun. 2024. 
+JAIN, R. The Art of Computer Systems Performance Analysis. New York: John Wiley & 
+Sons, 1990. 
+KUTSENKO, O.; OSTROUMOV, I. Low-cost ADS-B transmitter with HackRF and 
+GNU Radio Companion. In: INTERNATIONAL CONFERENCE ON DEPENDABLE 
+SYSTEMS, SERVICES AND TECHNOLOGIES (DESSERT), 13., 2023. Anais [...]. [S. l.: 
+s. n.], 2023. p. 1–5. 
+MATOS, L. S. Avaliação de desempenho de receptores ADS-B em sistemas de vigilância 
+aérea baseados em Single Board. 2025. 74 f. Trabalho de Conclusão de Curso 
+(Graduação em Engenharia de Computação) — Universidade Federal do Ceará, 
+Campus de Quixadá, Quixadá, 2025. 
+SPIRE. How Does ADS-B Work? 2024. Disponível em: 
+https://spire.com/wiki/how-does-ads-b-work/. Acesso em: 8 jun. 2024. 
+ 
+ 
+ 
+ 

@@ -1,0 +1,225 @@
+ANÁLISE DE FERRAMENTAS DE INTELIGÊNCIA ARTIFICIAL PARA A
+EDUCAÇÃO 5.0
+Júlio Mateus Morais*
+Pedro Vittor Moreira Sampaio**
+Esther Azevedo de Aguiar***
+Sidartha Azevedo Lobo de Carvalho†
+RESUMO
+O presente estudo analisa como ferramentas de Inteligência Artificial (IA) podem contribuir para
+os objetivos da Educação 5.0. A pesquisa, de natureza qualitativa e exploratória, foi conduzida
+por meio de revisão bibliográfica e análise funcional de aplicações baseadas em IA a fim de
+explorar sua relação com os pilares da Educação 5.0. Os resultados indicam que nenhuma
+ferramenta, isoladamente, atende a todos os pilares, mas a combinação de diferentes recursos
+possibilita práticas educacionais mais personalizadas, colaborativas e humanizadas.
+Palavras-chave: Inteligência Artificial. Educação 5.0. Competências Socioemocionais.
+ODS: Educação de Qualidade
+ABSTRACT
+This study analyzes how Artificial Intelligence (AI) tools can contribute for the objectives of
+Education 5.0. The research, of a qualitative and exploratory nature, was conducted through a
+bibliographical review and functional analysis of AI-based applications in order to explore their
+relationship with the pillars of Education 5.0. The results indicate that no single tool meets all
+pillars, but the combination of different resources enables more personalized, collaborative and
+humanized educational practices.
+Keywords: Artificial intelligence. Education 5.0. Socio-emotional Skills.
+SDG: Quality Education
+1 INTRODUÇÃO
+O avanço tecnológico, em especial o da Inteligência Artificial, vem redefinindo
+a relação entre humanos e máquinas, onde a tecnologia deixa de ser apenas uma ferramenta
+de automação para se tornar um meio de potencialização da capacidade humana. Esse novo
+momento demonstra a necessidade de uma reconfiguração profunda no contexto educacional
+visando acompanhar essa nova era de conhecimento.
+Diante das mudanças sociais e tecnológicas atuais, a Educação 5.0 surge como uma
+evolução das necessidades educacionais anteriores, combinando avanços tecnológicos da era
+digital com uma abordagem centrada no ser humano. Essa nova visão busca equilibrar empatia e
+competências socioemocionais, preparando indivíduos para uma sociedade que valoriza tanto o
+*julio.morais@alu.ufc.br
+**pedroxzs@alu.ufc.br
+***estherazevedoaguiar@alu.ufc.br
+†sidartha@ufc.br
+2
+conhecimento técnico quanto a inteligência emocional. O tema se torna especialmente relevante
+diante da expansão das tecnologias de Inteligência Artificial em ambientes educacionais e da
+necessidade de compreender seus impactos pedagógicos.
+Segundo (Santos et al., 2024), a IA está desempenhando um papel transformador
+na educação, oferecendo soluções inovadoras que prometem melhorar a experiência de aprendi-
+zagem e a eficiência do ensino. Dentro desse contexto, se faz necessário que essa expansão da
+tecnologia esteja alinhada a esse novo conceito educacional que surge. Temos então a questão
+central a ser trabalhada: "Como ferramentas baseadas em Inteligência Artificial podem ser
+utilizadas para alcançar os objetivos da Educação 5.0?".
+Para responder a essa questão, este estudo adota uma abordagem exploratória, funda-
+mentada em revisão bibliográfica e documental e na análise funcional de ferramentas de IA. O
+percurso seguido permitiu alinhar as observações práticas às diretrizes teóricas da Educação 5.0,
+delimitando os caminhos para as análises apresentadas nas seções seguintes.
+2 REFERENCIAL TEÓRICO
+Ao longo do tempo, surgiram alguns termos para fazer referência aos estágios da
+educação, sucintamente são eles: (i) A Educação 1.0, que era um modelo onde o professor era o
+detentor do conhecimento e figura central do processo; (ii) A Educação 2.0, que acompanhou a
+Revolução Industrial e era caracterizada pela memorização e repetição, ideal para a formação de
+mão de obra para a época; (iii) A Educação 3.0, que está atrelada ao início da automação, quando
+surgem os computadores e estes passam a integrar o ensino como ferramenta de apoio; (iv) A
+Educação 4.0, que reflete o momento atual, destacando-se pela alta tecnologia e fácil acesso à
+informação.
+A Educação 5.0 é uma evolução das abordagens educacionais 1.0, 2.0, 3.0 e 4.0.
+(Felcher; Blanco; Folmer, 2022). Ela ultrapassa a simples introdução da tecnologia nas salas de
+aula e entende que é preciso ir além, considerando também as competências socioemocionais.
+Um conceito muito importante atrelado a Educação 5.0 são as soft skills, um pilar do
+desenvolvimento humano. O termo soft skills se refere às competências socioemocio-
+nais, comportamentais e pessoais do indivíduo, que tem como essência a capacidade
+de comunicação, de resolução de problemas, o gerenciamento das emoções, o trabalho
+em equipe, a diversidade, a empatia e a ética (Felcher; Folmer, 2021).
+Alguns dos atributos que caracterizam a Educação 5.0 são: (i) Aprendizado centrado
+no ser humano, que diz respeito ao desenvolvimento de habilidades socioemocionais, pensamento
+crítico e empatia; (ii) Colaboração Humano-Máquina, que é a ideia de que humanos e máquinas,
+principalmente sistemas inteligentes, devem trabalhar de forma complementar; (iii) Aprendizado
+personalizado, onde o ensino se adapta ao aluno, respeitando seu ritmo e necessidades; (iv)
+Aprendizado ao longo da vida (lifelong learning), que foca em preparar o indivíduo para o
+processo contínuo de aprendizado; (v) Aluno protagonista, onde o professor deixa de ser o único
+detentor do conhecimento e assume um papel de mentor e mediador que incentiva o aluno a
+construir o conhecimento.
+Na Educação 5.0, a IA surge como uma das ferramentas tecnológicas mais disruptivas
+das últimas décadas, com potencial para promover transformações significativas em diversos
+setores da sociedade (Rodrigues et al., 2025).
+A Inteligência Artificial, em especial, tem ocupado papel estratégico na reformulação
+dos processos de ensino e aprendizagem. Ferramentas baseadas em IA possibilitam
+personalização do ensino, diagnósticos pedagógicos mais precisos e ambientes de
+aprendizagem interativos e adaptativos (Magnago et al., 2025).
+3
+Todo esse cenário possibilita imaginar uma transformação na educação que está cada
+vez mais próxima de acontecer, onde esse tipo de tecnologia tende a se tornar cada vez mais
+presente no cotidiano educacional.
+3 METODOLOGIA
+A metodologia deste estudo é de natureza qualitativa e exploratória, pois busca
+compreender as relações entre Inteligência Artificial e Educação 5.0 de forma interpretativa e
+reflexiva. O processo de pesquisa foi estruturado em cinco etapas, como descrito na Figura 1 a
+seguir:
+Figura 1 — Metodologia
+Inicialmente, alocamos esforços para buscar uma compreensão geral sobre o con-
+ceito de Educação 5.0 e o uso da Inteligência Artificial na educação, para isso, foram feitos
+levantamentos bibliográficos para se construir a base teórica desse estudo. Os diretórios explo-
+rados para essa pesquisa foram: (i) Catálogo de Teses e Dissertações da Capes (Coordenação
+de Aperfeiçoamento de Pessoal de Nível Superior); (ii) SciELO (Scientific Electronic Library
+Online); (iii) Google Acadêmico; (iv) Anais de instituições educacionais.
+Em seguida, realizou-se uma revisão bibliográfica e documental dos estudos cole-
+tados. Essa revisão permitiu identificar as principais diretrizes e valores que fundamentam o
+conceito de Educação 5.0. Foi possível também extrair conceitos importantes sobre o uso da
+Inteligência Artificial como ferramenta educacional.
+Na etapa seguinte, foi iniciada a fase de seleção de ferramentas, onde o foco estava
+em identificar ferramentas baseadas em Inteligência Artificial que se relacionassem e atendessem
+aos pilares da Educação 5.0. Para esse estudo, as ferramentas selecionadas foram: Gemini1,
+ChatGPT2, NotebookLM3, Duolingo4 e GitHub Copilot5.
+Após a seleção das ferramentas, iniciou-se a análise funcional, que consistiu em
+explorar e avaliar as funcionalidades e características de cada uma, visando identificar potenciais
+atributos que atendessem as necessidades da Educação 5.0 e suas diretrizes.
+Por fim, houve uma reflexão sobre os resultados obtidos nas fases anteriores. Foi
+discutido o alinhamento entre as ferramentas analisadas e os pilares da Educação 5.0, onde foi
+possível obter um entendimento de como essas ferramentas podem apoiar esse novo conceito
+educacional. Esse processo permitiu consolidar uma compreensão mais ampla e crítica sobre o
+papel da Inteligência Artificial na construção de ambientes educacionais inovadores.
+1https://gemini.google.com
+2https://chatgpt.com
+3https://notebooklm.google.com
+4https://www.duolingo.com
+5https://github.com
+4
+4 ANÁLISE E DISCUSSÃO DOS RESULTADOS
+O Gemini1 conta com a funcionalidade "Aprendizado Guiado", enquanto o ChatGPT2
+possui a "Estudar e Aprender". As funcionalidades são similares, onde ao invés de oferecer
+uma resposta pronta como é comum dos LLM’s, auxiliam o usuário na construção de uma
+compreensão. As funcionalidades estimulam o pensamento crítico pois fazem questionamentos
+ao próprio usuário objetivando que o mesmo tire suas próprias conclusões e juntos construam um
+entendimento sobre um determinado assunto. As ferramentas atendem necessidades da Educação
+5.0 mas, é necessário senso crítico por parte dos usuários visando identificar possíveis respostas
+imprecisas ou alucinações nas aplicações.
+O NotebookLM3, oferece suporte à organização de ideias e criação de conexões
+entre conteúdos, favorecendo a personalização e o pensamento reflexivo. Porém, pode limitar a
+criatividade se usado apenas para automatizar resumos, sem reflexão humana.
+O Duolingo4 é capaz de personalizar o ensino ao aplicar algoritmos de IA para
+adaptar a dificuldade das lições conforme o desempenho do aluno. Contribui também com o
+aprendizado contínuo por meio da gamificação que reforça o prazer em aprender.
+O GitHub Copilot5 atua como um assistente de programação, sugerindo soluções e
+exemplos de códigos, o que pode auxiliar no desenvolvimento prático de competências técnicas.
+No entanto, carece de mecanismos que estimulem a reflexão ética e criativa.
+Na Tabela 1, apresenta-se um cruzamento entre as ferramentas analisadas e os
+pilares da Educação 5.0 considerados neste estudo. Os pilares avaliados são: (i) Aprendizado
+centrado no ser humano; (ii) Colaboração Humano-Máquina; (iii) Aprendizado personalizado;
+(iv) Aprendizado ao longo da vida; (v) Aluno protagonista.
+Tabela 1 — Comparativo entre Aplicações.
+Pilar i
+Pilar ii
+Pilar iii
+Pilar iv
+Pilar v
+Gemini
+S
+S
+S
+P
+S
+ChatGPT
+S
+S
+S
+P
+S
+NotebookLM
+P
+S
+N
+N
+P
+Duolingo
+S
+S
+S
+S
+P
+GitHub Copilot
+N
+S
+N
+P
+P
+Legenda: S = Atende; N = Não atende; P = Atende parcialmente.
+Os resultados da pesquisa indicam que as ferramentas analisadas apresentam po-
+tencial de integração às práticas da Educação 5.0. De modo geral, observou-se que nenhuma
+ferramenta, isoladamente, atende a todas as diretrizes em sua integralidade. Entretanto, a com-
+binação de diferentes recursos pode oferecer experiências de aprendizagem mais completas,
+personalizadas e humanizadas. Por outro lado, observa-se que as ferramentas ainda precisam
+evoluir para se adequar as diretrizes da Educação 5.0, pois ainda refletem majoritariamente os
+paradigmas da Educação 4.0. Para que atuem como ferramentas alinhadas aos pilares desse novo
+conceito educacional é necessário o envolvimento crítico de educadores e desenvolvedores das
+mesmas, a fim de ampliar esse cenário.
+5
+5 CONCLUSÃO
+A análise de ferramentas de Inteligência Artificial sob a visão da Educação 5.0
+permitiu compreender o potencial de transformação que essas tecnologias podem promover no
+contexto educacional. As aplicações estudadas demonstram avanços importantes, porém ainda
+refletem predominantemente as características dos conceitos educacionais anteriores.
+Em trabalhos futuros, focaremos em uma aplicação prática das ferramentas analisadas
+em contextos reais de ensino, de modo a observar seus impactos no processo de aprendizagem e
+no desenvolvimento socioemocional dos estudantes.
+REFERÊNCIAS
+FELCHER, Carla Denize Ott; BLANCO, Gisele Silveira; FOLMER, Vanderlei. Educação 5.0:
+uma sistematização a partir de estudos, pesquisas e reflexões. Revista JRG de Estudos
+Acadêmicos, v. 11, n. 13, 2022. DOI: 10.33448/rsd-v11i13.35264. Disponível em
+https://rsdjournal.org/index.php/rsd/article/view/35264/29609.
+Acesso em: 9 out. 2025.
+FELCHER, Carla Denize Ott; FOLMER, Vanderlei. Educação 5.0: Reflexões e Perspectivas
+para sua Implementação. ReTer, v. 2, n. 3, 2021. DOI: 10.5902/26759950. Disponível em
+https://periodicos.ufsm.br/reter/article/view/67227. Acesso em: 9 out.
+2025.
+MAGNAGO, Walaci et al. Educação 5.0: A Revolução da Aprendizagem com Inteligência
+Artificial. Revista JRG de Estudos Acadêmicos, v. VIII, n. 18, 2025. DOI:
+10.55892/jrg.v8i18.2052. Disponível em
+https://revistajrg.com/index.php/jrg/article/view/2052/1643.
+Acesso em: 10 out. 2025.
+RODRIGUES, Vinicius Alves et al. Inteligência Artificial e Educação 5.0: Explorando Limites
+da IA em Problemas Lógicos com Aplicação Educacional. Revista de Estudos
+Interdisciplinares, v. 7, n. 5, 2025. DOI: 10.56579/rei.v7i5.2335. Disponível em
+https://revistas.ceeinter.com.br/
+revistadeestudosinterdisciplinar/article/view/2335/2166. Acesso em:
+9 out. 2025.
+SANTOS, Silvana Maria Aparecida Viana et al. Inteligência Artificial na Educação. Revista
+Contemporânea, v. 4, n. 1, 2024. DOI: 10.56083/RCV4N1-101. Disponível em
+https://ojs.revistacontemporanea.com/ojs/index.php/home/
+article/view/3041/2293. Acesso em: 8 out. 2025.

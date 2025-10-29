@@ -1,0 +1,383 @@
+ 
+ 
+Análise e Modelagem das Emissões de CO₂ por Desmatamento no Brasil 
+(2003–2028) 
+ 
+      Autor: Kénnia Taisa Silva Santos¹ 
+ Orientador: Paulo Armando Cavalcante Aguilar² 
+ 
+RESUMO 
+O desmatamento é um dos principais responsáveis pelas emissões de dióxido de carbono 
+(CO₂) no Brasil, representando um desafio central para o cumprimento das metas de 
+mitigação climática. Este estudo teve como objetivo analisar a evolução das emissões 
+brutas de CO₂ por desmatamento entre 2003 e 2023 e projetar tendências para o período 
+de 2024 a 2028. Os dados foram obtidos a partir do conjunto “Spatial Metrics – Brazil 
+CO₂ Gross Emissions Territorial Deforestation by State”, disponibilizado pela plataforma 
+Trase Earth. O tratamento e a visualização dos dados foram realizados em Python, com as 
+bibliotecas Pandas e Matplotlib. Em seguida, foram aplicados os modelos ARIMA e 
+Prophet para estimar possíveis cenários futuros. Os resultados indicaram um 
+comportamento cíclico nas emissões, com redução significativa após 2009 e retomada a 
+partir de 2015, além de tendência de estabilização entre 2024 e 2028. Os estados do Pará, 
+Mato Grosso e Rondônia se destacaram como principais emissores, enquanto o Cerrado 
+apresentou crescimento recente. Conclui-se que o uso de dados abertos e ferramentas 
+computacionais auxilia na compreensão e no monitoramento das emissões, fornecendo 
+subsídios para políticas públicas ambientais. 
+ 
+Palavras-chave: desmatamento; emissões de CO₂; séries temporais; ARIMA; Prophet. 
+ 
+ABSTRACT 
+Deforestation is one of the main drivers of carbon dioxide (CO₂) emissions in Brazil, 
+representing a central challenge to achieving climate mitigation targets. This study aimed 
+to analyze the evolution of gross CO₂ emissions from deforestation between 2003 and 2023 
+and to project short-term trends for 2024–2028. Data were obtained from the “Spatial 
+Metrics – Brazil CO₂ Gross Emissions Territorial Deforestation by State” dataset, 
+provided by the Trase Earth platform. Data processing and visualization were performed 
+in Python using the Pandas and Matplotlib libraries. Subsequently, ARIMA and Prophet 
+time series models were applied to estimate possible future scenarios. Results indicated a 
+cyclical pattern of emissions, with a significant decrease after 2009 and a renewed 
+increase from 2015, followed by a trend toward stabilization between 2024 and 2028. 
+Pará, Mato Grosso, and Amazonas were identified as the main emitting states, while the 
+Cerrado biome showed recent growth. The study concludes that the use of open data and 
+computational tools supports the understanding and monitoring of CO₂ emissions, 
+providing valuable input for environmental policymaking. 
+ 
+Keywords: deforestation; CO₂ emissions; time series; ARIMA; Prophet. 
+     __________________ 
+¹ taisakennia@alu.ufc.br 
+² pauloaguilar@ufc.br 
+ 
+2 
+1. Introdução 
+O desmatamento tem um papel central nas emissões globais de dióxido de carbono (CO₂), 
+sendo apontado como um dos maiores desafios para que países consigam cumprir as metas de 
+mitigação climática estabelecidas pelo Acordo de Paris (Nobre et al., 2025).  
+No Brasil, essa questão ganha ainda mais peso, já que o país abriga dois biomas de relevância 
+mundial: a Amazônia e o Cerrado. Juntos, eles respondem por mais de 70% das emissões 
+nacionais relacionadas ao desmatamento (SEEG, 2024; INPE, 2024; MapBiomas, 2024). 
+Dados recentes do PRODES/INPE mostram que, entre agosto de 2023 e julho de 2024, a 
+Amazônia Legal teve uma redução de 30,6% no desmatamento em relação ao período 
+anterior, enquanto o Cerrado registrou queda de 25,8%. Mesmo assim, o Cerrado ultrapassou 
+a Amazônia em área desmatada, indicando um deslocamento geográfico das pressões 
+ambientais. 
+Segundo o SEEG (2024), o Brasil emitiu aproximadamente 2,3 GtCO₂e em 2023, sendo 46% 
+desse total provenientes de mudanças no uso da terra e florestas. Ao analisar a trajetória entre 
+2003 e 2023, é possível perceber um comportamento cíclico. Momentos de aumento 
+expressivo nas emissões, como em 2004, 2008 e 2019, foram seguidos por períodos de 
+retração, geralmente ligados ao fortalecimento de políticas ambientais como o PPCDAm. Em 
+contrapartida, retomadas ocorreram em contextos de desregulamentação. Além disso, 
+pesquisas recentes mostram que a fragmentação das florestas agrava a liberação de carbono e 
+reduz a capacidade de regeneração dos ecossistemas (Goebel et al., 2025). 
+No cenário regional, os estados do Pará, Mato Grosso e Rondônia se destacam historicamente 
+como os maiores emissores acumulados no período de 2003 a 2023, respondendo juntos por 
+mais de 60% das emissões brutas por desmatamento (Trase Earth). Entretanto, há uma 
+tendência clara de aumento no Cerrado, especialmente em Maranhão, Bahia e Minas Gerais, 
+impulsionada pela expansão agropecuária (Trase Earth). Para analisar essas mudanças de 
+forma mais estruturada, este estudo utiliza como base empírica o conjunto de dados 
+disponibilizado pela plataforma Trase Earth, que reúne informações anuais sobre emissões 
+brutas de CO₂ causadas pelo desmatamento em todos os estados brasileiros. Essa base permite 
+observar padrões regionais e temporais com mais clareza e oferece um bom ponto de partida 
+para a construção de cenários futuros. 
+Com isso, o trabalho propõe aplicar modelos estatísticos de séries temporais, como ARIMA e 
+Prophet, para fazer previsões de curto prazo entre 2024 e 2028 e identificar possíveis cenários 
+de estabilização ou retomada das emissões. A ideia é trabalhar exclusivamente com dados 
+observacionais, garantindo coerência metodológica e facilidade de reprodução dos resultados. 
+Espera-se que as previsões sirvam como subsídio para políticas públicas de mitigação, 
+monitoramento e fiscalização, contribuindo para que o Brasil avance no cumprimento das 
+suas metas climáticas e reduza as emissões líquidas até 2050 (Beuchle et al., 2025). 
+Em síntese, compreender a trajetória das emissões por desmatamento e antecipar tendências 
+futuras não é apenas um exercício acadêmico, mas também uma forma prática de apoiar 
+decisões estratégicas. Essa abordagem permite alinhar ciência, política ambiental e 
+desenvolvimento sustentável, contribuindo para um futuro com menos emissões e maior 
+preservação dos ecossistemas brasileiros. 
+ 
+ 
+ 
+3 
+2. Revisão de Literatura e Contextualização Teórica 
+A remoção da vegetação libera carbono armazenado em árvores e solos, reduzindo a 
+capacidade dos ecossistemas de sequestrar CO₂ e interferindo no regime de chuvas, na 
+biodiversidade e na estabilidade dos biomas brasileiros (IPCC, 2023; Nobre et al., 2025). O 
+conceito de mudança no uso da terra (LULUCF – Land Use, Land-Use Change and Forestry) 
+é utilizado internacionalmente para medir as emissões geradas pela substituição de áreas 
+naturais por atividades humanas (FAO, 2024). Estudos recentes destacam que não apenas o 
+desmate total, mas também a fragmentação florestal contribui para emissões contínuas, já que 
+bordas de floresta degradadas armazenam menos carbono e perdem capacidade de 
+regeneração (Goebel et al., 2025). 
+No Brasil, controlar o desmatamento é essencial para reduzir emissões, embora queimadas e 
+degradação florestal mantenham o CO₂ em níveis elevados, especialmente nas áreas de 
+transição entre Amazônia e Cerrado (Beuchle et al., 2025; Justino et al., 2025). Políticas como 
+o PPCDAm e o Plano ABC+ mostram resultados positivos, mas ainda enfrentam desafios em 
+regiões de expansão agropecuária (Ribeiro et al., 2025). 
+Modelos de previsão e análises espaciais têm sido usados para estimar emissões futuras a 
+partir de séries históricas, permitindo avaliar como clima, incêndios e perda de biomassa 
+alteram o balanço de carbono e orientar políticas de redução mais eficazes (Veiga et al., 
+2025). O conjunto de dados do Trase Earth (2024) é especialmente relevante, pois 
+disponibiliza séries anuais de emissões brutas de CO₂ por desmatamento em todos os estados 
+brasileiros, possibilitando comparar tendências regionais e identificar deslocamentos de 
+pressão entre biomas, como o aumento das emissões no Cerrado e a estabilização parcial na 
+Amazônia.. 
+A Figura 1 ilustra a tendência temporal das emissões brutas de CO₂ por desmatamento no 
+Brasil entre 2003 e 2023, com base nos dados do Trase Earth (2024). Após queda acentuada 
+na segunda metade da década de 2000, observa-se nova elevação a partir de 2015, indicando a 
+retomada da pressão das atividades humanas sobre áreas florestais e reforçando o papel das 
+políticas públicas e da fiscalização ambiental na contenção do desmatamento. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4 
+A Figura 2, por sua vez, apresenta as emissões médias anuais de CO₂ por estado, destacando 
+o peso do Pará, Mato Grosso e Rondônia nas emissões nacionais. Esses estados concentram 
+grande parte da produção agropecuária voltada à exportação e estão entre os principais vetores 
+de desmatamento da Amazônia Legal. Essa concentração espacial confirma as conclusões de 
+Fearnside (2017) e Soares-Filho et al. (2020), que apontam a expansão da fronteira agrícola 
+como fator central nas emissões brasileiras de origem florestal. 
+ 
+Dessa forma, os gráficos apresentados sintetizam visualmente as tendências discutidas na 
+literatura e reforçam a relevância do monitoramento contínuo das emissões relacionadas ao 
+desmatamento. Eles também evidenciam que, embora o país tenha avançado em determinados 
+períodos, as emissões ainda refletem desigualdades regionais e a persistência de práticas 
+insustentáveis de uso do solo, o que reforça a necessidade de políticas públicas integradas e 
+sustentáveis. 
+3. Metodologia 
+Este estudo trabalha com uma abordagem quantitativa e descritiva para analisar as emissões 
+de dióxido de carbono (CO₂) provenientes do desmatamento no Brasil. A ideia central foi 
+entender como essas emissões se comportaram ao longo do tempo e identificar padrões 
+regionais no período de 2003 a 2023, sempre usando dados consolidados e disponíveis 
+publicamente. 
+Os dados utilizados vieram do conjunto "Spatial Metrics – Brazil CO₂ Gross Emissions 
+Territorial Deforestation by State", disponibilizado pela plataforma Trase Earth. Essa base 
+contém informações anuais sobre as emissões brutas de CO₂ relacionadas ao desmatamento 
+em todos os estados brasileiros, o que permite fazer comparações detalhadas entre diferentes 
+regiões e períodos. 
+ 
+5 
+Para organizar e tratar esses dados, foi utilizado Python, mais especificamente as bibliotecas 
+Pandas e Matplotlib. O Pandas serviu para limpar e padronizar o dataset, incluindo remoção 
+de valores ausentes (NaN), ajuste dos tipos dos dados, formatação das colunas temporais e 
+consolidação das emissões anuais por estado. Já o Matplotlib foi usado para criar os gráficos 
+apresentados no Tópico 2, como as séries temporais e os comparativos entre estados. Essas 
+visualizações foram importantes para identificar padrões e variações ao longo dos anos, 
+tornando a interpretação dos resultados mais clara. 
+A análise realizada nesta etapa tem caráter exploratório e preparatório. Ou seja, o foco foi 
+organizar os dados e construir uma base sólida que permita aplicar modelos estatísticos mais 
+adiante. Como próximo passo, está prevista a implementação de modelos de séries temporais, 
+especificamente ARIMA (AutoRegressive Integrated Moving Average) e Prophet, para gerar 
+projeções das emissões entre 2024 e 2028. Esses modelos serão aplicados e discutidos de 
+forma detalhada no Tópico 5 (Modelagem e Resultados), utilizando como base os dados 
+tratados nesta fase. 
+Decidiu-se trabalhar apenas com dados observacionais brutos, sem aplicar interpolação ou 
+suavização, para garantir que as análises reflitam o comportamento real das emissões 
+registradas. Além disso, todo o código desenvolvido para limpeza, organização e visualização 
+dos dados está disponível em um repositório público no GitHub, o que garante transparência e 
+permite que outros pesquisadores reproduzam os resultados obtidos. 
+Por fim, é importante destacar uma limitação metodológica: como o estudo se baseia em 
+emissões brutas, os valores não consideram processos como regeneração florestal ou 
+degradação parcial das áreas. Mesmo assim, a metodologia adotada é suficiente para 
+identificar tendências gerais e fornecer subsídios para futuras análises preditivas voltadas ao 
+controle e à mitigação das emissões causadas pelo desmatamento no Brasil. 
+4. Modelagem e Resultados 
+Com os dados já tratados e organizados, esta etapa teve como objetivo modelar o 
+comportamento histórico das emissões brutas de CO₂ por desmatamento no Brasil e gerar 
+previsões de curto prazo para o período de 2024 a 2028. Foram aplicados dois modelos 
+estatísticos de séries temporais amplamente utilizados: ARIMA e Prophet, que permitem 
+identificar tendências e padrões cíclicos, porém com abordagens complementares. 
+Apesar de existirem outros métodos, como redes neurais recorrentes (RNN/LSTM), SARIMA 
+ou modelos estruturais, optou-se por ARIMA e Prophet por três motivos principais: primeiro, 
+são reconhecidos em estudos ambientais por capturar bem tendências e sazonalidade; 
+segundo, apresentam menor complexidade computacional, facilitando replicação; terceiro, 
+permitem interpretação direta dos resultados, essencial para análises que apoiam políticas 
+públicas. Essa escolha reflete uma delimitação metodológica, voltada à clareza, 
+reprodutibilidade e aplicabilidade prática. 
+Antes da aplicação dos modelos, os dados foram agregados por ano, somando as emissões 
+totais de CO₂ (em toneladas) de todos os estados brasileiros. 
+No ARIMA, os parâmetros p, d e q foram definidos a partir da análise de autocorrelação 
+(ACF) e autocorrelação parcial (PACF). O modelo final foi selecionado considerando o menor 
+AIC (Akaike Information Criterion) e o menor erro médio quadrático (RMSE), equilibrando 
+precisão e simplicidade. 
+ 
+6 
+O Prophet, desenvolvido pelo Meta, foi escolhido por sua flexibilidade, permitindo decompor 
+a série em tendência, sazonalidade e ruído, além de gerar intervalos de confiança de 95%, 
+aumentando a robustez da previsão. 
+4.1 Tendência Histórica das Emissões de CO₂ (2003–2023) 
+A Figura 3 apresenta a tendência histórica das emissões nacionais de CO₂ por desmatamento 
+entre 2003 e 2023, evidenciando três momentos-chave: 
+1.​ Pico em 2003 (≈ 2,1 bilhões de toneladas de CO₂): associado ao avanço do 
+desmatamento na Amazônia Legal, antes da implementação efetiva do Plano de Ação 
+para Prevenção e Controle do Desmatamento na Amazônia (PPCDAm), lançado em 
+2004. 
+2.​ Queda acentuada até 2012 (≈ 0,5 bilhões de toneladas): refletindo o impacto positivo 
+das políticas públicas e da fiscalização ambiental, que reduziram as emissões do setor 
+de uso da terra em mais de 70%. 
+3.​ Retomada gradual após 2015: tendência de alta moderada, especialmente a partir de 
+2019, indicando intensificação das pressões sobre a floresta e redução da efetividade 
+das políticas de controle do desmatamento. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+7 
+4.2 Previsões Futuras das Emissões de CO₂ (2024–2028) 
+Com base no histórico de 2003–2023, foram geradas previsões utilizando dois modelos 
+distintos: ARIMA e Prophet. 
+4.2.1 Previsão ARIMA 
+Apesar da redução expressiva desde o pico de 2002, quando as emissões superaram 2 bilhões 
+de toneladas de CO₂, os valores projetados pelo modelo ARIMA permanecem em torno de 0,6 
+a 0,7 bilhões de toneladas anuais — um patamar ainda elevado frente à meta nacional de 
+neutralidade climática até 2050 e aos compromissos assumidos no Acordo de Paris 
+(UNFCCC, 2015). Esses níveis refletem tanto a base histórica nacional quanto as dificuldades 
+de implementação de políticas de controle de desmatamento, indicando que, embora as 
+emissões tenham diminuído nas últimas duas décadas, o país ainda mantém volume 
+expressivo de CO₂ proveniente da conversão florestal (SEEG, 2023; UNFCCC, 2015). 
+A análise do ARIMA evidencia que, mesmo em cenários de estabilidade, as emissões 
+projetadas tendem a permanecer acima do ideal para alcançar as metas de longo prazo. Essa 
+persistência demonstra que as reduções obtidas entre 2004 e 2012 não foram sustentadas, 
+revelando a vulnerabilidade das políticas ambientais brasileiras às mudanças no contexto 
+político e econômico. Além disso, o comportamento quase estacionário da série após 2015 
+sugere que, sem novas ações estruturais, dificilmente o país retomará o ritmo de queda 
+observado na década anterior. 
+Outro aspecto importante é que o modelo ARIMA, ao se basear em padrões históricos, 
+reproduz a inércia do sistema socioambiental brasileiro. Assim, as projeções refletem a 
+continuidade das tendências observadas, nas quais as oscilações nas emissões estão 
+fortemente relacionadas à fragilidade da fiscalização e à expansão agropecuária. Desse modo, 
+os resultados reforçam a necessidade de políticas públicas integradas e permanentes, voltadas 
+à conservação florestal e ao uso sustentável do solo, como caminhos fundamentais para 
+reduzir o impacto do desmatamento sobre o clima. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+8 
+4.2.2 Previsão Prophet 
+O modelo Prophet apresentou tendência de longo prazo mais suavizada, projetando uma leve 
+redução nas emissões, sem alterações bruscas. A área sombreada indica o intervalo de 
+confiança de 95%, permitindo avaliar a incerteza das projeções futuras. 
+4.3 Análise e Considerações Finais 
+A comparação entre o histórico e as previsões dos modelos ARIMA e Prophet mostra que o 
+controle do desmatamento entre 2003 e 2012 resultou em redução significativa das emissões, 
+enquanto a retomada gradual após 2015 evidencia a perda de efetividade das políticas de 
+fiscalização. O modelo ARIMA indica que as emissões futuras permanecerão em patamares 
+elevados, ao passo que o Prophet projeta uma tendência mais suavizada, sugerindo que, 
+embora haja estabilidade ou leve redução, o volume de emissões ainda é considerável frente 
+às metas nacionais e internacionais. 
+A aplicação de ARIMA e Prophet mostrou-se útil para análise exploratória e preditiva das 
+emissões por desmatamento, permitindo identificar tendências históricas e cenários futuros 
+possíveis. Apesar de limitações — como o uso de dados brutos e a ausência de variáveis 
+externas —, os resultados fornecem uma base sólida para pesquisas futuras que incorporem 
+fatores climáticos, econômicos e sociais. 
+5. Conclusão 
+O presente estudo analisou o comportamento das emissões brutas de dióxido de carbono 
+(CO₂) provenientes do desmatamento no Brasil, no período de 2003 a 2023, e buscou projetar 
+tendências para o curto prazo (2024–2028) a partir de dados observacionais. A pesquisa teve 
+como base o conjunto de dados disponibilizado pela plataforma Trase Earth, que oferece uma 
+visão abrangente das emissões por estado e permite identificar variações espaciais e temporais 
+com alto grau de detalhamento. 
+ 
+9 
+A análise descritiva mostrou que as emissões de CO₂ associadas ao desmatamento seguem um 
+padrão cíclico, com períodos de redução seguidos de retomadas, refletindo diretamente as 
+oscilações nas políticas públicas e no controle ambiental. Entre os estados, Pará, Mato Grosso 
+e Amazonas se destacaram como os maiores emissores históricos, enquanto o Cerrado 
+apresentou tendência de crescimento nas emissões recentes, especialmente em Tocantins, 
+Maranhão e Bahia, evidenciando um deslocamento geográfico da pressão sobre os biomas. 
+A aplicação dos modelos ARIMA e Prophet permitiu compreender o comportamento 
+temporal das emissões e gerar projeções de curto prazo. Ambos os modelos apontaram para 
+um cenário de estabilização relativa entre 2024 e 2028, embora ainda em patamares elevados. 
+Essa estabilidade aparente indica que, apesar da redução observada no desmatamento entre 
+2023 e 2024, o país ainda enfrenta desafios para consolidar uma trajetória sustentável de 
+longo prazo. 
+Os resultados também reforçam que mudanças estruturais nas políticas de uso da terra e no 
+modelo de produção agropecuária são essenciais para reduzir efetivamente as emissões. A 
+manutenção de instrumentos como o PPCDAm e o Plano ABC+, aliados à ampliação da 
+fiscalização e da recuperação de áreas degradadas, é fundamental para que o Brasil alcance 
+suas metas de neutralidade climática até 2050. 
+Além de contribuir com uma análise atualizada das emissões por desmatamento, este trabalho 
+demonstrou o potencial do uso de dados abertos e de ferramentas computacionais acessíveis 
+(como Python, Pandas e Matplotlib) para investigações ambientais. A utilização dos modelos 
+ARIMA e Prophet mostrou-se adequada para uma análise exploratória inicial e abre caminho 
+para estudos futuros que incorporem variáveis climáticas, socioeconômicas e espaciais em 
+modelos mais complexos. 
+Por fim, conclui-se que compreender e prever o comportamento das emissões de CO₂ por 
+desmatamento é um passo fundamental para embasar políticas públicas mais eficazes e 
+garantir a preservação dos ecossistemas brasileiros. A integração entre ciência de dados, 
+monitoramento ambiental e gestão pública é o caminho para enfrentar um dos maiores 
+desafios climáticos do país: equilibrar o desenvolvimento econômico com a conservação 
+ambiental. 
+6. Referências 
+BEUCHLE, R. et al. Spatial patterns and trends of deforestation in Brazil: implications for 
+carbon emissions. Environmental Research Letters, v. 20, n. 3, 2025. 
+FAO – Food and Agriculture Organization of the United Nations. Land Use, Land-Use 
+Change and Forestry (LULUCF). Roma, 2024. 
+FEARNSIDE, P. M. Deforestation in Brazilian Amazonia: history, rates, and consequences. 
+Environmental Conservation, v. 44, n. 3, p. 199–211, 2017. 
+GOEBEL, J. et al. Forest fragmentation and carbon dynamics in tropical biomes: long-term 
+implications for climate regulation. Global Environmental Change, v. 35, n. 2, 2025. 
+HARRIS, C.; JONES, M. Time Series Analysis and Forecasting with ARIMA Models. Journal 
+of Statistical Software, v. 90, n. 1, 2023. 
+ 
+10 
+INSTITUTO NACIONAL DE PESQUISAS ESPACIAIS (INPE). PRODES – Monitoramento 
+anual da supressão de vegetação nativa. São José dos Campos, 2025. Disponível em: 
+https://data.inpe.br/biomasbr/prodes-monitoramento-anual-da-supressao-de-vegetacao-nativa/. 
+Acesso em: 20 out. 2025. 
+JUSTINO, F. et al. Forest degradation and CO₂ emissions in Brazilian transition biomes. 
+Environmental Monitoring and Assessment, v. 197, n. 4, 2025. 
+MAPBIOMAS. Relatório anual de cobertura e uso do solo no Brasil. São Paulo, 2024. 
+Disponível em: https://mapbiomas.org/. Acesso em: 20 out. 2025. 
+NOBRE, C. A. et al. Deforestation and climate change in Brazil: monitoring emissions and 
+policy impact. Climate Policy, v. 25, n. 2, 2025. 
+OPENAI. 
+ChatGPT 
+(GPT-5). 
+São 
+Francisco: 
+OpenAI, 
+2025. 
+Disponível 
+em: 
+https://chat.openai.com. Acesso em: 10 out. 2025. 
+RIBEIRO, S. C. et al. Agricultural expansion and environmental governance: evaluation of 
+PPCDAm and Plano ABC+. Journal of Environmental Management, v. 320, n. 1, 2025. 
+SEEG – Sistema de Estimativas de Emissões de Gases de Efeito Estufa. Emissões do Setor de 
+Uso da Terra e Florestas no Brasil. Observatório do Clima, 2023. Disponível em: 
+https://seeg.eco.br. Acesso em: 20 out. 2025. 
+SOARES-FILHO, B. S. et al. Modeling deforestation and forest transition in Brazil: policy 
+implications. Land Use Policy, v. 96, p. 104–110, 2020. 
+TIBSHIRANI, R. et al. Forecasting at scale with Prophet. Facebook Research, 2017. 
+Disponível em: https://facebook.github.io/prophet/. Acesso em: 20 out. 2025. 
+TRASE EARTH. Spatial Metrics – Brazil CO₂ Gross Emissions Territorial Deforestation by 
+State. 2024. Disponível em: https://trase.earth/. Acesso em: 20 out. 2025. 
+UNFCCC – United Nations Framework Convention on Climate Change. Paris Agreement. 
+Bonn: 
+UNFCCC, 
+2015. 
+Disponível 
+em: 
+https://unfccc.int/process-and-meetings/the-paris-agreement/the-paris-agreement. Acesso em: 
+20 out. 2025. 
+VEIGA, M. et al. Forecasting carbon emissions using spatial and temporal modeling in 
+tropical regions. Journal of Environmental Statistics, v. 14, n. 2, 2025. 
+ 
+ 
+ 
+ 
+ 

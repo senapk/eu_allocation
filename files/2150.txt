@@ -1,0 +1,38 @@
+APRENDIZADO E FORMAÇÃO A PARTIR DE NARRATIVAS DE DADOS
+Ester Holanda Ravette, João Vitor Rodrigues Santos, Carlos Igor Ramos Bandeira
+taynaravette@alu.ufc.br, joaorodrigues@alu.ufc.br, carlosigor@ufc.br
+RESUMO
+Em um cenário no qual o volume de dados cresce exponencialmente, a capacidade de traduzi-los
+em narrativas claras tornou-se uma competência essencial para profissionais de diversas áreas.
+Mais do que inserir números em gráficos, o verdadeiro desafio está em construir histórias que
+deem significado às informações, tornando-as compreensíveis e memoráveis. Nesse contexto, o
+projeto em que atuei teve como objetivo desenvolver justamente essas habilidades, reconhecendo
+que a criação de uma narrativa é tão importante quanto os próprios dados que se deseja
+comunicar. Nossa metodologia consistiu em uma abordagem prática e teórica para aprimorar
+o pensamento analítico e a capacidade de comunicação. O ponto de partida foi a leitura do
+livro "Storytelling com Dados: Um Guia sobre Visualização de Dados para Profissionais de
+Negócios", de Cole Nussbaumer Knaflic.
+Através dele, absorvemos conceitos fundamentais
+para a criação de visualizações eficazes, compreendendo que o processo vai além da simples
+representação gráfica dos dados. O ponto central é a construção de uma narrativa visual clara
+e objetiva, pautada na eliminação de elementos desnecessários, na ênfase das informações mais
+relevantes e na adaptação da comunicação ao público-alvo, de modo a favorecer a compreensão e
+a tomada de decisão. Complementando a teoria, realizamos um curso de criação de dashboards
+com o software Tableau, uma ferramenta de visualização de dados que nos permitiu aplicar
+os conceitos do livro. Para disseminar esse conhecimento, nós desenvolvemos um material de
+curso, sintetizando os principais tópicos. Nesse processo, cada um contribuiu com sua própria
+perspectiva, o que enriqueceu a construção do conteúdo, tanto na seleção do que deveria ser
+abordado quanto na definição da forma mais adequada de apresentar os conceitos. Essa troca
+de visões favoreceu não apenas o aprofundamento do conhecimento, mas também o exercício da
+colaboração e do trabalho em equipe. Toda a jornada foi acompanhada por reuniões semanais
+com nosso orientador para discussão e feedback. Os resultados obtidos incluem os conceitos
+fundamentais do software Tableau e, mais importante, uma profunda compreensão de como os
+dados podem ser utilizados para contar histórias que conduzem à ação. O projeto mostrou-se
+relevante para minha formação em Engenharia de Software, uma vez que os conceitos aprendidos
+podem ser aplicados em diferentes etapas do processo de desenvolvimento, como na comunicação
+de resultados de testes, na análise de feedback de usuários e na justificativa de soluções técnicas
+diante de diferentes públicos. Além de ampliar minhas competências técnicas, a experiência
+reforçou a relevância da comunicação clara, do pensamento crítico e da colaboração, elementos
+essenciais tanto para o ambiente acadêmico quanto para o exercício profissional.
+Palavras-chave: Narrativa. Comunicação. Ciência de dados.
+ODS: Educação de Qualidade.

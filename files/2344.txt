@@ -1,0 +1,35 @@
+DESENVOLVIMENTO DE APLICAÇÕES NA ÁREA FISIOTERAPÊUTICA
+COM USO DA INTERFACE MAKEY MAKEY
+Elizadora Mendonça da Silva, Jefferson de Carvalho Silva
+elizadora.mendonca@alu.ufc.br, jeffersoncarvalho@ufc.br
+RESUMO
+A presença da tecnologia no cotidiano da população vem se tornando cada vez mais marcante,
+atuando em diversos setores, inclusive na área da saúde, onde pode auxiliar os profissionais a
+alcançarem maior eficiência e precisão em suas atividades. Nesse contexto, o envelhecimento
+populacional pode se beneficiar do uso de recursos tecnológicos por meio de ferramentas que
+promovam o envelhecimento ativo, especialmente através de atividades voltadas à área fisiote-
+rapêutica. Este trabalho tem como objetivo desenvolver aplicações web com foco no estímulo
+motor, por meio de exercícios interativos com feedback sonoro, utilizando como meio de conexão
+entre pessoa e tela a interface tangível Makey Makey. As interfaces tangíveis permitem a inte-
+ração do usuário com o ambiente digital por meio da manipulação de objetos físicos, tornando
+a experiência mais acessível e intuitiva, além de fornecerem um caráter lúdico. Dentre as inter-
+faces tangíveis está o Makey Makey, um dispositivo capaz de converter objetos do cotidiano em
+eventos de teclado ou mouse por meio da condução elétrica. O trabalho pode ser resumido em
+três etapas principais: desenvolvimento das aplicações, testes com os participantes e análise dos
+dados coletados. A etapa de desenvolvimento consiste na criação de aplicações web utilizando
+a biblioteca ReactJS. Em seguida, serão realizados testes com um pequeno grupo de idosos, em
+local de preferência dos participantes, com o acompanhamento de um fisioterapeuta. Por fim,
+os dados obtidos durante as atividades serão analisados, considerando as percepções tanto dos
+idosos quanto do fisioterapeuta. Até o momento, o trabalho encontra-se na fase de desenvol-
+vimento das aplicações, que buscam se assemelhar a jogos simples de memória e de raciocínio.
+Espera-se que essas aplicações proporcionem estímulo cognitivo e motor aos participantes, tor-
+nando as atividades mais envolventes e agradáveis. Os resultados serão obtidos por meio de
+questionários aplicados ao final dos testes com os participantes, buscando compreender a per-
+cepção dos usuários quanto à usabilidade, conforto e potencial de engajamento das aplicações.
+Espera-se que o trabalho contribua para o desenvolvimento de recursos tecnológicos acessíveis e
+interativos que possam ser utilizados como apoio na prática fisioterapêutica e na promoção do
+envelhecimento ativo. Além de promover a utilização de interfaces tangíveis como ferramentas
+capazes de tornar as atividades mais dinâmicas, inclusivas e motivadoras, especialmente para
+o público idoso.
+Palavras-chave: Makey Makey. Fisioterapia. Mobilidade. Interface tangível
+ODS: Indústria, Inovação e Infraestrutura; Saúde e bem-estar.

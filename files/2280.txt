@@ -1,0 +1,41 @@
+APLICATIVO DE GESTÃO E MENTORIA ACADÊMICA COM FOCO EM ACESSIBILIDADE 
+ 
+João Guilherme Pinto Souza do Nascimento, Francisco Victor da SIlva Pinheiro 
+jguilhermesouza@alu.ufc.br, victorpinheiro@ufc.br 
+ 
+RESUMO 
+ 
+Este estudo investiga a experiência de projetar e pesquisar uma aplicação focada em gestão e 
+mentoria dentro do framework acadêmico. O foco principal é na orientação de estudos para ajudar a 
+enfrentar os desafios de inclusão e acessibilidade dentro do contexto educacional que impactam o 
+desempenho e a persistência dos alunos, particularmente para estudantes com deficiências físicas 
+e/ou cognitivas. Este projeto tem como base desenvolver uma aplicação unificada e multiplataforma 
+que combine recursos aprimorados para acessibilidade, organização acadêmica e mentoria. 
+Prevê-se que a aplicação auxilie os alunos durante seus estudos de graduação e promova um 
+ambiente mais acolhedor e inclusivo para ajudar a impulsionar o desempenho acadêmico e o 
+desenvolvimento pessoal. O projeto está fundamentado conceitualmente na fusão de três 
+componentes: gestão acadêmica personalizada, mentoria colaborativa entre pares e acessibilidade 
+digital. Esses componentes são realizados por meio de uma interface projetada para ser amigável, 
+flexível e, mais importante, acessível a todos. Adotou-se uma metodologia ágil de desenvolvimento, 
+sendo híbrido, com encontros presenciais no campus da UFC Quixadá e remotos. A equipe é 
+composta por três bolsistas e um orientador. Inicialmente foi realizada  uma pesquisa sobre algumas 
+tecnologias de desenvolvimento que poderiam ser adotadas e implementadas, como JavaScript, 
+Kotlin e Figma, para a criação da interface. Definiram-se os requisitos mínimos para o funcionamento 
+do aplicativo, fruto de estudos e debates nas reuniões semanais e nas conversas diárias sobre o foco 
+da aplicação. A implementação foi feita de forma colaborativa, com divisão de tarefas entre o 
+front-end e a integração ao back-end, utilizando Git e GitHub para controle de versão. Como 
+resultado, entregamos o aplicativo em forma de protótipo funcional que continua em 
+desenvolvimento. As próximas etapas, que já estão em andamento, são a implementação dos 
+próximos módulos de gestão estudantil visando a acessibilidade de acesso, com um layout 
+personalizado com suporte organizacional de tarefas e a mentoria, onde será fidelizada a 
+funcionalidade de grupos de estudo guiados por meio de turmas. Estão sendo adotadas as 
+funcionalidades que atendem aos critérios de acessibilidade como integração para uso de leitores de 
+tela e opções de personalização da interface. Assim, garantimos que todas as pessoas poderão 
+utilizar a plataforma. Concluímos que, ao término de todo o desenvolvimento, o aplicativo poderá ser 
+uma ferramenta útil e relevante para a inclusão da comunidade acadêmica, no que se refere ao apoio 
+no desempenho dos alunos e na evasão do ensino superior, no caso da nossa realidade. O projeto 
+também traz o reforço do compromisso social da instituição e se apresenta como uma inovação 
+tecnológica para ser desenvolvida em outras escolas, assim contribuindo para o oferecimento de 
+educação de qualidade. 
+Palavras-chave: Aplicativo. Mentoria. Acessibilidade.  
+ODS: Educação de qualidade. 

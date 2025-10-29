@@ -1,0 +1,41 @@
+TRADUZINDO A TECNOLOGIA PARA A SAÚDE: GLOSSÁRIO DE TERMOS DE TI APLICADOS 
+AO PET/GAT 5 – APOIO AO TELEDIAGNÓSTICO NAS APS 
+ 
+Jhordanna Gonçalves de Oliveira¹,Paulo Victor Costa Ferreira², Prof. Dr. Paulo Armando Aguilar³ 
+{jhordanna; paulovictorcosta; pauloaguilar}@alu.ufc.br,@ufc.br 
+ 
+RESUMO 
+Este trabalho apresenta a descrição de uma atividade de elaboração de um glossário de 
+termos de Tecnologia da Informação (TI) voltado para os colaboradores do projeto 
+PET-SAÚDE Digital, da Universidade Federal do Ceará (UFC). O objetivo é fornecer um recurso 
+prático que traduza conceitos técnicos de TI de forma clara e acessível, facilitando o 
+entendimento 
+mútuo 
+entre 
+profissionais 
+da saúde e membros da equipe de 
+desenvolvimento, fortalecendo a colaboração e o avanço do projeto. A fundamentação do 
+estudo considera princípios de letramento digital, comunicação interdisciplinar e integração 
+de conhecimento técnico e clínico, reconhecendo que a adoção eficaz de soluções digitais 
+depende tanto da infraestrutura quanto da compreensão compartilhada dos sistemas. 
+Metodologicamente, o glossário foi estruturado a partir da identificação de termos 
+recorrentes durante as atividades do projeto, organizados em categorias como 
+Cibersegurança, Sistemas e Infraestrutura, IHC e Design, e Engenharia de Software. Cada 
+termo foi definido com linguagem simples e contextualizado com exemplos práticos do dia a 
+dia do projeto, garantindo que todos os membros compreendam os conceitos essenciais 
+para o desenvolvimento das atividades. Espera-se que o glossário aumente a eficiência do 
+trabalho em equipe, reduza mal-entendidos, promova segurança da informação e melhore a 
+integração entre os profissionais de saúde e tecnologia. Além disso, espera-se que sua 
+utilização contribua para acelerar o aprendizado de novos integrantes, padronizar a 
+comunicação entre diferentes áreas e apoiar a continuidade das atividades do projeto em 
+longo prazo, garantindo que os processos sejam reproduzidos com consistência e 
+qualidade. Conclui-se que iniciativas de tradução tecnológica como esta contribuem para 
+uma colaboração mais efetiva, facilitam a implementação de soluções digitais, fortalecem a 
+qualidade das atividades do projeto e promovem resultados mais consistentes e seguros, 
+reforçando a importância de criar recursos que unam conhecimento técnico e clínico de 
+forma acessível. 
+Palavras-chave: Telessaúde. Tecnologia da Informação. Comunicação Interdisciplinar. Glossário. 
+Segurança da Informação.​
+ODS: 3 - Saúde e Bem-estar 
+ 
+ 

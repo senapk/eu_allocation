@@ -1,0 +1,231 @@
+DEEP REINFORCEMENT LEARNING APLICADO AO OFFLOADING
+COMPUTACIONAL EM MOTOCICLETAS
+Victor Gabriel da Silva*
+Alisson Barbosa de Souza**
+RESUMO
+A computação veicular tem apresentado avanços significativos impulsionados pelo paradigma de
+Computação de Borda Veicular (VEC). Apesar disso, grande parte das soluções existentes ainda
+ignora as particularidades dos diferentes tipos de veículos. Diante desse cenário, este trabalho
+propõe o uso de técnicas de Aprendizado por Reforço Profundo (DRL) para otimizar o processo
+de offloading computacional em motocicletas, no contexto das redes VEC. A pesquisa busca
+aprimorar a eficiência e confiabilidade na execução de aplicações veiculares em tempo real,
+considerando as limitações computacionais e mobilidade características desses veículos. Para
+isso, propõe-se o desenvolvimento de um agente inteligente baseado na arquitetura Ator-Crítico
+(AC) com redes de Memória de Curto e Longo Prazo (LSTM), que será testado em um ambiente
+integrado aos simuladores ns-3 e SUMO. Os resultados esperados incluem a redução da latência
+e do consumo de energia, além da melhoria na tomada de decisão de offloading em cenários
+urbanos dinâmicos.
+Palavras-chave: Aprendizado de Máquina, NR V2X, Motocicletas
+ODS: Indústria, inovação e infraestrutura
+ABSTRACT
+Vehicular computing has shown significant progress driven by the paradigm of Vehicular Edge
+Computing (VEC). Nevertheless, many existing solutions still overlook the particularities of
+different vehicle types. In this context, this work proposes the use of Deep Reinforcement Learning
+(DRL) techniques to optimize the computational offloading process in motorcycles within VEC
+networks. The research seeks to enhance the efficiency and reliability of real-time vehicular
+applications, considering the computational limitations and mobility patterns characteristic of
+these vehicles. For this purpose, we propose developing an intelligent agent based on an Actor-
+Critic (AC) architecture with Long Short-Term Memory (LSTM) networks, which will be tested
+in an integrated environment using ns-3 and SUMO simulators. The expected results include
+reduction in latency and energy consumption, along with improved offloading decision-making
+in dynamic urban scenarios.
+Keywords: Machine Learning, NR V2X, Motorcycles
+SDG: Industry, innovation and infrastructure
+*victorgbr@alu.ufc.br
+**alisson@ufc.br
+2
+1 INTRODUÇÃO
+As motocicletas desempenham um papel essencial na mobilidade urbana de países
+como Brasil, Índia e China, representando uma parcela significativa do tráfego em áreas metro-
+politanas (Kitani, 2020). No entanto, esses veículos enfrentam desafios específicos devido às
+suas limitações de capacidade computacional embarcada e instabilidade de conectividade em
+Redes Ad-Hoc Veiculares (VANETs) (Al-Sultan et al., 2014; Kitani, 2020). Paralelamente, o
+avanço das aplicações inteligentes e a crescente demanda por processamento em tempo real têm
+impulsionado a adoção do paradigma de VEC, como uma alternativa promissora para reduzir
+latência e consumo de energia (Zhang; Letaief, 2019; Zhou et al., 2019).
+Diante desse contexto, este estudo propõe o desenvolvimento de um agente baseado
+em DRL com arquitetura AC e redes LSTM, especificamente projetado para otimizar a tomada de
+decisão de offloading computacional em motocicletas. A pesquisa visa aprimorar a eficiência do
+processamento distribuído em cenários de comunicação Veículo-para-Tudo (V2X), considerando
+as particularidades dinâmicas desses veículos. Para validar a proposta, a metodologia adotada
+integra os simuladores ns-3 e SUMO (Riley; Henderson, 2010; Krajzewicz, 2010), incorporando
+comunicações 5G V2X e modelagem realista de mobilidade urbana, onde o agente será treinado
+para tomar decisões adaptativas de offloading.
+2 TRABALHOS RELACIONADOS
+Diversos estudos têm explorado o uso de aprendizado por reforço para otimizar o
+processo de offloading computacional em ambientes veiculares. O trabalho de (Hu Xi, 2022)
+propôs o algoritmo Deep Reinforcement Learning based Offloading Decision (DROD), que
+utiliza o método Normalized Long Short-Term Memory Deep Deterministic Policy Gradient
+(NLDDPG) para aprimorar a eficiência do aprendizado em ambientes VEC. O modelo busca
+reduzir o atraso e o consumo de energia, considerando as condições dinâmicas da rede e o
+comportamento dos veículos.
+Já a pesquisa de (Raja et al., 2020) apresenta a arquitetura Intelligent Reward-Based
+Data Offloading in Next-Generation Vehicular Networks (IR-DON), que emprega Q-learning
+para selecionar unidades de borda e otimizar o offloading de tráfego não crítico. A proposta
+integra os simuladores ns-3 e SUMO, utilizando um sistema de descoberta inteligente de redes
+baseado em Software Defined Network, visando melhorar a eficiência e estabilidade das decisões
+de offloading em redes veiculares.
+Em contraste com as abordagens para veículos genéricos da literatura, este trabalho
+especializa a otimização de offloading para o contexto específico das motocicletas. A solução
+proposta adapta técnicas de DRL para capturar seus padrões de mobilidade singulares, abordando
+diretamente os desafios de conectividade instável e taxa de falha identificados em estudos
+preliminares.
+3 METODOLOGIA
+A metodologia adotada organiza-se em três etapas principais: Integração do ambiente
+de simulação, modelagem do agente inteligente e estratégias de avaliação.
+3.1 Integração Do Ambiente De Simulação
+Inicialmente, será construído um ambiente de simulação realista por meio da inte-
+gração dos simuladores ns-3 e SUMO. O ns-3 é responsável pela modelagem da comunicação
+3
+baseada em 5G V2X (Ali et al., 2021), enquanto o SUMO simula a mobilidade urbana, incor-
+porando padrões de tráfego. A ponte que permite a interação sincronizada entre o ambiente e
+o agente é criada pelo ns3-ai, um modúlo especializado para a implementação e aplicação de
+técnicas de aprendizado de máquina. Este ambiente considera a heterogeneidade dos veículos,
+incluindo especificamente as motocicletas, cujas características de mobilidade e capacidade
+computacional as diferenciam dos carros.
+3.2 Modelagem Do Agente Inteligente
+O problema de offloading será modelado como um Problema de Decisão de Markov
+(MDP), onde o agente de DRL interage com o ambiente para maximizar as recompensas. A
+Figura 1 mostra a estrutura do agente, que utiliza a arquitetura AC com redes LSTM para capturar
+dependências temporais nos estados, que incluem informações como recursos computacionais,
+posição de veículos e tamanho de tarefas. As ações são decompostas em três componentes
+contínuos: temporal, espacial e proporcional. Técnicas como experience replay, target networks
+e ruído Ornstein-Uhlenbeck garantem estabilidade no momento do aprendizado. A recompensa
+combina latência, consumo energético e taxa de falha de offloading para avaliar as decisões do
+agente.
+Figura 1 — Estrutura do modelo proposto.
+Ruído
+n0
+ai
+Ambiente de computação de borda veicular
+Normalização do estado
+μ(s )
+i
+‘
+( s ,r ,s
+ )
+i
+i
+i+1
+( s ,r ,s
+ )
+i
+‘
+i
+i+1
+‘
+( s ,a ,r ,s
+ )
+i
+‘
+i
+i
+i+1
+‘
+Buffer de experience
+replay
+Online policy network
+Target policy network
+Online Q network
+Target Q network
+Ator
+Crítico
+Parâmetro: θμ
+Parâmetro: θμ’
+θQ
+Parâmetro: 
+θQ’
+Parâmetro: 
+a  = μ(s )
+i
+i
+‘
+μ(s
+)
+‘
+i+1
+‘
+Soft update
+Soft update
+Gradiente
+Amostras
+Back
+propagation
+Fonte: Adaptado de (Hu Xi, 2022)
+3.3 Estratégias De Avaliação
+Por fim, a fase de avaliação do agente envolve a análise do seu desempenho por meio
+de métricas como latência média de processamento, taxa de sucesso de offloading e consumo de
+energia. Os testes serão conduzidos em cenários urbanos com diferentes densidades de veículos
+e cargas de trabalho, permitindo avaliar a robustez e a adaptabilidade do modelo. Como base
+comparativa, o agente proposto será confrontado com algoritmos tradicionais de offloading,
+como estratégias heurísticas e metaheurísticas, sob as mesmas condições experimentais, visando
+validar a eficácia da abordagem baseada em DRL.
+4
+4 RESULTADOS PRELIMINARES
+Os resultados preliminares deste trabalho, obtidos no artigo de (Souza et al., 2025),
+oferecem uma visão geral sobre os desafios acentuados das motocicletas no contexto de redes
+VEC. A análise de desempenho comparativa, ilustrada na Figura 3, evidencia que algoritmos
+heurísticos tradicionais, quando executados nas motocicletas, resultam em uma taxa de falha su-
+perior em comparação com a execução em carros, conforme detalhado na análise de ocorrências
+apresentada na Figura 2. Esse desempenho inferior é atribuído aos padrões de mobilidade agres-
+sivos das motocicletas, como acelerações bruscas e a capacidade de transitar entre faixas, que
+resultam em janelas de conectividade mais curtas e instáveis com outros veículos e infraestrutura
+de borda, impactando diretamente a confiabilidade do processo de offloading.
+Figura 2 — Porcentagem dos tipos de ocorrência para
+os algoritmos FIFO, GCF e GTT com carros ou motoci-
+cletas..
+Fonte: (Souza et al., 2025)
+Figura 3 — Porcentagem média de redução no tempo
+de execução dos algoritmos FIFO, GCF e GTT com
+carros ou motocicletas.
+Fonte: (Souza et al., 2025)
+5 CONSIDERAÇÕES FINAIS
+Os resultados preliminares demonstram que as motocicletas apresentam desempenho
+inferior em processos de offloading quando comparadas aos carros, com taxas de falha maiores
+quando submetidas aos mesmos algoritmos. Diante deste contexto, a proposta do agente de
+DRL incorpora características específicas para capturar os padrões de mobilidade peculiares
+das motocicletas, representando uma abordagem com elementos distintivos para o offloading
+computacional. O método desenvolvido destaca-se pela adaptação direta das soluções de VEC
+às particularidades desses veículos, considerando suas dinâmicas singulares. Espera-se que esta
+contribuição não apenas otimize o processamento de tarefas em motocicletas, reduzindo latência,
+consumo energético e aumentando a confiabilidade, mas também ofereça uma nova perspectiva
+para o desenvolvimento de soluções em computação veicular heterogênea, abrindo caminho para
+sistemas de transporte inteligentes mais inclusivos e adequados à diversidade do cenário urbano.
+REFERÊNCIAS
+5
+ALI, Zoraze et al. 3GPP NR V2X Mode 2: Overview, Models and System-Level Evaluation.
+IEEE Access, v. 9, p. 89554–89579, 2021. DOI: 10.1109/ACCESS.2021.3090855.
+HU XI, Huang Y. Deep reinforcement learning based offloading decision algorithm for
+vehicular edge computing. PeerJ Computer Science, v. 8, n. 1126, 2022. DOI:
+10.7717/peerj-cs.1126.
+KITANI, Tomoya. Bikeinformatics: An Introduction of Informatics to the Motorcycle
+Researches and the Development of New Generation Motorcycle-based Personal Vehicles.
+Journal of Information Processing, v. 28, p. 3–15, jan. 2020. DOI:
+10.2197/ipsjjip.28.3.
+KRAJZEWICZ, Daniel. Traffic Simulation with SUMO – Simulation of Urban Mobility. In:
+Fundamentals of Traffic Simulation. Edição: Jaume Barceló. New York, NY: Springer New
+York, 2010. p. 269–293. ISBN 978-1-4419-6142-6. DOI:
+10.1007/978-1-4419-6142-6_7. Disponível em
+https://doi.org/10.1007/978-1-4419-6142-6_7.
+RAJA, Gunasekaran et al. Intelligent Reward-Based Data Offloading in Next-Generation
+Vehicular Networks. IEEE Internet of Things Journal, v. 7, n. 5, p. 3747–3758, 2020. DOI:
+10.1109/JIOT.2020.2974631.
+RILEY, George F.; HENDERSON, Thomas R. The ns-3 Network Simulator. In: Modeling and
+Tools for Network Simulation. Edição: Klaus Wehrle, Mesut Güne¸s e James Gross. Berlin,
+Heidelberg: Springer Berlin Heidelberg, 2010. p. 15–34. ISBN 978-3-642-12331-3. DOI:
+10.1007/978-3-642-12331-3_2. Disponível em
+https://doi.org/10.1007/978-3-642-12331-3_2.
+SOUZA, Alisson Barbosa de et al. Performance Analysis of Computation Offloading in
+Vehicular Networks: Cars vs. Motorcycles. In: PROCEEDINGS of the Latin America IoT
+Conference (LatinIoT). Quixadá, Brazil: IEEE, 2025. DOI:
+10.1109/LCIoT64881.2025.11118551.
+AL-SULTAN, Saif et al. A comprehensive survey on vehicular Ad Hoc network. Journal of
+Network and Computer Applications, v. 37, p. 380–392, 2014. ISSN 1084-8045. DOI:
+https://doi.org/10.1016/j.jnca.2013.02.036. Disponível em https:
+//www.sciencedirect.com/science/article/pii/S108480451300074X.
+ZHANG, Jun; LETAIEF, Khaled. Mobile Edge Intelligence and Computing for the Internet of
+Vehicles. Proceedings of the IEEE, PP, p. 1–16, out. 2019. DOI:
+10.1109/JPROC.2019.2947490.
+ZHOU, Sheng et al. Exploiting Moving Intelligence: Delay-Optimized Computation Offloading
+in Vehicular Fog Networks. IEEE Communications Magazine, v. 57, p. 49–55, maio 2019.
+DOI: 10.1109/MCOM.2019.1800230.

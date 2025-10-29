@@ -1,0 +1,42 @@
+MODERNIZAÇÃO DE ESTAÇÃO METEOROLÓGICA LEGADA COM
+LORAWAN E FIWARE NO SEMIÁRIDO CEARENSE
+Diogo B Assunção, Elvis M. G. Stancanelli, Francisco H. C. dos Santos Filho
+diogoassuncao@alu.ufc.br, {elvis.stancanelli, helderhdw}@ufc.br
+RESUMO
+A crescente necessidade de setores críticos como agricultura e gestão de recursos hídricos
+por dados meteorológicos confiáveis esbarra na escassa disponibilidade de sistemas de tele-
+metria tradicionais em muitos rincões mundo afora. Diante deste cenário, o objetivo deste
+trabalho é apresentar uma solução de monitoramento de baixo custo, baseada na tecnologia
+LoRaWAN, como mote para revitalizar a estação meteorológica do campus de Quixadá, a qual
+esteve desativada por anos. Agora essa estação meteorológica passou a integrar um sistema
+de monitoramento capaz de operar fora da rede de energia bem como independente de rede
+celular e wif-i. Hoje o processo de coleta de dados já se encontra automatizado, o que eliminou
+a intervenção humana e possibilitou a disponibilização dos dados na internet em tempo real.
+A solução fundamenta-se na tecnologia LoRa, uma tecnologia de comunicação sem fio de longo
+alcance e baixo consumo de energia, ideal para aplicações de Internet das Coisas (IoT) em locais
+remotos. A arquitetura da solução emprega também a plataforma de middleware open-source
+FIWARE para gerenciar e padronizar os dados de contexto, e o Grafana para a visualização
+das informações em painéis interativos. Um microcontrolador ESP32 com módulo LoRa foi
+conectado via comunicação serial ao datalogger legado (CR206) para capturar dados dos senso-
+res pertencentes à estacão meteorológica, os quais são: sensor de temperatura, de umidade, de
+vento, de precipitação e de radiação solar. Os dados foram transmitidos utilizando o protocolo
+LoRaWAN na frequência de 915 MHz para um gateway localizado a 120 metros de distância,
+em um cenário real com obstruções físicas. Foram realizados testes de campo continuamente
+por nove dias para avaliar o desempenho do enlace com diferentes Fatores de Espalhamento
+(SF7, SF9 e SF12), com os dados sendo processados pela infraestrutura FIWARE e visualizados
+em tempo real no Grafana. Os resultados demonstraram a alta eficácia da solução, alcançando
+taxas de entrega de pacotes superiores a 95% para todos os Fatores de Espalhamento, com o
+SF9 apresentando o melhor equilíbrio entre confiabilidade (99,38%) e taxa de entrega. O sis-
+tema de monitoramento proposto permitiu a completa automação da estação e a visualização
+dos dados meteorológicos em tempo real, que refletiram as condições climáticas do semiárido
+cearense. Conclui-se, portanto, que a solução proposta é uma alternativa viável, eficiente e de
+baixo custo para modernizar e reativar infraestruturas de monitoramento legadas, promovendo
+a expansão de redes meteorológicas em áreas com conectividade limitada. O uso de tecnologias
+abertas não só elimina custos recorrentes com provedores de nuvem, mas também cria uma
+arquitetura escalável e replicável para outras aplicações, como agricultura de precisão e cidades
+inteligentes, abrindo caminho para futuras integrações com inteligência artificial para previsão
+climática.
+Palavras-chave: LoRaWAN, LoRa, FIWARE, Estação Meteorológica, Grafana, Internet das
+Coisas (IoT), dados em tempo real.
+ODS: ODS 9 (Indústria, Inovação e Infraestrutura), ODS 11 (Cidades e Comunidades Susten-
+táveis), ODS 13 (Ação Contra a Mudança Global do Clima).

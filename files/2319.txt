@@ -1,0 +1,228 @@
+ANÁLISE DE COMUNICAÇÃO SEM FIO LORA PARA MONITORAMENTO DE
+APIÁRIOS DE ABELHAS NO SEMIÁRIDO CEARENSE
+Maria Eduarda Almeida Rodrigues*
+Francisco Italo de Andrade Moraes**
+Antonio Rafael Braga***
+RESUMO
+A apicultura é essencial para a agricultura e o equilíbrio ambiental, mas colmeias no semiárido
+cearense enfrentam condições que podem levar ao abandono das abelhas. Este trabalho apresenta
+e analisa a comunicação sem fio LoRa aplicada ao monitoramento remoto de colmeias, avaliando
+sua viabilidade em ambiente semiárido. O sistema desenvolvido mede temperatura, umidade,
+CO2 e TVOC, transmitindo os dados a um gateway TTGO T-Beam, que os encaminha via Wi-Fi
+a um broker MQTT. A visualização ocorre no Node-RED por meio de gráficos e indicadores.
+Os resultados comprovam o desempenho satisfatório da comunicação LoRa e a eficiência do
+sistema para acompanhamento das condições das colmeias.
+Palavras-chave: Internet das Coisas. Apicultura de Precisão. Monitoramento Ambiental.
+Comunicação LoRa. MQTT.
+ODS: Indústria, Inovação e Infraestrutura
+ABSTRACT
+Beekeeping is essential for agriculture and environmental balance, but hives in the semi-arid
+region of Ceará face conditions that may lead to the abandonment of honeybee colonies. This
+work presents and analyzes LoRa wireless communication applied to remote hive monitoring,
+evaluating its feasibility in a semi-arid environment. The developed system measures temperature,
+humidity, CO2, and TVOC, transmitting data to a TTGO T-Beam gateway, which forwards them
+via Wi-Fi to an MQTT broker. Data visualization is provided through Node-RED using graphs
+and indicators. The results confirm the satisfactory performance of LoRa communication and
+the system’s efficiency for monitoring hive conditions.
+Keywords: Internet of Things. Precision Beekeeping. Environmental Monitoring. LoRa
+Communication. MQTT.
+SDG: Industry, Innovation and Infrastructure
+1 INTRODUÇÃO
+A apicultura é uma atividade estratégica para a agricultura e o equilíbrio ambien-
+tal, devido ao papel crucial das abelhas na polinização.(Klosowski; Kuasoski; Bonetti, 2020)
+Contudo, apicultores do semiárido cearense enfrentam o desafio do abandono de colmeias por
+abelhas africanizadas (Apis mellifera L.), provocado por fatores ambientais adversos, como secas
+prolongadas, o que prejudica fortemente a produção de mel e derivados no Nordeste, região que
+*mariaeduardarodrigues23@alu.ufc.br
+**francisco.italo@alu.ufc.br
+***rafaelbraga@ufc.br
+2
+mais produz mel no país (VIDAL, 2020). O monitoramento contínuo do microclima interno e
+externo às colmeias surge como alternativa promissora para mitigar esses riscos.
+Com o avanço de pesquisas na área de Internet das Coisas (IoT), tecnologias de
+sensoriamento e comunicação permitem a automação da coleta e análise de dados em tempo real,
+onde aplicadas no campo da Apicultura, gerou a frente de estudos denominada de Apicultura de
+Precisão (AP) (Zacepins et al., 2016). Dentre as variáveis de ambiente comumente rastreadas
+em colmeias, figuram peso, temperatura, umidade, gases respiratórios, vibração, som e tráfego
+de forrageamento (Meikle; Holst, 2015).
+Este trabalho tem como objetivo validar uma comunicação entre nó sensor e gateway
+no semiárido cearense, utilizando a tecnologia de comunicação LoRa, transmitindo dados de
+parâmetros ambientais pertinentes para o monitoramento de saúde de uma colmeia. Além da
+avaliação da tecnologia empregada e da arquitetura de comunicação, serão utilizadas ferra-
+mentas para envio desses dados para um serviço cloud e posterior interpretação dos dados,
+respectivamente.
+2 TRABALHOS RELACIONADOS
+O trabalho de (rafael2023prototyping) propõe um sistema anti-furto de apiários
+integrado a uma aplicação web que vai mostrar a localização da colmeia junto a dados de
+data e hora, número de satélites pareados e RSSI da transmissão, o qual conseguiu resultados
+satisfatórios de localização e foram detectados diversas fontes causadoras de vibração na área
+avaliada.
+Em (Miskon et al., 2022) foi proposta uma solução para monitoramento de apiários
+cujos parâmetros foram seu peso, taxa de umidade e presença de gases construindo um nó sensor
+com hardware acessível. As medições conduzidas trouxeram resultados satisfatórios, ressaltando
+a viabilidade do projeto, apesar da periódica necessidade de recalibrar os sensores devido ao
+ambiente de testes.
+O trabalho de (FACINA, 2021) propôs um sistema de rastreamento bovino utilizando
+um colar que envia os dados via LoRa periodicamente para um gateway em uma região de relevo
+irregular. O protótipo conseguiu enviar dados a até 8 quilômetros em alguns pontos, além de
+obter autonomia energética suficiente com o painel solar fornecendo energia para a bateria.
+3 METODOLOGIA
+O sistema foi projetado em dois blocos principais: nó sensor e gateway. O nó sensor
+é responsável pela coleta de dados ambientais, enquanto o gateway atua como ponto central de
+recepção e encaminhamento das informações para a nuvem.
+A metodologia de desenvolvimento envolveu a programação de cada módulo em
+diretórios independentes, de forma a evitar conflitos entre funções setup() e loop(). Foram
+realizados testes de transmissão e recepção em ambiente controlado, com posterior integração ao
+Node-RED para visualização.
+A comunicação entre nó sensor e gateway foi implementada utilizando tecnologia
+LoRa, que apresenta baixo consumo energético e alcance adequado para áreas rurais. Os dados
+recebidos pelo gateway são encaminhados a um broker MQTT, onde o Node-RED consome os
+tópicos publicados e organiza as informações em dashboards interativos.
+4 ARQUITETURA DO SISTEMA
+O sistema de monitoramento remoto das colmeias é composto por três elementos
+principais: o nó sensor, o gateway e a interface de integração com Node-RED. A arquitetura foi
+desenvolvida para garantir a coleta, transmissão e visualização dos dados ambientais de forma
+confiável e escalável.
+3
+Figura 1 — Comparação entre redes de área local, redes de área ampla de baixa potência (LPWAN) e redes celulares
+tradicionais.
+4.1 Nó Sensor
+O nó sensor utiliza um módulo ESP32 genérico equipado com transceptor LoRa
+SX1276. Este módulo possui sensores integrados, sendo o DHT11 responsável pela medição de
+temperatura e umidade, e o CJMCU-811 pela análise da qualidade do ar, incluindo CO2 e TVOC.
+A pinagem foi configurada de modo que o DHT11 opera no GPIO14, enquanto o CJMCU-811
+utiliza a comunicação I2C, com SDA no GPIO21 e SCL no GPIO22. O payload transmitido
+via LoRa segue o formato id=H001;temp=xx;hum=yy;co2=zz;tvoc=ww, permitindo
+a identificação do nó e a leitura das variáveis coletadas. Adicionalmente, um monitor serial foi
+implementado para depuração e verificação dos dados durante os testes iniciais.
+4.2 Gateway
+O gateway é baseado na placa TTGO T-Beam, que integra ESP32, transceptor
+LoRa SX1276 e conectividade Wi-Fi. Sua função principal é receber os pacotes enviados
+pelos nós sensores, processar a string de dados para extrair as variáveis ambientais e publicá-
+las em tópicos MQTT específicos, como colmeia/temp, colmeia/hum, colmeia/co2
+e colmeia/tvoc. A inicialização da comunicação LoRa é realizada na etapa de boot do
+gateway, garantindo sincronização imediata com os nós sensores ativos.
+4.3 Integração Com Node-RED
+A integração com o Node-RED possibilita a visualização e monitoramento dos dados
+em tempo real. Blocos mqtt in são utilizados para receber as mensagens publicadas pelo
+gateway, enquanto blocos debug permitem a verificação do conteúdo dos pacotes. Para exibição
+das informações ambientais, são empregados blocos gauge e chart, que apresentam os dados
+de forma clara e interativa, facilitando a análise de temperatura, umidade, CO2 e TVOC coletados
+das colmeias.
+5 RESULTADOS E DISCUSSÃO
+Durante os testes realizados com o sistema LoRa–MQTT, foram coletados dados de
+intensidade do sinal (RSSI) e razão sinal-ruído (SNR) em diferentes distâncias entre o nó sensor
+e o gateway TTGO T-Beam. O objetivo principal foi avaliar o alcance efetivo da comunicação
+sem fio e verificar a degradação gradual do sinal à medida que a distância aumentava.
+Nos testes iniciais, até 20 m, observou-se excelente estabilidade do sinal, com RSSI
+médio de −59 dBm e SNR de 10 dB, caracterizando uma comunicação limpa e consistente. A
+4
+100 m, houve uma atenuação moderada, com RSSI próximo a −75 dBm, porém sem ocorrência
+de perdas de pacotes. Já a 200 m, o RSSI variou entre −101 e −108 dBm, e o SNR apresentou
+valores entre 4 e 8 dB, mantendo a comunicação estável, embora com sinais mais enfraquecidos.
+A 300 m, os pacotes ainda eram recebidos, porém o RSSI caiu para −115 a −119 dBm e o SNR
+variou de 0 a −19 dB, indicando o limite prático de alcance com os parâmetros de transmissão
+utilizados (SF10, BW 125 kHz, CR 4/6, Preamble 16, Power 20 dBm).
+Tabela 1 — Resultados experimentais de RSSI e SNR em diferentes distâncias.
+Distância (m)
+RSSI (dBm)
+SNR (dB)
+Observações principais
+0–20
+-59 a -60
++10
+Comunicação estável e limpa
+100
+-75
++9
+Pequena atenuação, sem perdas
+200
+-101 a -108
++4 a +8
+Comunicação estável, sinal enfra-
+quecido
+300
+-115 a -119
+0 a -19
+Limite prático, quedas ocasionais
+0
+100
+200
+300
+−50
+−60
+−70
+−80
+−90
+−100
+−110
+−120
+Distância (m)
+RSSI (dBm)
+RSSI × Distância
+0
+100
+200
+300
+−20
+−10
+0
+5
+10
+Distância (m)
+SNR (dB)
+SNR × Distância
+0
+100
+200
+300
+7
+8
+9
+10
+11
+12
+Distância (m)
+Spreading Factor (SF)
+Spreading Factor × Distância
+0
+100
+200
+300
+10
+12
+14
+16
+18
+20
+Distância (m)
+Potência Tx (dBm)
+Potência de Transmissão × Distância
+Figura 2 — Resultados experimentais dos testes de alcance do sistema LoRa.
+5
+Os gráficos da Figura 2 ilustram a degradação progressiva do sinal em função
+da distância, bem como os ajustes nos parâmetros de modulação utilizados durante os testes.
+Observa-se claramente a redução de RSSI e SNR com o aumento da distância, evidenciando o
+limite prático do sistema com os valores configurados.
+6 CONSIDERAÇÕES FINAIS
+Este trabalho apresentou o desenvolvimento de um sistema de monitoramento remoto
+para colmeias, baseado em nó sensor e gateway com comunicação LoRa e integração em nuvem
+via MQTT/Node-RED. Os resultados mostraram a viabilidade do protótipo como ferramenta de
+apoio à apicultura no semiárido cearense.
+Como trabalhos futuros, destacam-se: a expansão da rede para múltiplos nós sen-
+sores; a integração de novas variáveis ambientais; a implementação de uma fonte de energia
+autônoma baseada em energia solar; e a validação em campo em apiários da região.
+REFERÊNCIAS
+FACINA, Alex Rodrigo. Desenvolvimento de Protótipo de Rastreamento Bovino Usando a
+Tecnologia de Comunicação LoRa. 2021. Tese (Doutorado) – [S.l.]: s.n.
+KLOSOWSKI, Ana Lea Macohon; KUASOSKI, Marli; BONETTI, Maria Beatriz Petroski.
+Apicultura brasileira: inovação e propriedade industrial. Revista de política agrícola, v. 29, n. 1,
+p. 41–41, 2020.
+MEIKLE, WG; HOLST, Niels. Application of continuous monitoring of honeybee colonies.
+Apidologie, Springer, v. 46, n. 1, p. 10–22, 2015.
+MISKON, M. T. et al. A LoRa-Based Testbed Development for Stingless Bee Monitoring
+System. TEM Journal, v. 11, n. 2, p. 712–719, 2022.
+VIDAL, Maria de Fátima. Evolução da produção de mel na área de atuação do BNB. Banco do
+Nordeste do Brasil, 2020.
+ZACEPINS, Aleksejs et al. Beekeeping in the future—Smart apiary management. In: IEEE.
+2016 17th International Carpathian Control Conference (ICCC). [S. l.: s. n.], 2016. p. 808–812.

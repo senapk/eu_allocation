@@ -1,0 +1,155 @@
+Desenvolvimento de um Carrinho de Controle para Análise de Fenômenos Físicos de Movimento
+Jeferson Mateus Lopes Aves
+1
+Roberto Cabral Rabelo Filho 2
+RESUMO
+O artigo apresenta o desenvolvimento de um protótipo de carrinho automatizado com o
+objetivo de auxiliar no ensino de conceitos de movimento na física fundamental, permitindo a
+integração entre teoria e prática . O sistema proposto possibilita o controle da velocidade e da
+direção do carrinho, bem como a coleta automática de dados por meio de sensores integrados.
+A metodologia envolve o projeto, a montagem e a programação de um modelo capaz de
+registrar deslocamento, velocidade e aceleração, transmitindo essas informações para
+posterior análise.. Os resultados evidenciam a viabilidade técnica e pedagógica do dispositivo,
+destacando seu potencial para tornar o aprendizado mais interativo, dinâmico e acessível.
+Conclui-se que o protótipo de carro automatizado representa uma ferramenta eficaz para o
+ensino de física, estimulando a experimentação científica e a aplicação dos conceitos teóricos
+abordados em sala de aula.
+Palavras-chave: Física. Microcontrolador. Controle.
+ODS: Educação de Qualidade.
+ABSTRACT
+The article presents the development of an automated cart prototype designed to assist in
+teaching motion concepts in fundamental physics, allowing the integration of theory and
+practical experimentation. The proposed system enables control of the cart’s speed and
+direction, as well as the automatic collection of data through integrated sensors. The
+methodology involves the design, assembly, and programming of a model capable of
+recording
+displacement,
+velocity,
+and
+acceleration,
+transmitting this information for
+subsequent analysis. The results demonstrate the technical and pedagogical feasibility of the
+device, highlighting its potential to make learning more interactive, dynamic, and accessible.
+It is concluded that the automated cart prototype represents an effective tool for teaching
+physics, promoting scientific experimentation and the application of theoretical concepts
+addressed in the classroom.
+Keywords: Physics. Microcontroller. Control.
+SDG: Quality Education.
+1 INTRODUÇÃO
+Em Halliday (2016) a compreensão dos conceitos fundamentais de movimento, como
+velocidade e aceleração, é essencial para o estudo da física. Entretanto, o ensino tradicional
+2 rbcabral@ufc.br
+1 jefersonmateus@alu.ufc.br
+2
+muitas vezes limita-se à teoria, o que pode dificultar a assimilação por parte dos alunos. Nesse
+contexto, o uso de ferramentas lúdicas e dispositivos educacionais contribui para tornar o
+aprendizado mais interativo e eficaz, ao permitir a exploração de fenômenos físicos que
+podem ser simulados e analisados por meio de ferramentas computacionais, baseado nos
+estudos de  Moreira (2011).
+Este
+trabalho
+propõe
+a
+construção
+de
+um
+carrinho
+simples
+controlado
+por um
+microcontrolador, permitindo a experimentação prática dos conceitos de cinemática, como
+deslocamento, velocidade e aceleração. A utilização de projetos práticos e lúdicos no ensino
+de ciências favorece a aprendizagem significativa, uma vez que o estudante relaciona
+conceitos teóricos com situações concretas e observáveis, segundo S. Araújo e M. A. Veit
+(2014).
+Primeiramente, foi realizado o processo de construção do carrinho, com a implementação
+do sistema de controle responsável por acionar o motor e permitir o deslocamento autônomo
+do objeto. Em seguida, foi adicionado um sensor magnético para a obtenção de dados sobre o
+movimento, possibilitando a observação direta de fenômenos físicos, como a variação da
+velocidade e da aceleração.
+2 METODOLOGIA
+2.1 Materiais utilizados
+Foram utilizados os seguintes materiais: microcontrolador ESP8266, ponte H L298N,
+motor DC 12V, sensor de efeito Hall (KY-003), ímã de neodímio, estrutura de carrinho
+(acrílico ou impressão 3D) e bateria de 12V ou pack Li-ion.
+2.2 Montagem e conexões
+O circuito foi montado conectando-se a ponte H ao motor de tração e aos pinos de
+controle PWM do microcontrolador. Antes de detalhar o funcionamento do sistema, é
+importante compreender as conexões realizadas na ponte H, que são responsáveis pelo
+acionamento e controle da rotação do motor. A ponte H L298N é responsável pelo controle
+dos motores de tração do carrinho, permitindo variar a velocidade e o sentido de rotação. O
+módulo possui entradas para alimentação (6–35 V e 5 V), pinos de controle (IN1 a IN4) e
+pinos de habilitação (ENA e ENB), que recebem sinais PWM do microcontrolador.
+Ponte H L298N
+3
+As saídas são conectadas aos terminais dos motores, possibilitando o deslocamento
+do carrinho de forma autônoma. Após a realização de todas as conexões necessárias para a
+montagem do circuito, foram realizados testes iniciais com códigos simples, permitindo que o
+motor recebesse comandos básicos de acionamento. Após o êxito nos testes de bancada, o
+circuito foi acoplado ao carrinho propriamente dito, resultando na configuração apresentada a
+seguir.
+Figura 2: Circuito interno do protótipo
+Figura 3: Visão exterior do protótipo
+2.3  Programação e desenvolvimento da aplicação
+Para tornar o sistema mais interativo e permitir o controle remoto do carrinho, foi
+implementada uma comunicação sem fio utilizando o módulo Bluetooth HC-05 conectado ao
+microcontrolador. Esse módulo possibilita o envio e o recebimento de comandos a partir de
+um dispositivo móvel, permitindo controlar a direção e o movimento do carrinho de forma
+autônoma.
+4
+A comunicação foi estabelecida por meio de uma interface serial utilizando a biblioteca
+SoftwareSerial, que cria uma porta serial auxiliar dedicada ao módulo Bluetooth. Os
+comandos são enviados pelo aplicativo de terminal Bluetooth instalado em um smartphone,
+que transmite caracteres específicos correspondentes às ações desejadas: ‘F‘ para avanço, ‘B‘
+para ré, ‘L‘ para virar à esquerda, ‘R‘ para virar à direita e ‘S‘ para parada. O
+microcontrolador interpreta esses sinais e aciona a ponte H (L298N) de acordo com o
+comando recebido, controlando assim a polaridade e a velocidade do motor. O código a seguir
+implementa a comunicação via Bluetooth:
+https://github.com/jeffmatt79/CARRINHO-/blob/main/CARRINHO.CCP
+2.4  Medição de Velocidade e Aceleração com Sensor Magnético
+Para a obtenção dos dados de movimento do carrinho, foi utilizado um sensor magnético
+do tipo Hall effect. Esse tipo de sensor baseia-se no princípio do efeito Hall, que consiste na
+geração de uma diferença de potencial elétrico em um material condutor quando este é
+submetido a um campo magnético perpendicular à passagem de corrente elétrica [4]. Assim, o
+sensor é capaz de detectar a presença ou ausência de um campo magnético e converter essa
+variação em um sinal elétrico digital.
+No projeto, o sensor foi utilizado para monitorar a rotação de uma das rodas do
+carrinho. Um pequeno ímã foi fixado na extremidade interna da roda, de modo que, a cada
+rotação completa, ele passa próximo ao sensor e gera um pulso elétrico. Cada pulso é
+interpretado pelo microcontrolador como uma volta da roda, possibilitando a contagem
+precisa das rotações e, consequentemente, o cálculo da velocidade do movimento. A partir do
+número de pulsos registrados em um determinado intervalo de tempo, é possível calcular a
+frequência de rotação e, em seguida, a velocidade linear do carrinho, conforme a equação 1.
+(1)
+𝑣= 2π𝑟𝑁/𝑡
+Em que v representa a velocidade linear, r é o raio da
+roda, N é o número de rotações detectadas e t é o tempo decorrido durante a medição.
+Para evitar colisões físicas entre o sensor e o ímã, o componente magnético foi posicionado
+próximo à borda interna da roda, mantendo uma distância aproximada de 2 a 3 mm entre
+ambos. Essa configuração garante sensibilidade adequada para a detecção do campo
+magnético sem contato direto. A aceleração do carrinho foi obtida a partir da variação da
+velocidade em função do tempo. Como o sensor magnético fornece pulsos que permitem
+calcular a velocidade em intervalos sucessivos, é possível determinar a aceleração média
+utilizando a equação 2 [1].
+Os pulsos gerados foram lidos por uma entrada digital do microcontrolador e armazenados
+para posterior análise.
+3  CONSIDERAÇÕES FINAIS E TRABALHOS FUTUROS
+5
+O desenvolvimento do carrinho automatizado permitiu a análise prática de conceitos de
+cinemática, como velocidade, aceleração e deslocamento, integrando computação e física.
+Como trabalhos futuros, sugere-se aprimorar o controle do carrinho, implementar novos tipos
+de sensores para medições adicionais, estudar os dados coletados pelo sensor, e explorar
+diferentes atividades pedagógicas com estudantes, consolidando o uso do carrinho como
+recurso educacional.
+REFERÊNCIAS
+[1] D. Halliday, R. Resnick e J. Walker, Fundamentos de Física - Volume 1: Mecânica.
+10ª ed., LTC, 2016.
+[2] I. S. Araújo e M. A. Veit, “O ensino de física e as dificuldades de aprendizagem,”
+Caderno Brasileiro de Ensino de Física, vol. 31, no. 3, pp. 607–630, 2014.
+[3] M. A. Moreira, Aprendizagem Significativa: Teoria e Prática. Editora da UFRGS,
+2011.
+J. Alves, Projeto de carrinho controlado por microcontrolador. Disponível em:
+https://github.com/jeffmatt79. Acesso em: 12 out. 2025.
+[4] ALLDATASHEET. “Hall Sensor Datasheet”
+[online]. Disponível
+<https://www.alldatasheet.com/category/index.jsp?sSearchword=Hall

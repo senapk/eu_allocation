@@ -297,7 +297,7 @@ def main():
     allocate_revisors(submissions, revisors, ceil(mean_load_per_revisor))
     rebalance(submissions, revisors, mean_load_per_revisor)
     print_loads(revisors)
-    # print_deviation(revisors, mean_load_per_revisor)
+    print_deviation(revisors, mean_load_per_revisor)
     # print_submissions_scores(submissions)
 
     if args.output_csv:

@@ -1,0 +1,483 @@
+ALGORITMO GENÉTICO DE CHAVES ALEATÓRIAS ENVIESADAS PARA O
+PROBLEMA DA DOMINAÇÃO ROMANA TOTAL
+Heric da Silva Cruz*
+Atílio Gomes Luiz**
+RESUMO
+O Problema da Dominação Romana Total (PDRT) é um problema de otimização que tem
+aplicação no contexto de defesa militar, mais especificamente, na alocação eficiente de tropas
+em regiões visando a sua proteção na ocorrência de um ataque invasor. O PDRT é um problema
+NP-difícil, o que o torna desafiador para instâncias grandes. Neste trabalho, propomos um
+algoritmo genético de chaves aleatórias enviesadas para este problema.
+Palavras-chave: Algoritmo Genético. Otimização. Grafo. Dominação em Grafos.
+ODS: ODS 9, ODS 4
+ABSTRACT
+The Total Roman Domination Problem (TRDP) is an optimization problem with applications
+in military defense, specifically in the efficient allocation of troops across regions to ensure
+protection in the event of an invading attack. The TRDP is NP-hard, which makes it challenging
+to solve for large instances. In this work, we propose a biased random-key genetic algorithm to
+address this problem.
+Keywords: Genetic Algorithm. Optimization. Graph Theory. Domination in Graphs.
+SDG: SGD 9, SGD 4
+1 INTRODUÇÃO
+Por volta do final do século III da Era Comum, o império romano encontrava-se
+em decadência e sofria constantes ataques. Com um número reduzido de tropas, o imperador
+romano Constantino e seus comandantes desenvolveram uma estratégia de defesa que consistia
+em alocar no máximo duas tropas em cada região do império de modo que uma região sem
+tropas fosse vizinha de uma região com duas tropas. O intuito dessa alocação era que, caso uma
+região sem tropas fosse atacada, a sua vizinha bem guarnecida pudesse enviar uma tropa como
+auxílio, mantendo para si uma tropa por precaução (Cockayne et al., 2004). Esse problema foi
+modelado como um problema de teoria dos grafos, denominado dominação romana, por volta de
+2004 (Cockayne et al., 2004) e, desde então, diversas variantes têm sido propostas. Uma delas é
+dominação romana total, introduzida por Ahangar et al. em 2016 (Abdollahzadeh Ahangar et al.,
+2016), e definida formalmente a seguir.
+Dado um grafo G = (V, E) sem vértices isolados, uma função f : V →{0, 1, 2}
+é chamada de função de dominação romana total (FDRT) se todo vértice v do conjunto de
+vértices V com valor f(v) = 0 tem pelo menos um vizinho u com f(u) = 2, e todo vértice
+v com f(v) > 0 tem pelo menos um vizinho u com f(u) > 0. O peso de uma FDRT f,
+*hericsilvaho@gmail.com
+**gomes.atilio@ufc.br
+2
+denotado por ω(f), é definido como a soma dos valores atribuídos a todos os vértices, isto é,
+ω(f) =
+P
+v∈V f(v). O número de dominação romana total de um grafo G, denotado por γtR(G),
+é o menor peso possível dentre todas as funções de dominação romana totais de G. Por exemplo,
+a Figura 1 ilustra um grafo com uma FDRT.
+O Problema de Dominação Romana Total (PDRT) con-
+siste em determinar o parâmetro γtR(G) para um grafo G arbitrário.
+Sua versão de decisão é NP-completa (Abdollahzadeh Ahangar et
+al., 2016). A elevada complexidade do problema inviabiliza o uso
+de métodos exatos para instâncias de grande porte, tornando essen-
+cial o desenvolvimento de abordagens heurísticas e meta-heurísticas.
+Este trabalho é a continuação de um trabalho anterior (Cruz; Luiz,
+2025), no qual propusemos um modelo de Programação Inteira
+(PI) e um Algoritmo Genético (AG) para o PDRT. No presente
+estudo, introduzimos uma nova abordagem baseada em um Algo-
+ritmo Genético de Chave Aleatória Enviesada e comparamos as três
+abordagens em diferentes instâncias de grafos cúbicos.
+0
+2
+1
+2
+0
+0
+0
+2
+0
+0
+Figura 1 — Grafo G
+com uma FDRT f de
+peso ω(f) = 7.
+2 ALGORITMO GENÉTICO DE CHAVES ALEATÓRIAS ENVIESADAS
+O Algoritmo Genético de Chaves Aleatórias Enviesadas (do inglês, Biased Random-
+Key Genetic Algorithm - BRKGA) é uma meta-heurística evolutiva para problemas de otimização
+combinatória, formalmente introduzida em (Gonçalves; Resende, 2011). O BRKGA tem sido
+amplamente aplicado a diversos problemas de Otimização Combinatória, como roteamento,
+escalonamento, corte e empacotamento (Londe et al., 2025).
+No algoritmo genético de chaves aleatórias enviesadas, as soluções (cromossomos)
+são representadas como vetores de n números de ponto flutuante (chaves aleatórias) no intervalo
+[0, 1), em que n depende da instância do problema. Esta abordagem torna os operadores
+evolutivos independentes do problema, sendo a conexão com o domínio específico estabelecida
+por um decodificador, responsável por traduzir um cromossomo de chaves aleatórias em uma
+solução viável e calcular seu valor de aptidão. O BRKGA baseia-se no mecanismo de duplo
+elitismo, no qual os melhores indivíduos da população não apenas são preservados, mas também
+participam ativamente da geração de novos indivíduos. A população é dividida em dois grupos: o
+conjunto elite, composto pelas melhores soluções, e o conjunto não-elite, formado pelos demais.
+Na nova geração, os indivíduos elite são copiados diretamente, garantindo a preservação das
+melhores soluções, enquanto os demais indivíduos são produzidos por cruzamentos enviesados
+entre pais elite e não-elite, de modo que cada gene é herdado do pai elite com probabilidade
+ρ > 0.5. Esse duplo elitismo assegura tanto a manutenção da qualidade das soluções quanto a
+exploração controlada do espaço de busca. Além disso, um pequeno número de indivíduos é
+gerado aleatoriamente para preservar a diversidade e evitar a convergência prematura.
+Com exceção do decodificador, todos os demais operadores do BRKGA são fixos e
+predeterminados. Portanto, a fim de definir o BRKGA para o Problema da Dominação Romana
+Total, na próxima subseção, apresentamos o algoritmo decodificador desenvolvido neste trabalho.
+2.1 Decodificador Para O Problema Da Dominação Romana Total
+O decodificador é o componente responsável por converter um cromossomo em
+uma solução discreta viável. O nosso decodificador, denominado PDRT-decoder, recebe como
+entrada o grafo G = (V, E) e um cromossomo e devolve como saída o valor de aptidão do
+cromossomo, que é um valor inteiro. O cromossomo é representado por um vetor de chaves
+3
+aleatórias x = (x1, x2, . . . , xn), com xi ∈[0, 1). A solução associada ao vetor x é representada
+por um vetor discreto L = (l1, l2, . . . , ln) em que li ∈{0, 1, 2} é o peso do vértice vi ∈V ,
+para todo 1 ≤i ≤n. No nosso decodificador, cada valor xi é transformado em um rótulo
+li ∈{0, 1, 2} conforme intervalos do domínio contínuo [0, 1):
+li =
+
+
+
+
+
+
+
+0,
+se 0 ≤xi < 0,3333;
+1,
+se 0,3333 ≤xi < 0,6666;
+2,
+caso contrário.
+O vetor discreto L = (l1, l2, . . . , ln) representa uma solução candidata no espaço de
+busca. Em seguida, aplica-se o procedimento fix(G,L), o mesmo utilizado em (Cruz; Luiz, 2025),
+cuja função é garantir a viabilidade das soluções em relação ao grafo G = (V, E). O fix(G,L) é
+um procedimento determinístico que percorre os vértices do grafo em uma ordem fixa, verificando
+se cada vértice vi ∈V satisfaz as restrições impostas pelo PDRT e, quando necessário, ajusta os
+rótulos dos vértices para assegurar que todas as condições de viabilidade sejam atendidas. Após
+a aplicação desse procedimento, temos a garantia de que o vetor L = (l1, l2, . . . , ln) corresponde
+a uma função de dominação romana total do grafo de entrada G. Logo, a função de aptidão f(L)
+é definida como o somatório dos rótulos atribuídos aos vértices, f(L) =
+Pn
+i=1 li, representando
+o custo total ou a qualidade da solução obtida. A saída do PDRT-decoder é o valor f(L).
+3 EXPERIMENTOS
+Os experimentos foram realizados em uma máquina equipada com processador
+AMD Ryzen 5 3500U (4 núcleos e 8 threads), 12 GB de memória RAM e sistema operacional
+Fedora Linux 41 (Workstation Edition). O BRKGA foi implementado em C++. A calibração
+dos parâmetros foi conduzida automaticamente pela ferramenta irace (López-Ibáñez et al.,
+2016), que realiza uma busca iterativa no espaço de configurações por meio de competições
+adaptativas entre diferentes combinações de parâmetros. Para assegurar uma comparação justa
+com o algoritmo genético clássico, utilizou-se o mesmo conjunto representativo de instâncias de
+(Cruz; Luiz, 2025) durante o processo de calibração. A Tabela 1 apresenta todos os parâmetros
+do BRKGA, assim como os valores ótimos de cada parâmetro, determinados pelo irace.
+Tabela 1 — Parâmetros do BRKGA e intervalos de calibração.
+Parâmetro
+Símbolo
+Intervalo
+Ótimo
+Descrição
+Tamanho da população
+p
+[1.0, 10.0]
+2,5427
+Fator de escala que define o número de indivíduos como |V |/p, onde |V | é a ordem do grafo.
+Proporção de elite
+pe
+[0.1, 0.5]
+0,4835
+Fração dos melhores indivíduos preservados em cada geração.
+Proporção de mutantes
+pm
+[0.1, 0.5]
+0,1465
+Fração de indivíduos criados aleatoriamente para manter diversidade.
+Probabilidade de herança
+ρ
+[0.1, 1.0]
+0,6712
+Probabilidade de o gene ser herdado do pai elite durante o cruzamento.
+Populações paralelas
+ppop
+[1, 50]
+30
+Número de populações evoluindo de forma independente e paralela.
+Intervalo de troca
+τex
+[20, 500]
+256
+Número de gerações entre eventos de migração entre populações.
+Número de trocas
+nex
+[1, 5]
+1
+Quantidade de indivíduos migrantes por evento de troca.
+Máx. gerações
+gmax
+[500, 2000]
+1573
+Limite superior de iterações evolutivas.
+Limite de estagnação
+gs
+[100, 500]
+413
+Número máximo de gerações sem melhoria antes da parada antecipada.
+Cada instância foi executada em 10 tentativas independentes para reduzir o impacto
+de aleatoriedade, utilizando processamento paralelo com 8 threads. Esses valores foram mantidos
+fixos em todas as execuções. O tamanho efetivo da população é determinado de acordo com
+a ordem do grafo, sendo calculado como |P| = ⌊|V |/p⌋, em que |V | representa o número de
+vértices da instância e p é o fator de escala ajustado pelo irace. Essa estratégia segue a mesma
+adotada no algoritmo genético proposto em (Cruz; Luiz, 2025), garantindo que o número de
+indivíduos se adapte proporcionalmente ao tamanho do problema e mantendo a comparabilidade
+4
+entre os métodos. O melhor resultado obtido dentre as 10 execuções independentes foi consi-
+derado para a comparação direta entre o BRKGA, o algoritmo genético clássico e o modelo de
+programação inteira (PI).
+4 RESULTADOS
+A Tabela 2 apresenta os resultados obtidos a partir dos experimentos realizados com
+um conjunto de 30 grafos cúbicos aleatórios de diferentes ordens, gerados segundo o modelo
+de Erd˝os–Rényi. Comparamos o BRKGA e o AG, ambos executados até a estagnação, com o
+objetivo de avaliar a capacidade de exploração de cada método no espaço de busca, e o PLI,
+cujo tempo de execução foi limitado a 300 segundos. Embora o PLI não tenha alcançado um
+resultado ótimo em nenhuma das instâncias testadas, obteve o melhor desempenho na instância
+cubic_100, atingindo uma solução de peso 70, enquanto o BRKGA e o AG obtiveram pesos 71 e
+72, respectivamente.
+Tabela 2 — Resultados de Fitness ω(f) por algoritmo
+em grafos cúbicos. A coluna GAP1 refere-se ao GAP
+do BRKGA e a coluna GAP2 refere-se ao GAP do AG.
+Grafo
+|V |
+BRKGA
+AG
+PLI
+GAP1(%)
+GAP2(%)
+cubic_100
+100
+71
+72
+70
+1.43
+2.86
+cubic_200
+200
+146
+146
+153
+-4.58
+-4.58
+cubic_300
+300
+218
+221
+232
+-6.03
+-4.74
+cubic_400
+400
+292
+299
+311
+-6.11
+-3.86
+cubic_500
+500
+365
+372
+402
+-9.20
+-7.46
+cubic_600
+600
+436
+449
+486
+-10.29
+-7.61
+cubic_700
+700
+511
+525
+562
+-9.07
+-6.58
+cubic_800
+800
+586
+609
+647
+-9.43
+-5.87
+cubic_900
+900
+657
+691
+716
+-8.24
+-3.49
+cubic_1000
+1000
+727
+773
+804
+-9.58
+-3.86
+cubic_1100
+1100
+806
+855
+896
+-10.04
+-4.58
+cubic_1200
+1200
+881
+944
+976
+-9.73
+-3.28
+cubic_1300
+1300
+954
+1016
+1047
+-8.88
+-2.96
+cubic_1400
+1400
+1027
+1094
+1152
+-10.85
+-5.03
+cubic_1500
+1500
+1094
+1185
+1210
+-9.59
+-2.07
+cubic_1600
+1600
+1170
+1259
+1275
+-8.24
+-1.25
+cubic_1700
+1700
+1244
+1338
+1392
+-10.63
+-3.88
+cubic_1800
+1800
+1319
+1428
+1447
+-8.85
+-1.31
+cubic_1900
+1900
+1391
+1516
+1560
+-10.83
+-2.82
+cubic_2000
+2000
+1462
+1587
+1618
+-9.64
+-1.92
+cubic_2100
+2100
+1542
+1671
+1720
+-10.35
+-2.85
+cubic_2200
+2200
+1617
+1758
+1789
+-9.61
+-1.73
+cubic_2300
+2300
+1687
+1845
+1863
+-9.45
+-0.97
+cubic_2400
+2400
+1756
+1931
+1982
+-11.40
+-2.57
+cubic_2500
+2500
+1836
+1999
+2069
+-11.26
+-3.38
+cubic_2600
+2600
+1907
+2102
+2113
+-9.75
+-0.52
+cubic_2700
+2700
+1975
+2169
+2216
+-10.88
+-2.12
+cubic_2800
+2800
+2053
+2249
+2304
+-10.89
+-2.39
+cubic_2900
+2900
+2124
+2338
+2381
+-10.79
+-1.81
+cubic_3000
+3000
+2202
+2433
+2471
+-10.89
+-1.54
+Figura 2 — Gráfico de Trade-off entre Fitness e Tempo
+de Execução
+Nos demais experimentos, o BRKGA superou consistentemente as duas abordagens
+comparativas, igualando-se ao AG apenas na instância cubic_200. A análise dos valores médios
+de gap reforça a superioridade do BRKGA em relação ao PLI: o AG apresentou um gap médio
+de −3,14%, enquanto o BRKGA alcançou −9,12%. Esses resultados evidenciam que o BRKGA
+não apenas supera o PLI com uma margem mais ampla, mas também produz soluções de
+melhor qualidade em relação ao AG, especialmente nas instâncias de maior complexidade. Isso
+demonstra sua capacidade mais eficiente de exploração e intensificação da busca, evitando a
+convergência prematura que frequentemente limita o desempenho do AG. No entanto, como
+pode ser visualizado na Figura 2, embora o BRKGA apresente valores de fitness superiores,
+ele tende a ser mais custoso computacionalmente. O PLI, por outro lado, apresenta o menor
+custo computacional devido à limitação imposta de 300 segundos, enquanto o AG supera o
+PLI em termos de qualidade de solução com um tempo de execução relativamente reduzido,
+demonstrando maior eficiência inicial na exploração.
+5
+Além disso, a análise da relação entre a ordem do
+grafo e os valores de fitness (Figura 3) mostra uma
+tendência de aumento nas diferenças entre o BRKGA
+e as demais abordagens à medida que o tamanho
+do grafo cresce, indicando que o BRKGA mantém
+sua eficiência mesmo em instâncias de maior com-
+plexidade. O maior distanciamento foi observado
+na instância cubic_3000, com diferenças de 231 em
+relação ao AG e 269 em relação ao PLI, reforçando
+a capacidade do método de gerar soluções de alta
+qualidade.
+Figura 3 — Relação entre a ordem do grafo e fitness
+Os resultados obtidos demonstram que o BRKGA é uma abordagem robusta e eficaz
+para o PDRT, apresentando desempenho superior ao AG clássico e ao modelo de programação
+inteira em termos de qualidade das soluções. Embora exija maior tempo de execução, esse custo
+adicional está associado à sua capacidade de explorar o espaço de busca de forma mais ampla e
+evitar a convergência prematura, o que se mostrou vantajoso em instâncias de maior porte.
+5 CONSIDERAÇÕES FINAIS
+Este trabalho foi desenvolvido durante a iniciação científica do estudante Heric
+Cruz. Parte dos resultados obtidos neste trabalho foram apresentados (Cruz; Luiz, 2025) pelo
+estudante em julho de 2025 no Encontro de Teoria da Computação do XLV Congresso da
+Sociedade Brasileira de Computação (CSBC). Agradecemos ao programa PIBIC 2024/2025 pelo
+suporte que possibilitou o desenvolvimento deste projeto de pesquisa.
+REFERÊNCIAS
+ABDOLLAHZADEH AHANGAR, Hossein et al. Total Roman Domination in Graphs. Applicable Analysis and
+Discrete Mathematics, v. 10, p. 501–517, ago. 2016.
+COCKAYNE, Ernie J. et al. Roman domination in graphs. Discrete Mathematics, v. 278, n. 1, p. 11–22, 2004.
+CRUZ, Heric; LUIZ, Atílio. Algoritmo Genético e Programa Linear Inteiro para o Problema da Dominação
+Romana Total. In: ANAIS do X Encontro de Teoria da Computação. Maceió/AL: SBC, 2025. p. 26–30. Disponível
+em https://sol.sbc.org.br/index.php/etc/article/view/36053.
+GONÇALVES, José Fernando; RESENDE, Mauricio G. C. Biased random-key genetic algorithms for
+combinatorial optimization. Journal of Heuristics, v. 17, n. 5, p. 487–525, 2011.
+LONDE, Mariana A. et al. Biased random-key genetic algorithms: A review. European Journal of Operational
+Research, v. 321, n. 1, p. 1–22, 2025.
+LÓPEZ-IBÁÑEZ, Manuel et al. The irace package: Iterated racing for automatic algorithm configuration.
+Operations Research Perspectives, v. 3, p. 43–58, 2016.

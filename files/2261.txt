@@ -1,0 +1,45 @@
+IMPORTÂNCIA DA MONITORIA ACADÊMICA PARA OS ALUNOS NO PROCESSO DE 
+APRENDIZAGEM DAS CADEIRAS DE PROGRAMAÇÃO 
+ 
+Narciso Roberto de Souza, David Sena Oliveira  
+ 
+narcisoroberto1369@gmail.com, sena@ufc.br  
+ 
+RESUMO 
+Os monitores da faculdade desempenham um papel de apoio fundamental aos estudantes 
+no processo de aprendizagem das disciplinas de Fundamentos da Programação, 
+Programação Orientada a Objetos e Estrutura de Dados. Reconhecemos que tais 
+componentes curriculares apresentam elevado nível de complexidade, especialmente no 
+primeiro contato, o que pode torná-los desafiadores. Nesse sentido, a monitoria tem como 
+propósito oferecer suporte contínuo e direcionado, tanto em sala de aula — auxiliando na 
+resolução de conteúdos e exercícios propostos pelos docentes — quanto em horários 
+extracurriculares, no qual o atendimento assume caráter mais personalizado, contemplando 
+as necessidades específicas de cada estudante. A programação constitui o alicerce 
+essencial para a formação e atuação na área da tecnologia. Por meio dela, o discente 
+desenvolve competências analíticas, capacidade de avaliação de riscos, visão sistêmica e 
+raciocínio computacional. O domínio dessas habilidades mostra-se indispensável ao 
+exercício profissional e acadêmico no campo tecnológico. A estrutura da monitoria foi 
+concebida de modo a garantir acompanhamento contínuo e individualizado. Para tanto, 
+disponibiliza-se o espaço e sala destinadas à resolução de exercícios e ao estudo 
+supervisionado, com a presença permanente dos monitores. Adicionalmente, há a 
+possibilidade de agendamento de atendimentos específicos, permitindo ao estudante 
+receber orientações direcionadas às suas dificuldades particulares. A coleta sistemática de 
+feedbacks viabiliza, ainda, a melhoria constante dos serviços prestados. Os resultados 
+observados revelam benefícios concretos, tais como a elevação do desempenho 
+acadêmico, o fortalecimento da autoconfiança dos estudantes e a redução nos índices de 
+trancamento de disciplinas. Nesse semestre, um dos calouros da turma de engenharia da 
+computação em que fui monitor chegou na disciplina com grande deficiência em lógica e 
+raciocínio computacional. Pude acompanhar, através de monitorias dentro e fora de sala de 
+aula, que pouco a pouco, esses obstáculos foram sendo superados. Os principais 
+interessados eram, normalmente, pessoas que não vinham de escolas profissionalizantes 
+ou que nunca tiveram contato com computadores na vida escolar. Foi possível acompanhar 
+o conhecimento de todos ser normalizado e ver a maioria deles sendo aprovado. Dessa 
+forma, reafirma-se o compromisso da monitoria em contribuir para os alunos atenderem às 
+exigências acadêmicas da universidade. Conclui-se que a iniciativa apresenta ganhos 
+significativos tanto para os discentes quanto para os monitores: aos primeiros, proporciona 
+suporte no enfrentamento das dificuldades de aprendizagem; aos segundos, oferece a 
+oportunidade de aprimorar competências comunicacionais e consolidar conhecimentos 
+previamente adquiridos. 
+Palavras-chave: monitoria, estudantes, suporte acadêmico. 
+ 
+ 
