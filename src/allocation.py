@@ -15,6 +15,33 @@ HEADER_HOMOLOGADO = "homologado"
 
 APENAS_HOMOLOGADOS = True # marque como false para fazer simulação com todos e não apenas os homologados
 
+import unicodedata
+
+def str2slug(texto: str) -> str:
+    """
+    Converte uma string para minúsculas e remove acentos.
+    
+    Args:
+        texto: A string de entrada.
+    
+    Returns:
+        A string processada.
+    """
+    # 1. Converte a string para minúsculas
+    texto_minusculo = texto.lower()
+    
+    # 2. Normaliza a string (decompõe caracteres acentuados)
+    # 'NFKD' (Normalization Form KD) separa caracteres acentuados 
+    # em seu caractere base e o acento (caractere de combinação).
+    normalizado = unicodedata.normalize('NFKD', texto_minusculo)
+    
+    # 3. Codifica para 'ascii' e ignora caracteres que não podem ser representados
+    # Isso remove os acentos (caracteres de combinação) e outros que não são ASCII.
+    # Em seguida, decodifica de volta para string (unicode).
+    texto_sem_acentos = normalizado.encode('ascii', 'ignore').decode('ascii')
+    
+    return texto_sem_acentos
+
 class Revisor:
     def __init__(self, name: str):
         self.name = name
@@ -69,8 +96,9 @@ def insert_revisors_scores(submissions: dict[str, Submission], revisors_scores_c
             for revisor, score_str in row.items():
                 if revisor == HEADER_LABEL:
                     continue
-                if revisor == submissions[label].advisor:
+                if str2slug(revisor) == str2slug(submissions[label].advisor):
                     continue  # Skip advisor
+
                 score = int(score_str)
                 if label in submissions:
                     submissions[label].revisors_scores[revisor] = score

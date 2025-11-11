@@ -5,7 +5,7 @@ Arthur Roberto da Silva*
 Pedro Nobrega Damacena**
 William Marreiro Brito***
 Ana Lívia da Silveira Lopes†
-Luis Rodolfo Rebouças Coutinho‡
+Luís Rodolfo Rebouças Coutinho‡
 RESUMO
 Este trabalho apresenta o desenvolvimento de uma Rede de Sensores Sem Fio (WSN) para
 monitoramento ambiental e eficiência energética em ambientes universitários. Motivado pelos

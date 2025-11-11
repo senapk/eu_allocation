@@ -1,6 +1,6 @@
 Evoluc¸˜ao do Projeto Smart Recycle: Aplicac¸˜ao da Engenharia
 de Software e Prototipac¸˜ao de Interfaces
-Jos´e Carlos Bertini de Almeida1 , Francisco Helder Candido dos Santos Filho1 ,
+Jos´e Carlos Bertini de Almeida1 , francisco helder candido dos santos filho Candido dos Santos Filho1 ,
 Carlos Igor Ramos Bandeira1
 1Universidade Federal do Cear´a (UFC)
 CEP 63902-580 – Quixad´a – CE – Brasil

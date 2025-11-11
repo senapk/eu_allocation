@@ -3,7 +3,7 @@ FOLHAS
 André Alves de Freitas*
 Maryana Moraes Sousa**
 Maria Eduarda Santana Marques***
-Luis Rodolfo Rebouças Coutinho†
+Luís Rodolfo Rebouças Coutinho†
 Thiago Werlley Bandeira da Silva‡
 RESUMO
 Este artigo apresenta a análise do funcionamento, sensibilidade e processo de construção de um

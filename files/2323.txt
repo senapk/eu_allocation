@@ -1,7 +1,7 @@
 DEEP REINFORCEMENT LEARNING APLICADO AO OFFLOADING
 COMPUTACIONAL EM MOTOCICLETAS
 Victor Gabriel da Silva*
-Alisson Barbosa de Souza**
+alisson barbosa de souza de Souza**
 RESUMO
 A computação veicular tem apresentado avanços significativos impulsionados pelo paradigma de
 Computação de Borda Veicular (VEC). Apesar disso, grande parte das soluções existentes ainda
@@ -215,7 +215,7 @@ Tools for Network Simulation. Edição: Klaus Wehrle, Mesut Güne¸s e James Gro
 Heidelberg: Springer Berlin Heidelberg, 2010. p. 15–34. ISBN 978-3-642-12331-3. DOI:
 10.1007/978-3-642-12331-3_2. Disponível em
 https://doi.org/10.1007/978-3-642-12331-3_2.
-SOUZA, Alisson Barbosa de et al. Performance Analysis of Computation Offloading in
+SOUZA, alisson barbosa de souza de et al. Performance Analysis of Computation Offloading in
 Vehicular Networks: Cars vs. Motorcycles. In: PROCEEDINGS of the Latin America IoT
 Conference (LatinIoT). Quixadá, Brazil: IEEE, 2025. DOI:
 10.1109/LCIoT64881.2025.11118551.

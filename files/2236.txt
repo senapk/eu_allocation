@@ -1,7 +1,7 @@
 WALK-E: DO PROTÓTIPO À VALIDAÇÃO EM EVENTOS DE INOVAÇÃO
 Felipe Feitosa Teixeira*
 Paulo Armando Cavalcante Aguilar**
-Francisco Helder Candido dos Santos Filho***
+francisco helder candido dos santos filho Candido dos Santos Filho***
 RESUMO
 O presente trabalho detalha a evolução e o impacto do projeto "Walk-E", uma iniciativa que
 integra a geração de energia limpa e a educação ambiental no Sertão Central através do desen-

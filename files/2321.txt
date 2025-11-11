@@ -86,7 +86,7 @@ término de cada Sprint (geralmente às 19:30). O ciclo integrado permitiu uma r
 3
 adaptação e o planejamento imediato do próximo ciclo de desenvolvimento.
 • Mentoria e Revisão (Professora Braz): A Sprint Review contou com a participação
-periódica da Professora Leonara Braz (UFC Quixadá), que forneceu orientação estratégica
+periódica da Professora leonara de medeiros braz (UFC Quixadá), que forneceu orientação estratégica
 e técnica, sendo fundamental para o sucesso e o rigor acadêmico do projeto.
 Tabela 1 — Composição e Responsabilidades do Time Scrum
 Membro (Nome Fic-

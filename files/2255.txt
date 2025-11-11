@@ -1,7 +1,7 @@
 RELATO DE EXPERI ˆENCIA NA MONITORIA DE
 T ´ECNICAS DE PROGRAMAC¸ ˜AO PARA SISTEMAS
 EMBARCADOS
-Jos Adrian Nascimento Silva1, Francisco Helder Candido dos Santos Filho1
+Jos Adrian Nascimento Silva1, francisco helder candido dos santos filho Candido dos Santos Filho1
 1Universidade Federal do Cear´a (UFC) - Campus Quixad´a
 Av. Jos´e de Freitas Queiroz, 5003 – Cedro – Quixad´a – Cear´a 63902-580
 jadriannassilva@alu.ufc.br, helderhdw@ufc.br
