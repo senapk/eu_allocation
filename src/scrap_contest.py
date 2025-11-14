@@ -3,13 +3,13 @@ from bs4 import BeautifulSoup
 import time # Para adicionar pausas e ser educado com o servidor
 import csv
 import argparse
+from submission import Submission
+
 
 parser = argparse.ArgumentParser(description="Script para fazer login e baixar arquivos PDF de um site de concursos.")
 parser.add_argument('csv_file', type=str, help='Caminho para o arquivo CSV com os links das submissões')
 parser.add_argument('output_dir', type=str, help='Diretório onde os PDFs serão salvos')
 args = parser.parse_args()
-
-
 
 # --- Suas Credenciais e URLs ---
 BASE_URL = "https://contest.quixada.ufc.br" # Substitua pelo domínio real do site
@@ -94,27 +94,26 @@ else:
 # abrir arquivo csv com todos os links
 
 
-with open(args.csv_file, "r", encoding="utf-8") as f:
-    reader = csv.DictReader(f)
+submissions: dict[str, Submission] = Submission.load_from_csv(args.csv_file)
 
-    errors: dict[str, str] = {}
-    for row in reader:
-        label = row["label"]
-        title = row["titulo"]
-        link_pdf = "https://contest.quixada.ufc.br/arquivo/" + label
-        print(f"\nPasso 4: Baixando o arquivo PDF de: {link_pdf}")
-        response_pdf = session.get(link_pdf)
+errors: dict[str, str] = {}
+for submission in submissions.values():
+    label = submission.label
+    title = submission.title
+    link_pdf = "https://contest.quixada.ufc.br/arquivo/" + label
+    print(f"\nPasso 4: Baixando o arquivo PDF de: {link_pdf}")
+    response_pdf = session.get(link_pdf)
 
-        # verificar se realmente encontrou um PDF
-        if "application/pdf" in response_pdf.headers.get("Content-Type", ""):
-            with open(args.output_dir + "/" + label + ".pdf", "wb") as f:
-                f.write(response_pdf.content)
-            print(f"✅ Download do PDF {label} concluído com sucesso!")
-        else:
-            print(f"ERRO: O conteúdo baixado não é um PDF. Código: {response_pdf.status_code}")
-            errors[label] = title
-        
-    if errors:
-        print("\nArquivos que não foram baixados corretamente:")
-        for label, title in errors.items():
-            print(f"- {label}: {title}")    
+    # verificar se realmente encontrou um PDF
+    if "application/pdf" in response_pdf.headers.get("Content-Type", ""):
+        with open(args.output_dir + "/" + label + ".pdf", "wb") as f:
+            f.write(response_pdf.content)
+        print(f"✅ Download do PDF {label} concluído com sucesso!")
+    else:
+        print(f"ERRO: O conteúdo baixado não é um PDF. Código: {response_pdf.status_code}")
+        errors[label] = title
+    
+if errors:
+    print("\nArquivos que não foram baixados corretamente:")
+    for label, title in errors.items():
+        print(f"- {label}: {title}")    

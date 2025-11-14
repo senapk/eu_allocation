@@ -5,6 +5,7 @@ import argparse
 import time
 from google import genai
 from google.genai import types
+from llm_data import LLMData
 
 MODEL_NAME = "gemini-2.5-flash" 
 
@@ -16,14 +17,7 @@ class Info:
     def __init__(self, key: str, question: str):
         self.dict_key: str = key
         self.question: str = question
-
-class Header:
-    label = "label"
-    keywords = "keywords"
-    categories = "categories"
-    revisors = "revisors"
-    name = "name"
-
+    
 class Revisor:
     def __init__(self, name: str, type: str, email: str, field_list: list[str]):
         self.name = name
@@ -133,7 +127,7 @@ def gerar_conteudo_com_json(
     model_name: str, 
     revisores: list[Revisor],
     content: str
-) -> dict | None:
+) -> LLMData | None:
     prompt = Prompt.get_prompt(content, revisores)
     response_schema = get_response_schema(revisores)
     max_retries = 5
@@ -176,13 +170,13 @@ def gerar_conteudo_com_json(
     if response is not None:
         try:
             json_data = json.loads(response.text)
-            result_dict = {
-                Header.label: label,
-                Header.keywords: json_data.get(Prompt.keywords.dict_key, []),
-                Header.categories: json_data.get(Prompt.categories.dict_key, {}),
-                Header.revisors: json_data.get(Prompt.revisors.dict_key, {}),
-            }
-            return result_dict
+            data = LLMData()
+            data.label = label
+            data.keywords = json_data.get(Prompt.keywords.dict_key, [])
+            data.category_scores = json_data.get(Prompt.categories.dict_key, {})
+            data.revisors_scores = json_data.get(Prompt.revisors.dict_key, {})
+
+            return data
             
         except (json.JSONDecodeError, AttributeError) as e:
             print(f"   ERRO ao decodificar JSON para {label}. Resposta: {response.text[:100]}...")
@@ -206,9 +200,9 @@ def process_file(
 ):
     print(f"Processando {text_file}...")
     content = open(text_file).read()
-    data = gerar_conteudo_com_json(label=label, client=gemini_client, model_name=MODEL_NAME, revisores=revisores, content=content)
+    data: LLMData | None = gerar_conteudo_com_json(label=label, client=gemini_client, model_name=MODEL_NAME, revisores=revisores, content=content)
     with open(json_file, 'w') as f:
-        json.dump(data, f, ensure_ascii=False, indent=4)
+        json.dump(data.get_dict() if data else {}, f, ensure_ascii=False, indent=4)
     print(f"   ✅ Processado e salvo em {json_file}.")
 
 def main():
@@ -244,7 +238,4 @@ def main():
                 break
 
 if __name__ == "__main__":
-
-
-
     main()

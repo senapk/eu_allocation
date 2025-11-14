@@ -17,29 +17,11 @@ APENAS_HOMOLOGADOS = True # marque como false para fazer simulação com todos e
 
 import unicodedata
 
+# limpa acentos e converte pra minúsculo
 def str2slug(texto: str) -> str:
-    """
-    Converte uma string para minúsculas e remove acentos.
-    
-    Args:
-        texto: A string de entrada.
-    
-    Returns:
-        A string processada.
-    """
-    # 1. Converte a string para minúsculas
     texto_minusculo = texto.lower()
-    
-    # 2. Normaliza a string (decompõe caracteres acentuados)
-    # 'NFKD' (Normalization Form KD) separa caracteres acentuados 
-    # em seu caractere base e o acento (caractere de combinação).
     normalizado = unicodedata.normalize('NFKD', texto_minusculo)
-    
-    # 3. Codifica para 'ascii' e ignora caracteres que não podem ser representados
-    # Isso remove os acentos (caracteres de combinação) e outros que não são ASCII.
-    # Em seguida, decodifica de volta para string (unicode).
-    texto_sem_acentos = normalizado.encode('ascii', 'ignore').decode('ascii')
-    
+    texto_sem_acentos = normalizado.encode('ascii', 'ignore').decode('ascii')    
     return texto_sem_acentos
 
 class Revisor:

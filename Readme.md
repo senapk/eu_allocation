@@ -1,5 +1,10 @@
 # Readme
 
+## scripts
+
+- `submission.py`: carrega o arquivo csv de submissões exportado pelo Contest
+
+
 ## Como usar este repositório
 
 ```bash
