@@ -21,7 +21,6 @@ uv run src/scrap_contest.py submissoes.csv files
 As estruturas dos csvs é a seguinte:
 
 - revisores.csv: name,type,email,field_1,field_2,field_3,field_4
-- submissoes.csv: label,homologado,titulo,tipo,orientador,nome,trilha
 
 Os arquivos originais não estão disponíveis no repositório por conterem dados sensíveis.
 

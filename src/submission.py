@@ -25,10 +25,12 @@ class Person:
         return self
 
 class Submission:
-    class Type(enum.Enum):
+    class Values(enum.Enum):
         EMPTY = "vazio"
         SIMPLE = "Resumo Simples"
         EXPANDED = "Resumo Expandido"
+        SIM = "SIM"
+        NAO = "NÃO"
     
     @staticmethod
     def load_from_csv(filepath: str) -> dict[str, Submission]:
@@ -58,7 +60,8 @@ class Submission:
     def __init__(self):
         self.label: str = ""
         self.title: str = ""
-        self.type: Submission.Type = Submission.Type.EMPTY
+        self.type: Submission.Values = Submission.Values.EMPTY
+        self.homologated: bool = False
         self.author: Person = Person()
         self.coauthors: dict[str, Person] = {}
         self.advisor: Person = Person()
@@ -67,10 +70,12 @@ class Submission:
         self.label = data.get(Submission.Keys.label, "")
         self.title = data.get(Submission.Keys.titulo, "")
         stype_str = data.get(Submission.Keys.tipo, "vazio")
-        self.type = Submission.Type(stype_str) if stype_str in Submission.Type._value2member_map_ else Submission.Type.EMPTY
+        self.type = Submission.Values(stype_str) if stype_str in Submission.Values._value2member_map_ else Submission.Values.EMPTY
         self.author = Person().set_data(data.get(Submission.Keys.autor, ""))
         coauthors_data = data.get(Submission.Keys.coautores, "")
         coauthors_list = coauthors_data.split(";") if coauthors_data else []
+        homologated = data.get(Submission.Keys.homologado, Submission.Values.NAO.value)
+        self.homologated = homologated == Submission.Values.SIM.value
         self.coauthors = {}
         self.advisor = Person().set_data(data.get(Submission.Keys.orientador, ""))
         for coauthor_str in coauthors_list:
@@ -85,6 +90,7 @@ class Submission:
             Submission.Keys.label: self.label,
             Submission.Keys.titulo: self.title,
             Submission.Keys.tipo: self.type.value,
+            Submission.Keys.homologado: self.homologated,
             Submission.Keys.autor: f"{self.author.name} <{self.author.email}>",
             Submission.Keys.coautores: [f"{c.name} <{c.email}>" for c in self.coauthors.values()],
             Submission.Keys.orientador: f"{self.advisor.name} <{self.advisor.email}>",
@@ -94,6 +100,17 @@ class Submission:
         with open(filepath, "w", encoding="utf-8") as f:
             json.dump(self.get_dict(), f, ensure_ascii=False, indent=4)
 
+def fix_csv(input_csv: str):
+    temp_path = tempfile.NamedTemporaryFile(delete=False, suffix=".csv").name
+    with open(input_csv, "r", encoding="utf-8") as infile, open(temp_path, "w", encoding="utf-8", newline='') as outfile:
+        reader = csv.reader(infile)
+        writer = csv.writer(outfile)
+        for row in reader:
+            fixed_row = [field.replace('\n', ' ').replace('\r', ' ') for field in row]
+            writer.writerow(fixed_row)
+    print(f"Fixed CSV saved to {temp_path}")
+    return temp_path
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Process submission CSV file.")
     parser.add_argument("input_csv", type=str, help="Path to the input CSV file.")
@@ -101,7 +118,12 @@ if __name__ == "__main__":
     parser.add_argument("--output_json", "-o", type=str, help="Path to the output JSON file.")
     parser.add_argument("--authors", "-a", action="store_true", help="Output only authors' emails.")
     parser.add_argument("--advisors", "-d", action="store_true", help="Output only advisors' emails.")
+    parser.add_argument("--math", "-m", action="store_true", help="Output only math submissions.")
+    parser.add_argument("--fix", "-f", action="store_true", help="Fix csv removing line breaks.")
     args = parser.parse_args()
+
+    if args.fix:
+        args.input_csv = fix_csv(args.input_csv)
 
     submissions = Submission.load_from_csv(args.input_csv)
     
