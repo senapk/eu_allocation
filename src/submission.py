@@ -5,8 +5,48 @@ import csv
 import enum
 import json
 import tempfile
+import re
+import unicodedata
+
+
+def yellow(text: str) -> str:
+    return f"\033[93m{text}\033[0m"
+
+def red(text: str) -> str:
+    return f"\033[91m{text}\033[0m"
+
+def green(text: str) -> str:
+    return f"\033[92m{text}\033[0m"
 
 # Carrega o arquivo de csv exportado pelo Contest em uma lista de objetos Submission
+
+def str2slug(texto: str) -> str:
+    texto_minusculo = texto.lower()
+    normalizado = unicodedata.normalize('NFKD', texto_minusculo)
+    texto_sem_acentos = normalizado.encode('ascii', 'ignore').decode('ascii')    
+    return texto_sem_acentos
+
+def fix_text(texto: str) -> str:
+    texto = texto.lower()  # começa tudo em minúsculas
+    # função auxiliar: capitaliza a letra após a pontuação
+    def capitaliza(match):
+        return match.group(1) + match.group(2).upper()
+    # capitaliza início do texto
+    texto = re.sub(r'^([a-z])', lambda m: m.group(1).upper(), texto)
+    # capitaliza após ., !, ?, : 
+    texto = re.sub(r'([\.!?:]\s*)([a-z])', capitaliza, texto)
+    return texto
+
+def fix_name(name: str):
+    name = str2slug(name)
+    parts = name.split(" ")
+    output: list[str] = []
+    for p in parts:
+        if len(p) < 3:
+            output.append(p.lower())
+        else:
+            output.append(p[0].upper() + p[1:].lower())
+    return " ".join(output)
 
 class Person:
     def __init__(self, name: str = "", email: str = ""):
@@ -20,7 +60,7 @@ class Person:
             self.email = ""
             return self
         name, email = args
-        self.name = name.strip()
+        self.name = fix_name(name.strip())
         self.email = email.strip(">").strip()
         return self
 
@@ -45,7 +85,7 @@ class Submission:
     class Keys:
         label = "idTrabalho"
         titulo = "tituloTrabalho"
-        tipo = "tipoSubmissao"
+        status = "tipoSubmissao"
         orientador = "orientador"
         modalidade = "modalidadeSubmissao"
         homologado = "homologado"
@@ -60,21 +100,26 @@ class Submission:
     def __init__(self):
         self.label: str = ""
         self.title: str = ""
-        self.type: Submission.Values = Submission.Values.EMPTY
+        self.status: Submission.Values = Submission.Values.EMPTY
         self.homologated: bool = False
         self.author: Person = Person()
         self.coauthors: dict[str, Person] = {}
         self.advisor: Person = Person()
+        self.type: Submission.Values = Submission.Values.EMPTY
     
     def set_from_dict(self, data: dict[str, Any]):
         self.label = data.get(Submission.Keys.label, "")
         self.title = data.get(Submission.Keys.titulo, "")
-        stype_str = data.get(Submission.Keys.tipo, "vazio")
+        self.title = fix_text(self.title)
+        stype_str = data.get(Submission.Keys.modalidade, "vazio")
         self.type = Submission.Values(stype_str) if stype_str in Submission.Values._value2member_map_ else Submission.Values.EMPTY
+        status = data.get(Submission.Keys.status, "vazio")
+        self.status = Submission.Values(status) if status in Submission.Values._value2member_map_ else Submission.Values.EMPTY
         self.author = Person().set_data(data.get(Submission.Keys.autor, ""))
         coauthors_data = data.get(Submission.Keys.coautores, "")
         coauthors_list = coauthors_data.split(";") if coauthors_data else []
         homologated = data.get(Submission.Keys.homologado, Submission.Values.NAO.value)
+        
         self.homologated = homologated == Submission.Values.SIM.value
         self.coauthors = {}
         self.advisor = Person().set_data(data.get(Submission.Keys.orientador, ""))
@@ -89,27 +134,68 @@ class Submission:
         return {
             Submission.Keys.label: self.label,
             Submission.Keys.titulo: self.title,
-            Submission.Keys.tipo: self.type.value,
+            Submission.Keys.modalidade: self.type.value,
+            Submission.Keys.status: self.status.value,
             Submission.Keys.homologado: self.homologated,
             Submission.Keys.autor: f"{self.author.name} <{self.author.email}>",
             Submission.Keys.coautores: [f"{c.name} <{c.email}>" for c in self.coauthors.values()],
             Submission.Keys.orientador: f"{self.advisor.name} <{self.advisor.email}>",
         }
     
+    def __str__(self):
+        def cut_type(s: str) -> str:
+            return s.split(" ")[1]
+        def cut_dots(s: str, count: int) -> str:
+            if len(s) <= count:
+                return f"{s:<{count}}"
+            return s[:count - 1] + yellow("»")
+            
+        return (f"  - {self.label}, {cut_dots(cut_type(self.type.value), 7)}, {cut_dots(self.author.name, 20)} [{cut_dots(self.advisor.name, 20)}] {cut_dots(self.title, 100)} ")
+    
     def save_to_file(self, filepath: str):
         with open(filepath, "w", encoding="utf-8") as f:
             json.dump(self.get_dict(), f, ensure_ascii=False, indent=4)
 
+
 def fix_csv(input_csv: str):
+    def fix_field(field: str) -> str:
+        field = field.replace('\n', ' ').replace('\r', ' ')
+        if ";" in field:
+            pieces = field.split(";")
+            pieces = [piece.strip() for piece in pieces]
+            # remove duplicate pieces
+            seen = set()
+            unique_pieces = []
+            for piece in pieces:
+                if piece not in seen:
+                    seen.add(piece)
+                    unique_pieces.append(piece)
+            return "; ".join(unique_pieces)
+        return field
+
     temp_path = tempfile.NamedTemporaryFile(delete=False, suffix=".csv").name
     with open(input_csv, "r", encoding="utf-8") as infile, open(temp_path, "w", encoding="utf-8", newline='') as outfile:
         reader = csv.reader(infile)
         writer = csv.writer(outfile)
         for row in reader:
-            fixed_row = [field.replace('\n', ' ').replace('\r', ' ') for field in row]
+            fixed_row = [fix_field(field) for field in row]
+            
             writer.writerow(fixed_row)
     print(f"Fixed CSV saved to {temp_path}")
     return temp_path
+
+def print_authors_with_more_than_one_submission(submissions: dict[str, Submission]):
+    author_count: dict[str, list[Submission]] = {}
+    for sub in submissions.values():
+        if sub.author.name not in author_count:
+            author_count[sub.author.name] = []
+        author_count[sub.author.name].append(sub)
+    
+    for author, subs in author_count.items():
+        if len(subs) > 1:
+            print(f"Author: {author} has {len(subs)} submissions:")
+            for sub in subs:
+                print(sub)
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Process submission CSV file.")
@@ -120,6 +206,7 @@ if __name__ == "__main__":
     parser.add_argument("--advisors", "-d", action="store_true", help="Output only advisors' emails.")
     parser.add_argument("--math", "-m", action="store_true", help="Output only math submissions.")
     parser.add_argument("--fix", "-f", action="store_true", help="Fix csv removing line breaks.")
+    parser.add_argument("--author_group", "-g", action="store_true", help="Print authors with more than one submission.")
     args = parser.parse_args()
 
     if args.fix:
@@ -138,6 +225,9 @@ if __name__ == "__main__":
     if args.authors or args.advisors:
         for mail in output_mail.values():
             print(mail)
+
+    if args.author_group:
+        print_authors_with_more_than_one_submission(submissions)
 
     if args.json:
         if args.output_json:
