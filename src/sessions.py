@@ -63,14 +63,15 @@ def categorical_count(items: dict[str, dict[str, int]]) -> dict[str, int]:
         )
         number_count[category[0][0]] += 1
         number_count[category[1][0]] += 1
-        number_count[category[2][0]] += 1
+        # number_count[category[2][0]] += 1
 
+    multiplier = 2
     print("Number")
     total_items_count = 0
     for key, value in number_count.items():
         total_items_count += value
     for key, value in number_count.items():
-        print(f"  {key:<8} {value/3:>5.2f} ({(value/(total_items_count))*100:.2f}%)")
+        print(f"  {key:<8} {value/2:>5.2f} ({(value/(total_items_count))*100:.2f}%)")
     print("Total", f"{total_items_count}")
     return number_count
 
@@ -169,28 +170,28 @@ def run_allocation(submissions: dict[str, Submission], cat_dict: dict[str, dict[
     for slot in range(slot_qtd):
         allocator.reset_author_collision()
         for room in range(room_qtd):
-            room_id = chr(ord('A') + room)
-            session_id = f"{room_id}{slot+1}"
-            if room_id == 'A':
-                categories = ["exatas"]
+            slot_id = chr(ord('A') + slot)
+            session_id = f"{slot_id}{room+1}"
+            if room == 0:
+                categories = ["so", "net", "infra", "robotics"]
                 allocator.allocate_session(session_id, categories)
-            elif room_id == 'B':
+            elif room == 1:
+                categories = ["graphics", "ai", "db"]
+                allocator.allocate_session(session_id, categories)
+            elif room == 2:
+                categories = ["software"]
+                allocator.allocate_session(session_id, categories)
+            elif room == 3:
+                categories = ["services"]
+                allocator.allocate_session(session_id, categories)
+            elif room == 4:
+                categories = ["business"]
+                allocator.allocate_session(session_id, categories)
+            elif room == 5:
                 categories = ["design"]
                 allocator.allocate_session(session_id, categories)
-            elif room_id == 'C':
-                categories = ["humanas"]
-                allocator.allocate_session(session_id, categories)
-            elif room_id == 'D':
-                categories = ["tecnologia", "exatas"]
-                allocator.allocate_session(session_id, categories)
-            elif room_id == 'E':
-                categories = ["tecnologia", "exatas"]
-                allocator.allocate_session(session_id, categories)
-            elif room_id == 'F':
-                categories = ["tecnologia", "design"]
-                allocator.allocate_session(session_id, categories)
-            elif room_id == 'G':
-                categories = ["tecnologia", "humanas"]
+            elif room == 6:
+                categories = ["human"]
                 allocator.allocate_session(session_id, categories)
     return allocator
     
@@ -224,7 +225,7 @@ def main():
     parser.add_argument("--sub", type=str, required=True, help="Caminho para o arquivo CSV de entrada.")
     parser.add_argument("--cat", type=str, required=True, help="Caminho para o arquivo JSON com as categorias.")
     parser.add_argument("--files", required=True, type=str, nargs="+", help="Diretório contendo os arquivos de submissão.")
-    parser.add_argument("--alocate", action="store_true", help="Tentar alocar as submissões em sessões.")
+    parser.add_argument("--allocate", action="store_true", help="Tentar alocar as submissões em sessões.")
     parser.add_argument("--evaluate", action="store_true", help="Avaliar as submissões.")
 
     args = parser.parse_args()
@@ -242,7 +243,7 @@ def main():
         normalized_count(cat_dict)
         categorical_count(cat_dict)
     
-    if args.alocate:
+    if args.allocate:
         try_allocate(submissions, cat_dict)
     
 if __name__ == "__main__":

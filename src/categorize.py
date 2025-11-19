@@ -3,8 +3,8 @@ import json
 from llm_data import LLMData
 import argparse
 
-from cat_gemini import fazer_match
-# from cat_gpt import fazer_match
+# from cat_gemini import fazer_match
+from cat_gpt import fazer_match
 # from cat_ollama import fazer_match
 
 """

@@ -43,9 +43,12 @@ class LLMData:
             LLMData.Keys.revisors_version: self.revisors_version,
         }
 
-    def load_from_file(self, filepath: str):
+    def load_from_file(self, filepath: str, force: bool = False) -> LLMData:
         if not os.path.exists(filepath):
-            raise FileNotFoundError(f"File not found: {filepath}")
+            if not force:
+                raise FileNotFoundError(f"File not found: {filepath}")
+            else:
+                return self
         with open(filepath, "r", encoding="utf-8") as f:
             data = json.load(f)
             self.set_from_dict(data)
