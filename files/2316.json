@@ -12,12 +12,23 @@
         "Tecnologia da Informação",
         "Educação Tecnológica"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 10,
-        "design": 6,
-        "humanas": 8
+        "theory": 7,
+        "robotics": 6,
+        "so": 2,
+        "net": 1,
+        "infra": 0,
+        "software": 3,
+        "ai": 1,
+        "db": 0,
+        "services": 2,
+        "business": 1,
+        "design": 4,
+        "graphics": 2,
+        "human": 9
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 7,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 6,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

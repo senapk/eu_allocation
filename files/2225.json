@@ -12,12 +12,23 @@
         "Reintegração",
         "Aprendizagem Colaborativa"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 9,
-        "design": 2,
-        "humanas": 10
+        "theory": 0,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 1,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 2,
+        "design": 0,
+        "graphics": 0,
+        "human": 10
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 5,
         "André Ribeiro Braga": 5,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 7,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 7
-    }
+    },
+    "revisors_version": 1
 }

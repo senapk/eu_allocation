@@ -12,12 +12,23 @@
         "banco de dados",
         "controle social"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 8,
-        "humanas": 8
+        "theory": 1,
+        "robotics": 0,
+        "so": 1,
+        "net": 2,
+        "infra": 3,
+        "software": 6,
+        "ai": 4,
+        "db": 8,
+        "services": 7,
+        "business": 6,
+        "design": 4,
+        "graphics": 0,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 9,
         "André Ribeiro Braga": 4,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

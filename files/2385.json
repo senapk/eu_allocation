@@ -12,12 +12,23 @@
         "Percepção de Desenvolvedores",
         "Manutenibilidade"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 4,
-        "humanas": 7
+        "theory": 4,
+        "robotics": 0,
+        "so": 2,
+        "net": 1,
+        "infra": 1,
+        "software": 9,
+        "ai": 0,
+        "db": 1,
+        "services": 6,
+        "business": 1,
+        "design": 3,
+        "graphics": 0,
+        "human": 2
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 4,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 6,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "Educação",
         "Resultados"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 9,
-        "design": 1,
-        "humanas": 8
+        "theory": 2,
+        "robotics": 0,
+        "so": 2,
+        "net": 0,
+        "infra": 0,
+        "software": 2,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 0,
+        "design": 0,
+        "graphics": 0,
+        "human": 9
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 6,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 5,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 6
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "Apoio Estudantil",
         "Defasagem Técnica"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
-        "design": 7,
-        "humanas": 9
+        "theory": 8,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 7,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 0,
+        "design": 6,
+        "graphics": 0,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 4,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 9,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

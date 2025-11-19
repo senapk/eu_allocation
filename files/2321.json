@@ -12,12 +12,23 @@
         "Automação",
         "Indicadores de Desempenho"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 10,
-        "design": 8,
-        "humanas": 7
+        "theory": 3,
+        "robotics": 0,
+        "so": 1,
+        "net": 2,
+        "infra": 3,
+        "software": 9,
+        "ai": 0,
+        "db": 4,
+        "services": 7,
+        "business": 5,
+        "design": 6,
+        "graphics": 0,
+        "human": 1
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 5,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "Ambiente de Aprendizagem",
         "Formação Acadêmica"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 3,
-        "tecnologia": 7,
+        "theory": 1,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 1,
+        "ai": 1,
+        "db": 2,
+        "services": 3,
+        "business": 5,
         "design": 4,
-        "humanas": 9
+        "graphics": 0,
+        "human": 9
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 1,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 10,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

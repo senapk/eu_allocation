@@ -1,0 +1,24 @@
+{
+    "theory": "algoritmos, otimização, matemática, lógica, complexidade, física computacional",
+
+    "robotics": "circuitos, robótica, prototipação, sistemas embarcados, iot",
+    "so": "sistemas operacionais, compiladores, arquitetura de computadores",
+    
+    "net": "redes, protocolos, redes sem fio, sistemas distribuídos, iot em escala",
+    "infra": "segurança, infraestrutura, nuvem, devops, observabilidade",
+
+    "software": "linguagens de programação, engenharia de software, testes, qualidade, paradigmas",
+
+    "graphics": "computação gráfica, animação, renderização, simulação, ar/vr",
+    "ai": "machine learning, data mining, visão computacional, inteligência artificial",
+    "db": "modelagem de dados, bancos de dados, big data",
+
+    "services": "aplicativos, produtos digitais, serviços web, mobile",
+
+    "business": "empreendedorismo, negócios, marketing, gestão, administração",
+    
+    "design": "design, ux/ui, arte digital, ihc, experiência do usuário",
+    
+    "pedagogy": "ensino, aprendizagem",
+    "human": "psicologia, ética, sociedade, acessibilidade"
+}

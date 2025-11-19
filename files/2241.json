@@ -12,12 +12,23 @@
         "Escalabilidade",
         "Impacto Social"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 7,
-        "humanas": 9
+        "theory": 2,
+        "robotics": 0,
+        "so": 0,
+        "net": 1,
+        "infra": 2,
+        "software": 3,
+        "ai": 8,
+        "db": 3,
+        "services": 7,
+        "business": 9,
+        "design": 5,
+        "graphics": 1,
+        "human": 9
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

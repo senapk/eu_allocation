@@ -12,12 +12,23 @@
         "Tecnologia da Informação",
         "Otimização de Processos"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 10,
-        "design": 7,
-        "humanas": 9
+        "theory": 6,
+        "robotics": 0,
+        "so": 3,
+        "net": 4,
+        "infra": 4,
+        "software": 7,
+        "ai": 0,
+        "db": 5,
+        "services": 8,
+        "business": 7,
+        "design": 2,
+        "graphics": 0,
+        "human": 1
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 4,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 9,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

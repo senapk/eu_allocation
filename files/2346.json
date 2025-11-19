@@ -12,12 +12,23 @@
         "Análise de desempenho",
         "Subconjuntos"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 9,
+        "theory": 10,
+        "robotics": 0,
+        "so": 0,
+        "net": 3,
+        "infra": 0,
+        "software": 3,
+        "ai": 4,
+        "db": 0,
+        "services": 0,
+        "business": 0,
         "design": 0,
-        "humanas": 1
+        "graphics": 0,
+        "human": 0
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 8,
         "André Ribeiro Braga": 7,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 7,
         "Ryanne de Oliveira Paz": 1,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

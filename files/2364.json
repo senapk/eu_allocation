@@ -12,12 +12,23 @@
         "Análise de Segurança",
         "Mitigação"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
-        "design": 2,
-        "humanas": 0
+        "theory": 4,
+        "robotics": 8,
+        "so": 3,
+        "net": 7,
+        "infra": 9,
+        "software": 5,
+        "ai": 7,
+        "db": 1,
+        "services": 4,
+        "business": 0,
+        "design": 0,
+        "graphics": 0,
+        "human": 1
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 9,
         "André Ribeiro Braga": 10,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 0,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

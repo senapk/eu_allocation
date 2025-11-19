@@ -12,12 +12,23 @@
         "Criptografia",
         "Ambiente universitário"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 10,
-        "design": 5,
-        "humanas": 7
+        "theory": 0,
+        "robotics": 2,
+        "so": 0,
+        "net": 4,
+        "infra": 9,
+        "software": 10,
+        "ai": 1,
+        "db": 6,
+        "services": 8,
+        "business": 7,
+        "design": 0,
+        "graphics": 0,
+        "human": 1
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 6,
         "André Ribeiro Braga": 2,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

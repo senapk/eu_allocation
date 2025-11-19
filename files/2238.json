@@ -12,12 +12,23 @@
         "fundamentos de programação",
         "tecnologias educacionais"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 9,
+        "theory": 3,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 5,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 0,
         "design": 2,
-        "humanas": 8
+        "graphics": 0,
+        "human": 10
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 5,
         "André Ribeiro Braga": 4,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

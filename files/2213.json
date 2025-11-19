@@ -12,12 +12,23 @@
         "Desenvolvimento Mobile",
         "Metodologias Ágeis"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 10,
-        "design": 7,
-        "humanas": 9
+        "theory": 2,
+        "robotics": 0,
+        "so": 1,
+        "net": 1,
+        "infra": 2,
+        "software": 8,
+        "ai": 1,
+        "db": 2,
+        "services": 9,
+        "business": 4,
+        "design": 5,
+        "graphics": 0,
+        "human": 8
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 6,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

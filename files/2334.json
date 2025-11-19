@@ -12,12 +12,23 @@
         "Gestão municipal",
         "Qualidade de vida"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 8,
-        "design": 2,
-        "humanas": 8
+        "theory": 4,
+        "robotics": 0,
+        "so": 0,
+        "net": 1,
+        "infra": 6,
+        "software": 3,
+        "ai": 7,
+        "db": 7,
+        "services": 5,
+        "business": 6,
+        "design": 3,
+        "graphics": 0,
+        "human": 8
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 9,
         "André Ribeiro Braga": 7,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 6,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 7
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "Engenharia de Software",
         "Suporte Didático"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 7,
-        "humanas": 9
+        "theory": 7,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 8,
+        "ai": 0,
+        "db": 0,
+        "services": 8,
+        "business": 0,
+        "design": 9,
+        "graphics": 0,
+        "human": 8
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 3,
         "André Ribeiro Braga": 2,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 6,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

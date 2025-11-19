@@ -12,12 +12,23 @@
         "Metodologia de pesquisa",
         "Silent Hill 2"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 9,
+        "theory": 2,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 3,
+        "ai": 4,
+        "db": 1,
+        "services": 5,
+        "business": 3,
         "design": 8,
-        "humanas": 7
+        "graphics": 5,
+        "human": 9
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 7,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

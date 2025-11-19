@@ -12,12 +12,23 @@
         "Arquitetura de Software",
         "Otimização"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 3,
-        "humanas": 2
+        "theory": 8,
+        "robotics": 0,
+        "so": 2,
+        "net": 3,
+        "infra": 3,
+        "software": 8,
+        "ai": 10,
+        "db": 3,
+        "services": 4,
+        "business": 0,
+        "design": 0,
+        "graphics": 0,
+        "human": 0
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 8,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 2,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

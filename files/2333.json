@@ -12,12 +12,23 @@
         "Metodologia Qualitativa",
         "Metodologia Quantitativa"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 9,
-        "design": 8,
-        "humanas": 7
+        "theory": 3,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 4,
+        "ai": 6,
+        "db": 2,
+        "services": 5,
+        "business": 4,
+        "design": 7,
+        "graphics": 5,
+        "human": 9
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 7,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 6,
         "Ryanne de Oliveira Paz": 5,
         "Thalita Maria Firmino de Moura": 6
-    }
+    },
+    "revisors_version": 1
 }

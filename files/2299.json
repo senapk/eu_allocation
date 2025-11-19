@@ -12,12 +12,23 @@
         "Ideathon",
         "Neurodivergentes"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 9,
-        "design": 8,
-        "humanas": 9
+        "theory": 0,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 0,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 5,
+        "design": 5,
+        "graphics": 0,
+        "human": 10
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 4,
         "André Ribeiro Braga": 5,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "Acessibilidade",
         "Patrimônio Cultural"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 9,
-        "design": 8,
-        "humanas": 8
+        "theory": 2,
+        "robotics": 1,
+        "so": 1,
+        "net": 2,
+        "infra": 3,
+        "software": 5,
+        "ai": 4,
+        "db": 4,
+        "services": 6,
+        "business": 3,
+        "design": 7,
+        "graphics": 8,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 5,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

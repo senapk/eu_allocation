@@ -12,12 +12,23 @@
         "Mídia Digital",
         "Gestão de Grupos"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 3,
-        "tecnologia": 8,
-        "design": 9,
-        "humanas": 9
+        "theory": 0,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 0,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 7,
+        "design": 3,
+        "graphics": 0,
+        "human": 8
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 1,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 9,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "Latência",
         "Consumo de Energia"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
+        "theory": 8,
+        "robotics": 4,
+        "so": 3,
+        "net": 9,
+        "infra": 5,
+        "software": 3,
+        "ai": 10,
+        "db": 2,
+        "services": 3,
+        "business": 0,
         "design": 1,
-        "humanas": 1
+        "graphics": 3,
+        "human": 0
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 10,
         "André Ribeiro Braga": 10,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 0,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

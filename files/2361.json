@@ -12,12 +12,23 @@
         "Educação de Qualidade (ODS 4)",
         "Produto Mínimo Viável (MVP)"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 10,
+        "theory": 2,
+        "robotics": 3,
+        "so": 1,
+        "net": 2,
+        "infra": 3,
+        "software": 9,
+        "ai": 2,
+        "db": 4,
+        "services": 8,
+        "business": 6,
         "design": 9,
-        "humanas": 9
+        "graphics": 1,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 5,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 9,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

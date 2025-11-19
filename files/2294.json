@@ -12,12 +12,23 @@
         "Movimento",
         "Programação"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
-        "design": 3,
-        "humanas": 7
+        "theory": 7,
+        "robotics": 8,
+        "so": 2,
+        "net": 1,
+        "infra": 0,
+        "software": 5,
+        "ai": 1,
+        "db": 0,
+        "services": 0,
+        "business": 0,
+        "design": 0,
+        "graphics": 2,
+        "human": 6
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 5,
         "André Ribeiro Braga": 8,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 7,
         "Ryanne de Oliveira Paz": 6,
         "Thalita Maria Firmino de Moura": 7
-    }
+    },
+    "revisors_version": 1
 }

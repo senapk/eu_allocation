@@ -12,12 +12,23 @@
         "Semiárido Cearense",
         "Sensores"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 3,
-        "humanas": 4
+        "theory": 2,
+        "robotics": 6,
+        "so": 1,
+        "net": 9,
+        "infra": 7,
+        "software": 5,
+        "ai": 3,
+        "db": 6,
+        "services": 6,
+        "business": 3,
+        "design": 2,
+        "graphics": 0,
+        "human": 1
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 9,
         "André Ribeiro Braga": 10,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 3,
         "Thalita Maria Firmino de Moura": 7
-    }
+    },
+    "revisors_version": 1
 }

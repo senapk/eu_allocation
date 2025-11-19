@@ -12,12 +12,23 @@
         "Linux",
         "Educação"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
-        "design": 1,
-        "humanas": 6
+        "theory": 5,
+        "robotics": 8,
+        "so": 7,
+        "net": 3,
+        "infra": 2,
+        "software": 7,
+        "ai": 0,
+        "db": 0,
+        "services": 3,
+        "business": 0,
+        "design": 0,
+        "graphics": 0,
+        "human": 6
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 3,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 7,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

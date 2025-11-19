@@ -12,12 +12,23 @@
         "Modelos de aprendizado",
         "Ataques dia zero"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
+        "theory": 6,
+        "robotics": 4,
+        "so": 2,
+        "net": 8,
+        "infra": 8,
+        "software": 5,
+        "ai": 9,
+        "db": 5,
+        "services": 2,
+        "business": 0,
         "design": 0,
-        "humanas": 0
+        "graphics": 0,
+        "human": 0
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 8,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 5,
         "Ryanne de Oliveira Paz": 1,
         "Thalita Maria Firmino de Moura": 5
-    }
+    },
+    "revisors_version": 1
 }

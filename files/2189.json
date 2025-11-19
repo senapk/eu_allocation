@@ -12,12 +12,23 @@
         "Criatividade",
         "Pertencimento"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 0,
-        "tecnologia": 2,
-        "design": 9,
-        "humanas": 10
+        "theory": 0,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 0,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 5,
+        "design": 10,
+        "graphics": 5,
+        "human": 10
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 0,
         "André Ribeiro Braga": 0,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 3,
         "Ryanne de Oliveira Paz": 9,
         "Thalita Maria Firmino de Moura": 4
-    }
+    },
+    "revisors_version": 1
 }

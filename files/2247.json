@@ -12,12 +12,23 @@
         "Memórias Acesas",
         "Criação tipográfica"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 4,
-        "tecnologia": 9,
-        "design": 10,
-        "humanas": 8
+        "theory": 0,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 2,
+        "ai": 0,
+        "db": 0,
+        "services": 3,
+        "business": 2,
+        "design": 9,
+        "graphics": 7,
+        "human": 4
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 1,
         "André Ribeiro Braga": 2,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 6,
         "Thalita Maria Firmino de Moura": 7
-    }
+    },
+    "revisors_version": 1
 }

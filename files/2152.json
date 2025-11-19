@@ -12,12 +12,23 @@
         "Colaboração",
         "Eficiência"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 1,
-        "humanas": 5
+        "theory": 6,
+        "robotics": 2,
+        "so": 2,
+        "net": 3,
+        "infra": 4,
+        "software": 7,
+        "ai": 10,
+        "db": 5,
+        "services": 6,
+        "business": 5,
+        "design": 4,
+        "graphics": 1,
+        "human": 4
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 8,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 3,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

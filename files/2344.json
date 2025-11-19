@@ -12,12 +12,23 @@
         "Idosos",
         "Tecnologia assistiva"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 5,
-        "tecnologia": 10,
+        "theory": 2,
+        "robotics": 5,
+        "so": 0,
+        "net": 2,
+        "infra": 0,
+        "software": 5,
+        "ai": 3,
+        "db": 1,
+        "services": 7,
+        "business": 3,
         "design": 8,
-        "humanas": 9
+        "graphics": 4,
+        "human": 9
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 4,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 6,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

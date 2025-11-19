@@ -12,12 +12,23 @@
         "materiais promocionais",
         "extensão universitária"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 2,
-        "tecnologia": 7,
-        "design": 10,
-        "humanas": 8
+        "theory": 1,
+        "robotics": 0,
+        "so": 0,
+        "net": 1,
+        "infra": 0,
+        "software": 2,
+        "ai": 1,
+        "db": 1,
+        "services": 3,
+        "business": 7,
+        "design": 9,
+        "graphics": 5,
+        "human": 6
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 1,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 7,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 6
-    }
+    },
+    "revisors_version": 1
 }

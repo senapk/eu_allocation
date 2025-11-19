@@ -12,12 +12,23 @@
         "Educação de Qualidade",
         "Vida Universitária"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 8,
+        "theory": 0,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 0,
+        "ai": 0,
+        "db": 0,
+        "services": 2,
+        "business": 4,
         "design": 3,
-        "humanas": 9
+        "graphics": 0,
+        "human": 10
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 2,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 7,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

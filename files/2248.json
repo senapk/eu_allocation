@@ -12,12 +12,23 @@
         "ODS 3",
         "PET-Saúde Digital"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 5,
-        "tecnologia": 10,
-        "design": 9,
-        "humanas": 8
+        "theory": 0,
+        "robotics": 0,
+        "so": 0,
+        "net": 3,
+        "infra": 3,
+        "software": 5,
+        "ai": 0,
+        "db": 2,
+        "services": 8,
+        "business": 7,
+        "design": 7,
+        "graphics": 0,
+        "human": 9
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 8,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

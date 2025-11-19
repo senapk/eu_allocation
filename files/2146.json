@@ -12,12 +12,23 @@
         "Autonomia Estudantil",
         "Educação de Qualidade"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 10,
-        "design": 3,
-        "humanas": 9
+        "theory": 3,
+        "robotics": 0,
+        "so": 1,
+        "net": 1,
+        "infra": 0,
+        "software": 7,
+        "ai": 0,
+        "db": 1,
+        "services": 7,
+        "business": 3,
+        "design": 2,
+        "graphics": 0,
+        "human": 10
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 5,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

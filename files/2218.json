@@ -12,12 +12,23 @@
         "Frontend Web",
         "Eficiência Operacional"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
-        "design": 9,
-        "humanas": 7
+        "theory": 5,
+        "robotics": 2,
+        "so": 3,
+        "net": 4,
+        "infra": 5,
+        "software": 9,
+        "ai": 6,
+        "db": 7,
+        "services": 8,
+        "business": 5,
+        "design": 3,
+        "graphics": 0,
+        "human": 1
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 8,
         "André Ribeiro Braga": 7,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 4,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

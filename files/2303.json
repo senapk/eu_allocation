@@ -12,12 +12,23 @@
         "educação",
         "digitalização"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 10,
+        "theory": 2,
+        "robotics": 3,
+        "so": 0,
+        "net": 1,
+        "infra": 0,
+        "software": 2,
+        "ai": 3,
+        "db": 1,
+        "services": 6,
+        "business": 3,
         "design": 9,
-        "humanas": 9
+        "graphics": 8,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 5,
         "André Ribeiro Braga": 4,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

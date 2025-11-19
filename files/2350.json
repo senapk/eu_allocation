@@ -12,12 +12,23 @@
         "PDDL",
         "Automação"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
+        "theory": 7,
+        "robotics": 8,
+        "so": 2,
+        "net": 7,
+        "infra": 4,
+        "software": 3,
+        "ai": 9,
+        "db": 3,
+        "services": 5,
+        "business": 2,
         "design": 1,
-        "humanas": 3
+        "graphics": 0,
+        "human": 1
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 8,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 4,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

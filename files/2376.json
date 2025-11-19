@@ -12,12 +12,23 @@
         "Ferramentas de Monitoramento",
         "Didática"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 9,
+        "theory": 0,
+        "robotics": 0,
+        "so": 0,
+        "net": 9,
+        "infra": 8,
+        "software": 0,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 0,
         "design": 0,
-        "humanas": 8
+        "graphics": 0,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 9,
         "André Ribeiro Braga": 5,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 4,
         "Ryanne de Oliveira Paz": 9,
         "Thalita Maria Firmino de Moura": 4
-    }
+    },
+    "revisors_version": 1
 }

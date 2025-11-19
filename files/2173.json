@@ -12,12 +12,23 @@
         "Design de jogos",
         "Imersão"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 3,
-        "tecnologia": 9,
-        "design": 10,
-        "humanas": 5
+        "theory": 2,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 4,
+        "ai": 0,
+        "db": 0,
+        "services": 7,
+        "business": 3,
+        "design": 9,
+        "graphics": 7,
+        "human": 8
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 4,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 6,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

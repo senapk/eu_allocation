@@ -1,0 +1,8 @@
+{
+    "submissions_csv": "raw/submissions.csv",
+    "revisors_csv": "raw/revisors.csv",
+    "revisors_input": "param/revisors.json",
+    "categories_input": "param/categories.json",
+    "revisors_allocation_csv": "output/revisors_allocation.csv",
+    "files_dir": "files"
+}

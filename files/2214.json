@@ -12,12 +12,23 @@
         "Recuperação de Informação",
         "Chatbots"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 4,
-        "humanas": 6
+        "theory": 5,
+        "robotics": 0,
+        "so": 2,
+        "net": 3,
+        "infra": 4,
+        "software": 6,
+        "ai": 10,
+        "db": 7,
+        "services": 8,
+        "business": 4,
+        "design": 3,
+        "graphics": 0,
+        "human": 2
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 8,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 5,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "Desempenho acadêmico",
         "Suporte pedagógico"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 8,
-        "design": 1,
-        "humanas": 9
+        "theory": 3,
+        "robotics": 5,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 0,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 1,
+        "design": 0,
+        "graphics": 0,
+        "human": 10
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 6,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 2,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 2
-    }
+    },
+    "revisors_version": 1
 }

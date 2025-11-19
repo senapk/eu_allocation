@@ -12,12 +12,23 @@
         "React.js",
         "Compartilhamento de Conhecimento"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 10,
-        "design": 6,
-        "humanas": 8
+        "theory": 2,
+        "robotics": 0,
+        "so": 1,
+        "net": 3,
+        "infra": 2,
+        "software": 8,
+        "ai": 2,
+        "db": 7,
+        "services": 7,
+        "business": 6,
+        "design": 4,
+        "graphics": 0,
+        "human": 6
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 4,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 9,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

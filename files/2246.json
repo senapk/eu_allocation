@@ -12,12 +12,23 @@
         "processos de trabalho",
         "desenvolvimento organizacional"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 3,
-        "tecnologia": 6,
-        "design": 5,
-        "humanas": 10
+        "theory": 0,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 0,
+        "ai": 0,
+        "db": 0,
+        "services": 2,
+        "business": 9,
+        "design": 4,
+        "graphics": 0,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 1,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 9,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

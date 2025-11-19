@@ -12,12 +12,23 @@
         "design de interface",
         "infraestrutura digital"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 4,
-        "tecnologia": 10,
-        "design": 8,
-        "humanas": 7
+        "theory": 2,
+        "robotics": 0,
+        "so": 1,
+        "net": 1,
+        "infra": 6,
+        "software": 5,
+        "ai": 0,
+        "db": 3,
+        "services": 7,
+        "business": 6,
+        "design": 7,
+        "graphics": 2,
+        "human": 4
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 6,
         "André Ribeiro Braga": 2,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 9,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

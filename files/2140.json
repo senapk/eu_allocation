@@ -12,12 +12,23 @@
         "Metodologia de Ensino",
         "Dificuldades de Aprendizado"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 10,
-        "tecnologia": 3,
+        "theory": 7,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 2,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 3,
         "design": 1,
-        "humanas": 9
+        "graphics": 0,
+        "human": 9
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 4,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 4
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "Treinos adaptativos",
         "Dieta personalizada"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 10,
-        "design": 10,
-        "humanas": 8
+        "theory": 3,
+        "robotics": 0,
+        "so": 0,
+        "net": 1,
+        "infra": 1,
+        "software": 5,
+        "ai": 8,
+        "db": 4,
+        "services": 9,
+        "business": 7,
+        "design": 9,
+        "graphics": 0,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 6,
         "André Ribeiro Braga": 7,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 6,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

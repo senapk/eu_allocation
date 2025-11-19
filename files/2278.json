@@ -12,12 +12,23 @@
         "Máxima Razão de Combinação",
         "Taxa de erro de bits"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
+        "theory": 9,
+        "robotics": 6,
+        "so": 2,
+        "net": 9,
+        "infra": 3,
+        "software": 2,
+        "ai": 1,
+        "db": 0,
+        "services": 1,
+        "business": 0,
         "design": 0,
-        "humanas": 0
+        "graphics": 0,
+        "human": 0
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 6,
         "Ryanne de Oliveira Paz": 0,
         "Thalita Maria Firmino de Moura": 6
-    }
+    },
+    "revisors_version": 1
 }

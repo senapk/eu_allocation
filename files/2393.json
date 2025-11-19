@@ -12,12 +12,23 @@
         "Didática",
         "Desenvolvimento acadêmico"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
-        "design": 1,
-        "humanas": 8
+        "theory": 7,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 6,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 0,
+        "design": 0,
+        "graphics": 0,
+        "human": 8
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 6,
         "André Ribeiro Braga": 7,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

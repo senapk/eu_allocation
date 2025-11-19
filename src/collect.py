@@ -52,17 +52,17 @@ def parse_args():
     )
 
     parser.add_argument(
-        "output_keywords_csv",
+        "--keywords", '-k',
         type=str,
         help="Caminho para o arquivo CSV de saída com as palavras-chave coletadas",
     )
     parser.add_argument(
-        "output_categories_csv",
+        "--categories", '-c',
         type=str,
         help="Caminho para o arquivo CSV de saída com as categorias coletadas",
     )
     parser.add_argument(
-        "output_revisors_scores_csv",
+        "--revisors", '-r',
         type=str,
         help="Caminho para o arquivo CSV de saída com os scores dos revisores",
     )
@@ -85,16 +85,19 @@ def main():
         file_data = load_file_data(input_file)
         file_data_list.append(file_data)
 
-    if not args.output_keywords_csv.endswith(".csv"):
-        raise ValueError("O arquivo de saída de palavras-chave deve ter extensão .csv")
-    if not args.output_categories_csv.endswith(".csv"):
-        raise ValueError("O arquivo de saída de categorias deve ter extensão .csv")
-    if not args.output_revisors_scores_csv.endswith(".csv"):
-        raise ValueError("O arquivo de saída de scores dos revisores deve ter extensão .csv")
+    if args.keywords:
+        if not args.keywords.endswith(".csv"):
+            raise ValueError("O arquivo de saída de palavras-chave deve ter extensão .csv")
+        save_keywords_csv(file_data_list, args.keywords)
+    if args.categories:
+        if not args.categories.endswith(".csv"):
+            raise ValueError("O arquivo de saída de categorias deve ter extensão .csv")
+        save_categories_csv(file_data_list, args.categories)
+    if args.revisors:
+        if not args.revisors.endswith(".csv"):
+            raise ValueError("O arquivo de saída de scores dos revisores deve ter extensão .csv")
+        save_revisors_scores_csv(file_data_list, args.revisors)
 
-    save_keywords_csv(file_data_list, args.output_keywords_csv)
-    save_categories_csv(file_data_list, args.output_categories_csv)
-    save_revisors_scores_csv(file_data_list, args.output_revisors_scores_csv)
 
     
 if __name__ == "__main__":

@@ -12,12 +12,23 @@
         "Gateway",
         "Sistemas Embarcados"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 5,
-        "humanas": 4
+        "theory": 3,
+        "robotics": 8,
+        "so": 2,
+        "net": 9,
+        "infra": 4,
+        "software": 3,
+        "ai": 1,
+        "db": 2,
+        "services": 3,
+        "business": 2,
+        "design": 1,
+        "graphics": 0,
+        "human": 1
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 9,
         "André Ribeiro Braga": 10,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 1,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

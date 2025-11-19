@@ -12,12 +12,23 @@
         "Geração Aumentada por Recuperação",
         "Backend"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
-        "design": 1,
-        "humanas": 1
+        "theory": 5,
+        "robotics": 0,
+        "so": 5,
+        "net": 3,
+        "infra": 3,
+        "software": 9,
+        "ai": 8,
+        "db": 3,
+        "services": 4,
+        "business": 0,
+        "design": 0,
+        "graphics": 0,
+        "human": 0
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 1,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

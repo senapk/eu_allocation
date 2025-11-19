@@ -12,12 +12,23 @@
         "Sistema de controle",
         "Instituição de longa permanência"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 10,
-        "design": 7,
-        "humanas": 9
+        "theory": 3,
+        "robotics": 0,
+        "so": 1,
+        "net": 1,
+        "infra": 2,
+        "software": 8,
+        "ai": 2,
+        "db": 5,
+        "services": 6,
+        "business": 6,
+        "design": 5,
+        "graphics": 0,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 4,
         "André Ribeiro Braga": 2,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 9,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

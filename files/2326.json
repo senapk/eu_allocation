@@ -12,12 +12,23 @@
         "Patrimônio Cultural",
         "Ensino-Aprendizagem"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 9,
+        "theory": 3,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 2,
+        "ai": 3,
+        "db": 2,
+        "services": 6,
+        "business": 2,
         "design": 9,
-        "humanas": 7
+        "graphics": 9,
+        "human": 8
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

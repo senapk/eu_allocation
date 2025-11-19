@@ -12,12 +12,23 @@
         "Ambiente virtual",
         "Engajamento estudantil"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 5,
-        "tecnologia": 9,
+        "theory": 2,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 3,
+        "ai": 3,
+        "db": 3,
+        "services": 5,
+        "business": 4,
         "design": 9,
-        "humanas": 9
+        "graphics": 9,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 2,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 7,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 7
-    }
+    },
+    "revisors_version": 1
 }

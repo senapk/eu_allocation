@@ -12,12 +12,23 @@
         "Planejamento de refeições",
         "Extensão universitária"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 3,
-        "tecnologia": 1,
-        "design": 1,
-        "humanas": 9
+        "theory": 0,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 0,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 8,
+        "design": 3,
+        "graphics": 0,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 1,
         "André Ribeiro Braga": 1,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 7,
         "Ryanne de Oliveira Paz": 9,
         "Thalita Maria Firmino de Moura": 7
-    }
+    },
+    "revisors_version": 1
 }

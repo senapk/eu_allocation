@@ -12,12 +12,23 @@
         "Aplicação Móvel",
         "Educação Acadêmica"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 10,
+        "theory": 3,
+        "robotics": 0,
+        "so": 2,
+        "net": 4,
+        "infra": 5,
+        "software": 9,
+        "ai": 1,
+        "db": 7,
+        "services": 8,
+        "business": 4,
         "design": 2,
-        "humanas": 6
+        "graphics": 0,
+        "human": 3
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 6,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

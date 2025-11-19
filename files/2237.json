@@ -12,12 +12,23 @@
         "Ciclo de Desenvolvimento",
         "Prática Didática"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 7,
-        "humanas": 9
+        "theory": 2,
+        "robotics": 0,
+        "so": 1,
+        "net": 0,
+        "infra": 0,
+        "software": 9,
+        "ai": 0,
+        "db": 0,
+        "services": 3,
+        "business": 5,
+        "design": 4,
+        "graphics": 0,
+        "human": 8
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 5,
         "André Ribeiro Braga": 6,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 9,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "Protótipo",
         "Ambiente de Estudo"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 4,
-        "tecnologia": 10,
-        "design": 9,
-        "humanas": 9
+        "theory": 2,
+        "robotics": 1,
+        "so": 1,
+        "net": 1,
+        "infra": 1,
+        "software": 8,
+        "ai": 0,
+        "db": 1,
+        "services": 9,
+        "business": 6,
+        "design": 5,
+        "graphics": 0,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

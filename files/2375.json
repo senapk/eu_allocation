@@ -12,12 +12,23 @@
         "Design Digital",
         "Educação cultural"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 5,
-        "tecnologia": 9,
+        "theory": 2,
+        "robotics": 0,
+        "so": 1,
+        "net": 1,
+        "infra": 3,
+        "software": 5,
+        "ai": 4,
+        "db": 7,
+        "services": 8,
+        "business": 5,
         "design": 9,
-        "humanas": 7
+        "graphics": 6,
+        "human": 9
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 5,
         "André Ribeiro Braga": 4,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

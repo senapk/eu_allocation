@@ -36,6 +36,14 @@ export GEMINI_API_KEY="sua_chave_aqui"
 # Se você inserir novos PDFs, ele vai processar apenas os novos.
 uv run src/get_info.py revisores.csv files/*.pdf 
 
+# Pontue o trabalho em relação às categorias e em relação aos revisores
+# use o categorize_gpt ou categorize_gemini dependendo do modelo que você quer usar
+uv run src/categorize_gpt.py --cat --info param/categories.json --version 1 --files files/*.json
+uv run src/categorize_gpt.py --rev --info param/reviewers.json --version 1 --files files/*.json
+
+# analise as categorias das submissões
+uv run src/sessions.py --sub raw/submissions.csv --cat param/categories.json --files files/*.json --eval
+
 # Coletar todos os dados em um único CSV
 uv run src/collect.py keywords.csv cat_scores.csv rev_scores.csv files/*.json
 

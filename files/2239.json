@@ -12,12 +12,23 @@
         "IHC",
         "Experiência do usuário"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 9,
+        "theory": 3,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 2,
+        "ai": 1,
+        "db": 1,
+        "services": 3,
+        "business": 2,
         "design": 10,
-        "humanas": 5
+        "graphics": 4,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 6,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 5,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

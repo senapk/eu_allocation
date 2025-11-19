@@ -12,12 +12,23 @@
         "Sistemas Embarcados",
         "Interferência"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 1,
-        "humanas": 0
+        "theory": 4,
+        "robotics": 7,
+        "so": 3,
+        "net": 9,
+        "infra": 8,
+        "software": 3,
+        "ai": 2,
+        "db": 1,
+        "services": 2,
+        "business": 0,
+        "design": 0,
+        "graphics": 0,
+        "human": 1
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 8,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 3,
         "Ryanne de Oliveira Paz": 0,
         "Thalita Maria Firmino de Moura": 3
-    }
+    },
+    "revisors_version": 1
 }

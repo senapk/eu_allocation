@@ -12,12 +12,23 @@
         "Ensino Superior",
         "Carros Autônomos"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
-        "design": 1,
-        "humanas": 8
+        "theory": 7,
+        "robotics": 8,
+        "so": 2,
+        "net": 2,
+        "infra": 6,
+        "software": 5,
+        "ai": 10,
+        "db": 2,
+        "services": 4,
+        "business": 5,
+        "design": 2,
+        "graphics": 3,
+        "human": 6
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 7,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

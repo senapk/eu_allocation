@@ -12,12 +12,23 @@
         "programação competitiva",
         "estrutura de dados"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 10,
-        "tecnologia": 10,
+        "theory": 10,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 5,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 0,
         "design": 0,
-        "humanas": 2
+        "graphics": 0,
+        "human": 0
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 3,
         "André Ribeiro Braga": 5,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 6,
         "Ryanne de Oliveira Paz": 5,
         "Thalita Maria Firmino de Moura": 7
-    }
+    },
+    "revisors_version": 1
 }

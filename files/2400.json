@@ -12,12 +12,23 @@
         "modularidade",
         "retenção de atores"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
+        "theory": 3,
+        "robotics": 0,
+        "so": 1,
+        "net": 2,
+        "infra": 3,
+        "software": 9,
+        "ai": 2,
+        "db": 3,
+        "services": 4,
+        "business": 5,
         "design": 3,
-        "humanas": 4
+        "graphics": 0,
+        "human": 4
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 8,
         "André Ribeiro Braga": 6,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 4,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

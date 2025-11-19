@@ -12,12 +12,23 @@
         "UI/UX",
         "Tecnologia Assistiva"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 9,
-        "design": 8,
-        "humanas": 8
+        "theory": 2,
+        "robotics": 0,
+        "so": 1,
+        "net": 1,
+        "infra": 1,
+        "software": 7,
+        "ai": 3,
+        "db": 2,
+        "services": 8,
+        "business": 3,
+        "design": 9,
+        "graphics": 2,
+        "human": 8
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 3,
         "André Ribeiro Braga": 4,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

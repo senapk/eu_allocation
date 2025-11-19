@@ -12,12 +12,23 @@
         "Simulação de Redes",
         "Pending Interest Table"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 1,
-        "humanas": 1
+        "theory": 5,
+        "robotics": 0,
+        "so": 3,
+        "net": 10,
+        "infra": 8,
+        "software": 4,
+        "ai": 0,
+        "db": 0,
+        "services": 1,
+        "business": 0,
+        "design": 0,
+        "graphics": 0,
+        "human": 0
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 9,
         "André Ribeiro Braga": 6,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 5,
         "Ryanne de Oliveira Paz": 0,
         "Thalita Maria Firmino de Moura": 5
-    }
+    },
+    "revisors_version": 1
 }

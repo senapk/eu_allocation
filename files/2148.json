@@ -12,12 +12,23 @@
         "Projeto acadêmico",
         "Painéis de dados"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 8,
-        "design": 9,
-        "humanas": 9
+        "theory": 3,
+        "robotics": 0,
+        "so": 0,
+        "net": 1,
+        "infra": 1,
+        "software": 3,
+        "ai": 7,
+        "db": 8,
+        "services": 3,
+        "business": 6,
+        "design": 6,
+        "graphics": 3,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 9,
         "André Ribeiro Braga": 6,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 7,
         "Ryanne de Oliveira Paz": 10,
         "Thalita Maria Firmino de Moura": 7
-    }
+    },
+    "revisors_version": 1
 }

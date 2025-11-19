@@ -12,12 +12,23 @@
         "Tecnologia",
         "Desenvolvimento profissional"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 10,
+        "theory": 3,
+        "robotics": 2,
+        "so": 1,
+        "net": 0,
+        "infra": 1,
+        "software": 2,
+        "ai": 1,
+        "db": 0,
+        "services": 1,
+        "business": 3,
         "design": 3,
-        "humanas": 5
+        "graphics": 4,
+        "human": 2
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 4,
         "André Ribeiro Braga": 6,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 7,
         "Ryanne de Oliveira Paz": 6,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

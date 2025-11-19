@@ -12,12 +12,23 @@
         "Ensino",
         "Aprendizado Ativo"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
+        "theory": 3,
+        "robotics": 0,
+        "so": 1,
+        "net": 9,
+        "infra": 2,
+        "software": 7,
+        "ai": 0,
+        "db": 0,
+        "services": 7,
+        "business": 0,
         "design": 0,
-        "humanas": 8
+        "graphics": 0,
+        "human": 8
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 9,
         "André Ribeiro Braga": 5,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 6,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

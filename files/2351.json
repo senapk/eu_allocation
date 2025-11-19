@@ -12,12 +12,23 @@
         "engenharia de software",
         "políticas públicas de saúde"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 8,
-        "humanas": 9
+        "theory": 2,
+        "robotics": 0,
+        "so": 1,
+        "net": 3,
+        "infra": 3,
+        "software": 7,
+        "ai": 4,
+        "db": 5,
+        "services": 9,
+        "business": 5,
+        "design": 6,
+        "graphics": 0,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 8,
         "André Ribeiro Braga": 6,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 6,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

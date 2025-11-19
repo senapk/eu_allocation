@@ -12,12 +12,23 @@
         "Qualidade de software",
         "Análise comparativa"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 9,
-        "design": 3,
-        "humanas": 6
+        "theory": 5,
+        "robotics": 0,
+        "so": 0,
+        "net": 2,
+        "infra": 1,
+        "software": 8,
+        "ai": 10,
+        "db": 3,
+        "services": 4,
+        "business": 2,
+        "design": 1,
+        "graphics": 0,
+        "human": 1
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 6,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

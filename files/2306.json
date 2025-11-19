@@ -12,12 +12,23 @@
         "Engenharia de Software",
         "Design de eventos"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 4,
-        "tecnologia": 9,
-        "design": 8,
-        "humanas": 9
+        "theory": 2,
+        "robotics": 0,
+        "so": 0,
+        "net": 1,
+        "infra": 1,
+        "software": 6,
+        "ai": 1,
+        "db": 1,
+        "services": 3,
+        "business": 8,
+        "design": 7,
+        "graphics": 0,
+        "human": 4
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 10,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

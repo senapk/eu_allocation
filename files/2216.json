@@ -12,12 +12,23 @@
         "SonarQube",
         "Desenvolvimento de Software"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 10,
-        "design": 2,
-        "humanas": 7
+        "theory": 4,
+        "robotics": 0,
+        "so": 3,
+        "net": 2,
+        "infra": 3,
+        "software": 10,
+        "ai": 1,
+        "db": 2,
+        "services": 4,
+        "business": 2,
+        "design": 1,
+        "graphics": 0,
+        "human": 1
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 4,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

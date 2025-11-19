@@ -12,12 +12,23 @@
         "Gestão de conteúdo",
         "Mídias sociais"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 3,
-        "tecnologia": 9,
-        "design": 8,
-        "humanas": 9
+        "theory": 2,
+        "robotics": 0,
+        "so": 1,
+        "net": 4,
+        "infra": 3,
+        "software": 6,
+        "ai": 1,
+        "db": 3,
+        "services": 7,
+        "business": 6,
+        "design": 5,
+        "graphics": 0,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 6,
         "André Ribeiro Braga": 2,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 10,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

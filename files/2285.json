@@ -12,12 +12,23 @@
         "Engenharia de Software",
         "Experiência do Usuário (UX)"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 4,
-        "humanas": 9
+        "theory": 4,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 1,
+        "software": 7,
+        "ai": 9,
+        "db": 6,
+        "services": 6,
+        "business": 3,
+        "design": 7,
+        "graphics": 0,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 8,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

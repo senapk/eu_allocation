@@ -12,12 +12,23 @@
         "Educação em Computação",
         "Ferramentas de Desenvolvimento"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 10,
-        "design": 8,
-        "humanas": 8
+        "theory": 3,
+        "robotics": 0,
+        "so": 1,
+        "net": 1,
+        "infra": 2,
+        "software": 9,
+        "ai": 1,
+        "db": 3,
+        "services": 7,
+        "business": 6,
+        "design": 2,
+        "graphics": 0,
+        "human": 4
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 6,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "Revisão Bibliográfica",
         "Tecnologia Educacional"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 9,
-        "design": 3,
-        "humanas": 9
+        "theory": 3,
+        "robotics": 0,
+        "so": 0,
+        "net": 1,
+        "infra": 1,
+        "software": 2,
+        "ai": 9,
+        "db": 3,
+        "services": 4,
+        "business": 5,
+        "design": 4,
+        "graphics": 0,
+        "human": 8
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

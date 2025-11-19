@@ -12,12 +12,23 @@
         "Raciocínio Reflexivo",
         "Avaliação de Modelos"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 10,
-        "tecnologia": 9,
+        "theory": 9,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 3,
+        "ai": 10,
+        "db": 1,
+        "services": 2,
+        "business": 1,
         "design": 0,
-        "humanas": 3
+        "graphics": 0,
+        "human": 4
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 6,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 5,
         "Ryanne de Oliveira Paz": 6,
         "Thalita Maria Firmino de Moura": 7
-    }
+    },
+    "revisors_version": 1
 }

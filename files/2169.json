@@ -12,12 +12,23 @@
         "survey",
         "metodologias ágeis"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 4,
-        "tecnologia": 9,
+        "theory": 2,
+        "robotics": 0,
+        "so": 1,
+        "net": 1,
+        "infra": 2,
+        "software": 9,
+        "ai": 1,
+        "db": 2,
+        "services": 4,
+        "business": 8,
         "design": 3,
-        "humanas": 10
+        "graphics": 0,
+        "human": 6
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 5,
         "André Ribeiro Braga": 4,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 10,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

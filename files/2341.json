@@ -12,12 +12,23 @@
         "Experiência do Usuário (UX)",
         "Manejo de Colmeias"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 10,
-        "design": 8,
-        "humanas": 7
+        "theory": 3,
+        "robotics": 4,
+        "so": 2,
+        "net": 5,
+        "infra": 4,
+        "software": 7,
+        "ai": 2,
+        "db": 3,
+        "services": 8,
+        "business": 5,
+        "design": 7,
+        "graphics": 1,
+        "human": 4
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 8,
         "André Ribeiro Braga": 7,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 5,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

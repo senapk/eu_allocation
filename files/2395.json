@@ -12,12 +12,23 @@
         "Comparação Empírica",
         "QAPLIB"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 10,
-        "tecnologia": 10,
+        "theory": 10,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 3,
+        "ai": 4,
+        "db": 0,
+        "services": 0,
+        "business": 0,
         "design": 0,
-        "humanas": 0
+        "graphics": 0,
+        "human": 0
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 5,
         "André Ribeiro Braga": 7,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 4,
         "Ryanne de Oliveira Paz": 0,
         "Thalita Maria Firmino de Moura": 4
-    }
+    },
+    "revisors_version": 1
 }

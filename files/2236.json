@@ -12,12 +12,23 @@
         "Sustentabilidade",
         "Validação de tecnologia"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 9,
-        "design": 6,
-        "humanas": 8
+        "theory": 7,
+        "robotics": 8,
+        "so": 0,
+        "net": 6,
+        "infra": 3,
+        "software": 2,
+        "ai": 1,
+        "db": 0,
+        "services": 2,
+        "business": 4,
+        "design": 3,
+        "graphics": 0,
+        "human": 5
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 8,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "Minicurso",
         "Educação"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 8,
-        "humanas": 8
+        "theory": 3,
+        "robotics": 0,
+        "so": 0,
+        "net": 1,
+        "infra": 1,
+        "software": 3,
+        "ai": 7,
+        "db": 7,
+        "services": 4,
+        "business": 5,
+        "design": 7,
+        "graphics": 5,
+        "human": 6
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 9,
         "André Ribeiro Braga": 7,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 7,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 7
-    }
+    },
+    "revisors_version": 1
 }

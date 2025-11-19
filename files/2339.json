@@ -12,12 +12,23 @@
         "Vértices",
         "Processo Iterativo"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 10,
-        "tecnologia": 4,
+        "theory": 9,
+        "robotics": 0,
+        "so": 0,
+        "net": 7,
+        "infra": 0,
+        "software": 0,
+        "ai": 3,
+        "db": 0,
+        "services": 0,
+        "business": 0,
         "design": 0,
-        "humanas": 0
+        "graphics": 0,
+        "human": 0
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 5,
         "André Ribeiro Braga": 4,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 2,
         "Ryanne de Oliveira Paz": 2,
         "Thalita Maria Firmino de Moura": 2
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "Armazenamento em Nuvem",
         "Desenvolvimento de Software"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
-        "design": 1,
-        "humanas": 6
+        "theory": 7,
+        "robotics": 9,
+        "so": 4,
+        "net": 6,
+        "infra": 7,
+        "software": 7,
+        "ai": 2,
+        "db": 5,
+        "services": 6,
+        "business": 3,
+        "design": 2,
+        "graphics": 0,
+        "human": 1
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 8,
         "André Ribeiro Braga": 8,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 5,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

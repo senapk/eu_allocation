@@ -12,12 +12,23 @@
         "HDL",
         "I²S"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 10,
-        "tecnologia": 10,
-        "design": 1,
-        "humanas": 0
+        "theory": 6,
+        "robotics": 7,
+        "so": 6,
+        "net": 1,
+        "infra": 0,
+        "software": 4,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 0,
+        "design": 0,
+        "graphics": 0,
+        "human": 0
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 4,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 6,
         "Ryanne de Oliveira Paz": 0,
         "Thalita Maria Firmino de Moura": 7
-    }
+    },
+    "revisors_version": 1
 }

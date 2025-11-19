@@ -12,12 +12,23 @@
         "FastAPI",
         "Flutter"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 10,
-        "design": 9,
-        "humanas": 9
+        "theory": 3,
+        "robotics": 0,
+        "so": 2,
+        "net": 1,
+        "infra": 1,
+        "software": 8,
+        "ai": 1,
+        "db": 2,
+        "services": 9,
+        "business": 3,
+        "design": 7,
+        "graphics": 0,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 4,
         "André Ribeiro Braga": 2,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

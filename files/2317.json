@@ -12,12 +12,23 @@
         "Usabilidade",
         "Usuários leigos"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 7,
-        "humanas": 6
+        "theory": 3,
+        "robotics": 0,
+        "so": 2,
+        "net": 7,
+        "infra": 9,
+        "software": 5,
+        "ai": 4,
+        "db": 3,
+        "services": 6,
+        "business": 1,
+        "design": 4,
+        "graphics": 0,
+        "human": 5
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 9,
         "André Ribeiro Braga": 8,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 6,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

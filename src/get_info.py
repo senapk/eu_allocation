@@ -173,7 +173,7 @@ def gerar_conteudo_com_json(
             data = LLMData()
             data.label = label
             data.keywords = json_data.get(Prompt.keywords.dict_key, [])
-            data.category_scores = json_data.get(Prompt.categories.dict_key, {})
+            data.categories_scores = json_data.get(Prompt.categories.dict_key, {})
             data.revisors_scores = json_data.get(Prompt.revisors.dict_key, {})
 
             return data

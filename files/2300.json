@@ -12,12 +12,23 @@
         "Inteligência Artificial",
         "Ciência de Dados"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 10,
-        "humanas": 8
+        "theory": 4,
+        "robotics": 0,
+        "so": 1,
+        "net": 1,
+        "infra": 1,
+        "software": 3,
+        "ai": 7,
+        "db": 6,
+        "services": 3,
+        "business": 8,
+        "design": 6,
+        "graphics": 0,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 6,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

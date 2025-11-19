@@ -12,12 +12,23 @@
         "Modelos de linguagem",
         "Validação cruzada"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
-        "design": 0,
-        "humanas": 3
+        "theory": 7,
+        "robotics": 0,
+        "so": 2,
+        "net": 1,
+        "infra": 1,
+        "software": 4,
+        "ai": 10,
+        "db": 3,
+        "services": 5,
+        "business": 3,
+        "design": 2,
+        "graphics": 0,
+        "human": 3
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 9,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 6,
         "Ryanne de Oliveira Paz": 2,
         "Thalita Maria Firmino de Moura": 7
-    }
+    },
+    "revisors_version": 1
 }

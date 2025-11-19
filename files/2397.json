@@ -12,12 +12,23 @@
         "Tecnologia de baixo custo",
         "Otimização"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 7,
-        "tecnologia": 9,
-        "design": 3,
-        "humanas": 8
+        "theory": 7,
+        "robotics": 8,
+        "so": 1,
+        "net": 6,
+        "infra": 4,
+        "software": 3,
+        "ai": 2,
+        "db": 3,
+        "services": 5,
+        "business": 6,
+        "design": 4,
+        "graphics": 0,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

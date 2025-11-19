@@ -12,12 +12,23 @@
         "Refatoração",
         "Capacidade de carga"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
-        "design": 2,
-        "humanas": 1
+        "theory": 7,
+        "robotics": 0,
+        "so": 6,
+        "net": 5,
+        "infra": 6,
+        "software": 8,
+        "ai": 0,
+        "db": 3,
+        "services": 4,
+        "business": 2,
+        "design": 1,
+        "graphics": 0,
+        "human": 1
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 8,
         "André Ribeiro Braga": 7,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 4,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "Conscientização",
         "Educação"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 2,
-        "tecnologia": 7,
-        "design": 9,
-        "humanas": 10
+        "theory": 0,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 0,
+        "ai": 0,
+        "db": 0,
+        "services": 2,
+        "business": 4,
+        "design": 8,
+        "graphics": 3,
+        "human": 10
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 1,
         "André Ribeiro Braga": 2,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 5,
         "Ryanne de Oliveira Paz": 9,
         "Thalita Maria Firmino de Moura": 6
-    }
+    },
+    "revisors_version": 1
 }

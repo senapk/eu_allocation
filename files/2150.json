@@ -12,12 +12,23 @@
         "Pensamento Analítico",
         "Colaboração"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 9,
-        "design": 9,
-        "humanas": 8
+        "theory": 3,
+        "robotics": 0,
+        "so": 1,
+        "net": 1,
+        "infra": 2,
+        "software": 7,
+        "ai": 7,
+        "db": 8,
+        "services": 5,
+        "business": 5,
+        "design": 6,
+        "graphics": 3,
+        "human": 6
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 8,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 10,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

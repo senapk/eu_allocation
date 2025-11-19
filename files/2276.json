@@ -12,12 +12,23 @@
         "Avaliação de usabilidade",
         "Interação Humano-Computador"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 4,
-        "tecnologia": 10,
+        "theory": 2,
+        "robotics": 0,
+        "so": 1,
+        "net": 0,
+        "infra": 0,
+        "software": 7,
+        "ai": 1,
+        "db": 0,
+        "services": 5,
+        "business": 0,
         "design": 10,
-        "humanas": 5
+        "graphics": 0,
+        "human": 8
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 3,
         "André Ribeiro Braga": 4,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

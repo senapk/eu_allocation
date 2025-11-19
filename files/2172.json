@@ -12,12 +12,23 @@
         "Interação Humano-Computador",
         "Design de Jogos"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 9,
+        "theory": 2,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 3,
+        "ai": 1,
+        "db": 0,
+        "services": 4,
+        "business": 3,
         "design": 9,
-        "humanas": 7
+        "graphics": 7,
+        "human": 6
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

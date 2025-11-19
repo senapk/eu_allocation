@@ -12,12 +12,23 @@
         "Comportamento do Consumidor",
         "Desafios"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
-        "design": 4,
-        "humanas": 9
+        "theory": 6,
+        "robotics": 2,
+        "so": 1,
+        "net": 2,
+        "infra": 3,
+        "software": 4,
+        "ai": 10,
+        "db": 5,
+        "services": 5,
+        "business": 7,
+        "design": 3,
+        "graphics": 1,
+        "human": 8
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 8,
         "André Ribeiro Braga": 8,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 8,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 8
-    }
+    },
+    "revisors_version": 1
 }

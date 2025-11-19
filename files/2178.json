@@ -12,12 +12,23 @@
         "Otimização",
         "Confiabilidade"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 9,
-        "tecnologia": 10,
-        "design": 1,
-        "humanas": 1
+        "theory": 7,
+        "robotics": 7,
+        "so": 4,
+        "net": 6,
+        "infra": 3,
+        "software": 5,
+        "ai": 1,
+        "db": 0,
+        "services": 2,
+        "business": 0,
+        "design": 0,
+        "graphics": 0,
+        "human": 0
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 8,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 4,
         "Ryanne de Oliveira Paz": 0,
         "Thalita Maria Firmino de Moura": 4
-    }
+    },
+    "revisors_version": 1
 }

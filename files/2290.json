@@ -12,12 +12,23 @@
         "Aprendizado Colaborativo",
         "Indústria de Jogos Digitais"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 10,
+        "theory": 5,
+        "robotics": 0,
+        "so": 3,
+        "net": 1,
+        "infra": 1,
+        "software": 7,
+        "ai": 2,
+        "db": 2,
+        "services": 6,
+        "business": 5,
         "design": 8,
-        "humanas": 7
+        "graphics": 7,
+        "human": 6
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 4,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 9,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "Visualização de dados",
         "Séries temporais"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 8,
-        "tecnologia": 10,
-        "design": 4,
-        "humanas": 5
+        "theory": 3,
+        "robotics": 6,
+        "so": 2,
+        "net": 8,
+        "infra": 7,
+        "software": 5,
+        "ai": 6,
+        "db": 7,
+        "services": 6,
+        "business": 4,
+        "design": 3,
+        "graphics": 0,
+        "human": 1
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 9,
         "André Ribeiro Braga": 9,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 7,
         "Ryanne de Oliveira Paz": 2,
         "Thalita Maria Firmino de Moura": 7
-    }
+    },
+    "revisors_version": 1
 }

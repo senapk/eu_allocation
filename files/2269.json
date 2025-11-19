@@ -12,12 +12,23 @@
         "IHC",
         "Engenharia de Software"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 6,
-        "tecnologia": 10,
+        "theory": 2,
+        "robotics": 0,
+        "so": 0,
+        "net": 3,
+        "infra": 6,
+        "software": 7,
+        "ai": 1,
+        "db": 2,
+        "services": 7,
+        "business": 5,
         "design": 7,
-        "humanas": 9
+        "graphics": 0,
+        "human": 6
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 5,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 9,
         "Thalita Maria Firmino de Moura": 10
-    }
+    },
+    "revisors_version": 1
 }

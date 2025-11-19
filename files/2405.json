@@ -12,12 +12,23 @@
         "Estratégias de Mitigação",
         "Bem-Estar Digital"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 2,
-        "tecnologia": 5,
-        "design": 3,
-        "humanas": 10
+        "theory": 0,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 3,
+        "ai": 2,
+        "db": 0,
+        "services": 6,
+        "business": 5,
+        "design": 7,
+        "graphics": 0,
+        "human": 10
     },
+    "categories_version": 6,
     "revisors": {
         "Alisson Barbosa": 4,
         "André Ribeiro Braga": 3,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 6,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 6
-    }
+    },
+    "revisors_version": 1
 }

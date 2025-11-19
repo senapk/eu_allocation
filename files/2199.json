@@ -12,12 +12,23 @@
         "Redes Sociais",
         "Enganação"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 5,
-        "tecnologia": 9,
-        "design": 3,
-        "humanas": 9
+        "theory": 2,
+        "robotics": 1,
+        "so": 2,
+        "net": 4,
+        "infra": 8,
+        "software": 6,
+        "ai": 10,
+        "db": 5,
+        "services": 7,
+        "business": 3,
+        "design": 1,
+        "graphics": 1,
+        "human": 2
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 6,
         "André Ribeiro Braga": 8,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 7,
         "Ryanne de Oliveira Paz": 9,
         "Thalita Maria Firmino de Moura": 7
-    }
+    },
+    "revisors_version": 1
 }

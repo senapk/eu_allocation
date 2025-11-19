@@ -12,12 +12,23 @@
         "Pedagogia",
         "Ensino Fundamental"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 2,
-        "tecnologia": 4,
+        "theory": 0,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 0,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 0,
         "design": 10,
-        "humanas": 9
+        "graphics": 7,
+        "human": 9
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 1,
         "André Ribeiro Braga": 2,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 5,
         "Ryanne de Oliveira Paz": 8,
         "Thalita Maria Firmino de Moura": 5
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "IHC",
         "Competências Digitais"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 4,
-        "tecnologia": 10,
+        "theory": 2,
+        "robotics": 1,
+        "so": 1,
+        "net": 1,
+        "infra": 1,
+        "software": 3,
+        "ai": 1,
+        "db": 1,
+        "services": 4,
+        "business": 2,
         "design": 10,
-        "humanas": 8
+        "graphics": 4,
+        "human": 7
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 2,
         "André Ribeiro Braga": 2,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 10,
         "Ryanne de Oliveira Paz": 6,
         "Thalita Maria Firmino de Moura": 9
-    }
+    },
+    "revisors_version": 1
 }

@@ -12,12 +12,23 @@
         "inclusão cultural",
         "aprendizagem artística"
     ],
+    "keywords_version": 1,
     "categories": {
-        "exatas": 0,
-        "tecnologia": 0,
-        "design": 10,
-        "humanas": 9
+        "theory": 0,
+        "robotics": 0,
+        "so": 0,
+        "net": 0,
+        "infra": 0,
+        "software": 0,
+        "ai": 0,
+        "db": 0,
+        "services": 0,
+        "business": 2,
+        "design": 7,
+        "graphics": 6,
+        "human": 9
     },
+    "categories_version": 6,
     "revisors": {
         "alisson barbosa de souza": 0,
         "André Ribeiro Braga": 0,
@@ -98,5 +109,6 @@
         "Mateus Gonçalves Loiola": 2,
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 2
-    }
+    },
+    "revisors_version": 1
 }
