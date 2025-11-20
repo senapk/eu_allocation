@@ -6,13 +6,13 @@ import re
 from llm_data import LLMData
 from text import Color
 import json
-
+import random
 
 
 
 def fcat(item: dict[str, int]) -> str:
-    sorted_cats = sorted(item.items(), key=lambda x: x[1], reverse=True)
-    return ", ".join([f"{cat:<8}({score})" for cat, score in sorted_cats if score > 0])
+    sorted_cats = sorted(item.items(), key=lambda x: x[1], reverse=True)[:5]
+    return ", ".join([f"{cat:<8}({str(score).replace("10", "✓")})" for cat, score in sorted_cats if score > 0])
 
 def absolute_count(items: dict[str, dict[str, int]]) -> dict[str, int]:
     total_scores: dict[str, int] = {}
@@ -91,7 +91,9 @@ def rand_select(categories: list[str], avaliable: dict[str, dict[str, int]]) -> 
         selection_list.append(entry)
 
     sorted_list = sorted(selection_list, key=lambda x: x.value, reverse=True)
-    pesos = [1/(i+1) for i in range(len(sorted_list))]
+    # pesos = [1/(i+1) for i in range(len(sorted_list))]
+    N = len(sorted_list)
+    pesos = [N - i for i in range(N)]
     escolhido = random.choices(sorted_list, weights=pesos, k=1)[0]
     return escolhido.label
 
@@ -100,18 +102,23 @@ class SessionAllocation:
         self.rooms = rooms
         self.slots = slots
         self.results: dict[str, list[Submission]] = {}
-        self.session_cat: dict[str, list[str]] = {}
         self.papers_per_session = papers_per_session
         self.available_submissions: dict[str, Submission] = {}
         self.cat_dict: dict[str, dict[str, int]] = {}
         self.author_collision: dict[str, bool] = {}
         self.advisor_collision: dict[str, bool] = {}
+        self.room_scores: dict[int, list[str]] = {}
 
-    def reset_author_collision(self):
+    def set_author_collision(self, id_session_list: list[str]):
         self.author_collision = {}
+        for id_session in id_session_list:
+            for item in self.results.get(id_session, []):
+                self.author_collision[item.author.name] = True
 
-    def reset_advisor_collision(self):
+    def set_advisor_collision(self, id_session):
         self.advisor_collision = {}
+        for item in self.results.get(id_session, []):
+            self.advisor_collision[item.advisor.name] = True
 
     def rand_select_and_remove(self, categories: list[str]) -> Submission | None:
         if not self.available_submissions:
@@ -145,15 +152,15 @@ class SessionAllocation:
             return s[:width]
         return s + " " * (width - len(s))
 
-    def allocate_session(self, session_id: str, categories: list[str]):
-        self.session_cat[session_id] = categories
-        self.reset_advisor_collision()
-        print(f"Sessao {Color.green(session_id)} categorias: {Color.green(', '.join(categories))}")
-        for _ in range(self.papers_per_session):
-            item = self.rand_select_and_remove(categories)
-            if item is not None:
-                self.results[session_id] = self.results.get(session_id, []) + [item]
-                print(f"  {self.pad(item.title, 100)} - {Color.yellow(fcat(self.cat_dict[item.label]))}")
+    def get_categories(self, session_id: str):
+        return self.room_scores.get(int(session_id[1]), ["error"])
+
+    def try_allocate_to_session(self, session_id: str):
+        categories = self.get_categories(session_id)
+        item = self.rand_select_and_remove(categories)
+        if item is not None:
+            self.results[session_id] = self.results.get(session_id, []) + [item]
+            print(f"  {self.pad(item.title, 100)} - {Color.yellow(fcat(self.cat_dict[item.label]))}")
 
 def run_allocation(submissions: dict[str, Submission], cat_dict: dict[str, dict[str, int]]) -> SessionAllocation:
     filtered: dict[str, Submission] = {}
@@ -167,40 +174,50 @@ def run_allocation(submissions: dict[str, Submission], cat_dict: dict[str, dict[
     allocator = SessionAllocation(papers_per_session=papers_per_secstion, rooms=room_qtd, slots=slot_qtd)
     allocator.available_submissions = filtered
     allocator.cat_dict = cat_dict
+    available_sessions: list[str] = []
     for slot in range(slot_qtd):
-        allocator.reset_author_collision()
+        for room in range(1, room_qtd + 1):
+            slot_char = chr(ord('A') + slot)
+            session_id = f"{slot_char}{room}"
+            available_sessions.append(session_id)
+            
+    mat_sessions: list[list[str]] = [[] for _ in range(slot_qtd)]
+    for slot in range(slot_qtd):
         for room in range(room_qtd):
-            slot_id = chr(ord('A') + slot)
-            session_id = f"{slot_id}{room+1}"
-            if room == 0:
-                categories = ["so", "net", "infra", "robotics"]
-                allocator.allocate_session(session_id, categories)
-            elif room == 1:
-                categories = ["graphics", "ai", "db"]
-                allocator.allocate_session(session_id, categories)
-            elif room == 2:
-                categories = ["software"]
-                allocator.allocate_session(session_id, categories)
-            elif room == 3:
-                categories = ["services"]
-                allocator.allocate_session(session_id, categories)
-            elif room == 4:
-                categories = ["business"]
-                allocator.allocate_session(session_id, categories)
-            elif room == 5:
-                categories = ["design"]
-                allocator.allocate_session(session_id, categories)
-            elif room == 6:
-                categories = ["human"]
-                allocator.allocate_session(session_id, categories)
+            slot_char = chr(ord('A') + slot)
+            session_id = f"{slot_char}{room+1}"
+            mat_sessions[slot].append(session_id)
+
+    allocator.room_scores = {
+        1: ["so", "net", "infra", "robotics"],
+        2: ["graphics", "ai", "db"],
+        3: ["software"],
+        4: ["services"],
+        5: ["business"],
+        6: ["design"],
+        7: ["human"],
+    }
+
+    while allocator.available_submissions:
+        choose_session = random.choice(available_sessions)
+        slot_chosen = ord(choose_session[0]) - ord('A')
+        id_session_list = mat_sessions[slot_chosen]
+        allocator.set_advisor_collision(choose_session)
+        allocator.set_author_collision(id_session_list)
+        allocator.try_allocate_to_session(choose_session)
+        if len(allocator.results.get(choose_session, [])) >= papers_per_secstion:
+            available_sessions.remove(choose_session)
     return allocator
     
 def print_results(allocator: SessionAllocation):
-    for session, subs in allocator.results.items():
-        categories = allocator.session_cat.get(session, [])
+    sorted_sessions = sorted(allocator.results.keys())
+    for session in sorted_sessions:
+        categories = allocator.get_categories(session)
         print(f"Sessao {session} categorias: {Color.green(', '.join(categories))}")
-        for sub in subs:
-            print(sub)
+        for sub in allocator.results[session]:
+#            print(f"  {allocator.pad(sub.title, 100)} - {Color.yellow(fcat(allocator.cat_dict[sub.label]))}")
+            print(f"  {allocator.pad(sub.title, 100)} - {Color.yellow(fcat(allocator.cat_dict[sub.label]))}")
+
         print("")
 
 def try_allocate(submissions: dict[str, Submission], cat_dict: dict[str, dict[str, int]]) -> SessionAllocation | None:
@@ -208,12 +225,76 @@ def try_allocate(submissions: dict[str, Submission], cat_dict: dict[str, dict[st
         allocation = run_allocation(submissions, cat_dict)
         if len(allocation.available_submissions) == 0:
             print_results(allocation)
-
+            return allocation
             break
         else:
             print("Allocation not realized without leftover submissions")
             for sub in allocation.available_submissions.values():
                 print(sub)
+            return None
+
+def room_score(allocation: SessionAllocation, room: int) -> int:
+    score = 0
+    categories = allocation.room_scores.get(room, [])
+    for session_id, subs in allocation.results.items():
+        if int(session_id[1]) != room:
+            continue
+        for sub in subs:
+            for cat in categories:
+                v = allocation.cat_dict.get(sub.label, {}).get(cat, 0)
+                score += v * v
+    return score
+
+def collide(allocation: SessionAllocation, session_id: str, sub: Submission) -> bool:
+    author_collision: dict[str, bool] = {}
+    advisor_collision: dict[str, bool] = {}
+    for item in allocation.results.get(session_id, []):
+        advisor_collision[item.advisor.name] = True
+    slot = session_id[0]
+    slot_sessions = [sid for sid in allocation.results.keys() if sid[0] == slot]
+    for sid in slot_sessions:
+        for item in allocation.results.get(sid, []):
+            author_collision[item.author.name] = True
+    if sub.advisor.name in advisor_collision or sub.author.name in author_collision:
+        return True
+    return False
+
+
+def try_improve(allocation: SessionAllocation) -> bool:
+    # select two random sessions
+    sessions = list(allocation.results.keys())
+    s1, s2 = random.sample(sessions, 2)
+    subs1 = allocation.results[s1]
+    subs2 = allocation.results[s2]
+    # select a random submission from each session
+    sub1 = random.choice(subs1)
+    sub2 = random.choice(subs2)
+    # check if swapping them improves the total score
+    room1 = int(s1[1])
+    room2 = int(s2[1])
+    if room1 == room2:
+        return False
+    current_score = room_score(allocation, room1) + room_score(allocation, room2)
+    # swap
+    subs1.remove(sub1)
+    subs2.remove(sub2)
+    if collide(allocation, s1, sub2) or collide(allocation, s2, sub1): 
+        # revert swap
+        subs1.append(sub1)
+        subs2.append(sub2)
+        return False
+    subs1.append(sub2)
+    subs2.append(sub1)
+    new_score = room_score(allocation, room1) + room_score(allocation, room2)
+    if new_score <= current_score:
+        # revert swap
+        subs1.remove(sub2)
+        subs2.remove(sub1)
+        subs1.append(sub1)
+        subs2.append(sub2)
+        return False
+    print(f"Improved score from {current_score} to {new_score} by swapping {sub1.title} and {sub2.title}")
+    return True
 
 def load_json_keys(filepath: str) -> list[str]:
     with open(filepath, "r", encoding="utf-8") as f:
@@ -244,7 +325,19 @@ def main():
         categorical_count(cat_dict)
     
     if args.allocate:
-        try_allocate(submissions, cat_dict)
+        allocation = try_allocate(submissions, cat_dict)
+        if allocation is None:
+            print("Failed to allocate sessions without leftover submissions.")
+            return
+        improve_count = 0
+        total = 100000
+        for i in range(total):
+            print(f"Improvement attempt {i+1}/{total}, success so far: {improve_count}", end="\r")
+            if try_improve(allocation):
+                improve_count += 1
+        print_results(allocation)
+        print(f"Number of improvements made: {improve_count}")
+
     
 if __name__ == "__main__":
     main()

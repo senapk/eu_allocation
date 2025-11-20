@@ -4,7 +4,8 @@ from llm_data import LLMData
 import argparse
 
 # from cat_gemini import fazer_match
-from cat_gpt import fazer_match
+from llm import LLM
+from llm_gpt import GPT
 # from cat_ollama import fazer_match
 
 """
@@ -19,7 +20,6 @@ Args:
 Returns:
     Um dicionário com o nome da categoria como chave e a pontuação (0-10) como valor.
 """
-# def fazer_match(keywords: list[str], categories: dict[str, str]) -> dict[str, int] | None:
 
 def exemplo():
     # 1. Definição das Categorias (o seu exemplo)
@@ -45,8 +45,9 @@ def exemplo():
     print(KEYWORDS_TEST)
     print("\n--- Resultado do Match de Afinidade (0-10) ---")
 
+    llm: LLM = GPT()
     # Chama a função
-    affinity_scores = fazer_match(KEYWORDS_TEST, CATEGORIES)
+    affinity_scores = llm.score_match(KEYWORDS_TEST, CATEGORIES)
 
     # Imprime o resultado formatado
     if affinity_scores:
@@ -67,42 +68,53 @@ def main():
     exclusive.add_argument("--rev", "-r", action='store_true', help="Processar input como revisores")
     args = parser.parse_args()
 
+    llm: LLM = GPT()
+
+    scores_attr = None
+    version_attr = None
+    process_name = None
+
+    if args.cat:
+        scores_attr = "categories_scores"
+        version_attr = "categories_version"
+        process_name = "categories"
+    else: # args.rev:
+        scores_attr = "revisors_scores"
+        version_attr = "revisors_version"
+        process_name = "reviewers"
 
     for i, file in enumerate(args.files):
         if not os.path.isfile(file) or not file.endswith(".json"):
             print("Skipping non-JSON file:", file)
             continue
+        
         llm_data = LLMData().load_from_file(file)
-        if args.cat:
-            # print(llm_data)
-            if llm_data.categories_version == args.version:
-                print("Skipping file (up-to-date):", file)
-                continue
-            with open(args.info, "r", encoding="utf-8") as f:
-                categories = json.load(f)
-            scores = fazer_match(llm_data.keywords, categories)
-            if scores is None:
-                print("Error processing file:", file)
-                continue
-            llm_data.categories_scores = scores
-            llm_data.categories_version = args.version
-            llm_data.save_to_file(file)
-            print(f"Processed categories for file {i+1}/{len(args.files)}: {file}")
-        elif args.rev:
-            if llm_data.revisors_version == args.version:
-                print("Skipping file (up-to-date):", file)
-                continue
-            with open(args.info, "r", encoding="utf-8") as f:
-                reviewers = json.load(f)
-            scores = fazer_match(llm_data.keywords, reviewers)
-            if scores is None:
-                print("Error processing file:", file)
-                continue
-            llm_data.revisors_scores = scores
-            llm_data.revisors_version = args.version
-            llm_data.save_to_file(file)
-            print(f"Processed reviewers for file {i+1}/{len(args.files)}: {file}")
 
+        # Usando getattr() para checar a versão correta
+        if getattr(llm_data, version_attr) == args.version:
+            print("Skipping file (up-to-date):", file)
+            continue
+        
+        # Lógica de carregamento de dados e pontuação
+        try:
+            with open(args.info, "r", encoding="utf-8") as f:
+                data_to_score = json.load(f)
+        except Exception as e:
+            print(f"Error loading info file {args.info}: {e}")
+            continue
+
+        scores = llm.score_match(llm_data.keywords, data_to_score)
+        
+        if scores is None:
+            print("Error processing file:", file)
+            continue
+        
+        # Usando setattr() para atualizar os atributos corretos
+        setattr(llm_data, scores_attr, scores)
+        setattr(llm_data, version_attr, args.version)
+        
+        llm_data.save_to_file(file)
+        print(f"Processed {process_name} for file {i+1}/{len(args.files)}: {file}")
 
 if __name__ == "__main__":
     main()
