@@ -9,6 +9,7 @@ import textwrap
 class OLLAMA(LLM):
 
     URL = "http://localhost:11434/api/generate"
+    URL_CHAT = "http://localhost:11434/api/chat"
     MODEL = "llama3.1:latest"   # troque se quiser outro modelo
 
     def run_prompt(self, prompt: str, timeout: int = 120) -> str:
@@ -108,6 +109,94 @@ class OLLAMA(LLM):
         raise ValueError(f"JSON inválido: {raw}")
 
     def score_match(self, keywords: list[str], categories: dict[str, str]) -> dict[str, int]:
+        # split categories em chunks menores se necessário
+        MAX_CATEGORIES = 2  # ajustar conforme necessário
+        if len(categories) <= MAX_CATEGORIES:
+            return self.__score_match(keywords, categories)
+        else:
+            all_scores: dict[str, int] = {}
+            category_items = list(categories.items())
+            for i in range(0, len(category_items), MAX_CATEGORIES):
+                chunk = dict(category_items[i:i+MAX_CATEGORIES])
+                init_time = time.perf_counter()
+                print(f"Iniciando chunk de {MAX_CATEGORIES} categorias:", chunk.keys())
+                chunk_scores = self.__score_match(keywords, chunk)
+                print(f"Chunk processado em {time.perf_counter() - init_time:.2f} segundos. ", end="")
+                print(f"Tempo por item: {(time.perf_counter() - init_time) / len(chunk):.2f} segundos")
+                all_scores.update(chunk_scores)
+            return all_scores
+
+    def __score_match3(self, keywords: list[str], categories: dict[str, str]) -> dict[str, int]:
+        keywords_str = ", ".join(keywords)
+
+        categories_text = "\n".join(
+            f"- {cat}: {desc}" for cat, desc in categories.items()
+        )
+
+        messages = [
+            {
+                "role": "system",
+                "content": textwrap.dedent(f"""
+                    Você é um avaliador de afinidade altamente preciso.
+                    Regras:
+                    - Avalie APENAS de 0 a 10.
+                    - Sem explicações.
+                    - Responda SOMENTE com JSON válido.
+                    - Keywords apresentadas abaixo devem ser usadas exatamente como estão.
+
+                    PALAVRAS-CHAVE:
+                    {keywords_str}
+                """)
+            },
+            {
+                "role": "user",
+                "content": textwrap.dedent(f"""
+                    Avalie as seguintes categorias:
+
+                    {categories_text}
+
+                    INSTRUÇÃO FINAL:
+                    Retorne APENAS um JSON onde
+                    - as chaves são exatamente as categorias fornecidas
+                    - os valores são inteiros de 0 a 10
+                """)
+            }
+        ]
+
+        resp = requests.post(
+            self.URL_CHAT,
+            json={
+                "model": self.MODEL,
+                "messages": messages,
+                "stream": False,
+                "options": {
+                    "temperature": 0.0
+                }
+            },
+            timeout=300
+        )
+
+        data = resp.json()
+        raw = data.get("message", {}).get("content", "").strip()
+        if not raw:
+            raise Exception("Resposta vazia do Ollama (chat).")
+
+        fixed = self._fix_json(raw)
+        if not isinstance(fixed, dict):
+            raise ValueError(f"JSON inválido recebido: {raw}")
+
+        result = {}
+        for key in categories:
+            try:
+                v = int(fixed.get(key, 0))
+            except:
+                v = 0
+            result[key] = max(0, min(10, v))
+
+        return result
+
+
+    def __score_match(self, keywords: list[str], categories: dict[str, str]) -> dict[str, int]:
         keywords_str = ", ".join(keywords)
 
         categories_text = "\n".join(
@@ -127,14 +216,12 @@ class OLLAMA(LLM):
             Sem explicações.
 
             PALAVRAS-CHAVE:
-            {keywords_str}
+            """) + f"{keywords_str}" + textwrap.dedent("""
 
             CATEGORIAS:
-            {categories_text}
-            """)
+            """) + f"{categories_text}"
 
-        raw = self.run_prompt(prompt)
-
+        raw = self.run_prompt(prompt, 300)
         data = self._fix_json(raw)
         if not isinstance(data, dict):
             raise ValueError(f"JSON inválido recebido: {raw}")

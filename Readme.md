@@ -31,10 +31,8 @@ uv run src/pdf2txt.py files/*.pdf
 # Configurar sua chave de acesso ao Gemini
 export GEMINI_API_KEY="sua_chave_aqui"
 
-# Extraia as palavras-chave e o score dos revisores. Vai demorar um pouco dependendo do número de PDFs e Revisores.
-# Você pode parar e retomar esse processo a qualquer momento, ele não vai repetir o que já foi feito.
-# Se você inserir novos PDFs, ele vai processar apenas os novos.
-uv run src/get_info.py revisores.csv files/*.pdf 
+# extraindo os revisores da planilha de revisores
+uv run src/extract_revisors.py --csv raw/revisors.csv -j param/revisors.json
 
 # pegar as keywords, use a versão para controlar a persistencia. Se a execução for interrompida, pode retomar sem perder o que já foi feito.
 # se precisar mudar algo no prompt ou nos trabalhos, você pode aumentar a versão para forçar a reextração
@@ -42,7 +40,7 @@ uv run src/get_keywords.py --files files/2299.txt --version 2
 # Pontue o trabalho em relação às categorias e em relação aos revisores
 # use o categorize (internamente escolha entre o gpt, gemini, ollama, etc) para pontuar
 uv run src/categorize.py --cat --info param/categories.json --version 1 --files files/*.json
-uv run src/categorize.py --rev --info param/reviewers.json --version 1 --files files/*.json
+uv run src/categorize.py --rev --info param/revisors.json --version 1 --files files/*.json
 
 # analise as categorias das submissões
 uv run src/sessions.py --sub raw/submissions.csv --cat param/categories.json --files files/*.json --eval

@@ -2,11 +2,12 @@ import os
 import json
 from llm_data import LLMData
 import argparse
+import time
 
 # from cat_gemini import fazer_match
 from llm import LLM
 from llm_gpt import GPT
-# from cat_ollama import fazer_match
+from llm_ollama import OLLAMA
 
 """
 Função para pontuar (de 0 a 10) o quanto uma lista de palavras-chave 
@@ -62,38 +63,34 @@ def main():
     parser = argparse.ArgumentParser(description="Classificador de afinidade usando Gemini API")
     parser.add_argument("--info", "-i", type=str, required=True, help="Json de referencia com os revisores ou das categorias")
     parser.add_argument("--files", "-f", nargs='+', type=str, help="lista de arquivos a serem categorizados")
-    parser.add_argument("--version", "-v", type=int, default=1, required=True, help="Versão da ação, se igual ou superior, não processa o arquivo")
+    parser.add_argument("--print", "-p", action='store_true', help="Imprimir resultados")
     exclusive = parser.add_mutually_exclusive_group(required=True)
     exclusive.add_argument("--cat", "-c", action='store_true', help="Processar input como categorias")
     exclusive.add_argument("--rev", "-r", action='store_true', help="Processar input como revisores")
     args = parser.parse_args()
 
-    llm: LLM = GPT()
+    llm: LLM = OLLAMA()
 
     scores_attr = None
-    version_attr = None
     process_name = None
 
     if args.cat:
         scores_attr = "categories_scores"
-        version_attr = "categories_version"
         process_name = "categories"
     else: # args.rev:
         scores_attr = "revisors_scores"
-        version_attr = "revisors_version"
         process_name = "reviewers"
 
     for i, file in enumerate(args.files):
-        if not os.path.isfile(file) or not file.endswith(".json"):
+        if not os.path.isfile(file):
+            print("File not found")
+            continue
+        if not file.endswith(".json"):
             print("Skipping non-JSON file:", file)
             continue
         
         llm_data = LLMData().load_from_file(file)
 
-        # Usando getattr() para checar a versão correta
-        if getattr(llm_data, version_attr) == args.version:
-            print("Skipping file (up-to-date):", file)
-            continue
         
         # Lógica de carregamento de dados e pontuação
         try:
@@ -103,17 +100,34 @@ def main():
             print(f"Error loading info file {args.info}: {e}")
             continue
 
-        scores = llm.score_match(llm_data.keywords, data_to_score)
+        # remove data that is already cached
+        remaining_data_to_score = {}
+        cached_scores = {}
+        for key in data_to_score:
+            if data_to_score[key] not in llm_data.cache:
+                remaining_data_to_score[key] = data_to_score[key]
+            else:
+                cached_scores[key] = llm_data.cache[data_to_score[key]]
+
+        inicio = time.perf_counter()
+        scores = {}
+        if remaining_data_to_score:
+            scores = llm.score_match(llm_data.keywords, remaining_data_to_score)
+            print(f"Tempo de resposta score_match: {time.perf_counter() - inicio:.2f} segundos")        
+            if scores is None:
+                print("Error processing file:", file)
+                continue
         
-        if scores is None:
-            print("Error processing file:", file)
-            continue
-        
-        # Usando setattr() para atualizar os atributos corretos
-        setattr(llm_data, scores_attr, scores)
-        setattr(llm_data, version_attr, args.version)
-        
-        llm_data.save_to_file(file)
+        # Combine cached scores with newly computed scores
+        scores.update(cached_scores)
+        if args.print:
+            sorted_scores = dict(sorted(scores.items(), key=lambda item: item[1], reverse=True))    
+            print(json.dumps(sorted_scores, indent=4))
+        elif remaining_data_to_score:
+            print("Saving new info to file")
+            llm_data.cache.update({data_to_score[key]: scores[key] for key in scores})
+            setattr(llm_data, scores_attr, scores)
+            llm_data.save_to_file(file)
         print(f"Processed {process_name} for file {i+1}/{len(args.files)}: {file}")
 
 if __name__ == "__main__":

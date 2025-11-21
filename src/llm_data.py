@@ -9,28 +9,24 @@ class LLMData:
         keywords = "keywords"
         keywords_version = "keywords_version"
         categories_scores = "categories"
-        categories_version = "categories_version"
         revisors_scores = "revisors"
-        revisors_version = "revisors_version"
+        cache = "cache"
 
     def __init__(self):
         self.label: str = ""
         self.keywords: list[str] = []
         self.keywords_version: int = 1
         self.categories_scores: dict[str, int] = {} # exatas, tecnologia, design, humanas 0 a 10
-        self.categories_version: int = 1
         self.revisors_scores: dict[str, int] = {} # score per revisor 0 a 10
-        self.revisors_version: int = 1
-        self.queries: dict[str, int] = {} #
+        self.cache: dict[str, int] = {} # categories cached to his respective scores
 
     def set_from_dict(self, data: dict[str, Any]):
         self.label = data.get(LLMData.Keys.label, "")
         self.keywords_version = data.get(LLMData.Keys.keywords_version, 1)
         self.keywords = data.get(LLMData.Keys.keywords, [])
-        self.categories_version = data.get(LLMData.Keys.categories_version, 1)
         self.categories_scores = data.get(LLMData.Keys.categories_scores, {})
-        self.revisors_version = data.get(LLMData.Keys.revisors_version, 1)
         self.revisors_scores = data.get(LLMData.Keys.revisors_scores, {})
+        self.cache = data.get(LLMData.Keys.cache, {})
 
     def get_dict(self) -> dict[str, Any]:
         return {
@@ -38,9 +34,8 @@ class LLMData:
             LLMData.Keys.keywords: self.keywords,
             LLMData.Keys.keywords_version: self.keywords_version,
             LLMData.Keys.categories_scores: self.categories_scores,
-            LLMData.Keys.categories_version: self.categories_version,
             LLMData.Keys.revisors_scores: self.revisors_scores,
-            LLMData.Keys.revisors_version: self.revisors_version,
+            LLMData.Keys.cache: self.cache,
         }
 
     def load_from_file(self, filepath: str, force: bool = False) -> LLMData:

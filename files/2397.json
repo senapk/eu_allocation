@@ -14,22 +14,22 @@
     ],
     "keywords_version": 3,
     "categories": {
+        "tools": 0,
+        "theory": 8,
         "so": 2,
-        "net": 6,
-        "infra": 5,
-        "robotics": 7,
-        "theory": 3,
-        "graphics": 1,
-        "ai": 4,
-        "db": 3,
-        "software": 4,
-        "services": 5,
-        "business": 7,
-        "design": 3,
-        "pedagogy": 6,
-        "human": 7
+        "net": 8,
+        "infra": 9,
+        "robotics": 8,
+        "graphics": 2,
+        "ai": 8,
+        "db": 6,
+        "software": 8,
+        "services": 2,
+        "business": 2,
+        "design": 1,
+        "pedagogy": 2,
+        "human": 3
     },
-    "categories_version": 7,
     "revisors": {
         "alisson barbosa de souza": 7,
         "André Ribeiro Braga": 9,
@@ -111,5 +111,21 @@
         "Ryanne de Oliveira Paz": 7,
         "Thalita Maria Firmino de Moura": 8
     },
-    "revisors_version": 1
+    "cache": {
+        "algoritmos, otimização, matemática, lógica, complexidade, física computacional": 8,
+        "sistemas operacionais, compiladores, arquitetura de computadores": 2,
+        "redes, protocolos, redes sem fio, sistemas distribuídos, iot em escala": 8,
+        "segurança, infraestrutura, nuvem, devops, observabilidade": 9,
+        "circuitos, robótica, prototipação, sistemas embarcados, iot": 8,
+        "computação gráfica, animação, renderização, simulação, ar/vr": 2,
+        "machine learning, data mining, visão computacional, inteligência artificial": 8,
+        "modelagem de dados, bancos de dados, big data": 6,
+        "linguagens de programação, engenharia de software, testes, qualidade, paradigmas": 8,
+        "aplicativos, produtos digitais, serviços web, mobile": 2,
+        "empreendedorismo, negócios, marketing, gestão, administração": 2,
+        "design, ux/ui, arte digital, ihc, experiência do usuário": 1,
+        "ensino, aprendizagem": 2,
+        "psicologia, ética, sociedade, acessibilidade": 3,
+        "ferramentas": 0
+    }
 }
