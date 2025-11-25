@@ -12,7 +12,7 @@ import random
 
 def fcat(item: dict[str, int]) -> str:
     sorted_cats = sorted(item.items(), key=lambda x: x[1], reverse=True)[:5]
-    return ", ".join([f"{cat:<8}({str(score).replace("10", "✓")})" for cat, score in sorted_cats if score > 0])
+    return ", ".join([f"{f"{cat:<8}"[:5]}({str(score).replace("10", "✓")})" for cat, score in sorted_cats if score > 0])
 
 def absolute_count(items: dict[str, dict[str, int]]) -> dict[str, int]:
     total_scores: dict[str, int] = {}
@@ -124,19 +124,21 @@ class SessionAllocation:
         available: dict[str, dict[str, int]] = {}
         collision = False
         for label, item in self.available_submissions.items():
+            print(f"Checking submission {item.title} by {item.author.name} and advisor {item.advisor.name}")
             # check if the author has a time collision
             if item.advisor.name in self.advisor_collision:
-                # Debug.print(f"Skipping {item.title} by {item.advisor.name} due to advisor collision")
+                print(f"Skipping {item.title} by {item.advisor.name} due to advisor collision")
                 collision = True
                 continue
             if item.author.name in self.author_collision:
-                # Debug.print(f"Skipping {item.title} by {item.author.name} due to time collision")
+                print(f"Skipping {item.title} by {item.author.name} due to time collision")
                 collision = True
                 continue
             available[label] = self.cat_dict.get(label, {})
         if not available and collision:
             print(Color.red("No available submissions without author collision, run the script again"))
             return None
+        print(f"Available submissions for categories {categories}: {len(available)}")
         label = rand_select(categories, available)
         item = self.available_submissions[label]
         del self.available_submissions[label]
@@ -158,7 +160,8 @@ class SessionAllocation:
         item = self.rand_select_and_remove(categories)
         if item is not None:
             self.results[session_id] = self.results.get(session_id, []) + [item]
-            print(f"  {self.pad(item.title, 100)} - {Color.yellow(fcat(self.cat_dict[item.label]))}")
+            print(f"Allocated to session {session_id}: {item}")
+            # print(f"  {self.pad(item.title, 100)} - {Color.yellow(fcat(self.cat_dict[item.label]))}")
             return True
         return False
     
@@ -168,8 +171,9 @@ class SessionAllocation:
             categories = self.get_categories(session)
             print(f"Sessao {session} categorias: {Color.green(', '.join(categories))}")
             for sub in self.results[session]:
-    #            print(f"  {allocator.pad(sub.title, 100)} - {Color.yellow(fcat(allocator.cat_dict[sub.label]))}")
-                print(f"  {self.pad(sub.title, 100)} - {Color.yellow(fcat(self.cat_dict[sub.label]))}")
+                print(f"  {sub} - {Color.yellow(fcat(self.cat_dict[sub.label]))}")
+
+                # print(f"  {self.pad(sub.title, 100)} - {Color.yellow(fcat(self.cat_dict[sub.label]))}")
 
             print("")
 
@@ -235,20 +239,34 @@ class SessionAllocation:
         print(f"Improved score from {current_score} to {new_score} by swapping {sub1.title} and {sub2.title}")
         return True
 
-def run_allocation(submissions: dict[str, Submission], cat_dict: dict[str, dict[str, int]]) -> SessionAllocation | None:
+def filter_disabled(submissions: dict[str, Submission]) -> dict[str, Submission]:
     filtered: dict[str, Submission] = {}
     for label, sub in submissions.items():
-        if sub.homologated:
-            filtered[label] = sub
+        if len(sub.revisions) == 0:
+            print(f"Skipping subm with no revisions: {sub}")
+            continue
+        n_reprovations = 0
+        for status in sub.revisions.values():
+            if status == Submission.Status.REPROVADO:
+                n_reprovations += 1
+        if n_reprovations > 1:
+            print(f"Skipping subm with > 1 {Color.red('reprov ')} : {sub}")
+            continue
+        if not sub.homologated and not sub.final_version:
+            print(f"Skipping not homologated subm  : {sub}")
+            continue
+        filtered[label] = sub
+    return filtered
 
+def run_allocation(submissions: dict[str, Submission], cat_dict: dict[str, dict[str, int]]) -> SessionAllocation | None:
     papers_per_session = 8
     allocator = SessionAllocation(papers_per_session=papers_per_session)
-    allocator.available_submissions = filtered
+    allocator.available_submissions = submissions.copy()
     allocator.cat_dict = cat_dict
             
     theory = ["theory"]
     infra = ["so", "net", "infra", "robotics"]
-    ai = ["graphics", "ai", "db"]
+    ai = ["graphics", "ai", "db", "theory"]
     software = ["software"]
     services = ["services"]
     business = ["business"]
@@ -256,11 +274,15 @@ def run_allocation(submissions: dict[str, Submission], cat_dict: dict[str, dict[
     human = ["human"]
 
     allocator.room_scores = {
-        "A1": infra, "A2": ai, "A3": software, "A4": services, "A5": theory, "A6": design, "A7": human,
-        "C1": infra, "C2": ai, "C3": software, "C4": services, "C5": theory, "C6": design, "C7": human,
+        "A1": infra, "A2": ai, "A3": software, "A4": services, "A5": business, "A6": design, "A7": human,
+        "C1": infra, "C2": ai, "C3": software, "C4": services, "C5": business, "C6": design, "C7": human,
         "B1": infra, "B2": ai, "B3": software, "B4": services, "B5": business, "B6": design, "B7": human,
         "D1": infra, "D2": ai, "D3": software, "D4": services, "D5": business, "D6": design, "D7": human,
     }
+
+    if len(allocator.available_submissions) > papers_per_session * len(allocator.room_scores):
+        print(Color.red("Not enough sessions to allocate all submissions"))
+        return None
 
     available_sessions: list[str] = list(allocator.room_scores.keys())
     time_slots: dict[str, list[str]] = {}
@@ -272,6 +294,7 @@ def run_allocation(submissions: dict[str, Submission], cat_dict: dict[str, dict[
 
     unable_count = 0
     while allocator.available_submissions:
+        print(f"Submissions left: {len(allocator.available_submissions)}")
         choose_session = random.choice(available_sessions)
         allocator.set_advisor_collision(choose_session)
         allocator.set_author_collision(time_slots[choose_session[0]])
@@ -281,14 +304,14 @@ def run_allocation(submissions: dict[str, Submission], cat_dict: dict[str, dict[
                 print("Unable to allocate more submissions without collisions.")
                 return None
         if len(allocator.results.get(choose_session, [])) >= papers_per_session:
+            print(f"Closing session {choose_session} for having {len(allocator.results.get(choose_session, []))} submissions.")
             available_sessions.remove(choose_session)
     return allocator
-    
-
 
 def try_allocate(submissions: dict[str, Submission], cat_dict: dict[str, dict[str, int]]) -> SessionAllocation | None:
+    filtered_submissions = filter_disabled(submissions)
     for _ in range(10):
-        allocation = run_allocation(submissions, cat_dict)
+        allocation = run_allocation(filtered_submissions, cat_dict)
         if allocation is None:
             continue
         if len(allocation.available_submissions) == 0:

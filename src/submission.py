@@ -7,7 +7,7 @@ import json
 import tempfile
 import re
 import unicodedata
-
+import shutil
 
 def yellow(text: str) -> str:
     return f"\033[93m{text}\033[0m"
@@ -71,6 +71,14 @@ class Submission:
         EXPANDED = "Resumo Expandido"
         SIM = "SIM"
         NAO = "NÃO"
+        FINAL = "FINAL"
+        PARCIAL = "PARCIAL"
+    
+    class Status(enum.Enum):
+        VAZIO = "vazio"
+        RESSALVAS = "RESSALVAS"
+        APROVADO = "APROVADO"
+        REPROVADO = "REPROVADO"
     
     @staticmethod
     def load_from_csv(filepath: str) -> dict[str, Submission]:
@@ -95,7 +103,8 @@ class Submission:
         autor = "autor"
         coautores = "coautores"
         orientador = "orientador"
-        revisores = "revisores"
+        revisoes = "revisoes"
+        final= "tipoSubmissao"
 
     def __init__(self):
         self.label: str = ""
@@ -105,8 +114,32 @@ class Submission:
         self.author: Person = Person()
         self.coauthors: dict[str, Person] = {}
         self.advisor: Person = Person()
+        self.revisions: dict[Person, Submission.Status] = {}
         self.type: Submission.Values = Submission.Values.EMPTY
+        self.final_version: bool = False
     
+    def load_revisions_from_str(self, revisions_str: str):
+        self.revisions = {}
+        if revisions_str == "":
+            return
+        for rev_str in revisions_str.split(";"):
+            parts = rev_str.split("-")
+            if len(parts) < 2:
+                raise ValueError(f"Invalid reviewer format: {rev_str}")
+            result = parts[0].strip().upper()
+            person = Person().set_data("-".join(parts[1:]).strip())
+            status = Submission.Status.VAZIO
+            if result == Submission.Status.APROVADO.value:
+                status = Submission.Status.APROVADO
+            elif result == Submission.Status.REPROVADO.value:
+                status  = Submission.Status.REPROVADO
+            elif result == Submission.Status.RESSALVAS.value:
+                status = Submission.Status.RESSALVAS
+            else:
+                status = Submission.Status.VAZIO
+            self.revisions[person] = status
+            # print(f"Loaded revision: {person.name} - {status.value}")
+        
     def set_from_dict(self, data: dict[str, Any]):
         self.label = data.get(Submission.Keys.label, "")
         self.title = data.get(Submission.Keys.titulo, "")
@@ -119,8 +152,9 @@ class Submission:
         coauthors_data = data.get(Submission.Keys.coautores, "")
         coauthors_list = coauthors_data.split(";") if coauthors_data else []
         homologated = data.get(Submission.Keys.homologado, Submission.Values.NAO.value)
-        
+        self.load_revisions_from_str(data.get(Submission.Keys.revisoes, ""))
         self.homologated = homologated == Submission.Values.SIM.value
+        self.final_version = data.get(Submission.Keys.final, Submission.Values.PARCIAL.value) == Submission.Values.FINAL.value
         self.coauthors = {}
         self.advisor = Person().set_data(data.get(Submission.Keys.orientador, ""))
         for coauthor_str in coauthors_list:
@@ -135,8 +169,10 @@ class Submission:
             Submission.Keys.label: self.label,
             Submission.Keys.titulo: self.title,
             Submission.Keys.modalidade: self.type.value,
+            Submission.Keys.revisoes: "; ".join([f"{rev.name} - {status.value}" for rev, status in self.revisions.items()]),
             Submission.Keys.status: self.status.value,
             Submission.Keys.homologado: self.homologated,
+            Submission.Keys.final: Submission.Values.FINAL.value if self.final_version else Submission.Values.PARCIAL.value,
             Submission.Keys.autor: f"{self.author.name} <{self.author.email}>",
             Submission.Keys.coautores: [f"{c.name} <{c.email}>" for c in self.coauthors.values()],
             Submission.Keys.orientador: f"{self.advisor.name} <{self.advisor.email}>",
@@ -150,7 +186,7 @@ class Submission:
                 return f"{s:<{count}}"
             return s[:count - 1] + yellow("»")
             
-        return (f"  - {self.label}, {cut_dots(cut_type(self.type.value), 7)}, {cut_dots(self.author.name, 20)} [{cut_dots(self.advisor.name, 20)}] {cut_dots(self.title, 100)} ")
+        return (f"{self.label}, {cut_dots(cut_type(self.type.value), 7)}, {cut_dots(self.author.name, 20)} [{cut_dots(self.advisor.name, 20)}] {cut_dots(self.title, 60)} ")
     
     def save_to_file(self, filepath: str):
         with open(filepath, "w", encoding="utf-8") as f:
@@ -181,6 +217,8 @@ def fix_csv(input_csv: str):
             fixed_row = [fix_field(field) for field in row]
             
             writer.writerow(fixed_row)
+    # copy temp_path back to input_csv if needed
+    shutil.copy(temp_path, input_csv)
     print(f"Fixed CSV saved to {temp_path}")
     return temp_path
 
