@@ -99,24 +99,31 @@ class Submission:
         homologado = "homologado"
         data_homologacao = "dataHomologacao"
         ultimo_update = "dataUltimaAtualizacao"
+        trabalho_apresentado = "trabalhoApresentado"
         nome_trilha = "nomeTrilha"
         autor = "autor"
         coautores = "coautores"
         orientador = "orientador"
+        bolsistas = "bolsistas"
         revisoes = "revisoes"
         final= "tipoSubmissao"
+        nome_sessao = "nomeSessao"
 
     def __init__(self):
         self.label: str = ""
         self.title: str = ""
         self.status: Submission.Values = Submission.Values.EMPTY
         self.homologated: bool = False
+        self.presented: bool = False
         self.author: Person = Person()
         self.coauthors: dict[str, Person] = {}
+        self.bolsistas: dict[str, Person] = {}
+        self.track_name: str = ""
         self.advisor: Person = Person()
         self.revisions: dict[Person, Submission.Status] = {}
         self.type: Submission.Values = Submission.Values.EMPTY
         self.final_version: bool = False
+        self.nome_sessao: str = ""
     
     def load_revisions_from_str(self, revisions_str: str):
         self.revisions = {}
@@ -140,28 +147,36 @@ class Submission:
             self.revisions[person] = status
             # print(f"Loaded revision: {person.name} - {status.value}")
         
+    def decode_multiple_authors(self, authors_str: str) -> dict[str, Person]:
+        authors: dict[str, Person] = {}
+        if authors_str == "":
+            return authors
+        for author_str in authors_str.split(";"):
+            author = Person().set_data(author_str)
+            authors[author.email] = author
+        return authors
+    
     def set_from_dict(self, data: dict[str, Any]):
         self.label = data.get(Submission.Keys.label, "")
         self.title = data.get(Submission.Keys.titulo, "")
         self.title = fix_text(self.title)
+        self.track_name = data.get(Submission.Keys.nome_trilha, "")
         stype_str = data.get(Submission.Keys.modalidade, "vazio")
         self.type = Submission.Values(stype_str) if stype_str in Submission.Values._value2member_map_ else Submission.Values.EMPTY
         status = data.get(Submission.Keys.status, "vazio")
         self.status = Submission.Values(status) if status in Submission.Values._value2member_map_ else Submission.Values.EMPTY
         self.author = Person().set_data(data.get(Submission.Keys.autor, ""))
-        coauthors_data = data.get(Submission.Keys.coautores, "")
-        coauthors_list = coauthors_data.split(";") if coauthors_data else []
         homologated = data.get(Submission.Keys.homologado, Submission.Values.NAO.value)
+        self.presented = data.get(Submission.Keys.trabalho_apresentado, Submission.Values.NAO.value) == Submission.Values.SIM.value
         self.load_revisions_from_str(data.get(Submission.Keys.revisoes, ""))
         self.homologated = homologated == Submission.Values.SIM.value
         self.final_version = data.get(Submission.Keys.final, Submission.Values.PARCIAL.value) == Submission.Values.FINAL.value
-        self.coauthors = {}
+        self.coauthors = self.decode_multiple_authors(data.get(Submission.Keys.coautores, ""))
         self.advisor = Person().set_data(data.get(Submission.Keys.orientador, ""))
-        for coauthor_str in coauthors_list:
-            coauthor = Person().set_data(coauthor_str)
-            if coauthor.email == self.advisor.email:
-                continue
-            self.coauthors[coauthor.email] = coauthor
+        self.bolsistas = self.decode_multiple_authors(data.get(Submission.Keys.bolsistas, ""))
+        self.nome_sessao = data.get(Submission.Keys.nome_sessao, "")
+        # if self.nome_sessao != "":
+        #     self.nome_sessao = self.nome_sessao.split(" - ")[0].strip()
         return self
 
     def get_dict(self) -> dict[str, Any]:
@@ -170,14 +185,28 @@ class Submission:
             Submission.Keys.titulo: self.title,
             Submission.Keys.modalidade: self.type.value,
             Submission.Keys.revisoes: "; ".join([f"{rev.name} - {status.value}" for rev, status in self.revisions.items()]),
+            Submission.Keys.nome_trilha: self.track_name,
             Submission.Keys.status: self.status.value,
             Submission.Keys.homologado: self.homologated,
+            Submission.Keys.trabalho_apresentado: self.presented,
             Submission.Keys.final: Submission.Values.FINAL.value if self.final_version else Submission.Values.PARCIAL.value,
             Submission.Keys.autor: f"{self.author.name} <{self.author.email}>",
             Submission.Keys.coautores: [f"{c.name} <{c.email}>" for c in self.coauthors.values()],
+            Submission.Keys.bolsistas: [f"{b.name} <{b.email}>" for b in self.bolsistas.values()],
             Submission.Keys.orientador: f"{self.advisor.name} <{self.advisor.email}>",
         }
     
+    def short(self) -> str:
+        def cut_type(s: str) -> str:
+            return s.split(" ")[1]
+        def cut_dots(s: str, count: int) -> str:
+            if len(s) <= count:
+                return f"{s:<{count}}"
+            return s[:count - 1] + yellow("»")
+            
+        return (f"{cut_dots(self.title, 55)} [{cut_dots(self.author.name, 15)}]")
+
+
     def __str__(self):
         def cut_type(s: str) -> str:
             return s.split(" ")[1]
@@ -222,6 +251,21 @@ def fix_csv(input_csv: str):
     print(f"Fixed CSV saved to {temp_path}")
     return temp_path
 
+def show_allocation(submissions: dict[str, Submission]):
+    session_dict: dict[str, list[Submission]] = {}
+    for sub in submissions.values():
+        if sub.nome_sessao == "":
+            continue
+        if sub.nome_sessao not in session_dict:
+            session_dict[sub.nome_sessao] = []
+        session_dict[sub.nome_sessao].append(sub)
+    
+    sorted_sessions = sorted(session_dict.keys(), key=lambda x: (x[1], x[0]))
+    for session in sorted_sessions:
+        print(green(f"Sessão: {session}"))
+        for sub in session_dict[session]:
+            print(f" - {sub.short()}")
+
 def print_authors_with_more_than_one_submission(submissions: dict[str, Submission]):
     author_count: dict[str, list[Submission]] = {}
     for sub in submissions.values():
@@ -237,7 +281,7 @@ def print_authors_with_more_than_one_submission(submissions: dict[str, Submissio
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Process submission CSV file.")
-    parser.add_argument("input_csv", type=str, help="Path to the input CSV file.")
+    parser.add_argument("--input", required=True, type=str, help="Path to the input CSV file.")
     parser.add_argument("--json", "-j", action="store_true", help="Output submissions in JSON format.")
     parser.add_argument("--output_json", "-o", type=str, help="Path to the output JSON file.")
     parser.add_argument("--authors", "-a", action="store_true", help="Output only authors' emails.")
@@ -245,13 +289,17 @@ if __name__ == "__main__":
     parser.add_argument("--math", "-m", action="store_true", help="Output only math submissions.")
     parser.add_argument("--fix", "-f", action="store_true", help="Fix csv removing line breaks.")
     parser.add_argument("--author_group", "-g", action="store_true", help="Print authors with more than one submission.")
+    parser.add_argument("--show_allocation", "-s", action="store_true", help="Show allocation by session.")
+    parser.add_argument("--presented", "-p", type=str, help="Generate csv file with presented submissions.")
     args = parser.parse_args()
 
     if args.fix:
-        args.input_csv = fix_csv(args.input_csv)
+        args.input_csv = fix_csv(args.input)
 
-    submissions = Submission.load_from_csv(args.input_csv)
+    submissions = Submission.load_from_csv(args.input)
     
+    if args.show_allocation:
+        show_allocation(submissions)
         
     output_mail: dict[str, str] = {}
     if args.authors:
@@ -266,6 +314,31 @@ if __name__ == "__main__":
 
     if args.author_group:
         print_authors_with_more_than_one_submission(submissions)
+
+    if args.presented:
+        # trilha, autores, titulo, tipo
+        with open(args.presented, "w", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=["Trilha", "Autores", "Título", "Tipo"], delimiter=',')
+            writer.writeheader()
+            for sub in submissions.values():
+                if sub.presented:
+                    autores: list[str] = []
+                    autores.append(sub.author.name) # autor principal
+                    for coauthor in sub.coauthors.values():
+                        if coauthor.name not in autores and coauthor.name != sub.advisor.name:
+                            autores.append(coauthor.name)
+                    for bolsista in sub.bolsistas.values():
+                        if bolsista.name not in autores and bolsista.name != sub.advisor.name:
+                            autores.append(bolsista.name)
+                    autores.append(sub.advisor.name)
+                    writer.writerow({
+                        "Trilha": sub.track_name,
+                        "Autores": ", ".join([a.upper() for a in autores]),
+                        "Título": sub.title,
+                        "Tipo": sub.type.value
+                    })
+                    print(f"Trilha: {sub.track_name}, Autores: {', '.join(autores)}, Título: {sub.title}, Tipo: {sub.type.value}")
+
 
     if args.json:
         if args.output_json:
