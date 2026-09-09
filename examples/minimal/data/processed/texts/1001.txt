@@ -1,0 +1,1 @@
+Este trabalho apresenta um sistema web para acompanhamento de projetos com foco em engenharia de software, requisitos, testes e qualidade.

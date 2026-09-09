@@ -1,0 +1,12 @@
+{
+  "groups": {
+    "Software": ["software"],
+    "Inteligencia Artificial": ["ai"],
+    "Design": ["design"]
+  },
+  "sessions": [
+    { "id": "A1", "group": "Software", "capacity": 3 },
+    { "id": "A2", "group": "Inteligencia Artificial", "capacity": 3 },
+    { "id": "A3", "group": "Design", "capacity": 3 }
+  ]
+}

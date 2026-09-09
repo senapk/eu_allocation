@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EU Reviewer Allocation Policy",
+  "type": "object",
+  "properties": {
+    "reviewers_per_submission": { "type": "integer", "minimum": 1 },
+    "expanded_submission_load": { "type": "integer", "minimum": 1 },
+    "simple_submission_load": { "type": "integer", "minimum": 1 },
+    "only_homologated": { "type": "boolean" },
+    "max_load_slack": { "type": "integer", "minimum": 0 },
+    "minimum_reviewer_score": { "type": "integer", "minimum": 0, "maximum": 10 }
+  },
+  "additionalProperties": false
+}

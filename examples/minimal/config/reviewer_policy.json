@@ -1,0 +1,8 @@
+{
+  "reviewers_per_submission": 2,
+  "expanded_submission_load": 3,
+  "simple_submission_load": 1,
+  "only_homologated": true,
+  "max_load_slack": 1,
+  "minimum_reviewer_score": 0
+}

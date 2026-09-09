@@ -1,0 +1,1 @@
+Este trabalho apresenta um classificador de textos com inteligencia artificial, aprendizado de maquina, processamento de linguagem natural e dados.

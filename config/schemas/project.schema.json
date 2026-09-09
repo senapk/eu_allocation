@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EU Project Configuration",
+  "type": "object",
+  "required": ["project_name", "input_format", "llm", "paths"],
+  "properties": {
+    "project_name": { "type": "string" },
+    "input_format": { "type": "string", "enum": ["contest_csv"] },
+    "llm": {
+      "type": "object",
+      "required": ["provider", "model", "temperature", "prompt_version"],
+      "properties": {
+        "provider": { "type": "string", "enum": ["openai", "ollama", "gemini"] },
+        "model": { "type": "string" },
+        "temperature": { "type": "number" },
+        "prompt_version": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "paths": {
+      "type": "object",
+      "required": ["submissions_csv", "reviewers_csv", "pdf_dir", "text_dir", "processed_dir", "llm_dir", "runs_dir"],
+      "additionalProperties": { "type": "string" }
+    }
+  }
+}

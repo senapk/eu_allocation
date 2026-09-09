@@ -1,0 +1,19 @@
+{
+  "project_name": "Example Event",
+  "input_format": "contest_csv",
+  "llm": {
+    "provider": "openai",
+    "model": "gpt-4.1-mini",
+    "temperature": 0,
+    "prompt_version": 1
+  },
+  "paths": {
+    "submissions_csv": "data/raw/submissions.csv",
+    "reviewers_csv": "data/raw/reviewers.csv",
+    "pdf_dir": "data/raw/pdfs",
+    "text_dir": "data/processed/texts",
+    "processed_dir": "data/processed",
+    "llm_dir": "data/llm",
+    "runs_dir": "runs"
+  }
+}

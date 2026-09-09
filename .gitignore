@@ -3,3 +3,18 @@ revisores.csv
 submissoes.html
 submissoes.csv
 *.pyc
+__pycache__/
+.venv/
+*.egg-info/
+
+# Private project data and generated runs for reusable project layouts.
+/data/raw/
+/data/processed/
+/data/llm/
+/runs/
+/examples/*/data/processed/*.json
+/examples/*/data/llm/
+/examples/*/runs/
+
+# Local generated artifacts from the historical project layout.
+output/

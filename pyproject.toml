@@ -4,19 +4,21 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "eu"
-version = "1.0.0"
-description = ""
-authors = []
+version = "1.1.0"
+description = "Reusable event submission analysis and reviewer/session allocation toolkit"
+authors = [{ name = "EU Tools maintainers" }]
 requires-python = ">=3.12"
 dependencies = [
     "beautifulsoup4>=4.14.2",
-    "fitz>=0.0.1.dev2",
     "google-genai",
     "openai>=2.6.0",
     "pandas>=2.3.3",
     "pymupdf>=1.26.5",
     "requests>=2.32.5",
 ]
+
+[project.scripts]
+eu = "eu.cli:main"
 
 [project.optional-dependencies]
 dev = [
